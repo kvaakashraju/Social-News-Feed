@@ -6,30 +6,25 @@
   {"category": "International", "name": "The Guardian World", "url": "https://www.theguardian.com/world/rss", "checked": false},
   {"category": "International", "name": "NPR World", "url": "https://feeds.npr.org/1004/rss.xml", "checked": false},
   {"category": "International", "name": "France 24", "url": "https://www.france24.com/en/rss", "checked": false},
-
   {"category": "National", "name": "The Hindu (National)", "url": "https://www.thehindu.com/news/national/feeder/default.rss", "checked": false},
-  {"category": "National", "name": "Indian Express (India)", "url": "https://indianexpress.com/section/india/feed/", "checked": false},
+  {"category": "National", "name": "Indian Express (India)", "url": "https://indianexpress.com/feed/", "checked": false},
   {"category": "National", "name": "NDTV Top Stories", "url": "https://feeds.feedburner.com/ndtvnews-top-stories", "checked": false},
   {"category": "National", "name": "Hindustan Times (India)", "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml", "checked": false},
   {"category": "National", "name": "Times of India (Top Stories)", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "checked": false},
-  {"category": "National", "name": "ThePrint", "url": "https://theprint.in/feed/", "checked": false},
-
+  {"category": "National", "name": "ThePrint", "url": "https://theprint.in/feed/", "checked": false, "enabled": false},
   {"category": "Business", "name": "Economic Times (Top Stories)", "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms", "checked": false},
   {"category": "Business", "name": "Mint (News)", "url": "https://www.livemint.com/rss/news", "checked": false},
-  {"category": "Business", "name": "Business Standard (Top Stories)", "url": "https://www.business-standard.com/rss/home_page_top_stories.rss", "checked": false},
+  {"category": "Business", "name": "Business Standard (Top Stories)", "url": "https://www.business-standard.com/rss/latest.rss", "checked": false},
   {"category": "Business", "name": "Moneycontrol (Latest)", "url": "https://www.moneycontrol.com/rss/latestnews.xml", "checked": false},
-
   {"category": "Sports", "name": "ESPNcricinfo", "url": "https://www.cricinfo.com/rss/content/story/feeds/0.xml", "checked": false},
   {"category": "Sports", "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml", "checked": false},
-  {"category": "Sports", "name": "ESPN", "url": "https://www.espn.com/espn/rss/news", "checked": false},
+  {"category": "Sports", "name": "ESPN", "url": "https://www.espn.com/espn/rss/news", "checked": false, "enabled": false},
   {"category": "Sports", "name": "Sportstar", "url": "https://sportstar.thehindu.com/feeder/default.rss", "checked": false},
   {"category": "Sports", "name": "The Guardian Football", "url": "https://www.theguardian.com/football/rss", "checked": false},
-
   {"category": "Entertainment", "name": "Variety", "url": "https://variety.com/feed/", "checked": false},
   {"category": "Entertainment", "name": "Deadline", "url": "https://deadline.com/feed/", "checked": false},
   {"category": "Entertainment", "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/feed/", "checked": false},
   {"category": "Entertainment", "name": "Bollywood Hungama", "url": "https://www.bollywoodhungama.com/rss/news.xml", "checked": false},
-
   {"category": "Official", "name": "RBI Press Releases", "url": "https://www.rbi.org.in/pressreleases_rss.xml", "checked": true},
   {"category": "Official", "name": "SEBI", "url": "https://www.sebi.gov.in/sebirss.xml", "checked": false}
 ]
