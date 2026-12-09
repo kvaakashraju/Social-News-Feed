@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796844607",
    "https://www.aljazeera.com/?t=1796842061",
    "https://www.aljazeera.com/?t=1796843704",
    "https://www.aljazeera.com/?t=1796833472",
@@ -424,6 +425,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2026/dec/10/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
    "https://www.theguardian.com/tv-and-radio/2026/dec/09/twin-peaks-video-game-david-lynch",
    "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
    "https://www.theguardian.com/society/2026/dec/09/infant-measles-vaccine-recommendation",
@@ -685,6 +687,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71796098",
    "article-71796970",
    "article-71795231",
    "article-71795690",
@@ -983,8 +986,7 @@
    "article-71791714",
    "article-71792659",
    "article-71792585",
-   "article-71567399",
-   "article-71792136"
+   "article-71567399"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/macron-zelensky-meeting-in-france-postponed-12441981#publisher=newsstand",
@@ -1946,6 +1948,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/snooker/articles/c6205259dgr3o#1",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c5lykplp4kr0o#9",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cr4gn48g8qywo#9",
    "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko#3",
    "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko#3",
@@ -2458,6 +2462,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236970542",
    "https://variety.com/?p=1236970240",
    "https://variety.com/?post_type=pmc_list&p=1236969488",
    "https://variety.com/?p=1236969359",
@@ -2546,6 +2551,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237246011",
    "https://deadline.com/?p=1237245980",
    "https://deadline.com/?p=1237245981",
    "https://deadline.com/?p=1237245855",
@@ -2645,6 +2651,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236773146",
    "https://www.hollywoodreporter.com/?p=1236773131",
    "https://www.hollywoodreporter.com/?p=1236773135",
    "https://www.hollywoodreporter.com/?p=1236773076",
@@ -3147,8 +3154,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 40,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 11,
-  "https://indianexpress.com/feed/": 10
+  "https://www.business-standard.com/rss/latest.rss": 41,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 12,
+  "https://indianexpress.com/feed/": 11
  }
 }
