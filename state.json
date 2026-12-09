@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796842081",
    "https://www.aljazeera.com/?t=1796849661",
    "https://www.aljazeera.com/?t=1796853299",
    "https://www.aljazeera.com/?t=1796854235",
@@ -433,6 +434,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2026/dec/10/sexual-strangulation-targeted-in-54m-plan-as-plibersek-says-people-dont-know-how-dangerous-this-is-ntwnfb",
    "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
    "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
    "https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump",
@@ -705,6 +707,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71797393",
    "article-71795938",
    "article-71796058",
    "article-71796082",
@@ -1003,8 +1006,7 @@
    "article-71791593",
    "article-71791548",
    "article-71792594",
-   "article-71792647",
-   "article-71792795"
+   "article-71792647"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/colombia-president-abelardo-de-la-espriella-says-he-was-targeted-in-drone-attack-that-killed-1-12442134#publisher=newsstand",
@@ -1981,6 +1983,9 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo#1",
+   "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o#4",
+   "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko#7",
    "https://www.bbc.co.uk/news/articles/cr62p6v783nno#4",
    "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o#7",
    "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo#7",
@@ -2277,10 +2282,7 @@
    "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o#0",
    "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo#0",
    "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko#0",
-   "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo#0",
-   "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo#0",
-   "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o#1",
-   "https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o#1"
+   "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71797094",
@@ -2462,6 +2464,7 @@
    "article-71787227"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/09/champions-league-roundup-dortmund-come-from-goal-down-to-beat-inter-at-the-death",
    "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
    "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
    "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
@@ -2645,6 +2648,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237246117",
    "https://deadline.com/?p=1237244705",
    "https://deadline.com/?p=1237246090",
    "https://deadline.com/?p=1237246085",
@@ -2952,6 +2956,7 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=10999003",
    "https://indianexpress.com/?post_type=article&p=10990117",
    "https://indianexpress.com/?post_type=article&p=10998985",
    "https://indianexpress.com/?post_type=article&p=10998980",
@@ -3250,8 +3255,7 @@
    "https://indianexpress.com/?post_type=article&p=10997263",
    "https://indianexpress.com/?post_type=article&p=10997190",
    "https://indianexpress.com/?post_type=article&p=10997174",
-   "https://indianexpress.com/?post_type=article&p=10997275",
-   "https://indianexpress.com/?post_type=article&p=10997123"
+   "https://indianexpress.com/?post_type=article&p=10997275"
   ]
  },
  "fails": {
@@ -3259,9 +3263,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 49,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 20,
-  "https://indianexpress.com/feed/": 19,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://www.business-standard.com/rss/latest.rss": 50,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 21,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
