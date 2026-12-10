@@ -586,6 +586,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
    "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
    "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
    "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
@@ -1002,6 +1003,9 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71800167",
+   "article-71800945",
+   "article-71800063",
    "article-71800034",
    "article-71800049",
    "article-71800645",
@@ -1298,10 +1302,7 @@
    "article-71795805",
    "article-71795561",
    "article-71796918",
-   "article-71796130",
-   "article-71796825",
-   "article-71796931",
-   "article-71796580"
+   "article-71796130"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/yeh-dosti-in-prague-pm-modi-receives-grand-welcome-in-czech-republic-12446826#publisher=newsstand",
@@ -2986,6 +2987,7 @@
    "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71801275",
    "article-71801339",
    "article-71801327",
    "article-71801345",
@@ -3339,6 +3341,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236970919",
    "https://variety.com/?p=1236971546",
    "https://variety.com/?p=1236971066",
    "https://variety.com/?p=1236971424",
@@ -3508,6 +3511,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237246328",
    "https://deadline.com/?p=1237246943",
    "https://deadline.com/?p=1237246942",
    "https://deadline.com/?p=1237246952",
@@ -3681,6 +3685,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236774109",
    "https://www.hollywoodreporter.com/?p=1236774066",
    "https://www.hollywoodreporter.com/?p=1236774120",
    "https://www.hollywoodreporter.com/?p=1236774093",
@@ -4519,8 +4524,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
-  "https://indianexpress.com/feed/": 6,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 4
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
+  "https://indianexpress.com/feed/": 7,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 5
  }
 }
