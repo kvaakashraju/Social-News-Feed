@@ -584,6 +584,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
    "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
    "https://www.theguardian.com/us-news/2026/dec/10/john-lewis-voting-buses-louisiana",
    "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
@@ -839,6 +840,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "4525961a-f4ac-11f1-b4e0-07d8e0f0cedd",
    "d989b4a0-f009-11f1-ac6a-e5149b62e371",
    "8470622a-f4b9-11f1-8d87-ffa4f8b23e28",
    "7ae63438-f4b3-11f1-99da-ab59e3b5cb96",
@@ -996,6 +998,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71800034",
    "article-71800049",
    "article-71800645",
    "article-71800022",
@@ -1294,10 +1297,16 @@
    "article-71796130",
    "article-71796825",
    "article-71796931",
-   "article-71796580",
-   "article-71796400"
+   "article-71796580"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/yeh-dosti-in-prague-pm-modi-receives-grand-welcome-in-czech-republic-12446826#publisher=newsstand",
+   "https://www.ndtv.com/india-news/hold-manipur-polls-on-time-in-one-phase-parties-urge-election-commission-12447225#publisher=newsstand",
+   "https://www.ndtv.com/india-news/viral-video-shows-liquor-bottles-in-gujarats-government-office-probe-ordered-12447163#publisher=newsstand",
+   "https://www.ndtv.com/india-news/row-erupts-in-gujarats-visnagar-mehsana-after-civic-body-demolishes-gurudwara-temple-12447127#publisher=newsstand",
+   "https://www.ndtv.com/world-news/indias-voice-to-the-world-ndtv-world-unveils-new-logo-in-canada-12447126#publisher=newsstand",
+   "https://www.ndtv.com/india-news/j-k-congress-chiefs-appeal-to-muslim-nations-over-amit-shahs-remark-12447111#publisher=newsstand",
+   "https://www.ndtv.com/world-news/ndtv-world-anviksha-canada-2026-ai-could-change-world-more-than-internet-did-canadian-minister-to-ndtv-12447106#publisher=newsstand",
    "https://www.ndtv.com/india-news/bonded-labourer-to-home-guard-tamil-nadu-man-dreams-to-become-ips-officer-12447032#publisher=newsstand",
    "https://www.ndtv.com/world-news/ndtv-world-anviksha-canada-2026-he-never-said-yes-indias-canada-envoy-on-mark-carney-at-pm-modi-event-12446916#publisher=newsstand",
    "https://www.ndtv.com/india-news/ahmedabad-civic-body-to-spend-rs-7-95-cr-to-beautify-5-roads-ahead-of-vibrant-gujarat-summit-12446853#publisher=newsstand",
@@ -1812,6 +1821,8 @@
    "https://www.hindustantimes.com/india-news/mumbai-bjp-chief-ameet-satam-calls-on-actor-imran-khan-to-leave-india-amid-notice-row-apology-not-enough-101796711027912.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/an-arizona-couple-agreed-to-divide-retirement-assets-when-they-divorced-the-husband-later-forfeited-his-benefits-after-taking-another-job-but-an-appeals-court-upheld-a-98286-payment-to-his-ex-wife/articleshow/136588966.cms",
+   "https://timesofindia.indiatimes.com/india/womens-quota-delimitation-clears-another-step-as-14-states-ratify-bill-presidents-assent-likely-within-a-week/articleshow/136633300.cms",
    "https://timesofindia.indiatimes.com/science/archaeology/fossils-of-a-10-foot-tall-camel-with-fang-like-teeth-sat-unidentified-in-a-new-york-museum-for-decades-and-scientists-have-now-named-the-10-million-year-old-creature-from-texas-the-vampire-camel/articleshow/136612161.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/engineers-transported-a-340-tonne-lock-gate-70-kilometres-through-dutch-waterways-a-specially-designed-system-helped-them-install-it-underwater-with-millimetre-precision-in-just-one-day/articleshow/136614799.cms",
    "https://timesofindia.indiatimes.com/city/lucknow/up-widow-wins-9-year-insurance-battle-after-company-rejects-claim-arguing-her-unmarried-son-was-not-the-familys-breadwinner-gets-rs-5-lakh-with-7-interest/articleshow/136620875.cms",
@@ -2109,9 +2120,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/linkedin-cofounder-reid-hoffmans-career-survival-advice-to-engineers-amid-ai-led-job-cuts-dont-fear-ai-be-the-human-who-/articleshow/136590787.cms",
    "https://timesofindia.indiatimes.com/sports/football/top-stories/kalyan-chaubey-files-nominations-for-aiff-president-vice-president-positions-after-state-fas-hit-back-at-praful-patel/articleshow/136594592.cms",
    "https://timesofindia.indiatimes.com/world/us/three-whistleblowers-helped-us-tax-authorities-uncover-an-offshore-tax-evasion-scheme-involving-a-wealthy-individual-and-recover-more-than-1-billion-they-have-now-received-a-record-reward-of-over-310-million/articleshow/136592490.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-six-year-old-boy-became-separated-from-his-family-during-a-hike-in-arizona-and-survived-a-night-in-freezing-mountain-temperatures-a-resident-heard-a-faint-cry-for-help-before-a-helicopter-lifted-him-to-safety/articleshow/136586286.cms",
-   "https://timesofindia.indiatimes.com/world/europe/a-spanish-street-cleaner-facing-the-end-of-his-temporary-job-handed-police-more-than-12000-he-found-in-a-bin-his-employer-promised-him-a-permanent-contract-and-spains-king-and-queen-sent-him-a-telegram/articleshow/136583214.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/an-english-teacher-from-odishas-angul-district-decided-to-start-a-poultry-farm-instead-of-spending-his-retirement-at-home-his-new-venture-reportedly-brings-in-over-rs-12-lakh-a-year-and-employs-local-workers/articleshow/136584970.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-six-year-old-boy-became-separated-from-his-family-during-a-hike-in-arizona-and-survived-a-night-in-freezing-mountain-temperatures-a-resident-heard-a-faint-cry-for-help-before-a-helicopter-lifted-him-to-safety/articleshow/136586286.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/his-father-died-of-hepatitis-c-four-years-later-its-cure-rate-had-reached-95-how-that-loss-shaped-times-person-of-the-year-dario-amodeis-thinking-about-ai/articleshow/136631059.cms",
@@ -2671,6 +2680,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo#0",
    "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#3",
    "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#3",
    "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo#6",
@@ -2969,8 +2979,7 @@
    "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo#3",
    "https://www.bbc.co.uk/sport/boxing/videos/cm3rg3y2e7l2o#3",
    "https://www.bbc.co.uk/iplayer/episode/m0036dhq#3",
-   "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o#4",
-   "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no#4"
+   "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71801339",
@@ -3326,6 +3335,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236971066",
    "https://variety.com/?p=1236971424",
    "https://variety.com/?p=1236971562",
    "https://variety.com/?p=1236971532",
@@ -3493,6 +3503,9 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237246942",
+   "https://deadline.com/?p=1237246952",
+   "https://deadline.com/?p=1237246948",
    "https://deadline.com/?p=1237246915",
    "https://deadline.com/?p=1237246865",
    "https://deadline.com/?p=1237246896",
@@ -3662,6 +3675,8 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236773347",
+   "https://www.hollywoodreporter.com/?p=1236773408",
    "https://www.hollywoodreporter.com/?p=1236773831",
    "https://www.hollywoodreporter.com/?p=1236774018",
    "https://www.hollywoodreporter.com/?p=1236773351",
@@ -4495,8 +4510,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
-  "https://indianexpress.com/feed/": 4,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5,
+  "https://indianexpress.com/feed/": 5,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 3
  }
 }
