@@ -315,6 +315,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/record-el-ni\u00f1o-unleashes-floods-drought-and-heat/a-80191976?maca=en-rss-en-all-1573-rdf",
@@ -990,6 +991,11 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71800774",
+   "article-71801099",
+   "article-71800051",
+   "article-71799536",
+   "article-71800382",
    "article-71800600",
    "article-71799691",
    "article-71800894",
@@ -1284,12 +1290,7 @@
    "article-71796864",
    "article-71796407",
    "article-71796726",
-   "article-71796774",
-   "article-71796418",
-   "article-71796839",
-   "article-71796348",
-   "article-71792244",
-   "article-71796520"
+   "article-71796774"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/bonded-labourer-to-home-guard-tamil-nadu-man-dreams-to-become-ips-officer-12447032#publisher=newsstand",
@@ -2964,6 +2965,9 @@
    "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71801339",
+   "article-71801327",
+   "article-71801345",
    "article-71801323",
    "article-71801324",
    "article-71801299",
@@ -3212,6 +3216,7 @@
    "article-71787227"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/10/atlanta-city-nwsl-bev-yanez-head-coach",
    "https://www.theguardian.com/football/2026/dec/10/football-daily-email-real-madrid-arsenal",
    "https://www.theguardian.com/football/2026/dec/10/jose-mourinho-returns-haunt-arsenal",
    "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
@@ -3312,6 +3317,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236971507",
    "https://variety.com/?p=1236969696",
    "https://variety.com/?p=1236971515",
    "https://variety.com/?p=1236971020",
@@ -3474,6 +3480,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237246902",
    "https://deadline.com/?p=1237246661",
    "https://deadline.com/?p=1237246282",
    "https://deadline.com/?p=1237246800",
@@ -3639,6 +3646,8 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236773414",
+   "https://www.hollywoodreporter.com/?p=1236773348",
    "https://www.hollywoodreporter.com/?p=1236773726",
    "https://www.hollywoodreporter.com/?p=1236773345",
    "https://www.hollywoodreporter.com/?p=1236770738",
@@ -4209,6 +4218,10 @@
    "https://indianexpress.com/?post_type=article&p=10998899"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/aviation/cash-strapped-spicejet-moves-sat-against-share-trading-suspension-126121001583_1.html",
+   "https://www.business-standard.com/economy/news/enforcing-budget-discipline-odisha-sets-multi-year-spending-ceilings-126121001581_1.html",
+   "https://www.business-standard.com/india-news/clockwork-bureaucracy-govt-gives-civil-servants-a-time-management-tune-up-126121001423_1.html",
+   "https://www.business-standard.com/economy/news/critical-minerals-in-focus-as-india-us-launch-energy-security-alliance-126121001355_1.html",
    "https://www.business-standard.com/companies/people/no-reason-to-become-a-bank-just-to-please-others-says-r-thyagarajan-126121001477_1.html",
    "https://www.business-standard.com/india-news/issues-concerning-nclt-need-consideration-by-ag-says-supreme-court-126121001579_1.html",
    "https://www.business-standard.com/economy/news/fta-s-intent-must-guide-resolution-of-scotch-whisky-tariff-row-ukibc-126121001065_1.html",
@@ -4460,7 +4473,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2,
+  "https://indianexpress.com/feed/": 2
  }
 }
