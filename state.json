@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796908982",
    "https://www.aljazeera.com/?t=1796902548",
    "https://www.aljazeera.com/?t=1796902752",
    "https://www.aljazeera.com/?t=1796911883",
@@ -299,6 +300,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-germany/a-80191629?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf",
@@ -555,6 +557,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/media/2026/dec/10/bbc-warns-mps-of-spiral-of-decline-without-new-funding-deal",
+   "https://www.theguardian.com/books/2026/dec/10/dolly-alderton-rumour-adapting-jane-austen-emma",
+   "https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway",
    "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
    "https://www.theguardian.com/politics/2026/dec/10/tory-mp-richard-holden-reform-disgraceful-attack-commons-vote-absence",
    "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
@@ -764,6 +769,7 @@
    "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
    "https://www.npr.org/2026/12/09/nx-s1-6069618/global-billionaires-wealth-ubs-report-2026",
    "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
    "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
@@ -793,6 +799,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "ca6aef8e-f4a0-11f1-bd26-7f6b96cb8bcc",
    "ab073250-f3e8-11f1-824a-dd8b9b3b2cf7",
    "e0140a84-f499-11f1-b7f2-0f023262a79e",
    "2ee779de-f477-11f1-ac62-c750e4ce31bd",
@@ -934,6 +941,18 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71799644",
+   "article-71800285",
+   "article-71800534",
+   "article-71800634",
+   "article-71800537",
+   "article-71800195",
+   "article-71800426",
+   "article-71800352",
+   "article-71800411",
+   "article-71800183",
+   "article-71800154",
+   "article-71800435",
    "article-71800606",
    "article-71799803",
    "article-71800044",
@@ -1221,19 +1240,7 @@
    "article-71796044",
    "article-71796153",
    "article-71795399",
-   "article-71796142",
-   "article-71796015",
-   "article-71795997",
-   "article-71796213",
-   "article-71795686",
-   "article-71795332",
-   "article-71794901",
-   "article-71795590",
-   "article-71795547",
-   "article-71795950",
-   "article-71795160",
-   "article-71795882",
-   "article-71795914"
+   "article-71796142"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/10-drones-hidden-in-truck-seized-along-india-bangladesh-border-near-petrapole-check-post-in-west-bengals-north-24-parganas-1-arrested-12445911#publisher=newsstand",
@@ -1739,6 +1746,7 @@
    "https://www.hindustantimes.com/india-news/rulayega-kya-anish-gawandes-emotional-exchange-with-cjps-abhijeet-dipke-after-quitting-ncpsp-101796704253402.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/raipur/chhattisgarh-mans-land-rover-defender-wrecked-in-crash-and-mob-vandalism-insurer-rejects-claim-citing-negligence-consumer-commission-orders-icici-lombard-to-pay-rs-1-08-crore-with-9-interest/articleshow/136624734.cms",
    "https://timesofindia.indiatimes.com/india/is-india-bloc-over-rahul-gandhi-sees-new-doors-for-congress-cwc-meet-offers-clues-on-whats-next/articleshow/136624239.cms",
    "https://timesofindia.indiatimes.com/world/us/a-pakistani-man-married-a-us-citizen-and-applied-for-a-green-card-but-was-arrested-without-a-warrant-at-a-walmart-in-new-york-seven-months-later-a-federal-judge-ordered-his-immediate-release/articleshow/136626386.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year/articleshow/136627530.cms",
@@ -2037,10 +2045,10 @@
    "https://timesofindia.indiatimes.com/india/dalits-muslims-wont-be-tyres-of-congress-vehicle-chandrashekhar-azads-sharp-retort-to-rahuls-traitor-jibe-amid-delimitation-row/articleshow/136589477.cms",
    "https://timesofindia.indiatimes.com/world/us/an-american-accountant-believed-she-was-dating-actor-tom-hardy-online-and-helped-an-impostor-move-more-than-800000-a-us-appeals-court-has-upheld-her-four-year-prison-sentence-and-order-to-pay-594037-to-victims/articleshow/136559039.cms",
    "https://timesofindia.indiatimes.com/world/us/an-oklahoma-mother-and-son-signed-a-deed-in-2009-giving-a-woman-a-future-right-to-land-but-keeping-the-power-to-transfer-it-17-years-later-the-states-highest-court-has-ruled-in-favour-of-the-later-owners/articleshow/136589892.cms",
-   "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-spent-18-months-excavating-around-the-historic-alamo-church-in-texas-and-recovered-more-than-500000-artefacts-with-much-of-the-material-still-being-processed-the-total-could-reach-750000/articleshow/136586584.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/fresh-visuals-of-escaped-man-eater-tiger-surface-how-forest-officials-plan-to-use-two-kumki-elephants-to-corner-t-37/gfd-22/articleshow/136582408.cms"
+   "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-spent-18-months-excavating-around-the-historic-alamo-church-in-texas-and-recovered-more-than-500000-artefacts-with-much-of-the-material-still-being-processed-the-total-could-reach-750000/articleshow/136586584.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/policy/rbi-tightens-screws-on-nbfc-investors-new-proposal-seeks-stricter-checks-on-who-can-buy-stakes-or-take-control-of-lenders/articleshow/136626586.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-to-fta-partners-surge-221-to-422-billion-amid-global-challenges/articleshow/136626835.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/jensen-huang-could-be-fired-again-wall-street-commentator-predicts-nvidia-ceos-exit-within-90-days/articleshow/136626354.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/european-auto-suppliers-feel-left-behind-in-ev-shift-heres-why/articleshow/136624928.cms",
@@ -2312,6 +2320,7 @@
    "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/grounded-by-loc-tina-ambani-puts-foreign-travel-plans-on-hold-agrees-to-face-ed-and-sfio-all-you-need-to-know-11796911286854.html",
    "https://www.livemint.com/news/lng-supplies-from-qatar-trickle-in-3-cargoes-expected-in-december-says-bpcl-official-11796908844981.html",
    "https://www.livemint.com/news/rbi-asks-banks-to-put-boards-in-charge-of-ai-adoption-tighten-cyber-safeguards-11796901245037.html",
    "https://www.livemint.com/news/venu-srinivasan-son-reject-mediation-tvs-family-asset-dispute-11796908152642.html",
@@ -3344,6 +3353,9 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237246579",
+   "https://deadline.com/?p=1237246274",
+   "https://deadline.com/?p=1237245913",
    "https://deadline.com/?p=1237246574",
    "https://deadline.com/?p=1237246449",
    "https://deadline.com/?p=1237246571",
@@ -4038,6 +4050,8 @@
    "https://indianexpress.com/?post_type=article&p=10998685"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/indian-railways-plans-to-put-its-production-network-on-the-png-track-126121001308_1.html",
+   "https://www.business-standard.com/industry/agriculture/rajasthan-farmers-gives-thumbs-up-to-high-quality-certified-seeds-126121001316_1.html",
    "https://www.business-standard.com/markets/news/easing-competition-in-quick-commerce-may-boost-blinkit-s-profit-margins-126121001305_1.html",
    "https://www.business-standard.com/technology/tech-news/cybersecurity-must-be-foundational-to-digital-operations-meity-secretary-126121001286_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/canada-calls-india-a-trusted-partner-in-new-policy-ahead-of-pm-modi-visit-126121001287_1.html",
@@ -4257,8 +4271,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 11,
-  "https://indianexpress.com/feed/": 4,
-  "https://www.france24.com/en/rss": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 12,
+  "https://indianexpress.com/feed/": 5
  }
 }
