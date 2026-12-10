@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796920734",
+   "https://www.aljazeera.com/?t=1796921747",
+   "https://www.aljazeera.com/?t=1796922732",
    "https://www.aljazeera.com/?t=1796921964",
    "https://www.aljazeera.com/?t=1796921030",
    "https://www.aljazeera.com/?t=1796914757",
@@ -835,6 +838,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "d989b4a0-f009-11f1-ac6a-e5149b62e371",
    "8470622a-f4b9-11f1-8d87-ffa4f8b23e28",
    "7ae63438-f4b3-11f1-99da-ab59e3b5cb96",
    "cec1384a-f4af-11f1-95d3-f5baf46a4183",
@@ -991,6 +995,10 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71800558",
+   "article-71801199",
+   "article-71800468",
+   "article-71800966",
    "article-71800774",
    "article-71801099",
    "article-71800051",
@@ -1286,11 +1294,7 @@
    "article-71796682",
    "article-71796522",
    "article-71791250",
-   "article-71795731",
-   "article-71796864",
-   "article-71796407",
-   "article-71796726",
-   "article-71796774"
+   "article-71795731"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/bonded-labourer-to-home-guard-tamil-nadu-man-dreams-to-become-ips-officer-12447032#publisher=newsstand",
@@ -2109,6 +2113,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/an-english-teacher-from-odishas-angul-district-decided-to-start-a-poultry-farm-instead-of-spending-his-retirement-at-home-his-new-venture-reportedly-brings-in-over-rs-12-lakh-a-year-and-employs-local-workers/articleshow/136584970.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/world/business/his-father-died-of-hepatitis-c-four-years-later-its-cure-rate-had-reached-95-how-that-loss-shaped-times-person-of-the-year-dario-amodeis-thinking-about-ai/articleshow/136631059.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-shows-what-india-has-mastered-making-intricate-smartphone-parts-even-foxconns-chairman-called-most-difficult-to-manufacture/articleshow/136632289.cms",
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbis-new-ai-rules-inside-indias-counter-to-rogue-agents-in-banks-reserve-bank-kill-artificial-intelligence-kill-switch/articleshow/136609425.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/precision-meets-pli-power-india-inc-finds-a-backdoor-to-europe-narendra-modi-czechia-visit-czech-republic-skoda-cbam-eu/articleshow/136632291.cms",
@@ -3317,6 +3322,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236970738",
    "https://variety.com/?p=1236971507",
    "https://variety.com/?p=1236969696",
    "https://variety.com/?p=1236971515",
@@ -3480,6 +3486,9 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237246915",
+   "https://deadline.com/?p=1237246865",
+   "https://deadline.com/?p=1237246896",
    "https://deadline.com/?p=1237246902",
    "https://deadline.com/?p=1237246661",
    "https://deadline.com/?p=1237246282",
@@ -3646,6 +3655,12 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236773831",
+   "https://www.hollywoodreporter.com/?p=1236774018",
+   "https://www.hollywoodreporter.com/?p=1236773351",
+   "https://www.hollywoodreporter.com/?p=1236773653",
+   "https://www.hollywoodreporter.com/?p=1236773816",
+   "https://www.hollywoodreporter.com/?p=1236774070",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236773414",
    "https://www.hollywoodreporter.com/?p=1236773348",
    "https://www.hollywoodreporter.com/?p=1236773726",
@@ -4473,7 +4488,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2,
-  "https://indianexpress.com/feed/": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
+  "https://indianexpress.com/feed/": 3,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
