@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796881645",
    "https://www.aljazeera.com/?t=1796820630",
    "https://www.aljazeera.com/?t=1796889812",
    "https://www.aljazeera.com/?t=1796883704",
@@ -245,6 +246,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
@@ -801,6 +803,8 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71798999",
+   "article-71798975",
    "article-71798914",
    "article-71798886",
    "article-71798876",
@@ -1098,9 +1102,7 @@
    "article-71795151",
    "article-71795072",
    "article-71795185",
-   "article-71790813",
-   "article-71794738",
-   "article-71794352"
+   "article-71790813"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/on-camera-brazil-mayor-shot-dead-while-out-on-morning-walk-12443746#publisher=newsstand",
@@ -1263,6 +1265,11 @@
    "https://www.ndtv.com/jammu-news/border-security-force-personnel-open-fire-thwart-infiltration-attempt-in-jammu-and-kashmirs-samba-12433719#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/days-after-delimitation-bill-vote-4-mps-get-y-category-security-cover-101796891447404.html",
+   "https://www.hindustantimes.com/india-news/ed-arrests-noida-based-ex-film-producer-in-mahadev-betting-app-money-laundering-case-101796891447932.html",
+   "https://www.hindustantimes.com/india-news/interstate-cyber-fraud-syndicate-busted-in-delhi-bihar-10-arrested-101796891074309.html",
+   "https://www.hindustantimes.com/india-news/twin-weapons-against-democracy-sfi-other-groups-protest-against-delimitation-sir-in-delhi-gyanesh-kumar-special-intensive-revision-101796890504807.html",
+   "https://www.hindustantimes.com/india-news/spicejet-extends-suspension-of-flights-till-december-17-amid-cash-crunch-101796890607065.html",
    "https://www.hindustantimes.com/india-news/man-monu-sharma-arrested-in-noida-for-filming-uploading-video-of-dangerous-stunt-at-supernova-basejump-101796889881305.html",
    "https://www.hindustantimes.com/india-news/3-killed-5-injured-after-car-collides-head-on-into-two-pick-up-vehicles-in-ups-amroha-101796887089082.html",
    "https://www.hindustantimes.com/india-news/educator-khan-sir-injured-in-road-accident-near-arrah-in-bihar-wife-confirms-101796888148308.html",
@@ -1557,9 +1564,7 @@
    "https://www.hindustantimes.com/india-news/the-helicopter-pillars-that-honour-bastar-s-departed-101796693748583.html",
    "https://www.hindustantimes.com/india-news/mark-carney-says-i-look-forward-to-the-visit-ahead-of-pm-modi-toronto-rally-skips-question-on-his-participation-101796691322922.html",
    "https://www.hindustantimes.com/india-news/bihar-upgrades-lalu-prasad-and-rabri-devis-security-cover-to-z-plus-category-101796692350404.html",
-   "https://www.hindustantimes.com/india-news/supreme-court-will-have-final-say-on-ugc-university-grants-commission-equity-rules-review-101796692199472.html",
-   "https://www.hindustantimes.com/india-news/delimitation-bill-ratified-by-5-states-more-to-follow-101796690670776.html",
-   "https://www.hindustantimes.com/india-news/congress-plans-nationwide-stir-against-constitution-amendment-bill-s-passage-101796670365552.html"
+   "https://www.hindustantimes.com/india-news/supreme-court-will-have-final-say-on-ugc-university-grants-commission-equity-rules-review-101796692199472.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/india/thiruparankundram-row-sc-bars-animal-sacrifice-non-veg-food-during-urs-festival-what-it-told-dargah-panel/articleshow/136615375.cms",
@@ -1864,6 +1869,9 @@
    "https://timesofindia.indiatimes.com/science/space/indian-origin-nasa-astronaut-anil-menon-joined-thousands-of-runners-taking-part-in-a-marathon-in-memphis-while-orbiting-earth-strapped-to-a-treadmill-aboard-the-space-station-he-finished-in-3-hours-and-47-minutes/articleshow/136558388.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/14-9-billion-in-a-month-india-us-trade-surges-even-as-the-big-deal-waits-in-the-wings/articleshow/136613938.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/whatsapp-introduces-sound-stickers-your-stickers-can-now-talk-because-of-this-feature-check-how-to-create-and-share-them-on-android-and-iphone/articleshow/136615575.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-extends-all-flight-cancellations-till-december-17-dgca-stops-new-bookings/articleshow/136615547.cms",
    "https://economictimes.indiatimes.com/wealth/save/sbi-revises-rupay-debit-card-charges-for-select-account-holders-why-your-rupay-debit-card-may-attract-up-to-rs-1200-annual-maintenance-charges/articleshow/136614425.cms",
    "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-raises-stake-in-jsw-mg-motor-india-to-47-5-from-35/articleshow/136614672.cms",
    "https://economictimes.indiatimes.com/news/new-updates/from-1-5-crore-tourists-to-a-projected-rs-18000-crore-economy-how-ram-temple-and-hanuman-laddus-transformed-sleepy-ayodhya-in-7-years/articleshow/136614275.cms",
@@ -2083,6 +2091,7 @@
    "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/us-news/catch-me-if-you-can-in-real-life-ex-flight-attendant-gets-6-months-in-us-jail-for-245-free-flights-11796891183603.html",
    "https://www.livemint.com/news/india/irctcs-new-year-special-singapore-malaysia-tour-check-cost-itinerary-visa-rules-and-booking-details-11796888059110.html",
    "https://www.livemint.com/news/india/raipur-post-office-told-to-refund-6-04-lakh-to-woman-by-consumer-commission-heres-why-11796888662825.html",
    "https://www.livemint.com/news/india/who-is-pavan-kapoor-meet-indias-next-foreign-secretary-with-experience-in-russia-israel-and-uae-11796887523013.html",
@@ -2334,6 +2343,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko#16",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko#0",
    "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o#1",
    "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o#5",
@@ -2632,8 +2642,7 @@
    "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/crkgvplj2q73o#9",
    "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o#9",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cwr5gp2leyq5o#3",
-   "https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o#9",
-   "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o#13"
+   "https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o#9"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71798958",
@@ -2927,6 +2936,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236971080",
    "https://variety.com/?p=1236970424",
    "https://variety.com/?p=1236971065",
    "https://variety.com/?p=1236971000",
@@ -3688,6 +3698,7 @@
    "https://indianexpress.com/?post_type=article&p=10997756"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/west-bengal-govt-tables-resolution-to-rename-state-as-paschimbanga-126121000556_1.html",
    "https://www.business-standard.com/markets/news/eternal-swiggy-shares-extend-rally-gain-up-to-8-in-weak-market-126121000549_1.html",
    "https://www.business-standard.com/companies/news/ccil-canton-network-digital-asset-on-chain-settlement-indian-financial-markets-126121000546_1.html",
    "https://www.business-standard.com/markets/news/coforge-shares-fall-3-amid-fed-hike-jefferies-concerns-over-ai-revenue-126121000520_1.html",
@@ -3843,7 +3854,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 5,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 6
  }
 }
