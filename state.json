@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796861037",
    "https://www.aljazeera.com/?t=1796858306",
    "https://www.aljazeera.com/?t=1796860339",
    "https://www.aljazeera.com/?t=1796864178",
@@ -447,6 +448,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
    "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states",
    "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
    "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
@@ -1169,6 +1171,13 @@
    "https://www.ndtv.com/jammu-news/border-security-force-personnel-open-fire-thwart-infiltration-attempt-in-jammu-and-kashmirs-samba-12433719#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/archaeological-survey-plans-cap-on-daily-visitors-to-protect-taj-mahal-from-damage-uttar-pradesh-agra-101796869263571.html",
+   "https://www.hindustantimes.com/india-news/vandalur-tiger-escape-live-updates-arinagar-anna-vandalur-zoo-tiger-t37-chennai-schools-closed-tamil-nadu-cm-vijay-101796867613277.html",
+   "https://www.hindustantimes.com/india-news/ugc-seeks-suggestions-on-its-2026-equity-rules-101796843857248.html",
+   "https://www.hindustantimes.com/india-news/candidates-contesting-elections-must-disclose-every-conviction-supreme-court-101796843737569.html",
+   "https://www.hindustantimes.com/india-news/canada-reset-trump-invite-pm-modis-4-nation-tour-to-czech-republic-canada-us-belgium-begins-today-g20-summit-aimed-at-a-more-stable-world-101796868320338.html",
+   "https://www.hindustantimes.com/india-news/up-bjp-demands-withdrawal-of-eci-s-dec-3-order-on-form-6-8-101796868520187.html",
+   "https://www.hindustantimes.com/india-news/custodial-violence-encounter-killings-are-anti-national-justice-ujjal-bhuyan-101796868942147.html",
    "https://www.hindustantimes.com/india-news/three-more-northeastern-states-ratify-bill-linked-to-delimitation-101796867519007.html",
    "https://www.hindustantimes.com/india-news/ugc-proposes-police-certification-for-drug-free-campuses-optional-student-screening-101796867442088.html",
    "https://www.hindustantimes.com/india-news/external-affairs-house-panel-asks-centre-to-prioritise-overhaul-of-emigration-law-shashi-tharoor-parliamentary-committee-101796866626951.html",
@@ -1423,6 +1432,11 @@
    "https://www.hindustantimes.com/india-news/congress-plans-nationwide-stir-against-constitution-amendment-bill-s-passage-101796670365552.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-eu-cabinet-mother-of-all-deals-pm-modi-to-sign-pact-in-brussels-on-december-16/articleshow/136608902.cms",
+   "https://timesofindia.indiatimes.com/world/us/trump-leaves-epstein-transparency-bill-unsigned-as-white-house-announces-six-new-laws/articleshow/136609121.cms",
+   "https://timesofindia.indiatimes.com/world/australia/an-australian-police-officer-rescued-an-injured-dog-lying-beside-its-owner-who-died-in-a-car-crash-in-october-after-weeks-of-caring-for-the-animal-he-has-sent-it-on-a-journey-home-to-italy/articleshow/136573024.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/at-23-haryanas-chhavi-sardana-secured-rank-5-in-civil-services-using-chatgpt-heres-how-ai-became-her-study-companion/articleshow/136586477.cms",
+   "https://timesofindia.indiatimes.com/world/uk/engineers-repairing-a-victorian-railway-bridge-in-britain-relocated-411-fish-and-created-a-passage-for-otters-the-5-5-million-project-has-also-protected-four-railway-tracks-from-years-of-water-damage/articleshow/136595748.cms",
    "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarovs-job-made-easier-by-gukesh-indian-grandmaster-pravin-thipsay/articleshow/136608214.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/nvidia-ceo-jensen-huangs-salary-cut-to-1-cfo-colette-kress-gets-special-compensation-for-serving-as-interim-ceo-for-11-days-company-admits-events-could-hurt-employee-morale/articleshow/136608595.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/amravati-students-refuse-to-pay-extra-fees-demanded-by-medical-college-lose-admission-and-face-risk-of-wasting-an-academic-year-regulator-fines-institute-rs-25-lakh-but-students-may-still-lose-academic-year/articleshow/136608817.cms",
@@ -3405,7 +3419,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 63,
-  "https://indianexpress.com/feed/": 11
+  "https://www.business-standard.com/rss/latest.rss": 64,
+  "https://indianexpress.com/feed/": 12,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
