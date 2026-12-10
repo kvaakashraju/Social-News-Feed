@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796717012",
+   "https://www.aljazeera.com/?t=1796844063",
    "https://www.aljazeera.com/?t=1796880777",
    "https://www.aljazeera.com/?t=1796880274",
    "https://www.aljazeera.com/?t=1796882093",
@@ -235,6 +237,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-all-1573-rdf",
@@ -646,6 +649,7 @@
    "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
    "https://www.npr.org/2026/12/09/nx-s1-6070683/how-trumps-major-actions-in-2026-reshaped-americas-relationship-to-the-world",
    "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
    "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
@@ -667,6 +671,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "a770c536-f43b-11f1-a696-ed8dc1bf0b77",
    "550cb1a8-f461-11f1-ad53-bd71d1119e8e",
    "804c6982-f44b-11f1-83a4-4d15895f9f64",
    "3789fab6-f43c-11f1-9578-09266337bf56",
@@ -783,6 +788,9 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71796568",
+   "article-71790518",
+   "article-71796820",
    "article-71796635",
    "article-71796127",
    "article-71796978",
@@ -1079,10 +1087,7 @@
    "article-71794529",
    "article-71791524",
    "article-71794538",
-   "article-71794275",
-   "article-71794533",
-   "article-71792560",
-   "article-71791780"
+   "article-71794275"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/1-000-km-in-500-seconds-indias-brahmastra-scramjet-cruise-missile-12443347#publisher=newsstand",
@@ -1240,6 +1245,10 @@
    "https://www.ndtv.com/jammu-news/border-security-force-personnel-open-fire-thwart-infiltration-attempt-in-jammu-and-kashmirs-samba-12433719#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/supreme-court-bars-meat-animal-sacrifice-at-madurai-hill-deepathon-restricts-dargah-flaghoisting-101796884658796.html",
+   "https://www.hindustantimes.com/india-news/trump-did-not-want-to-anger-india-ex-pakistan-envoy-on-islamabad-not-being-invited-to-g20-summit-101796880341100.html",
+   "https://www.hindustantimes.com/india-news/congress-india-bloc-delimitation-bill-parliament-dmk-sp-rjd-ncp-sp-mallikarjun-kharge-101796885040054.html",
+   "https://www.hindustantimes.com/india-news/how-can-congress-be-trusted-with-tamil-nadu-stalins-5-questions-to-opposition-parties-over-delimitation-bill-101796882889186.html",
    "https://www.hindustantimes.com/india-news/no-muslim-can-be-barred-from-offering-prayers-in-a-mosque-madras-high-court-101796885505687.html",
    "https://www.hindustantimes.com/india-news/teachers-must-identify-behavioural-changes-among-students-to-prevent-drug-abuse-union-minister-101796885065153.html",
    "https://www.hindustantimes.com/india-news/arunachal-pineapple-expo-to-showcase-local-produce-explore-export-opportunities-101796885005896.html",
@@ -1527,6 +1536,8 @@
    "https://www.hindustantimes.com/india-news/congress-plans-nationwide-stir-against-constitution-amendment-bill-s-passage-101796670365552.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/thiruparankundram-row-sc-bars-flag-hoisting-at-deepathoon-allows-it-within-dargah-premises/articleshow/136610241.cms",
+   "https://timesofindia.indiatimes.com/defence/news/from-stealth-technology-to-engines-how-amca-could-boost-indian-industry/articleshow/136611484.cms",
    "https://timesofindia.indiatimes.com/city/hyderabad/lic-rejects-telangana-mans-death-claim-alleging-he-hid-stage-5-kidney-disease-and-dialysis-history-but-fails-to-prove-medical-records-are-genuine-consumer-commission-orders-rs-1-5-lakh-payout-with-9-interest-and-rs-15000-compensation/articleshow/136612482.cms",
    "https://timesofindia.indiatimes.com/world/us/an-american-woman-was-held-captive-overseas-with-her-family-for-five-years-before-their-release-in-2017-a-us-federal-court-has-now-entered-a-default-judgment-awarding-the-family-more-than-463-million/articleshow/136612222.cms",
    "https://timesofindia.indiatimes.com/world/us/a-16-year-old-in-tuckerton-new-jersey-had-learned-cpr-in-a-class-just-2-days-before-a-3-week-old-baby-stopped-responding-nearby-and-she-kept-up-chest-compressions-until-the-infant-started-crying-again/articleshow/136613398.cms",
@@ -1824,11 +1835,13 @@
    "https://timesofindia.indiatimes.com/city/delhi/delhi-cabinet-approves-new-excise-policy-from-april-2027-retail-liquor-prices-may-rise/articleshow/136558278.cms",
    "https://timesofindia.indiatimes.com/city/bhopal/hernia-still-there-months-after-surgery-madhya-pradesh-patient-undergoes-second-operation-in-jabalpur-shahdol-consumer-commission-uses-chatgpt-report-on-mesh-size-against-doctor-bhopal-state-panel-examines-ai-evidence/articleshow/136558774.cms",
    "https://timesofindia.indiatimes.com/science/made-in-india-storage-cylinders-fuelling-uss-outer-space-ambitions/articleshow/136541633.cms",
-   "https://timesofindia.indiatimes.com/science/a-bee-that-makes-plastic-light-that-controls-brain-cells-a-cosmic-treasure-trove-the-scientific-wonders-of-2026/articleshow/136558127.cms",
-   "https://timesofindia.indiatimes.com/city/lucknow/caught-talking-to-boyfriend-up-teen-15-swallows-phone-to-stop-mother-from-taking-it/articleshow/136557369.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/do-not-kill-missing-tiger-t37-capture-it-alive-madras-hc-tells-tamil-nadu/articleshow/136556607.cms"
+   "https://timesofindia.indiatimes.com/science/a-bee-that-makes-plastic-light-that-controls-brain-cells-a-cosmic-treasure-trove-the-scientific-wonders-of-2026/articleshow/136558127.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-japan-trade-relations-10-trillion-yen-from-sushi-to-semiconductors-japan-is-hungry-for-india/articleshow/136612187.cms",
+   "https://economictimes.indiatimes.com/news/politics-and-nation/rajinikanth-denies-runours-of-presidential-candidacy-ahead-of-2027-elections/articleshow/136613915.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/techie-predicts-50-of-jobs-could-be-wiped-out-shares-scary-prediction-about-the-future-of-jobs-and-which-careers-may-survive/articleshow/136613328.cms",
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/mother-of-all-deals-cleared-for-takeoff-eu-council-authorises-landmark-india-eu-fta-ahead-of-pm-modis-visit/articleshow/136609394.cms",
    "https://economictimes.indiatimes.com/et-awards/hr-excellence-awards/rethinking-hr-for-the-future-why-organisations-should-nominate-for-hr-transformation-of-the-year/articleshow/136612358.cms",
    "https://economictimes.indiatimes.com/nri/migrate/missing-birth-certificate-dont-let-it-derail-your-us-green-card-journey/articleshow/136612249.cms",
    "https://economictimes.indiatimes.com/news/defence/iran-cant-stop-the-oil-without-all-out-war-it-doesnt-want-strait-of-hormuz-blockade-globak-oil-supplies-us-war-latest/articleshow/136612192.cms",
@@ -2284,6 +2297,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o#1",
+   "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo#3",
+   "https://www.bbc.co.uk/sport/boxing/articles/c84gn5xrpey6o#3",
+   "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko#6",
    "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o#0",
    "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po#1",
    "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo#2",
@@ -2579,11 +2596,7 @@
    "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC#16",
    "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko#0",
    "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o#0",
-   "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o#0",
-   "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo#0",
-   "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o#0",
-   "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo#1"
+   "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71798684",
@@ -3323,6 +3336,17 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=10999539",
+   "https://indianexpress.com/?post_type=article&p=10998608",
+   "https://indianexpress.com/article//supreme-court-allows-urs-ritual-at-madurai-hill-dargah-amid-lamp-row/",
+   "https://indianexpress.com/?post_type=article&p=10998623",
+   "https://indianexpress.com/?post_type=article&p=10965651",
+   "https://indianexpress.com/?post_type=article&p=10999566",
+   "https://indianexpress.com/?post_type=article&p=10999491",
+   "https://indianexpress.com/?post_type=article&p=10999513",
+   "https://indianexpress.com/article//up-elections-punjab-polls-bjp-election-incharges-for-five-states-goa-manipur-uttarakhand-uttar-pradesh-cr-patil-for-punjab-bhupender-yadav-for-up/",
+   "https://indianexpress.com/?post_type=article&p=10999398",
+   "https://indianexpress.com/?post_type=article&p=10999526",
    "https://indianexpress.com/?post_type=article&p=10999544",
    "https://indianexpress.com/?post_type=article&p=10999421",
    "https://indianexpress.com/?post_type=article&p=10999411",
@@ -3611,20 +3635,13 @@
    "https://indianexpress.com/?post_type=article&p=10988505",
    "https://indianexpress.com/?post_type=article&p=10997904",
    "https://indianexpress.com/?post_type=article&p=10995350",
-   "https://indianexpress.com/?post_type=article&p=10997756",
-   "https://indianexpress.com/?post_type=article&p=10997098",
-   "https://indianexpress.com/?post_type=article&p=10997808",
-   "https://indianexpress.com/?post_type=article&p=10997864",
-   "https://indianexpress.com/?post_type=article&p=10997856",
-   "https://indianexpress.com/?post_type=article&p=10997858",
-   "https://indianexpress.com/?post_type=article&p=10997844",
-   "https://indianexpress.com/?post_type=article&p=10997829",
-   "https://indianexpress.com/?post_type=article&p=10997853",
-   "https://indianexpress.com/?post_type=article&p=10997836",
-   "https://indianexpress.com/?post_type=article&p=10997848-10997848/",
-   "https://indianexpress.com/?post_type=article&p=10997775"
+   "https://indianexpress.com/?post_type=article&p=10997756"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/nifty-psu-bank-index-gains-1-central-bank-iob-union-bank-zoom-up-to-6-126121000391_1.html",
+   "https://www.business-standard.com/industry/news/ai-assisted-shopping-journey-new-brand-discovery-india-cii-bcg-report-126121000395_1.html",
+   "https://www.business-standard.com/economy/news/uk-announces-550-mn-euros-in-indian-investment-amid-scotch-whisky-dispute-126121000390_1.html",
+   "https://www.business-standard.com/immigration/us-visa-pause-trump-govt-told-to-process-38-000-pending-cases-by-march-126121000361_1.html",
    "https://www.business-standard.com/technology/gadgets/nothing-ear-note-bring-ai-note-taking-to-wireless-earbuds-at-199-126121000379_1.html",
    "https://www.business-standard.com/markets/news/reits-or-mutual-funds-compare-income-taxes-costs-and-exit-options-126121000371_1.html",
    "https://www.business-standard.com/markets/mutual-fund/equity-mutual-fund-inflows-plunge-79-to-6-929-crore-in-november-126121000347_1.html",
@@ -3762,6 +3779,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
