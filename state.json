@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796902434",
    "https://www.aljazeera.com/?t=1796920734",
    "https://www.aljazeera.com/?t=1796921747",
    "https://www.aljazeera.com/?t=1796922732",
@@ -995,6 +996,10 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71800049",
+   "article-71800645",
+   "article-71800022",
+   "article-71800326",
    "article-71800558",
    "article-71801199",
    "article-71800468",
@@ -1290,11 +1295,7 @@
    "article-71796825",
    "article-71796931",
    "article-71796580",
-   "article-71796400",
-   "article-71796682",
-   "article-71796522",
-   "article-71791250",
-   "article-71795731"
+   "article-71796400"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/bonded-labourer-to-home-guard-tamil-nadu-man-dreams-to-become-ips-officer-12447032#publisher=newsstand",
@@ -2395,6 +2396,7 @@
    "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/world/indiauk-trade-ties-what-is-driving-indian-firms-550-million-investment-push-in-britain-amid-scotch-whisky-dispute-11796926913758.html",
    "https://www.livemint.com/news/india/whatsapp-breather-india-relaxes-sim-binding-rules-11796922524880.html",
    "https://www.livemint.com/news/india/india-us-energy-cooperation-supply-chains-critical-minerals-emerging-fuels-technologies-energy-trade-investment-11796917437872.html",
    "https://www.livemint.com/news/india/chatgpt-india-2026-report-boiled-eggs-top-recipe-searches-users-generate-over-1-billion-images-in-april-alone-11796917145191.html",
@@ -2529,6 +2531,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1566431.html",
    "https://www.cricinfo.com/ci/content/story/1566487.html",
    "https://www.cricinfo.com/ci/content/story/1566484.html",
    "https://www.cricinfo.com/ci/content/story/1566483.html",
@@ -3221,6 +3224,7 @@
    "article-71787227"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
    "https://www.theguardian.com/football/2026/dec/10/atlanta-city-nwsl-bev-yanez-head-coach",
    "https://www.theguardian.com/football/2026/dec/10/football-daily-email-real-madrid-arsenal",
    "https://www.theguardian.com/football/2026/dec/10/jose-mourinho-returns-haunt-arsenal",
@@ -3322,6 +3326,9 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236971424",
+   "https://variety.com/?p=1236971562",
+   "https://variety.com/?p=1236971532",
    "https://variety.com/?p=1236970738",
    "https://variety.com/?p=1236971507",
    "https://variety.com/?p=1236969696",
@@ -4488,8 +4495,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
-  "https://indianexpress.com/feed/": 3,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
+  "https://indianexpress.com/feed/": 4,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 2
  }
 }
