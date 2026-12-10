@@ -533,6 +533,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/10/first-thing-jensen-huang-capitol-scrutiny-salary-details",
    "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
    "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
    "https://www.theguardian.com/politics/2026/dec/10/thames-water-capita-andy-burnham-war-on-neoliberalism-10-year-plan",
@@ -756,6 +757,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "c99d6202-f497-11f1-bdbb-b7aeae4a63de",
    "ceec0598-f487-11f1-b3ec-a13f1f58218b",
    "78220c46-f48a-11f1-9728-5db709664e60",
    "27d7e688-f48b-11f1-85a4-49d2d40a5036",
@@ -887,6 +889,11 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71799596",
+   "article-71799743",
+   "article-71799604",
+   "article-71793010",
+   "article-71793015",
    "article-71799215",
    "article-71799595",
    "article-71799216",
@@ -1181,12 +1188,7 @@
    "article-71795641",
    "article-71781213",
    "article-71795537",
-   "article-71795348",
-   "article-71795549",
-   "article-71795613",
-   "article-71795605",
-   "article-71795548",
-   "article-71795553"
+   "article-71795348"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/he-whatsapped-me-akhilesh-yadav-vs-up-chief-poll-officer-over-pace-and-lists-of-voter-additions-12445274#publisher=newsstand",
@@ -1383,6 +1385,7 @@
    "https://www.ndtv.com/jammu-news/border-security-force-personnel-open-fire-thwart-infiltration-attempt-in-jammu-and-kashmirs-samba-12433719#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/neha-bora-detained-over-anti-sir-protest-in-delhi-fir-filed-aisa-activist-mandi-house-101796907168562.html",
    "https://www.hindustantimes.com/india-news/ensure-technology-serves-humanity-not-becomes-our-master-rss-chief-mohan-bhagwat-at-iit-dhanbad-101796905129402.html",
    "https://www.hindustantimes.com/india-news/kerala-home-minister-vows-arrests-over-sita-ravana-ad-row-they-want-to-divide-society-101796900080332.html",
    "https://www.hindustantimes.com/india-news/congress-mlas-walk-into-mp-assembly-with-chargesheet-suitcase-against-state-govt-101796900394314.html",
@@ -1681,10 +1684,10 @@
    "https://www.hindustantimes.com/india-news/india-pulled-off-brics-consensus-despite-geopolitical-divisions-russian-envoy-101796705753338.html",
    "https://www.hindustantimes.com/india-news/delimitation-commission-will-only-put-rubber-stamp-on-what-bjp-has-developed-gaurav-gogoi-101796705653812.html",
    "https://www.hindustantimes.com/india-news/gang-held-13-fake-health-camps-in-up-rajasthan-to-collect-identity-data-for-scams-police-101796705592537.html",
-   "https://www.hindustantimes.com/india-news/delhi-pollution-aqi-temperature-today-news-imd-weather-101796705081834.html",
-   "https://www.hindustantimes.com/india-news/rjd-did-not-stand-by-us-bihar-congress-chief-says-nearly-3-decade-old-alliance-at-dead-end-101796703337470.html"
+   "https://www.hindustantimes.com/india-news/delhi-pollution-aqi-temperature-today-news-imd-weather-101796705081834.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/chandigarh/punjab-widows-rs-2-lakh-insurance-claim-was-rejected-over-unpaid-rs-12-premium-consumer-commission-now-says-pnb-is-to-blame-rules-bank-should-have-informed-customer-and-orders-it-to-pay-rs-2-20-lakh-with-interest/articleshow/136623942.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/end-of-jewish-state-netanyahus-dire-warning-for-israel-as-eisenkot-faces-key-floor-test/articleshow/136624084.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/kkrs-big-auction-challenge-captaincy-headache-powerplay-woes-and-pace-attack-overhaul/articleshow/136620812.cms",
    "https://timesofindia.indiatimes.com/india/chandrashekhar-azad-shares-khan-sirs-hospital-photo-after-bihar-road-accident/articleshow/136623955.cms",
@@ -1983,10 +1986,14 @@
    "https://timesofindia.indiatimes.com/defence/news/turning-old-rockets-into-smart-weapons-how-militaries-are-developing-cheaper-alternatives-to-missiles/articleshow/136583455.cms",
    "https://timesofindia.indiatimes.com/business/india-business/air-indias-big-reveal-indias-first-airbus-a350-1000-touches-down-in-delhi-whats-special-about-it/articleshow/136585362.cms",
    "https://timesofindia.indiatimes.com/business/india-business/indiauk-trade-deal-cuts-scotch-whisky-duty-from-150-to-75-but-delhis-liquor-excise-hike-threatens-to-eat-into-the-savings-a-rs-1000-bottle-could-still-cost-rs-4530-from-april-2027/articleshow/136584898.cms",
-   "https://timesofindia.indiatimes.com/world/us/in-1939-a-uc-berkeley-student-mistook-two-unsolved-maths-problems-for-homework-he-went-on-to-become-the-father-of-linear-programming/articleshow/136357810.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-children-who-feel-that-they-have-to-earn-their-parents-love-are-more-likely-to-struggle-with-depression-resentment-and-fragile-self-worth-a-review-of-31-groups-of-young-people-found/articleshow/136584234.cms"
+   "https://timesofindia.indiatimes.com/world/us/in-1939-a-uc-berkeley-student-mistook-two-unsolved-maths-problems-for-homework-he-went-on-to-become-the-father-of-linear-programming/articleshow/136357810.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/invest/icici-bank-hikes-fd-interest-rates-by-up-to-45-bps-senior-citizens-get-7-5-as-highest-rate/articleshow/136624172.cms",
+   "https://economictimes.indiatimes.com/wealth/tax/income-tax-data-of-ppf-ssy-account-holders-to-be-shared-with-dea-does-cbdts-latest-order-have-impact-on-small-savings-schemes-investors/articleshow/136620076.cms",
+   "https://economictimes.indiatimes.com/wealth/save/cghs-mandatory-enrolment-rule-clarified-government-gives-relief-to-employees-living-outside-notified-cghs-areas/articleshow/136613194.cms",
+   "https://economictimes.indiatimes.com/wealth/legal/will/after-30-years-of-suspension-employee-retired-employer-paid-rs-42-lakh-salary-pf-dues-but-he-sought-18-interest-on-arrears-gets-relief-in-sc/articleshow/136613805.cms",
+   "https://economictimes.indiatimes.com/industry/renewables/mahindra-expects-autorickshaws-to-be-completely-ev-in-3-5-years/articleshow/136623910.cms",
    "https://economictimes.indiatimes.com/industry/auto/cars-uvs/bmw-cars-to-cost-more-in-india-from-new-year-company-announces-up-to-3-price-hike-citing-rising-costs/articleshow/136621214.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/us-unemployment-systems-hit-by-major-cyberattack-in-17-states/articleshow/136622715.cms",
    "https://economictimes.indiatimes.com/industry/transportation/roadways/delhi-toll-plazas-will-remove-physical-barriers-ghazipur-picked-for-first-rollout-in-10-days-as-38-more-locations-await-makeover/articleshow/136621031.cms",
@@ -2502,6 +2509,15 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/sailing/articles/cqglr3xp4r5ko#0",
+   "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o#1",
+   "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo#1",
+   "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o#3",
+   "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o#6",
+   "https://www.bbc.co.uk/sport/snooker/articles/c6205259dgr3o#6",
+   "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo#9",
+   "https://www.bbc.co.uk/sport/articles/cw33gy15v4exo#16",
+   "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#18",
    "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo#1",
    "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o#3",
    "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o#3",
@@ -2792,18 +2808,11 @@
    "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po#5",
    "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo#9",
    "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o#9",
-   "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o#1",
-   "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o#3",
-   "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo#3",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cr4gn48g8qywo#5",
-   "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo#9",
-   "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo#15",
-   "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo#0",
-   "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo#0",
-   "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o#3"
+   "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71799899",
+   "article-71799588",
    "article-71799797",
    "article-71799716",
    "article-71798877",
@@ -3119,6 +3128,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236971148",
    "https://variety.com/?p=1236967517",
    "https://variety.com/?p=1236971139",
    "https://variety.com/?p=1236968182",
@@ -3375,6 +3385,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236773743",
    "https://www.hollywoodreporter.com/?p=1236773469",
    "https://www.hollywoodreporter.com/?p=1236772795",
    "https://www.hollywoodreporter.com/?p=1236773689",
@@ -3919,6 +3930,9 @@
    "https://indianexpress.com/?post_type=article&p=10998438"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/tvs-family-feud-deepens-as-venu-sudarshan-reject-court-s-mediation-bid-126121001097_1.html",
+   "https://www.business-standard.com/industry/news/early-career-professionals-form-just-15-of-india-s-gcc-workforce-report-126121001087_1.html",
+   "https://www.business-standard.com/industry/news/real-estate-remains-resilient-as-other-asset-classes-see-volatility-in-2026-126121001078_1.html",
    "https://www.business-standard.com/companies/news/bnp-paribas-india-inks-550-crore-office-space-leasing-deal-in-chennai-126121001056_1.html",
    "https://www.business-standard.com/industry/news/india-s-wire-and-cable-market-to-double-to-3-1-trillion-by-fy31-crisil-126121001047_1.html",
    "https://www.business-standard.com/finance/personal-finance/actor-suriya-s-2d-entertainment-buys-5-000-sq-ft-bandra-flat-for-75-crore-126121001031_1.html",
@@ -4116,7 +4130,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
-  "https://indianexpress.com/feed/": 3
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
+  "https://indianexpress.com/feed/": 4
  }
 }
