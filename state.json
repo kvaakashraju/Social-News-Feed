@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796932290",
    "https://www.aljazeera.com/?t=1797002085",
    "https://www.aljazeera.com/?t=1797001840",
    "https://www.aljazeera.com/?t=1797007107",
@@ -447,6 +448,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-delays-budget-showdown-what-does-it-mean-for-europe-and-ukraine/a-80202489?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf",
@@ -751,6 +753,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance",
    "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
    "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
    "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk",
@@ -1080,6 +1083,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "c39169b8-f545-11f1-975a-0bc0f56f0ecb",
+   "700aa598-f239-11f1-b948-6dd37438ee3a",
+   "6daa6ccc-f584-11f1-b152-4391ed24eac2",
    "24b054e4-f57c-11f1-a5da-6b989cb6cd2f",
    "76e0062a-f580-11f1-96e5-43ced0b752d2",
    "85bc40ea-f581-11f1-97f1-673568a368ec",
@@ -1291,6 +1297,12 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71804929",
+   "article-71804944",
+   "article-71805588",
+   "article-71804864",
+   "article-71805170",
+   "article-71805035",
    "article-71805287",
    "article-71805476",
    "article-71805456",
@@ -1584,13 +1596,7 @@
    "article-71800139",
    "article-71800946",
    "article-71801046",
-   "article-71801086",
-   "article-71800915",
-   "article-71800220",
-   "article-71801063",
-   "article-71800623",
-   "article-71800259",
-   "article-71800570"
+   "article-71801086"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/folk-singer-cousin-of-indian-idol-famed-moti-khan-shot-dead-in-celebratory-firing-at-wedding-in-rajasthan-jodhpur-12451679#publisher=newsstand",
@@ -1895,6 +1901,8 @@
    "https://www.ndtv.com/india-news/akhilesh-yadavs-low-on-order-jab-at-bjp-after-ayodhya-convoy-attack-12439280#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/any-capable-woman-can-aspire-for-top-post-amruta-fadnavis-amid-cm-sule-buzz-101797009195633.html",
+   "https://www.hindustantimes.com/india-news/bengal-finance-minister-expresses-disappointment-over-cancellation-of-oxford-historians-kolkata-lectures-101797008539561.html",
    "https://www.hindustantimes.com/india-news/man-absconding-for-35-years-in-1991-murder-case-arrested-in-keralam-101797007737407.html",
    "https://www.hindustantimes.com/india-news/nimisha-priya-partially-paralysed-in-yemen-prison-claims-chandy-oommen-seeks-urgent-intervention-101797007435077.html",
    "https://www.hindustantimes.com/india-news/congresss-bye-bye-dig-at-bjp-as-rahul-gandhi-relishes-vrindavan-s-popular-chat-watch-101797004611022.html",
@@ -2192,11 +2200,10 @@
    "https://www.hindustantimes.com/india-news/jpc-on-foreign-funding-bill-to-hear-28-bodies-experts-ahead-of-winter-session-deadline-101796797888892.html",
    "https://www.hindustantimes.com/india-news/sc-to-hear-arguments-on-pleas-concerning-marital-rape-on-jan-12-101796797834332.html",
    "https://www.hindustantimes.com/india-news/dense-vegetation-urban-sprawl-experts-weigh-in-on-challenges-of-tracking-chennai-man-eater-tiger-vandalur-latest-news-101796791933236.html",
-   "https://www.hindustantimes.com/india-news/mohan-bhagwat-on-four-day-jharkhand-visit-to-interact-with-iit-ism-students-as-outreach-to-gen-z-grows-101796793049266.html",
-   "https://www.hindustantimes.com/india-news/supreme-court-to-start-final-hearing-on-marital-rape-challenge-from-january-101796797349989.html",
-   "https://www.hindustantimes.com/india-news/congress-dmk-delimitation-sonia-gandhi-mk-stalin-tamil-nadu-news-101796796665830.html"
+   "https://www.hindustantimes.com/india-news/mohan-bhagwat-on-four-day-jharkhand-visit-to-interact-with-iit-ism-students-as-outreach-to-gen-z-grows-101796793049266.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/europe/us-deploys-radiation-detecting-aircraft-to-europe-after-explosion-at-russian-nuclear-site-report/articleshow/136662787.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/one-off-test-india-face-uphill-task-to-force-a-win-as-south-africa-frustrate-bowlers-on-day-three/articleshow/136662209.cms",
    "https://timesofindia.indiatimes.com/india/live-ins-rejected-marriage-proposals-among-reasons-for-increasing-rape-cases-goa-cms-remark-cause-stir/articleshow/136661195.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-has-6-story-64-foot-plan-higher-than-great-wall-of-china-to-fix-one-of-the-biggest-data-centre-problems-in-america/articleshow/136653604.cms",
@@ -2495,8 +2502,7 @@
    "https://timesofindia.indiatimes.com/city/lucknow/up-man-kills-younger-brothers-wife-over-alleged-eight-year-affair-dies-by-suicide/articleshow/136622539.cms",
    "https://timesofindia.indiatimes.com/sports/badminton/after-upsetting-world-no-1-vitidsarn-lakshya-sen-stuns-world-no-3-antonsen-to-storm-into-bwf-world-tour-finals-semis/articleshow/136626120.cms",
    "https://timesofindia.indiatimes.com/india/new-doors-have-opened-for-congress-in-maharashtra-bihar-rahul-gandhi-at-cwc-meet-amid-delimitation-row/articleshow/136626142.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/trump-visa-policy-fallout-what-do-techies-returning-from-us-mean-for-job-prospects-of-indian-it-talent/articleshow/136624898.cms",
-   "https://timesofindia.indiatimes.com/world/europe/if-you-want-to-come-putin-invites-zelenskyy-to-moscow-for-talks-guarantees-safety/articleshow/136626189.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/trump-visa-policy-fallout-what-do-techies-returning-from-us-mean-for-job-prospects-of-indian-it-talent/articleshow/136624898.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/railways/india-has-completed-79-of-worlds-tallest-railway-pier-bridge-project-jiribam-imphals-110-km-line-features-54-tunnels-141-metre-engineering-marvel/articleshow/136661502.cms",
@@ -3416,6 +3422,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71805547",
    "article-71805527",
    "article-71805563",
    "article-71805349",
@@ -3714,10 +3721,10 @@
    "article-71788256",
    "article-71788262",
    "article-71788043",
-   "article-71787644",
-   "article-71787188"
+   "article-71787644"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
    "https://www.theguardian.com/football/2026/dec/11/fifa-abandons-plans-to-introduce-folarin-balogun-amendment-on-red-cards",
    "https://www.theguardian.com/football/2026/dec/11/investigation-opened-into-auditors-of-manchester-city-accounts",
    "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
@@ -3835,6 +3842,8 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236958161",
+   "https://variety.com/?p=1236972516",
    "https://variety.com/?p=1236972435",
    "https://variety.com/?p=1236972521",
    "https://variety.com/?p=1236972496",
@@ -4069,6 +4078,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237248170",
    "https://deadline.com/?p=1237248197",
    "https://deadline.com/?p=1237248202",
    "https://deadline.com/?p=1237248175",
@@ -4297,6 +4307,9 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236769980",
+   "https://www.hollywoodreporter.com/?p=1236774876",
+   "https://www.hollywoodreporter.com/?p=1236773224",
    "https://www.hollywoodreporter.com/?p=1236766658",
    "https://www.hollywoodreporter.com/?p=1236774825",
    "https://www.hollywoodreporter.com/?p=1236774799",
@@ -4545,6 +4558,16 @@
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-eethas-first-audience-show-on-december-2-goes-full-30-minutes-after-shraddha-kapoors-announcement/"
   ],
   "https://www.rbi.org.in/pressreleases_rss.xml": [
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
@@ -5269,6 +5292,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 2,
+  "https://indianexpress.com/feed/": 1
  }
 }
