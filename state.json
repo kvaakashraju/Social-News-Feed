@@ -1340,6 +1340,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71803574",
    "article-71804919",
    "article-71804875",
    "article-71804867",
@@ -1638,10 +1639,12 @@
    "article-71799526",
    "article-71800185",
    "article-71800995",
-   "article-71801213",
-   "article-71799355"
+   "article-71801213"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/ukraine-president-volodymyr-zelensky-backs-holiday-ceasefire-after-trump-putin-call-12452563#publisher=newsstand",
+   "https://www.ndtv.com/world-news/worlds-oldest-person-ethel-caterham-dies-in-uk-at-117-12452534#publisher=newsstand",
+   "https://www.ndtv.com/world-news/saudi-led-coalition-intercepts-2-houthi-missiles-fired-at-riyadh-12452507#publisher=newsstand",
    "https://www.ndtv.com/world-news/multiple-injured-in-shooting-at-us-milwaukee-islamic-center-mayor-12452429#publisher=newsstand",
    "https://www.ndtv.com/world-news/new-israeli-foreign-minister-yair-lapid-lauds-india-ties-12452406#publisher=newsstand",
    "https://www.ndtv.com/world-news/gadi-eisenkot-offers-hope-for-fresh-start-in-us-israel-ties-12452373#publisher=newsstand",
@@ -1938,10 +1941,7 @@
    "https://www.ndtv.com/world-news/andrew-tate-charged-with-4-counts-of-sex-offences-against-15-year-old-girl-12441345#publisher=newsstand",
    "https://www.ndtv.com/india-news/plea-filed-at-calcutta-high-court-seeking-cbi-probe-into-police-encounters-12441296#publisher=newsstand",
    "https://www.ndtv.com/india-news/gold-worth-lakhs-stolen-from-mumbai-house-cops-dig-up-farm-find-it-buried-12441070#publisher=newsstand",
-   "https://www.ndtv.com/india-news/chopped-rat-head-expired-food-fresh-crackdown-on-maharashtra-eateries-by-fda-tukaram-mundhe-12441259#publisher=newsstand",
-   "https://www.ndtv.com/india-news/man-eater-tiger-eludes-capture-for-5th-day-stressed-elephants-delay-op-12441216#publisher=newsstand",
-   "https://www.ndtv.com/india-news/im-handicapped-maharashtra-food-safety-official-questions-suspension-12441085#publisher=newsstand",
-   "https://www.ndtv.com/india-news/tata-sons-to-tell-rbi-it-can-list-within-6-months-of-shareholder-approval-report-12440922#publisher=newsstand"
+   "https://www.ndtv.com/india-news/chopped-rat-head-expired-food-fresh-crackdown-on-maharashtra-eateries-by-fda-tukaram-mundhe-12441259#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/india-admitted-as-full-member-state-ancient-civilizations-forum-shekhawat-101797014296013.html",
@@ -3900,6 +3900,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236972911",
    "https://variety.com/?p=1236972006",
    "https://variety.com/?p=1236972756",
    "https://variety.com/?p=1236972839",
@@ -4153,6 +4154,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237248754",
    "https://deadline.com/?p=1237248756",
    "https://deadline.com/?p=1237248739",
    "https://deadline.com/?p=1237248558",
@@ -5418,7 +5420,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 24,
-  "https://indianexpress.com/feed/": 3
+  "https://www.business-standard.com/rss/latest.rss": 25,
+  "https://indianexpress.com/feed/": 4,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
