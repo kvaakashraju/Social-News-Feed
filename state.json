@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797020531",
+   "https://www.aljazeera.com/?t=1797015001",
+   "https://www.aljazeera.com/?t=1797023205",
+   "https://www.aljazeera.com/?t=1797023440",
    "https://www.aljazeera.com/?t=1797023378",
    "https://www.aljazeera.com/?t=1797000951",
    "https://www.aljazeera.com/?t=1797019678",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1796727595",
    "https://www.aljazeera.com/?t=1796721404",
    "https://www.aljazeera.com/?t=1796721878",
-   "https://www.aljazeera.com/?t=1796721141",
-   "https://www.aljazeera.com/?t=1796730091",
-   "https://www.aljazeera.com/?t=1796721091",
-   "https://www.aljazeera.com/?t=1796719802",
-   "https://www.aljazeera.com/?t=1796720043"
+   "https://www.aljazeera.com/?t=1796721141"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#1",
@@ -772,6 +772,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
    "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
    "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
@@ -1070,8 +1071,7 @@
    "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
    "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
    "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-   "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
-   "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna"
+   "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
@@ -1112,6 +1112,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "ccdf15d6-f5ab-11f1-8c48-bb713129fac3",
    "1ca76252-f5a8-11f1-8dad-9f304d07ce16",
    "5fc4c934-f59f-11f1-acc1-7baa8051bc79",
    "17ae099a-f594-11f1-82e5-b100344de5af",
@@ -1332,6 +1333,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71804867",
    "article-71804177",
    "article-71805520",
    "article-71804436",
@@ -1630,8 +1632,7 @@
    "article-71801213",
    "article-71799355",
    "article-71800167",
-   "article-71800945",
-   "article-71800063"
+   "article-71800945"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/multiple-injured-in-shooting-at-us-milwaukee-islamic-center-mayor-12452429#publisher=newsstand",
@@ -3164,6 +3165,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o#1",
+   "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o#8",
    "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo#3",
    "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o#3",
    "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo#6",
@@ -3461,9 +3464,7 @@
    "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o#5",
    "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#6",
    "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o#9",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo#14",
-   "https://www.bbc.co.uk/iplayer/episode/m0034cyd#5",
-   "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko#6"
+   "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo#14"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71805712",
@@ -3768,6 +3769,7 @@
    "article-71788409"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
    "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets",
    "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
    "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
@@ -4144,6 +4146,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237248558",
    "https://deadline.com/?p=1237248568",
    "https://deadline.com/?p=1237248525",
    "https://deadline.com/?p=1237248651",
@@ -4388,6 +4391,8 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236774313",
+   "https://www.hollywoodreporter.com/?p=1236775157",
    "https://www.hollywoodreporter.com/?p=1236775024",
    "https://www.hollywoodreporter.com/?p=1236775130",
    "https://www.hollywoodreporter.com/?post_type=pmc-gallery&p=1236770244",
@@ -5401,7 +5406,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 20,
-  "https://indianexpress.com/feed/": 4
+  "https://www.business-standard.com/rss/latest.rss": 21
  }
 }
