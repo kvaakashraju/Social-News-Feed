@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796951286",
    "https://www.aljazeera.com/?t=1796938567",
    "https://www.aljazeera.com/?t=1796813523",
    "https://www.aljazeera.com/?t=1796939911",
@@ -1072,6 +1073,9 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71801171",
+   "article-71800565",
+   "article-71800730",
    "article-71800089",
    "article-71802506",
    "article-71798577",
@@ -1368,10 +1372,7 @@
    "article-71796058",
    "article-71796082",
    "article-71795750",
-   "article-71795994",
-   "article-71796098",
-   "article-71796970",
-   "article-71795231"
+   "article-71795994"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rbi-clarifies-viral-claims-about-notes-featuring-bhagat-singh-netaji-shivaji-12447892#publisher=newsstand",
@@ -2223,6 +2224,8 @@
    "https://timesofindia.indiatimes.com/world/us/in-1975-a-harlem-native-opened-a-chicken-and-waffles-restaurant-in-los-angeles-that-went-on-to-attract-celebrities-and-even-president-barack-obama-51-years-later-roscoes-has-suspended-operations-across-all-six-locations/articleshow/136564095.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/bibi-built-bromance-with-india-will-eisenkot-keep-the-flame-alive/articleshow/136629095.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/hell-do-great-job-trump-calls-newly-sworn-in-israel-pm-eisenkot-to-congratulate-him-eu-leaders-hope-for-improved-ties/articleshow/136639592.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/macquarie-research-sees-nifty-at-29000-in-12-months/articleshow/136639670.cms",
    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-slide-as-ai-jitters-sink-tech-firms/articleshow/136639469.cms",
    "https://economictimes.indiatimes.com/news/india/14-states-ratify-delimitation-bill-presidential-assent-likely-by-december-16/articleshow/136635687.cms",
@@ -3460,6 +3463,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236970781",
    "https://variety.com/?p=1236971421",
    "https://variety.com/?p=1236971419",
    "https://variety.com/?p=1236971983",
@@ -4713,6 +4717,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4
  }
 }
