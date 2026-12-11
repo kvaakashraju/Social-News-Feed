@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797015193",
    "https://www.aljazeera.com/?t=1797005585",
    "https://www.aljazeera.com/?t=1797011639",
    "https://www.aljazeera.com/?t=1797013770",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796707704",
    "https://www.aljazeera.com/?t=1796652739",
    "https://www.aljazeera.com/?t=1796700463",
-   "https://www.aljazeera.com/?t=1796711404",
-   "https://www.aljazeera.com/?t=1796645148"
+   "https://www.aljazeera.com/?t=1796711404"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#1",
@@ -1321,6 +1321,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71804114",
    "article-71804106",
    "article-71804098",
    "article-71804092",
@@ -1619,10 +1620,16 @@
    "article-71800558",
    "article-71801199",
    "article-71800468",
-   "article-71800966",
-   "article-71800774"
+   "article-71800966"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/how-punjab-doctor-turned-rehab-centres-into-rs-417-crore-drug-racket-12452304#publisher=newsstand",
+   "https://www.ndtv.com/world-news/pm-modi-among-world-leaders-whose-passport-data-leaked-in-cyberattack-report-12452257#publisher=newsstand",
+   "https://www.ndtv.com/india-news/new-rift-in-trinamool-punches-rain-during-meeting-at-mamata-banerjees-home-12452240#publisher=newsstand",
+   "https://www.ndtv.com/india-news/panel-will-decide-on-40-becoming-60-goa-minister-on-assembly-delimitation-12452241#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-sends-nuke-sniffer-aircraft-to-europe-after-blast-at-russian-nuclear-site-12452245#publisher=newsstand",
+   "https://www.ndtv.com/world-news/trade-deal-in-focus-as-pm-modi-visits-canada-for-first-bilateral-in-11-years-12452226#publisher=newsstand",
+   "https://www.ndtv.com/india-news/india-and-bangladesh-ganga-water-treaty-expires-renewal-talks-yet-to-begin-12452210#publisher=newsstand",
    "https://www.ndtv.com/india-news/rain-in-delhi-ncr-brings-temperatures-down-more-expected-tomorrow-12452106#publisher=newsstand",
    "https://www.ndtv.com/india-news/after-gurudwara-demolition-row-gujarat-allots-land-suspends-officer-12452180#publisher=newsstand",
    "https://www.ndtv.com/india-news/india-reaffirms-solidarity-with-palestine-at-cairo-meet-backs-self-rule-12452181#publisher=newsstand",
@@ -1915,14 +1922,7 @@
    "https://www.ndtv.com/business-news/the-rs-100-crore-roadmap-finance-expert-shares-guide-for-every-professional-to-become-wealthy-12438908#publisher=newsstand",
    "https://www.ndtv.com/india-news/cabinet-clears-heritage-public-private-partnerships-policy-to-attract-rs-10-000-crore-in-private-investment-12440970#publisher=newsstand",
    "https://www.ndtv.com/world-news/volodymyr-zelensky-reveals-why-donald-trump-fears-a-ukrainian-victory-more-than-a-russian-one-12440962#publisher=newsstand",
-   "https://www.ndtv.com/india-news/remaking-of-india-world-order-two-sides-of-same-coin-s-jaishankar-at-jnu-summit-12439987#publisher=newsstand",
-   "https://www.ndtv.com/world-news/eisenkot-inches-closer-to-israel-pm-dream-strikes-deal-with-orthodox-party-12440565#publisher=newsstand",
-   "https://www.ndtv.com/india-news/10-quota-for-economically-weaker-sections-ews-must-come-from-general-category-supreme-court-12440137#publisher=newsstand",
-   "https://www.ndtv.com/india-news/india-tops-global-hiring-outlook-for-2027-these-2-sectors-lead-the-boom-12440555#publisher=newsstand",
-   "https://www.ndtv.com/india-news/barabanki-2-men-were-jailed-for-gang-rape-9-years-later-woman-says-it-was-her-dream-12440469#publisher=newsstand",
-   "https://www.ndtv.com/india-news/cant-put-security-personnel-at-risk-delhi-high-court-on-anmol-bishnois-parole-plea-12440260#publisher=newsstand",
-   "https://www.ndtv.com/india-news/congress-leader-calls-sonia-gandhi-goddess-durga-bjp-terms-it-anti-hindu-12440535#publisher=newsstand",
-   "https://www.ndtv.com/india-news/akali-dal-bjp-will-not-cross-20-seats-congress-amarinder-singh-12440417#publisher=newsstand"
+   "https://www.ndtv.com/india-news/remaking-of-india-world-order-two-sides-of-same-coin-s-jaishankar-at-jnu-summit-12439987#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/india-admitted-as-full-member-state-ancient-civilizations-forum-shekhawat-101797014296013.html",
@@ -3876,6 +3876,11 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236972735",
+   "https://variety.com/?post_type=pmc_list&p=1236972057",
+   "https://variety.com/?p=1236972011",
+   "https://variety.com/?p=1236972646",
+   "https://variety.com/?p=1236970678",
    "https://variety.com/?p=1236972633",
    "https://variety.com/?p=1236972621",
    "https://variety.com/?p=1236972575",
@@ -4118,6 +4123,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237247012",
    "https://deadline.com/?p=1237248528",
    "https://deadline.com/?p=1237247518",
    "https://deadline.com/?p=1237247111",
@@ -4356,6 +4362,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236774988",
    "https://www.hollywoodreporter.com/?p=1236769984",
    "https://www.hollywoodreporter.com/?p=1236773257",
    "https://www.hollywoodreporter.com/?p=1236772312",
@@ -5357,7 +5364,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 9,
-  "https://indianexpress.com/feed/": 2
+  "https://www.business-standard.com/rss/latest.rss": 10,
+  "https://indianexpress.com/feed/": 3
  }
 }
