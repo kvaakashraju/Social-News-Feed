@@ -1,6 +1,11 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797020026",
+   "https://www.aljazeera.com/?t=1797018223",
+   "https://www.aljazeera.com/?t=1797017140",
+   "https://www.aljazeera.com/?t=1797019662",
+   "https://www.aljazeera.com/?t=1797016125",
    "https://www.aljazeera.com/?t=1797000230",
    "https://www.aljazeera.com/?t=1797008708",
    "https://www.aljazeera.com/?t=1796997647",
@@ -295,12 +300,7 @@
    "https://www.aljazeera.com/?t=1796720043",
    "https://www.aljazeera.com/?t=1796712032",
    "https://www.aljazeera.com/?t=1796720176",
-   "https://www.aljazeera.com/?t=1796725354",
-   "https://www.aljazeera.com/?t=1796717149",
-   "https://www.aljazeera.com/?t=1796715595",
-   "https://www.aljazeera.com/?t=1796721524",
-   "https://www.aljazeera.com/?t=1796640922",
-   "https://www.aljazeera.com/?t=1796713782"
+   "https://www.aljazeera.com/?t=1796725354"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#1",
@@ -767,6 +767,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+   "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
    "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
    "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
    "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
@@ -1064,9 +1066,7 @@
    "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
    "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
    "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-   "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-   "https://www.theguardian.com/uk-news/2026/dec/08/girl-injured-southport-attack-george-cross-bravery"
+   "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
@@ -1106,6 +1106,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "5fc4c934-f59f-11f1-acc1-7baa8051bc79",
+   "17ae099a-f594-11f1-82e5-b100344de5af",
+   "9b4bd0f8-f58e-11f1-aa25-5f03d2a06a69",
    "149ef66c-f592-11f1-a19d-d3e41a85b125",
    "93fd97a4-f58a-11f1-89c4-db86664cee33",
    "c39169b8-f545-11f1-975a-0bc0f56f0ecb",
@@ -2228,6 +2231,7 @@
    "https://www.hindustantimes.com/india-news/dense-vegetation-urban-sprawl-experts-weigh-in-on-challenges-of-tracking-chennai-man-eater-tiger-vandalur-latest-news-101796791933236.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/delhi-hc-lets-anmol-bishnoi-attend-dads-last-rites-over-video-conference/articleshow/136666667.cms",
    "https://timesofindia.indiatimes.com/india/road-deaths-rise-4-3-to-1-85-lakh-in-2025-spike-in-speeding-2-wheeler-related-fatalities/articleshow/136663219.cms",
    "https://timesofindia.indiatimes.com/india/in-crashes-negligence-may-be-inferred-on-part-of-heavier-vehicle-supreme-court/articleshow/136666608.cms",
    "https://timesofindia.indiatimes.com/india/cbi-either-cooked-up-sohrab-case-or-failed-to-protect-witnesses-supreme-court/articleshow/136666504.cms",
@@ -2526,8 +2530,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/harmanpreet-kaurs-maiden-test-ton-richa-ghoshs-88-put-india-in-command-against-south-africa/articleshow/136630352.cms",
    "https://timesofindia.indiatimes.com/india/pm-modi-begins-landmark-czech-republic-visit-whats-on-the-agend/articleshow/136629605.cms",
    "https://timesofindia.indiatimes.com/world/us/a-montana-family-rented-the-same-150-acres-for-20-years-to-run-their-goat-dairy-and-when-the-land-came-up-for-sale-they-found-a-way-to-buy-it-and-protect-it-from-development-forever/articleshow/136627738.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-florida-mothers-trust-divided-property-proceeds-among-her-children-but-one-son-died-without-children-before-receiving-the-remainder-of-his-share-appeals-judges-ruled-his-estate-was-not-entitled-to-it/articleshow/136610908.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/dubai-ruler-sheikh-mohammed-awarded-dh50000-each-to-four-men-who-saved-a-pregnant-stray-cat-from-falling-off-a-building-a-year-later-her-kitten-was-spotted-sitting-beside-the-uaes-president/articleshow/136616995.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-florida-mothers-trust-divided-property-proceeds-among-her-children-but-one-son-died-without-children-before-receiving-the-remainder-of-his-share-appeals-judges-ruled-his-estate-was-not-entitled-to-it/articleshow/136610908.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/banking/finance/insure/health-insurance-premium-hikes-may-ease-to-4-under-new-rules/articleshow/136666119.cms",
@@ -4129,6 +4132,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237248643",
    "https://deadline.com/?p=1237247406",
    "https://deadline.com/?p=1237247012",
    "https://deadline.com/?p=1237248528",
@@ -5378,7 +5382,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 15,
-  "https://indianexpress.com/feed/": 1
+  "https://www.business-standard.com/rss/latest.rss": 16
  }
 }
