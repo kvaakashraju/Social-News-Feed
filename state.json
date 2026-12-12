@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797104878",
+   "https://www.aljazeera.com/?t=1797104254",
    "https://www.aljazeera.com/?t=1797103870",
    "https://www.aljazeera.com/?t=1797102344",
    "https://www.aljazeera.com/?t=1797101365",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796828995",
    "https://www.aljazeera.com/?t=1796823889",
    "https://www.aljazeera.com/?t=1796828529",
-   "https://www.aljazeera.com/?t=1796823444",
-   "https://www.aljazeera.com/?t=1796826954",
-   "https://www.aljazeera.com/?t=1796807488"
+   "https://www.aljazeera.com/?t=1796823444"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0",
@@ -1417,6 +1417,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71808730",
    "article-71808159",
    "article-71808202",
    "article-71808600",
@@ -1715,10 +1716,10 @@
    "article-71804686",
    "article-71804219",
    "article-71804856",
-   "article-71804682",
-   "article-71804591"
+   "article-71804682"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/bjp-congress-launch-public-outreach-drives-to-shape-punjab-poll-manifestos-12455889#publisher=newsstand",
    "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-refuses-to-assume-top-shia-authority-post-12455880#publisher=newsstand",
    "https://www.ndtv.com/india-news/delhi-records-warmest-december-morning-in-15-years-for-2nd-day-straight-12454910#publisher=newsstand",
    "https://www.ndtv.com/india-news/ahmedabad-couple-gets-life-term-for-murdering-man-blindfolded-for-gift-then-beheaded-12455853#publisher=newsstand",
@@ -2017,8 +2018,7 @@
    "https://www.ndtv.com/india-news/17-arrested-over-attack-on-cops-in-kolkatas-park-circus-chief-minister-suvendu-adhikari-warns-of-action-12444456#publisher=newsstand",
    "https://www.ndtv.com/business-news/kratos-replaced-geralt-returns-top-5-most-anticipated-games-for-2027-biggest-games-for-2027-god-of-war-laufey-resident-evil-12444622#publisher=newsstand",
    "https://www.ndtv.com/opinion/vandalur-tiger-search-when-does-conservation-come-at-too-high-a-price-12444494#publisher=newsstand",
-   "https://www.ndtv.com/india-news/pda-society-will-not-forget-this-insult-akhilesh-yadav-on-purification-row-12444428#publisher=newsstand",
-   "https://www.ndtv.com/artificial-intelligence/google-researcher-explains-two-ways-humans-could-lose-control-to-ai-12444439#publisher=newsstand"
+   "https://www.ndtv.com/india-news/pda-society-will-not-forget-this-insult-akhilesh-yadav-on-purification-row-12444428#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/trade-deal-is-going-fine-trump-confirms-meeting-with-pm-modi-at-miami-g20-summit-101797099893453.html",
@@ -2323,6 +2323,7 @@
    "https://www.hindustantimes.com/india-news/ugc-proposes-police-certification-for-drug-free-campuses-optional-student-screening-101796867442088.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/srinagar/800-people-200-vehicles-stranded-on-srinagar-leh-highway-amid-heavy-snowfall-rescue-operation-underway/articleshow/136685477.cms",
    "https://timesofindia.indiatimes.com/world/us/trump-to-sign-vietnam-trade-deal-host-xi-for-private-dinner-at-g20-summit-india-announcement-possible/articleshow/136689044.cms",
    "https://timesofindia.indiatimes.com/world/us/new-yorks-suffolk-county-charged-motorists-an-additional-30-on-red-light-camera-tickets-a-fee-ruled-unlawful-in-2023-a-judge-has-now-approved-a-settlement-worth-up-to-45-million-for-eligible-claimants/articleshow/136647246.cms",
    "https://timesofindia.indiatimes.com/world/us/an-idaho-widow-took-her-neighbours-to-court-over-a-disputed-boundary-after-they-began-clearing-land-to-build-a-home-the-states-top-court-has-now-upheld-legal-fee-awards-against-her-and-sanctions-on-her-lawyer/articleshow/136687597.cms",
@@ -2621,8 +2622,7 @@
    "https://timesofindia.indiatimes.com/world/rest-of-world/5-years-410bn-japans-biggest-military-buildup-since-ww2-still-below-us-demands/articleshow/136657841.cms",
    "https://timesofindia.indiatimes.com/india/jinnah-ji-ko-naman-then-firefighting-congress-scores-an-own-goal-at-rahul-gandhis-first-up-poll-rally-in-mathura/articleshow/136656715.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/before-patrick-mahomes-three-children-brittany-mahomes-had-steel-and-silver-how-her-dogs-prepared-her-for-motherhood/articleshow/136620431.cms",
-   "https://timesofindia.indiatimes.com/sports/nhl/news/we-need-a-total-rebellion-why-does-sean-avery-believe-maple-leafs-supporters-must-stop-accepting-repeated-nhl-disappointments/articleshow/136649677.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/kumki-elephant-helps-corner-elusive-tiger-only-for-it-to-escape-again-hunt-for-kumar-continues/articleshow/136646903.cms"
+   "https://timesofindia.indiatimes.com/sports/nhl/news/we-need-a-total-rebellion-why-does-sean-avery-believe-maple-leafs-supporters-must-stop-accepting-repeated-nhl-disappointments/articleshow/136649677.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/amit-shah-calls-sharad-pawar-on-birthday-amid-merger-buzz-mumbai-meeting-likely/articleshow/136688575.cms",
@@ -3298,6 +3298,56 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o#1",
+   "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo#1",
+   "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o#1",
+   "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#2",
+   "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo#2",
+   "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#2",
+   "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo#2",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c623jy3d359lo#2",
+   "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go#3",
+   "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o#3",
+   "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do#3",
+   "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o#3",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p1pd0knwo#4",
+   "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo#4",
+   "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o#4",
+   "https://www.bbc.co.uk/sport/horse-racing/articles/ckyvdl8gr3j0o#4",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c6782gzx5v2jo#6",
+   "https://www.bbc.co.uk/news/articles/c6e9k73r9243o#6",
+   "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#8",
+   "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo#8",
+   "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo#8",
+   "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no#8",
+   "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#8",
+   "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo#8",
+   "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo#9",
+   "https://www.bbc.co.uk/sport/videos/c3n0lv7d4l98o#9",
+   "https://www.bbc.co.uk/sport/boxing/videos/cmkg50ng9rwyo#9",
+   "https://www.bbc.co.uk/sport/american-football/videos/c615e238z83po#9",
+   "https://www.bbc.co.uk/iplayer/episode/m0036dhq#9",
+   "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#9",
+   "https://www.bbc.co.uk/sport/snooker/videos/ck62p5z2yqyeo#11",
+   "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro#11",
+   "https://www.bbc.co.uk/sport/golf/videos/crn4k30e9ge9o#11",
+   "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo#11",
+   "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko#11",
+   "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#13",
+   "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#13",
+   "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#13",
+   "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o#13",
+   "https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo#14",
+   "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o#15",
+   "https://www.bbc.co.uk/sport/football/articles/cmjeqjnll7lzo#15",
+   "https://www.bbc.co.uk/iplayer/episode/m0035lyf?at_mid=rlHWJaJY1U&at_campaign=Dungeons_and_Dragons_Honour_Among_Thieves&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035lyf&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Dungeons_and_Dragons_Honour_Among_Thieves&at_bbc_team=BBC#16",
+   "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#17",
+   "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo#17",
+   "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#17",
+   "https://www.bbc.co.uk/sport/american-football/articles/cm0ev1d54n52o#17",
+   "https://www.bbc.co.uk/sport/taekwondo/articles/crpdwljj0v89o#17",
+   "https://www.bbc.co.uk/sport/formula1/articles/cqp9dr4kedd3o#17",
+   "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo#17",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo#0",
    "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#1",
    "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo#1",
@@ -3547,57 +3597,7 @@
    "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno#4",
    "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#6",
    "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo#6",
-   "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko#6",
-   "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o#8",
-   "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o#8",
-   "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#15",
-   "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko#0",
-   "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo#1",
-   "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo#0",
-   "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko#1",
-   "https://www.bbc.co.uk/sport/boxing/videos/c3wyv7e84489o#2",
-   "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#0",
-   "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no#0",
-   "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo#1",
-   "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#8",
-   "https://www.bbc.co.uk/sport/football/articles/cqpv93eg7y0vo#15",
-   "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no#1",
-   "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo#4",
-   "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o#6",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo#6",
-   "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#6",
-   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c689433knq9eo#8",
-   "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o#8",
-   "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko#4",
-   "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o#6",
-   "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o#6",
-   "https://www.bbc.co.uk/sport/triathlon/articles/cv2d9ydr6y8jo#8",
-   "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o#0",
-   "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o#2",
-   "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#4",
-   "https://www.bbc.co.uk/sport/triathlon/articles/cv2d9ydr6y8jo#6",
-   "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo#8",
-   "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o#1",
-   "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#4",
-   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c689433knq9eo#6",
-   "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo#8",
-   "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo#0",
-   "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#1",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo#6",
-   "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo#6",
-   "https://www.bbc.co.uk/sport/athletics/articles/c6y49exl4k40o#8",
-   "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o#8",
-   "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o#4",
-   "https://www.bbc.co.uk/sport/athletics/articles/c6y49exl4k40o#6",
-   "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo#8",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o#13"
+   "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko#6"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71808848",
@@ -3902,6 +3902,7 @@
    "article-71791862"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
    "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/12/ipswich-newcastle-premier-league-match-report",
@@ -5618,7 +5619,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 6,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://indianexpress.com/feed/": 7,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
