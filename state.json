@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797055227",
    "https://www.aljazeera.com/?t=1797051778",
    "https://www.aljazeera.com/?t=1797057896",
    "https://www.aljazeera.com/?t=1797054276",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796761556",
    "https://www.aljazeera.com/?t=1796768257",
    "https://www.aljazeera.com/?t=1796756952",
-   "https://www.aljazeera.com/?t=1796764924",
-   "https://www.aljazeera.com/?t=1796740564"
+   "https://www.aljazeera.com/?t=1796764924"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o#0",
@@ -1352,6 +1352,8 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71807161",
+   "article-71807035",
    "article-71807127",
    "article-71806985",
    "article-71807101",
@@ -1649,11 +1651,13 @@
    "article-71802796",
    "article-71800035",
    "article-71796941",
-   "article-71800883",
-   "article-71802723",
-   "article-71802670"
+   "article-71800883"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/abhishek-banerjees-convoy-attacked-trinamool-congress-blames-bjp-12453498#publisher=newsstand",
+   "https://www.ndtv.com/world-news/2-indian-ship-recycling-facilities-added-to-european-list-in-historic-moment-12453400#publisher=newsstand",
+   "https://www.ndtv.com/india-news/will-bjp-rjd-join-hands-delimitation-rituraj-sinha-replies-with-bihar-assembly-numbers-ndtv-india-badalta-bihar-summit-12453521#publisher=newsstand",
+   "https://www.ndtv.com/world-news/massive-explosion-in-serbias-belgrade-residents-told-to-evacuate-12453480#publisher=newsstand",
    "https://www.ndtv.com/india-news/ndtv-bihar-samvaad-amid-family-feud-rjd-leader-rohini-acharya-opens-up-on-donating-kidney-to-father-lalu-yadav-rjd-chief-12453384#publisher=newsstand",
    "https://www.ndtv.com/india-news/badalta-bihar-summit-bihar-never-chose-samrat-choudhary-rjds-rohini-acharya-jabs-chief-minister-12453434#publisher=newsstand",
    "https://www.ndtv.com/india-news/drama-for-3-days-tejashwi-complicit-rjds-rohini-acharya-on-sister-brother-over-cross-voting-12453317#publisher=newsstand",
@@ -1949,11 +1953,7 @@
    "https://www.ndtv.com/india-news/4-dead-6-injured-in-multi-vehicle-collision-in-jharkhand-12442057#publisher=newsstand",
    "https://www.ndtv.com/world-news/gunmen-raid-nigerian-school-kidnap-25-students-kill-teacher-police-12442043#publisher=newsstand",
    "https://www.ndtv.com/world-news/macron-zelensky-meeting-in-france-postponed-12441981#publisher=newsstand",
-   "https://www.ndtv.com/world-news/ukraine-wouldnt-exist-without-us-marco-rubio-slams-zelensky-over-donald-trump-remark-12442014#publisher=newsstand",
-   "https://www.ndtv.com/world-news/us-federal-reserve-raises-interest-rates-despite-trump-pressure-12441964#publisher=newsstand",
-   "https://www.ndtv.com/world-news/megaspeed-denies-link-to-intermediary-in-chinese-nvidia-chip-scam-12441933#publisher=newsstand",
-   "https://www.ndtv.com/world-news/russia-states-plan-to-seize-ukrainian-city-kyiv-calls-out-fake-victories-12441898#publisher=newsstand",
-   "https://www.ndtv.com/world-news/british-sikh-killer-vickrum-digwas-mother-kiran-kaur-denied-bail-deportation-to-india-likely-12441363#publisher=newsstand"
+   "https://www.ndtv.com/world-news/ukraine-wouldnt-exist-without-us-marco-rubio-slams-zelensky-over-donald-trump-remark-12442014#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/abhishek-banerjee-s-convoy-hurled-with-eggs-bricks-tmc-alleges-life-threatening-attack-101797058821973.html",
@@ -2258,6 +2258,8 @@
    "https://www.hindustantimes.com/india-news/supreme-court-to-hear-aap-plea-on-disqualifying-7-rajya-sabha-mps-next-week-101796812171661.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/europe/watch-powerful-explosions-hit-defence-plant-in-serbia-trigger-mass-evacuation-near-belgrade/articleshow/136675009.cms",
+   "https://timesofindia.indiatimes.com/sports/more-sports/others/anthony-joshua-beats-tyson-fury-to-become-three-time-heavyweight-champion/articleshow/136674746.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/bibi-out-gadi-in-but-for-gaza-nothing-changes-until-the-killing-stops/articleshow/136674770.cms",
    "https://timesofindia.indiatimes.com/city/mangaluru/a-uae-family-of-4-misses-mangalore-muscat-flight-over-visa-rule-change-later-disputed-by-omani-authorities-airport-told-to-pay-rs-2-52-lakh-as-family-books-alternative-tickets-to-abu-dhabi/articleshow/136673033.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/mom-i-need-to-make-a-fee-payment-please-send-rs-10000-urgently-goes-the-message-sbi-warns-customers-dont-transfer-explains-voice-cloning-fraud/articleshow/136673947.cms",
@@ -2555,9 +2557,7 @@
    "https://timesofindia.indiatimes.com/world/rest-of-world/passport-details-of-royals-global-leaders-leaked-in-major-security-breach-report/articleshow/136641362.cms",
    "https://timesofindia.indiatimes.com/science/two-spacecraft-one-mission-the-race-to-unlock-mercurys-biggest-mysteries/articleshow/136641357.cms",
    "https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-techie-in-us-takes-up-dominos-job-delivering-pizzas-for-12-an-hour-after-losing-1-lakh-it-salary-wife-also-loses-her-1-2-lakh-job-family-of-five-considers-returning-to-india-amid-mortgage-insurance-and-education-costs/articleshow/136640866.cms",
-   "https://timesofindia.indiatimes.com/business/international-business/crude-oil-slides-as-us-house-moves-to-curb-iran-war-netanyahu-loses-power-in-israel/articleshow/136641070.cms",
-   "https://timesofindia.indiatimes.com/world/us/salman-rushdie-attacker-gets-30-year-federal-sentence-judge-flags-lack-of-remorse/articleshow/136639827.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/gukesh-loses-crown-but-not-without-a-fight-how-javokhir-sindarov-survived-69-move-test/articleshow/136640009.cms"
+   "https://timesofindia.indiatimes.com/business/international-business/crude-oil-slides-as-us-house-moves-to-curb-iran-war-netanyahu-loses-power-in-israel/articleshow/136641070.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/invest/many-hdfc-bank-customers-in-panic-mode-after-receiving-transaction-alerts-dated-november-bank-clarifies/articleshow/136674338.cms",
@@ -2862,6 +2862,8 @@
    "https://economictimes.indiatimes.com/news/sports/cricket/delhi-capitals-set-to-appoint-kl-rahul-as-captain-replacing-axar-patel-for-ipl-2027/articleshow/136598664.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/trends/iim-ahmedabad-wins-cognizants-b-school-case-quest-2026-wins-rs-3-lakh-heres-all-you-need-to-know-11797060547726.html",
+   "https://www.livemint.com/news/india/just-a-girl-san-jose-teenager-sreekavya-nimishakavi-builds-six-figure-business-selling-indian-clothes-and-jewellery-11797060011049.html",
    "https://www.livemint.com/news/trends/who-is-shreyan-ray-meet-iit-kharagpur-student-who-secured-a-pre-placement-offer-worth-rs-5-2-crore-from-jane-street-11797056650051.html",
    "https://www.livemint.com/news/india/lieutenant-general-subhasis-das-takes-over-as-indian-armys-director-general-financial-planning-11797056207336.html",
    "https://www.livemint.com/news/trends/still-can-t-accept-it-punch-the-monkey-no-more-why-the-world-is-mourning-the-young-japanese-macaque-11797053827872.html",
@@ -3198,6 +3200,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo#0",
+   "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#1",
+   "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po#2",
+   "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#7",
    "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko#1",
    "https://www.bbc.co.uk/news/articles/ckreglqz01e2o#2",
    "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo#2",
@@ -3493,11 +3499,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cm20vy1en5jwo#6",
    "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o#0",
    "https://www.bbc.co.uk/sport/boxing/videos/cmy86wq62pe1o#3",
-   "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o#8",
-   "https://www.bbc.co.uk/iplayer/episode/m0036dhq#9",
-   "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro#11",
-   "https://www.bbc.co.uk/sport/boxing/videos/cm3rg3y2e7l2o#3",
-   "https://www.bbc.co.uk/sport/american-football/videos/c615e238z83po#3"
+   "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o#8"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71807089",
@@ -3929,6 +3931,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236973071",
    "https://variety.com/?p=1236973058",
    "https://variety.com/?p=1236972993",
    "https://variety.com/?p=1236972935",
@@ -4719,6 +4722,16 @@
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-eethas-first-audience-show-on-december-2-goes-full-30-minutes-after-shraddha-kapoors-announcement/"
   ],
   "https://www.rbi.org.in/pressreleases_rss.xml": [
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+   "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
@@ -5463,7 +5476,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 59,
-  "https://indianexpress.com/feed/": 3
+  "https://www.business-standard.com/rss/latest.rss": 60,
+  "https://indianexpress.com/feed/": 4
  }
 }
