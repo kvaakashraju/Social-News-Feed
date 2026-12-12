@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797075964",
    "https://www.aljazeera.com/?t=1797068029",
    "https://www.aljazeera.com/?t=1797005723",
    "https://www.aljazeera.com/?t=1797077088",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796803612",
    "https://www.aljazeera.com/?t=1796811935",
    "https://www.aljazeera.com/?t=1796726222",
-   "https://www.aljazeera.com/?t=1796802405",
-   "https://www.aljazeera.com/?t=1796803269"
+   "https://www.aljazeera.com/?t=1796802405"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#0",
@@ -812,6 +812,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
+   "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder",
+   "https://www.theguardian.com/us-news/2026/dec/12/haitian-churches-christmas-trump-crackdown",
    "https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person",
    "https://www.theguardian.com/us-news/2026/dec/12/mohsen-mahdawi-palestinian-activist-deportation",
    "https://www.theguardian.com/us-news/2026/dec/12/new-york-city-santacon",
@@ -1108,10 +1111,7 @@
    "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
    "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
    "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-   "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-   "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
-   "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-   "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima"
+   "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
@@ -1390,6 +1390,8 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71807735",
+   "article-71807728",
    "article-71807605",
    "article-71807720",
    "article-71807652",
@@ -1687,9 +1689,7 @@
    "article-71802696",
    "article-71802870",
    "article-71800670",
-   "article-71803516",
-   "article-71803340",
-   "article-71803502"
+   "article-71803516"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rahul-gandhi-rajendra-pal-gautam-congress-leaders-2nd-apology-for-jinnah-slip-amit-shahs-rahul-baba-dig-12454382#publisher=newsstand",
@@ -2296,6 +2296,7 @@
    "https://www.hindustantimes.com/india-news/is-it-because-we-are-born-in-dalit-community-chandra-shekhar-azad-counters-rahul-over-traitor-remark-101796826140078.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
    "https://timesofindia.indiatimes.com/business/india-business/right-that-ship-ex-trudeau-aide-backs-historic-india-canada-trade-deal/articleshow/136680754.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/new-york-mayor-mamdani-and-council-agree-on-delivery-protection-act-that-amazon-warned-will-put-5000-jobs-in-the-city-at-risk/articleshow/136680702.cms",
    "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-discovered-her-husbands-financial-troubles-when-he-was-hospitalised-in-2025-a-judge-has-now-directed-his-entire-share-of-their-family-property-towards-c373086-50-in-child-and-spousal-support/articleshow/136647179.cms",
@@ -2594,10 +2595,16 @@
    "https://timesofindia.indiatimes.com/world/uk/blackstone-billionaire-stephen-schwarzman-has-donated-50-million-to-britains-national-theatre-in-honour-of-his-wife-christine-with-the-institution-aiming-to-double-the-endowment-to-100-million-within-three-years/articleshow/136645256.cms",
    "https://timesofindia.indiatimes.com/world/us/matt-damon-to-raise-10-billion-to-bring-safe-water-to-100-million-people-his-charity-is-turning-to-banks-investors-and-philanthropists-to-tackle-a-global-crisis-affecting-more-than-2-billion-people-who-lack-safe-drinking-water/articleshow/136611275.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/uk-house-clearance-uncovers-three-rare-hong-kong-harbour-photographs-from-around-1860-international-bidding-pushes-their-price-to-auction-house-record-20500/articleshow/136630625.cms",
-   "https://timesofindia.indiatimes.com/india/karnataka-council-passes-3-bills-amid-bjps-overnight-protest-at-suvarna-vidhana-soudha/articleshow/136646698.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-pockets-over-rs-13-crore-how-much-did-gukesh-win-in-prize-money-despite-losing-world-chess-championship-crown/articleshow/136643918.cms"
+   "https://timesofindia.indiatimes.com/india/karnataka-council-passes-3-bills-amid-bjps-overnight-protest-at-suvarna-vidhana-soudha/articleshow/136646698.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/business/abu-dhabi-wants-wall-street-to-bring-more-than-just-money/articleshow/136680968.cms",
+   "https://economictimes.indiatimes.com/news/india/uttar-pradesh-assembly-passes-womens-quota-and-delimitation-resolution-sp-members-walk-out/articleshow/136681033.cms",
+   "https://economictimes.indiatimes.com/news/india/india-saw-506-road-deaths-every-day-in-2025-highest-on-record/articleshow/136680598.cms",
+   "https://economictimes.indiatimes.com/news/india/why-india-must-check-chinas-strategic-bid-for-ocean-sway/articleshow/136665536.cms",
+   "https://economictimes.indiatimes.com/news/politics-and-nation/mamata-banerjee-calls-government-looters-and-goons-vows-to-give-a-befitting-reply/articleshow/136680372.cms",
+   "https://economictimes.indiatimes.com/budget-2026/budget-faqs/economic-survey-2026-27-gdp-is-growing-but-are-enough-jobs-being-created-how-to-read-unemployment-inflation-and-other-key-numbers-in-the-annual-report-before-union-budget-2027-28/articleshow/136680300.cms",
+   "https://economictimes.indiatimes.com/news/international/business/european-airlines-say-data-from-575000-customers-compromised-in-data-breaches-ryanair-cyberattack/articleshow/136680664.cms",
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/genie-of-jinnah-appeared-before-them-up-cm-yogi-adityanath-targets-congress-blames-party-for-indias-partition/articleshow/136679993.cms",
    "https://economictimes.indiatimes.com/news/india/president-murmu-grants-assent-to-delimitation-bills-linked-to-womens-quota/articleshow/136679892.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/shubman-gill-confirms-ishan-kishan-at-no-4-replacing-shreyas-iyer-for-sri-lanka-odis-says-world-cup-plans-in-focus/articleshow/136679842.cms",
@@ -2890,16 +2897,10 @@
    "https://economictimes.indiatimes.com/news/international/world-news/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine-war/articleshow/136609985.cms",
    "https://economictimes.indiatimes.com/news/india/maharashtra-to-approve-data-centres-only-after-addressing-public-environmental-concerns-minister/articleshow/136609804.cms",
    "https://economictimes.indiatimes.com/news/new-updates/himachal-pradesh-jammu-kashmir-punjab-and-uttarakhand-weather-today-rain-snowfall-and-dense-fog-alerts-across-four-north-indian-states-check-weekend-forecast/articleshow/136609542.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-25-of-worlds-population-20-of-global-trade-a-look-at-the-numbers-behind-the-deal/articleshow/136609734.cms",
-   "https://economictimes.indiatimes.com/news/international/business/us-house-of-representatives-passes-bill-to-ban-imports-of-chinese-autos/articleshow/136609434.cms",
-   "https://economictimes.indiatimes.com/tech/artificial-intelligence/cisco-eyes-9-billion-windfall-as-ai-agents-strain-networks/articleshow/136602274.cms",
-   "https://economictimes.indiatimes.com/tech/technology/indian-vcs-bring-in-tech-specialists-to-assess-deeptech-bets/articleshow/136603225.cms",
-   "https://economictimes.indiatimes.com/tech/technology/foxconn-eyes-server-manufacturing-in-india-amid-ai-infrastructure-boom/articleshow/136601353.cms",
-   "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/foxconn-eyes-india-server-push-phonepe-turns-profitable/articleshow/136608526.cms",
-   "https://economictimes.indiatimes.com/news/international/business/nvidias-huang-takes-189-million-pay-hit-salary-cut-to-1/articleshow/136609110.cms",
-   "https://economictimes.indiatimes.com/wealth/save/equity-debt-real-estate-rise-ibja-mcx-gold-prices-slip-is-it-right-time-to-rebalance-your-investment-portfolio-how-to-rebalance-rs-1-crore-portfolio/articleshow/136593377.cms"
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-25-of-worlds-population-20-of-global-trade-a-look-at-the-numbers-behind-the-deal/articleshow/136609734.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/meet-vivaan-shah-mumbai-schoolboy-who-built-two-braille-devices-and-won-robotics-championship-in-south-korea-11797077822619.html",
    "https://www.livemint.com/news/trends/up-man-moves-to-us-at-20-buys-petrol-pump-within-3-years-goes-on-to-donate-92-40-crore-to-charity-11797072622176.html",
    "https://www.livemint.com/news/trends/damaged-delhi-metro-smart-card-commuter-seeks-online-help-after-two-stations-refuse-physical-replacement-dmrc-responds-11797072831576.html",
    "https://www.livemint.com/news/india/irctcs-six-day-singapore-malaysia-new-year-tour-check-fares-full-itinerary-and-visa-rules-for-indian-travellers-today-11797071439256.html",
@@ -3553,6 +3554,7 @@
    "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c689433knq9eo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71807840",
    "article-71807820",
    "article-71807747",
    "article-71807628",
@@ -3851,8 +3853,7 @@
    "article-71790621",
    "article-71790872",
    "article-71786370",
-   "article-71790817",
-   "article-71790786"
+   "article-71790817"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
@@ -5230,6 +5231,8 @@
    "https://indianexpress.com/?post_type=article&p=11000889"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/personal-finance/bajaj-finance-raises-fd-rates-by-up-to-35-bps-senior-citizens-get-8-5-126121200752_1.html",
+   "https://www.business-standard.com/industry/aviation/passenger-data-of-over-575-000-exposed-in-breaches-at-3-european-airlines-126121200711_1.html",
    "https://www.business-standard.com/india-news/president-gives-assent-to-3-legislation-for-women-s-quota-delimitation-126121200718_1.html",
    "https://www.business-standard.com/technology/artificial-intelligence/openai-to-finalise-investment-roadmap-for-ai-data-centres-in-telangana-126121200676_1.html",
    "https://www.business-standard.com/economy/news/sitharaman-urges-banks-to-expand-lending-to-key-sectors-of-sikkim-126121200697_1.html",
@@ -5527,9 +5530,7 @@
    "https://www.business-standard.com/industry/news/real-estate-remains-resilient-as-other-asset-classes-see-volatility-in-2026-126121001078_1.html",
    "https://www.business-standard.com/companies/news/bnp-paribas-india-inks-550-crore-office-space-leasing-deal-in-chennai-126121001056_1.html",
    "https://www.business-standard.com/industry/news/india-s-wire-and-cable-market-to-double-to-3-1-trillion-by-fy31-crisil-126121001047_1.html",
-   "https://www.business-standard.com/finance/personal-finance/actor-suriya-s-2d-entertainment-buys-5-000-sq-ft-bandra-flat-for-75-crore-126121001031_1.html",
-   "https://www.business-standard.com/companies/news/ipo-bound-kuku-takes-microdramas-global-as-overseas-revenue-share-triples-126121000966_1.html",
-   "https://www.business-standard.com/markets/news/sebi-proposes-easing-esg-rating-norms-allowing-entry-of-global-players-126121001035_1.html"
+   "https://www.business-standard.com/finance/personal-finance/actor-suriya-s-2d-entertainment-buys-5-000-sq-ft-bandra-flat-for-75-crore-126121001031_1.html"
   ]
  },
  "fails": {
@@ -5537,7 +5538,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
-  "https://indianexpress.com/feed/": 3
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 8,
+  "https://indianexpress.com/feed/": 4
  }
 }
