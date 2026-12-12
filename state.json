@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797060779",
    "https://www.aljazeera.com/?t=1797067323",
    "https://www.aljazeera.com/?t=1796740433",
    "https://www.aljazeera.com/?t=1797057099",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796799213",
    "https://www.aljazeera.com/?t=1796729435",
    "https://www.aljazeera.com/?t=1796803180",
-   "https://www.aljazeera.com/?t=1796794277",
-   "https://www.aljazeera.com/?t=1796802036"
+   "https://www.aljazeera.com/?t=1796794277"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwgkl47djn35o#0",
@@ -1378,6 +1378,12 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71807446",
+   "article-71807452",
+   "article-71807449",
+   "article-71807403",
+   "article-71807271",
+   "article-71807395",
    "article-71807409",
    "article-71807325",
    "article-71804461",
@@ -1671,13 +1677,7 @@
    "article-71795222",
    "article-71802683",
    "article-71802986",
-   "article-71803139",
-   "article-71803022",
-   "article-71803013",
-   "article-71803126",
-   "article-71803036",
-   "article-71802957",
-   "article-71778140"
+   "article-71803139"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/jeet-adani-at-iit-bombay-event-debt-not-a-bad-thing-its-cheapest-source-of-capital-12453901#publisher=newsstand",
@@ -1982,6 +1982,7 @@
    "https://www.ndtv.com/world-news/un-on-risks-of-us-third-country-removals-12442347#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/rohini-acharya-wants-rjd-to-expel-sister-misha-others-who-cross-voted-set-an-example-101797066195913.html",
    "https://www.hindustantimes.com/india-news/bjp-tmc-trade-blame-over-attack-on-abhishek-banerjee-s-convoy-near-kolkata-101797068975222.html",
    "https://www.hindustantimes.com/india-news/social-media-visibility-should-not-become-career-ambition-says-cji-surya-kant-101797068866433.html",
    "https://www.hindustantimes.com/india-news/selfreliance-boost-first-fully-indigenous-ak-203-rifle-handed-over-to-rajnath-singh-101797067084506.html",
@@ -2280,10 +2281,11 @@
    "https://www.hindustantimes.com/india-news/union-cabinet-clears-five-development-proposals-including-30-000-crore-for-northeast-101796823574209.html",
    "https://www.hindustantimes.com/india-news/ugc-draft-proposes-drug-free-zones-counselling-student-support-in-colleges-seeks-public-feedback-101796822134167.html",
    "https://www.hindustantimes.com/india-news/delhi-hc-seeks-fir-forming-basis-for-look-out-circular-against-cjp-s-saurav-das-101796821353986.html",
-   "https://www.hindustantimes.com/india-news/nsg-crpf-teams-on-vigil-as-kumki-elephants-sniffer-dogs-track-tiger-that-escaped-zoo-near-chennai-101796820193058.html",
-   "https://www.hindustantimes.com/india-news/pmsetu-investment-plans-cross-5-400-crore-with-fresh-1-769-crore-approvals-101796820513470.html"
+   "https://www.hindustantimes.com/india-news/nsg-crpf-teams-on-vigil-as-kumki-elephants-sniffer-dogs-track-tiger-that-escaped-zoo-near-chennai-101796820193058.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/advance-tax-made-simple-who-must-pay-how-to-calculate-it-deadlines-and-faqs/articleshow/136676991.cms",
+   "https://timesofindia.indiatimes.com/defence/international/global-scramble-for-artillery-shells-highlights-indias-need-for-ammunition-self-reliance/articleshow/136677490.cms",
    "https://timesofindia.indiatimes.com/city/patna/32-started-6-remain-bihar-malls-touch-the-car-challenge-to-win-citroen-basalt-suv-enters-eighth-day/articleshow/136677388.cms",
    "https://timesofindia.indiatimes.com/india/she-was-lying-on-street-for-2-hours-mamata-banerjee-alleges-bjp-workers-attacked-dola-sen-during-abhisheks-convoy-assault/articleshow/136677120.cms",
    "https://timesofindia.indiatimes.com/city/raipur/a-chattisgarh-govt-employee-dies-during-electricity-repair-work-united-india-insurance-pays-only-rs-5-lakh-against-rs-8-lakh-accident-cover-consumer-commission-orders-insurer-to-pay-remaining-rs-3-lakh-with-interest-and-compensation/articleshow/136675916.cms",
@@ -2581,9 +2583,7 @@
    "https://timesofindia.indiatimes.com/india/alexa-play-cm-vijay-dozes-off-at-nobel-event-eps-takes-musical-dig-at-tvk-chief/articleshow/136643192.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-homebuyers-allege-delayed-flats-fund-diversion-and-sale-of-same-homes-to-multiple-buyers-supreme-court-orders-ozone-urbana-builder-to-deposit-100cr-within-a-month-for-refund-to-homebuyers/articleshow/136641119.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/four-arrested-after-drone-attack-misses-colombian-presidents-helicopter-kills-two/articleshow/136641856.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/no-point-keeping-him-in-the-garage-brett-lees-strong-message-to-india-over-mohammed-siraj/articleshow/136641689.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/angelina-jolie-attends-ganga-aarti-in-varanasi-takes-boat-ride-on-the-ganga-watch/articleshow/136639700.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/bhogi-ott-release-when-and-where-to-watch-sharwanand-and-anupama-parameswaran-starrer-action-thriller-online/articleshow/136592864.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/no-point-keeping-him-in-the-garage-brett-lees-strong-message-to-india-over-mohammed-siraj/articleshow/136641689.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/legal/will/daughters-lost-their-apartments-gifted-by-mother-after-karnataka-hc-finds-they-neglected-their-mother-and-did-not-care-about-her-life-know-why-mother-won/articleshow/136676461.cms",
@@ -3232,6 +3232,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo#14",
    "https://www.bbc.co.uk/sport/boxing/articles/cqe87kx374ywo#14",
    "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go#2",
    "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo#2",
@@ -3530,8 +3531,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#0",
    "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo#1",
    "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o#4",
-   "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo#4",
-   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o#6"
+   "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71807430",
@@ -5514,6 +5514,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 70
+  "https://www.business-standard.com/rss/latest.rss": 71,
+  "https://indianexpress.com/feed/": 1
  }
 }
