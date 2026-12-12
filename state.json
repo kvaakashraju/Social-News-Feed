@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797030477",
+   "https://www.aljazeera.com/?t=1797026072",
    "https://www.aljazeera.com/?t=1797030383",
    "https://www.aljazeera.com/?t=1797031960",
    "https://www.aljazeera.com/?t=1797029957",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796749497",
    "https://www.aljazeera.com/?t=1796746828",
    "https://www.aljazeera.com/?t=1796671241",
-   "https://www.aljazeera.com/?t=1796743272",
-   "https://www.aljazeera.com/?t=1796733506",
-   "https://www.aljazeera.com/?t=1796727595"
+   "https://www.aljazeera.com/?t=1796743272"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#0",
@@ -460,6 +460,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/milwaukee-mosque-shooting-leaves-at-least-1-dead/a-80205992?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/milwaukee-mosque-shooting-leaves-2-dead-including-suspect/a-80205992?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
@@ -778,6 +779,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
    "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
    "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
@@ -1076,8 +1078,7 @@
    "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
    "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
    "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
-   "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-   "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
+   "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
@@ -1340,6 +1341,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71804795",
    "article-71805930",
    "article-71803574",
    "article-71804919",
@@ -1638,8 +1640,7 @@
    "article-71800197",
    "article-71799623",
    "article-71799526",
-   "article-71800185",
-   "article-71800995"
+   "article-71800185"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/finance-minister-nirmala-sitharaman-in-sikkim-for-public-sector-banks-review-meeting-12452605#publisher=newsstand",
@@ -3172,6 +3173,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#6",
+   "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o#8",
    "https://www.bbc.co.uk/sport/boxing/articles/cqe87kx374ywo#2",
    "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo#6",
    "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo#6",
@@ -3469,9 +3472,7 @@
    "https://www.bbc.co.uk/sport/taekwondo/articles/crpdwljj0v89o#17",
    "https://www.bbc.co.uk/sport/formula1/articles/cqp9dr4kedd3o#17",
    "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo#17",
-   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o#0",
-   "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo#0",
-   "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo#1"
+   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71805712",
@@ -4155,6 +4156,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237248829",
    "https://deadline.com/?p=1237246416",
    "https://deadline.com/?p=1237248754",
    "https://deadline.com/?p=1237248756",
@@ -5423,8 +5425,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 29,
-  "https://indianexpress.com/feed/": 8,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.business-standard.com/rss/latest.rss": 30,
+  "https://indianexpress.com/feed/": 9
  }
 }
