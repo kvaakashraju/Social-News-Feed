@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797092823",
+   "https://www.aljazeera.com/?t=1797090654",
+   "https://www.aljazeera.com/?t=1797094465",
    "https://www.aljazeera.com/?t=1797085098",
    "https://www.aljazeera.com/?t=1797035334",
    "https://www.aljazeera.com/?t=1797091691",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1796818632",
    "https://www.aljazeera.com/?t=1796805778",
    "https://www.aljazeera.com/?t=1796809269",
-   "https://www.aljazeera.com/?t=1796821328",
-   "https://www.aljazeera.com/?t=1796815731",
-   "https://www.aljazeera.com/?t=1796815889",
-   "https://www.aljazeera.com/?t=1796817084"
+   "https://www.aljazeera.com/?t=1796821328"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0",
@@ -824,6 +824,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+   "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
    "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
    "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
    "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
@@ -1121,9 +1123,7 @@
    "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
    "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
    "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
-   "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice",
-   "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides"
+   "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
@@ -1410,6 +1410,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71808710",
    "article-71808493",
    "article-71807790",
    "article-71808230",
@@ -1708,10 +1709,19 @@
    "article-71804630",
    "article-71804424",
    "article-71803531",
-   "article-71804652",
-   "article-71804467"
+   "article-71804652"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/india-us-trade-deal-live-updates-live-updates-g20-summit-sergio-gor-pm-narendra-modi-donald-trump-tariffs-12455574#publisher=newsstand",
+   "https://www.ndtv.com/india-news/municipal-police-officials-involved-in-visnagar-demolition-row-seek-penance-at-gandhinagar-gurdwara-bjp-congress-aap-12455323#publisher=newsstand",
+   "https://www.ndtv.com/india-news/upendra-kushwaha-on-rebellion-in-his-party-mlas-want-to-be-ministers-12455518#publisher=newsstand",
+   "https://www.ndtv.com/world-news/belgian-prime-minister-steps-down-after-failing-to-break-budget-deadlock-12455503#publisher=newsstand",
+   "https://www.ndtv.com/india-news/dmks-big-praise-for-sonia-gandhi-then-dummy-chief-minister-jab-at-vijay-12455476#publisher=newsstand",
+   "https://www.ndtv.com/india-news/3-injured-in-clash-between-sects-over-religious-event-in-gujarats-mehsana-12455460#publisher=newsstand",
+   "https://www.ndtv.com/world-news/donald-trump-to-host-dinner-for-xi-jinping-after-g20-summit-in-miami-12455413#publisher=newsstand",
+   "https://www.ndtv.com/india-news/rohit-pawar-meets-sharad-pawar-on-birthday-says-third-front-will-help-bjp-12455196#publisher=newsstand",
+   "https://www.ndtv.com/india-news/woman-throws-boiling-water-at-husband-over-suspected-affair-he-dies-of-burns-in-assam-12455400#publisher=newsstand",
+   "https://www.ndtv.com/india-news/woman-boards-flight-to-toronto-on-another-persons-passport-at-delhi-airport-12455266#publisher=newsstand",
    "https://www.ndtv.com/india-news/a-friend-stabbed-in-back-congress-vs-rjd-at-ndtv-bihar-samvaad-12455373#publisher=newsstand",
    "https://www.ndtv.com/india-news/samrat-choudhary-recalls-lalu-yadavs-bjp-ties-from-1990s-amid-india-bloc-strain-12455311#publisher=newsstand",
    "https://www.ndtv.com/world-news/on-camera-massive-blasts-rock-serbian-explosives-factory-prva-iskra-11-killed-over-1-600-injured-12455235#publisher=newsstand",
@@ -2001,17 +2011,7 @@
    "https://www.ndtv.com/india-news/once-sacked-over-2nd-marriage-rajasthan-ips-officer-pankaj-kumar-choudhary-retired-early-in-public-interest-12443963#publisher=newsstand",
    "https://www.ndtv.com/world-news/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away-12442497#publisher=newsstand",
    "https://www.ndtv.com/india-news/12-hour-bandh-over-teacher-shortage-in-arunachals-longding-district-12443823#publisher=newsstand",
-   "https://www.ndtv.com/india-news/kashmir-anti-terror-agency-state-investigation-agency-sia-raids-14-locations-in-crackdown-on-terror-network-12443853#publisher=newsstand",
-   "https://www.ndtv.com/india-news/girl-9-found-dead-at-pondicherry-university-cops-suspect-sexual-assault-12443875#publisher=newsstand",
-   "https://www.ndtv.com/india-news/3-men-who-shared-jaish-content-to-recruit-others-arrested-from-gujarat-were-planning-attacks-khilafat-e-hind-12443851#publisher=newsstand",
-   "https://www.ndtv.com/world-news/on-camera-brazil-mayor-shot-dead-while-out-on-morning-walk-12443746#publisher=newsstand",
-   "https://www.ndtv.com/india-news/spicejet-crisis-airline-extends-all-flight-cancellations-till-december-17-12443681#publisher=newsstand",
-   "https://www.ndtv.com/india-news/equity-mutual-fund-inflows-plunge-79-to-42-month-low-in-november-12443599#publisher=newsstand",
-   "https://www.ndtv.com/world-news/2026-could-be-hottest-year-on-record-as-november-warming-exceeds-2-degrees-12442644#publisher=newsstand",
-   "https://www.ndtv.com/world-news/house-passes-ban-on-sales-of-chinese-cars-in-the-us-12443277#publisher=newsstand",
-   "https://www.ndtv.com/india-news/1-000-km-in-500-seconds-indias-brahmastra-scramjet-cruise-missile-12443347#publisher=newsstand",
-   "https://www.ndtv.com/india-news/man-stayed-inside-janhvi-kapoors-pali-hill-mumbai-house-for-2-hours-took-bath-tried-on-clothes-12443331#publisher=newsstand",
-   "https://www.ndtv.com/india-news/aap-mla-laljit-singh-bhullar-was-jailed-in-a-suicide-case-9-months-later-he-took-his-own-life-12443286#publisher=newsstand"
+   "https://www.ndtv.com/india-news/kashmir-anti-terror-agency-state-investigation-agency-sia-raids-14-locations-in-crackdown-on-terror-network-12443853#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/tanker-carrying-19-indian-seafarers-targeted-in-projectile-attack-in-strait-of-hormuz-all-crew-safe-minister-101797091568767.html",
@@ -2316,6 +2316,7 @@
    "https://www.hindustantimes.com/india-news/odisha-gov-eyes-death-penalty-for-illicit-liquor-trade-as-hooch-tragedy-spurious-alcohol-101796865786890.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-kanika-mann-gets-eliminated-from-the-reality-show-fans-react-to-her-eviction/articleshow/136686046.cms",
    "https://timesofindia.indiatimes.com/world/pakistan/8-soldiers-killed-as-militants-ambush-military-convoy-in-pakistans-balochistan/articleshow/136685711.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-says-it-is-investigating-sign-in-errors-affecting-some-microsoft-365-users/articleshow/136685087.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/india-survive-late-scare-against-south-africa-as-one-off-womens-test-ends-in-thrilling-draw/articleshow/136685221.cms",
@@ -2614,8 +2615,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/back-to-back-titles-help-rcb-retain-no-2-spot-among-ipls-strongest-brands-with-aaa-rating/articleshow/136654527.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-points-finger-at-google-after-europe-gives-6-month-deadline-to-azure-amazon-web-services-over-big-tech-rules/articleshow/136648389.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/i-love-you-am-not-going-anywhere-netanyahus-message-for-dear-people-of-iran-after-losing-israel-pm-post/articleshow/136652813.cms",
-   "https://timesofindia.indiatimes.com/city/lucknow/slip-of-tongue-congresss-rajendra-pal-gautam-apologises-after-invoking-jinnah-alongside-gandhi-nehru-at-mathura-rally/articleshow/136653259.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/you-did-not-say-that-well-kylie-kelce-pushes-back-after-jason-kelce-tells-her-to-take-a-piece-of-clothing-off-on-his-podcast/articleshow/136653827.cms"
+   "https://timesofindia.indiatimes.com/city/lucknow/slip-of-tongue-congresss-rajendra-pal-gautam-apologises-after-invoking-jinnah-alongside-gandhi-nehru-at-mathura-rally/articleshow/136653259.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/serbia-blast-700-injured-some-dead-after-massive-explosion-at-explosives-factory-entire-town-evacuated-by-authorities/articleshow/136676018.cms",
@@ -2920,6 +2920,7 @@
    "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/trends/beyond-spa-days-mira-kapoor-s-dhun-wellness-debuts-in-delhi-with-hyperbaric-oxygen-therapy-iv-drips-and-more-11797092918231.html",
    "https://www.livemint.com/news/india/president-murmu-clears-3-laws-for-50-more-lok-sabha-seats-and-33-women-s-quota-what-changes-before-2029-polls-11797090356183.html",
    "https://www.livemint.com/news/india/bengaluru-protest-what-is-karnataka-local-employment-quota-bill-2024-as-krv-seeks-execution-why-wasnt-it-tabled-11797086703130.html",
    "https://www.livemint.com/news/india/who-is-dr-rakesh-gupta-ias-officer-who-led-beti-bachao-beti-padhao-is-returning-to-haryana-as-cm-s-top-aide-11797087568524.html",
@@ -3284,6 +3285,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p1pd0knwo#1",
+   "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o#3",
+   "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo#5",
+   "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko#7",
    "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go#1",
    "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#1",
    "https://www.bbc.co.uk/sport/horse-racing/articles/ckyvdl8gr3j0o#3",
@@ -3579,13 +3584,12 @@
    "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#11",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cwj3kg45z0v7o#15",
    "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo#0",
-   "https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o#1",
-   "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#4",
-   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o#8",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo#0"
+   "https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71808741",
+   "article-71808795",
+   "article-71808769",
    "article-71808732",
    "article-71808690",
    "article-71808678",
@@ -3882,12 +3886,12 @@
    "article-71791784",
    "article-71791542",
    "article-71791440",
-   "article-71791475",
-   "article-71791514",
-   "article-71791453",
-   "article-71790580"
+   "article-71791475"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
+   "https://www.theguardian.com/football/2026/dec/12/ipswich-newcastle-premier-league-match-report",
+   "https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report",
    "https://www.theguardian.com/football/live/2026/dec/12/manchester-city-v-chelsea-premier-league-live-score-updates",
    "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
    "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
@@ -4547,6 +4551,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236775371",
    "https://www.hollywoodreporter.com/?p=1236775388",
    "https://www.hollywoodreporter.com/?p=1236775170",
    "https://www.hollywoodreporter.com/?p=1236775248",
@@ -5585,6 +5590,8 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
