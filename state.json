@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797092281",
+   "https://www.aljazeera.com/?t=1797095641",
    "https://www.aljazeera.com/?t=1797092823",
    "https://www.aljazeera.com/?t=1797090654",
    "https://www.aljazeera.com/?t=1797094465",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796810586",
    "https://www.aljazeera.com/?t=1796822115",
    "https://www.aljazeera.com/?t=1796818632",
-   "https://www.aljazeera.com/?t=1796805778",
-   "https://www.aljazeera.com/?t=1796809269",
-   "https://www.aljazeera.com/?t=1796821328"
+   "https://www.aljazeera.com/?t=1796805778"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo#2",
@@ -1414,6 +1414,9 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71808523",
+   "article-71808701",
+   "article-71808843",
    "article-71807966",
    "article-71808314",
    "article-71808492",
@@ -1710,10 +1713,7 @@
    "article-71803878",
    "article-71804768",
    "article-71804811",
-   "article-71804610",
-   "article-71804473",
-   "article-71804287",
-   "article-71803850"
+   "article-71804610"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/justice-ps-narasimha-at-odisha-event-legitimise-but-regulate-ai-use-12455779#publisher=newsstand",
@@ -2320,6 +2320,7 @@
    "https://www.hindustantimes.com/india-news/external-affairs-house-panel-asks-centre-to-prioritise-overhaul-of-emigration-law-shashi-tharoor-parliamentary-committee-101796866626951.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/miami-g20-visit-trump-confirms-bilateral-meeting-with-pm-modi-says-india-us-trade-deal-going-fine/articleshow/136687596.cms",
    "https://timesofindia.indiatimes.com/world/us/donald-trump-raises-voice-at-zelenskyy-in-tense-call-tells-him-to-negotiate-directly-with-putin-report/articleshow/136686981.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/an-83-year-old-singapore-woman-took-a-s50000-loan-and-later-sold-her-s2-95-million-home-for-s2-million-a-court-ordered-the-lender-to-pay-s950000-in-damages-and-s500000-in-unpaid-sums-less-deductions/articleshow/136687086.cms",
    "https://timesofindia.indiatimes.com/world/us/a-texas-mans-2-million-life-insurance-policy-originally-named-his-wife-as-beneficiary-before-a-trust-run-by-his-adviser-was-named-instead-appeals-judges-have-now-overturned-the-advisers-60-year-prison-sentence-but-upheld-five-fraud-and-theft-convictions/articleshow/136686857.cms",
@@ -2618,8 +2619,7 @@
    "https://timesofindia.indiatimes.com/world/us/an-indian-origin-man-arrived-in-the-us-with-just-12-and-turned-an-mba-class-project-into-a-multimillion-dollar-business-decades-later-his-family-announced-another-10-million-gift-to-the-university-where-he-studied/articleshow/136655372.cms",
    "https://timesofindia.indiatimes.com/world/us/meet-mehul-and-gauri-agarwal-the-indian-origin-siblings-in-san-francisco-who-built-an-ai-tool-to-turn-audio-into-films-their-startup-has-raised-3-5-million-and-earned-them-a-place-on-the-forbes-30-under-30-list/articleshow/136655846.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/days-after-att-told-fcc-to-be-careful-about-spacexs-inexperience-elon-musks-company-makes-fun-of-att-its-partner-ast-spacemobile-in-a-letter-to-the-us-regulator/articleshow/136639577.cms",
-   "https://timesofindia.indiatimes.com/world/us/ohio-widow-ethel-mae-mcfarland-turned-down-offers-of-up-to-763560-for-the-mineral-rights-under-her-century-old-family-farm-then-deeds-appeared-in-her-name-an-appeals-court-has-ruled-they-were-forged/articleshow/136610595.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/what-parents-cant-see-at-the-playschool-gate/articleshow/136632829.cms"
+   "https://timesofindia.indiatimes.com/world/us/ohio-widow-ethel-mae-mcfarland-turned-down-offers-of-up-to-763560-for-the-mineral-rights-under-her-century-old-family-farm-then-deeds-appeared-in-her-name-an-appeals-court-has-ruled-they-were-forged/articleshow/136610595.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/pm-modi-arrives-in-ottawa-after-outstanding-visit-in-toronto-canada-mark-carney/articleshow/136685214.cms",
@@ -3131,6 +3131,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1566759.html",
    "https://www.cricinfo.com/ci/content/story/1566746.html",
    "https://www.cricinfo.com/ci/content/story/1566735.html",
    "https://www.cricinfo.com/ci/content/story/1566719.html",
@@ -3292,6 +3293,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo#3",
+   "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo#7",
    "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo#0",
    "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o#5",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo#7",
@@ -3589,11 +3592,10 @@
    "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo#8",
    "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo#13",
    "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o#13",
-   "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go#13",
-   "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#15",
-   "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#1"
+   "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go#13"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71808848",
    "article-71808797",
    "article-71808830",
    "article-71808039",
@@ -3892,8 +3894,7 @@
    "article-71792132",
    "article-71791969",
    "article-71791944",
-   "article-71791862",
-   "article-71791784"
+   "article-71791862"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
@@ -4036,6 +4037,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236973132",
    "https://variety.com/?p=1236973136",
    "https://variety.com/?p=1236969897",
    "https://variety.com/?p=1236973133",
@@ -4563,6 +4565,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236769981",
    "https://www.hollywoodreporter.com/?p=1236775371",
    "https://www.hollywoodreporter.com/?p=1236775388",
    "https://www.hollywoodreporter.com/?p=1236775170",
@@ -4994,6 +4997,10 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11003204",
+   "https://indianexpress.com/?post_type=article&p=11003185",
+   "https://indianexpress.com/?post_type=article&p=11003183",
+   "https://indianexpress.com/?post_type=article&p=10961479",
    "https://indianexpress.com/?post_type=article&p=11003176",
    "https://indianexpress.com/?post_type=article&p=10994813",
    "https://indianexpress.com/?post_type=article&p=11003159",
@@ -5289,13 +5296,11 @@
    "https://indianexpress.com/?post_type=article&p=11001220",
    "https://indianexpress.com/?post_type=article&p=11000989",
    "https://indianexpress.com/?post_type=article&p=11001304-11001304/",
-   "https://indianexpress.com/?post_type=article&p=11001218",
-   "https://indianexpress.com/?post_type=article&p=11001155",
-   "https://indianexpress.com/?post_type=article&p=11001256",
-   "https://indianexpress.com/?post_type=article&p=11001282-11001282/",
-   "https://indianexpress.com/?post_type=article&p=11000838"
+   "https://indianexpress.com/?post_type=article&p=11001218"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/trump-to-host-xi-erdogan-and-other-leaders-at-g20-summit-in-miami-126121201064_1.html",
+   "https://www.business-standard.com/industry/news/govt-allows-duty-free-raw-sugar-imports-without-volume-cap-until-july-2027-126121201028_1.html",
    "https://www.business-standard.com/world-news/g20-leaders-meet-in-miami-as-questions-mount-over-global-forums-relevance-126121201031_1.html",
    "https://www.business-standard.com/world-news/thousands-protest-across-germany-after-far-right-afd-governor-s-election-126121201004_1.html",
    "https://www.business-standard.com/industry/news/eu-clears-two-alang-shipyards-opening-up-european-market-for-india-126121201017_1.html",
@@ -5593,9 +5598,7 @@
    "https://www.business-standard.com/companies/news/emergent-deepens-focus-on-small-businesses-with-video-social-media-agents-126121001230_1.html",
    "https://www.business-standard.com/finance/news/rbi-seeks-board-approved-ai-policies-kill-switches-for-autonomous-agents-126121001227_1.html",
    "https://www.business-standard.com/economy/news/8th-pay-commission-may-cost-centre-up-to-0-6-of-gdp-in-fy28-icra-report-126121001176_1.html",
-   "https://www.business-standard.com/industry/news/signature-global-wins-bid-for-190-acres-in-delhi-eyes-22-000-crore-gdv-126121001169_1.html",
-   "https://www.business-standard.com/economy/news/india-s-current-account-deficit-narrows-to-18-9-bn-in-october-rbi-data-126121001145_1.html",
-   "https://www.business-standard.com/industry/agriculture/gadkari-opposes-blanket-ban-on-gm-crops-backs-use-of-genetic-technology-126121001144_1.html"
+   "https://www.business-standard.com/industry/news/signature-global-wins-bid-for-190-acres-in-delhi-eyes-22-000-crore-gdv-126121001169_1.html"
   ]
  },
  "fails": {
@@ -5603,7 +5606,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
-  "https://indianexpress.com/feed/": 4
+  "https://www.france24.com/en/rss": 1
  }
 }
