@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797073325",
    "https://www.aljazeera.com/?t=1797075964",
    "https://www.aljazeera.com/?t=1797068029",
    "https://www.aljazeera.com/?t=1797005723",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796812325",
    "https://www.aljazeera.com/?t=1796803612",
    "https://www.aljazeera.com/?t=1796811935",
-   "https://www.aljazeera.com/?t=1796726222",
-   "https://www.aljazeera.com/?t=1796802405"
+   "https://www.aljazeera.com/?t=1796726222"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#0",
@@ -480,6 +480,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-7-injures-1-300/a-80206839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/several-killed-over-1-000-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf",
@@ -1156,6 +1157,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "df6cb678-f5e6-11f1-a79b-edc812a37a3a",
    "42539ef4-f589-11f1-9a34-0bd71be4ddae",
    "00e2fdee-f600-11f1-a4c5-dfd1b2befaea",
    "b32a4602-f60e-11f1-a802-0b6991aa7153",
@@ -1390,6 +1392,15 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71807839",
+   "article-71807768",
+   "article-71807266",
+   "article-71807756",
+   "article-71807470",
+   "article-71807707",
+   "article-71807496",
+   "article-71807765",
+   "article-71807626",
    "article-71807735",
    "article-71807728",
    "article-71807605",
@@ -1680,18 +1691,18 @@
    "article-71803716",
    "article-71803686",
    "article-71803676",
-   "article-71803620",
-   "article-71801152",
-   "article-71796224",
-   "article-71803276",
-   "article-71803436",
-   "article-71803545",
-   "article-71802696",
-   "article-71802870",
-   "article-71800670",
-   "article-71803516"
+   "article-71803620"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/hire-americans-jd-vance-warns-against-recruiting-cheap-foreign-labour-12454827#publisher=newsstand",
+   "https://www.ndtv.com/india-news/army-saves-pregnant-womans-life-in-jammu-and-kashmirs-uri-carry-her-through-snow-to-hospital-12454817#publisher=newsstand",
+   "https://www.ndtv.com/india-news/ndtv-indias-badalta-bihar-quota-bill-a-fair-one-women-debate-at-ndtvs-badalta-bihar-12454778#publisher=newsstand",
+   "https://www.ndtv.com/opinion/pms-canada-visit-the-strategic-calculus-behind-new-delhi-ottawa-reset-12454632#publisher=newsstand",
+   "https://www.ndtv.com/india-news/why-do-you-seek-support-from-muslims-pappu-yadavs-big-question-to-bjp-12454577#publisher=newsstand",
+   "https://www.ndtv.com/india-news/president-droupadi-murmu-gives-assent-to-delimitation-and-womens-quota-amendment-bills-12454506#publisher=newsstand",
+   "https://www.ndtv.com/business-news/claude-ai-secretly-reversed-human-memory-edits-what-was-it-trying-to-hide-12454460#publisher=newsstand",
+   "https://www.ndtv.com/india-news/tutor-dies-by-suicide-in-hyderabad-school-principal-administrator-arrested-12454407#publisher=newsstand",
+   "https://www.ndtv.com/india-news/on-way-to-wedding-woman-gang-raped-by-6-husband-held-hostage-in-jharkhand-12454336#publisher=newsstand",
    "https://www.ndtv.com/india-news/rahul-gandhi-rajendra-pal-gautam-congress-leaders-2nd-apology-for-jinnah-slip-amit-shahs-rahul-baba-dig-12454382#publisher=newsstand",
    "https://www.ndtv.com/india-news/more-relatives-or-more-women-at-large-rajasthan-stares-at-a-quota-quandary-after-delimitation-12454362#publisher=newsstand",
    "https://www.ndtv.com/business-news/gta-vi-to-phantom-blade-zero-which-games-sold-the-most-copies-in-2026-12454266#publisher=newsstand",
@@ -1982,18 +1993,10 @@
    "https://www.ndtv.com/business-news/spicejet-shares-barred-from-bse-trading-what-happens-to-existing-shareholders-12442975#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-fbi-chief-kash-patel-took-secret-trip-to-moscow-met-russian-officials-report-12443011#publisher=newsstand",
    "https://www.ndtv.com/world-news/g20-in-us-trade-deals-in-eu-canada-whats-on-pm-modis-4-nation-tour-agenda-12442909#publisher=newsstand",
-   "https://www.ndtv.com/world-news/in-kabul-afghans-look-to-india-for-a-deeper-partnership-12442938#publisher=newsstand",
-   "https://www.ndtv.com/india-news/deeply-grateful-dharmendra-pradhan-thanks-pm-modi-president-murmu-vice-president-radhakrishnan-for-wedding-wishes-to-children-12442404#publisher=newsstand",
-   "https://www.ndtv.com/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says-12437568#publisher=newsstand",
-   "https://www.ndtv.com/india-news/rajasthan-government-school-teacher-who-worked-for-33-years-using-fake-degree-arrested-12440984#publisher=newsstand",
-   "https://www.ndtv.com/world-news/10-cops-kidnapped-after-40-minute-fight-at-checkpost-in-pakistan-12439361#publisher=newsstand",
-   "https://www.ndtv.com/india-news/will-crescent-moon-flag-fly-on-thiruparankundram-hill-top-court-to-decide-today-12441900#publisher=newsstand",
-   "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-10-december-us-fed-rate-hike-oil-price-12442693#publisher=newsstand",
-   "https://www.ndtv.com/india-news/bengal-engineering-student-a-follower-of-masood-azhar-arrested-over-terror-links-12440761#publisher=newsstand",
-   "https://www.ndtv.com/world-news/openai-reveals-how-much-water-and-electricity-chatgpt-uses-12442509#publisher=newsstand",
-   "https://www.ndtv.com/world-news/gadi-eisenkot-unveils-israels-ministerial-lineup-12442582#publisher=newsstand"
+   "https://www.ndtv.com/world-news/in-kabul-afghans-look-to-india-for-a-deeper-partnership-12442938#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/4-women-die-as-speeding-car-rams-into-culvert-in-andhra-pradesh-s-nandyal-police-101797080379572.html",
    "https://www.hindustantimes.com/india-news/17yearold-girl-sexually-assaulted-by-multiple-persons-in-kozhikode-10-arrested-101797078461573.html",
    "https://www.hindustantimes.com/india-news/delimitation-women-reservation-bills-become-law-from-setting-up-commission-to-redrawing-constituencies-what-s-next-101797077957956.html",
    "https://www.hindustantimes.com/india-news/70-of-india-s-road-fatalities-in-2025-linked-to-over-speeding-morth-101797078518130.html",
@@ -2292,10 +2295,14 @@
    "https://www.hindustantimes.com/india-news/six-held-including-ioagpl-district-head-in-guruvayur-apartment-blast-that-killed-3-keralam-police-101796829391279.html",
    "https://www.hindustantimes.com/india-news/a-in-pda-stands-for-ayodhya-akhilesh-yadav-sharpens-poll-pitch-after-ram-temple-visit-101796827360741.html",
    "https://www.hindustantimes.com/india-news/will-only-benefit-bjp-chandrashekhar-azad-calls-akhilesh-yadav-s-ram-mandir-visit-a-major-blunder-101796828025143.html",
-   "https://www.hindustantimes.com/india-news/omar-abdullah-questions-protests-over-nlu-assures-parity-at-jammu-campus-101796827565269.html",
-   "https://www.hindustantimes.com/india-news/is-it-because-we-are-born-in-dalit-community-chandra-shekhar-azad-counters-rahul-over-traitor-remark-101796826140078.html"
+   "https://www.hindustantimes.com/india-news/omar-abdullah-questions-protests-over-nlu-assures-parity-at-jammu-campus-101796827565269.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/all-photo-op-no-deal-cabinet-infighting-over-ai-chips-overshadows-trumps-miami-g20/articleshow/136681563.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-virat-kohli-chases-history-as-sachin-tendulkar-ricky-ponting-and-don-bradman-records-come-into-sight/articleshow/136677816.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/when-founders-step-aside-the-difficult-business-of-succession/articleshow/136680644.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-ring-holding-a-4-26-carat-unheated-burmese-ruby-of-the-rare-pigeons-blood-shade-was-expected-to-fetch-up-to-1-2-million-at-christies-new-york-but-it-sold-for-1-86-million-the-top-lot-of-a-43-5-million-sale/articleshow/136678365.cms",
+   "https://timesofindia.indiatimes.com/india/watch-tmcs-kunal-ghosh-pelted-with-eggs-amid-chor-chor-chants-at-mamatas-sit-in/articleshow/136680671.cms",
    "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
    "https://timesofindia.indiatimes.com/business/india-business/right-that-ship-ex-trudeau-aide-backs-historic-india-canada-trade-deal/articleshow/136680754.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/new-york-mayor-mamdani-and-council-agree-on-delivery-protection-act-that-amazon-warned-will-put-5000-jobs-in-the-city-at-risk/articleshow/136680702.cms",
@@ -2590,12 +2597,7 @@
    "https://timesofindia.indiatimes.com/world/rest-of-world/cyclone-kaani-maldives-hit-by-rare-storm-after-150-years-declares-national-disaster/articleshow/136644068.cms",
    "https://timesofindia.indiatimes.com/legal/news/she-is-a-natural-guardian-too-hc-quashes-kidnapping-case-against-mother-who-took-son-from-school-while-in-fathers-custody/articleshow/136646426.cms",
    "https://timesofindia.indiatimes.com/world/us/a-foreign-adversary-hacked-two-internal-networks-used-by-us-cyber-command-nbc-reports-the-extent-of-disruption-remains-unclear-as-the-military-faces-a-growing-wave-of-cyber-threats/articleshow/136646052.cms",
-   "https://timesofindia.indiatimes.com/city/agra/in-1816-british-east-india-company-officer-entrusted-with-protecting-taj-mahal-takes-its-marble-panels-to-england-210-years-later-it-sells-for-rs-1-23-crore-at-london-auction-agra-activists-question-centres-failure-to-intervene/articleshow/136643132.cms",
-   "https://timesofindia.indiatimes.com/world/china/xi-jinping-to-travel-to-us-for-g20-summit-from-december-13-16/articleshow/136646984.cms",
-   "https://timesofindia.indiatimes.com/world/uk/blackstone-billionaire-stephen-schwarzman-has-donated-50-million-to-britains-national-theatre-in-honour-of-his-wife-christine-with-the-institution-aiming-to-double-the-endowment-to-100-million-within-three-years/articleshow/136645256.cms",
-   "https://timesofindia.indiatimes.com/world/us/matt-damon-to-raise-10-billion-to-bring-safe-water-to-100-million-people-his-charity-is-turning-to-banks-investors-and-philanthropists-to-tackle-a-global-crisis-affecting-more-than-2-billion-people-who-lack-safe-drinking-water/articleshow/136611275.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/uk-house-clearance-uncovers-three-rare-hong-kong-harbour-photographs-from-around-1860-international-bidding-pushes-their-price-to-auction-house-record-20500/articleshow/136630625.cms",
-   "https://timesofindia.indiatimes.com/india/karnataka-council-passes-3-bills-amid-bjps-overnight-protest-at-suvarna-vidhana-soudha/articleshow/136646698.cms"
+   "https://timesofindia.indiatimes.com/city/agra/in-1816-british-east-india-company-officer-entrusted-with-protecting-taj-mahal-takes-its-marble-panels-to-england-210-years-later-it-sells-for-rs-1-23-crore-at-london-auction-agra-activists-question-centres-failure-to-intervene/articleshow/136643132.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/business/abu-dhabi-wants-wall-street-to-bring-more-than-just-money/articleshow/136680968.cms",
@@ -2900,6 +2902,7 @@
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-25-of-worlds-population-20-of-global-trade-a-look-at-the-numbers-behind-the-deal/articleshow/136609734.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/fm-asks-state-owned-banks-to-step-up-lending-to-agriculture-and-tourism-in-sikkim-11797079859482.html",
    "https://www.livemint.com/news/india/meet-vivaan-shah-mumbai-schoolboy-who-built-two-braille-devices-and-won-robotics-championship-in-south-korea-11797077822619.html",
    "https://www.livemint.com/news/trends/up-man-moves-to-us-at-20-buys-petrol-pump-within-3-years-goes-on-to-donate-92-40-crore-to-charity-11797072622176.html",
    "https://www.livemint.com/news/trends/damaged-delhi-metro-smart-card-commuter-seeks-online-help-after-two-stations-refuse-physical-replacement-dmrc-responds-11797072831576.html",
@@ -3252,6 +3255,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#12",
+   "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#12",
    "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo#5",
    "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po#7",
@@ -3549,11 +3554,11 @@
    "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo#2",
    "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo#4",
    "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo#6",
-   "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o#8",
-   "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo#1",
-   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c689433knq9eo#4"
+   "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o#8"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71807833",
+   "article-71807878",
    "article-71807840",
    "article-71807820",
    "article-71807747",
@@ -3851,11 +3856,10 @@
    "article-71790964",
    "article-71790936",
    "article-71790621",
-   "article-71790872",
-   "article-71786370",
-   "article-71790817"
+   "article-71790872"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
    "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
    "https://www.theguardian.com/football/live/2026/dec/12/liverpool-face-in-form-leeds-and-manchester-city-tackle-chelsea-matchday-live",
    "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
@@ -4710,6 +4714,7 @@
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236771003"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
+   "https://www.bollywoodhungama.com/news/bollywood/ahaan-panday-buys-two-apartments-along-with-father-chikki-panday-in-mumbais-pali-hill-for-rs-7-5-crores/",
    "https://www.bollywoodhungama.com/news/bollywood/veteran-cinematographer-pravin-bhatt-father-of-filmmaker-vikram-bhatt-passes-away-at-90/",
    "https://www.bollywoodhungama.com/news/bollywood/prakash-jha-announces-political-drama-janaadesh-the-broken-verdict-film-to-release-on-january-29-2027/",
    "https://www.bollywoodhungama.com/news/bollywood/uorfi-javed-calls-out-brand-over-alleged-mistreatment-claims-she-was-humiliated-insulted-and-disrespected/",
@@ -4929,6 +4934,23 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11003048",
+   "https://indianexpress.com/?post_type=article&p=11003017",
+   "https://indianexpress.com/?post_type=article&p=11003035",
+   "https://indianexpress.com/?post_type=article&p=11003037",
+   "https://indianexpress.com/?post_type=article&p=11002992",
+   "https://indianexpress.com/?post_type=article&p=11003012",
+   "https://indianexpress.com/?post_type=article&p=11003003",
+   "https://indianexpress.com/article//president-murmu-gives-assent-delimitation-bills-linked-womens-quota/",
+   "https://indianexpress.com/?post_type=article&p=11002980",
+   "https://indianexpress.com/?post_type=article&p=11002757",
+   "https://indianexpress.com/?post_type=article&p=10991305",
+   "https://indianexpress.com/?post_type=article&p=11002771",
+   "https://indianexpress.com/?post_type=article&p=11002946",
+   "https://indianexpress.com/?post_type=article&p=11002965",
+   "https://indianexpress.com/?post_type=article&p=11002869",
+   "https://indianexpress.com/?post_type=article&p=11002963",
+   "https://indianexpress.com/?post_type=article&p=11002949",
    "https://indianexpress.com/?post_type=article&p=10998599",
    "https://indianexpress.com/?post_type=article&p=11002922",
    "https://indianexpress.com/?post_type=article&p=11002954-11002954/",
@@ -5211,24 +5233,7 @@
    "https://indianexpress.com/?post_type=article&p=11001121",
    "https://indianexpress.com/?post_type=article&p=11001112",
    "https://indianexpress.com/?post_type=article&p=11001036",
-   "https://indianexpress.com/?post_type=article&p=11000929",
-   "https://indianexpress.com/?post_type=article&p=11001008",
-   "https://indianexpress.com/?post_type=article&p=11001062",
-   "https://indianexpress.com/?post_type=article&p=11000945",
-   "https://indianexpress.com/?post_type=article&p=11000946",
-   "https://indianexpress.com/?post_type=article&p=11001007",
-   "https://indianexpress.com/?post_type=article&p=11000999",
-   "https://indianexpress.com/?post_type=article&p=11000969",
-   "https://indianexpress.com/?post_type=article&p=11000996",
-   "https://indianexpress.com/?post_type=article&p=11001041-11001041/",
-   "https://indianexpress.com/?post_type=article&p=11001000",
-   "https://indianexpress.com/?post_type=article&p=11000986",
-   "https://indianexpress.com/?post_type=article&p=11000952",
-   "https://indianexpress.com/?post_type=article&p=11001003",
-   "https://indianexpress.com/?post_type=article&p=11000943",
-   "https://indianexpress.com/?post_type=article&p=11000856",
-   "https://indianexpress.com/?post_type=article&p=11000980",
-   "https://indianexpress.com/?post_type=article&p=11000889"
+   "https://indianexpress.com/?post_type=article&p=11000929"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
    "https://www.business-standard.com/finance/personal-finance/bajaj-finance-raises-fd-rates-by-up-to-35-bps-senior-citizens-get-8-5-126121200752_1.html",
@@ -5538,7 +5543,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 8,
-  "https://indianexpress.com/feed/": 4
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 9
  }
 }
