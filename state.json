@@ -485,6 +485,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
@@ -827,6 +828,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
    "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
    "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
    "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
@@ -1125,8 +1127,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
    "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
    "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
-   "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first",
-   "https://www.theguardian.com/law/2026/dec/08/joint-enterprise-law-catalyst-for-injustice"
+   "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
@@ -1415,6 +1416,8 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71808532",
+   "article-71808215",
    "article-71807866",
    "article-71807856",
    "article-71808396",
@@ -1712,9 +1715,7 @@
    "article-71804425",
    "article-71804662",
    "article-71804207",
-   "article-71803767",
-   "article-71804596",
-   "article-71804211"
+   "article-71803767"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-refuses-to-assume-top-shia-authority-post-12455880#publisher=newsstand",
@@ -3295,6 +3296,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#0",
+   "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#0",
    "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#3",
    "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#7",
    "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo#3",
@@ -3592,9 +3595,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#4",
    "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#6",
    "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo#8",
-   "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#6",
-   "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo#8",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo#13"
+   "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#6"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71808848",
@@ -4568,6 +4569,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236775405",
    "https://www.hollywoodreporter.com/?p=1236769981",
    "https://www.hollywoodreporter.com/?p=1236775371",
    "https://www.hollywoodreporter.com/?p=1236775388",
@@ -5609,6 +5611,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3
  }
 }
