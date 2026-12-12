@@ -1343,6 +1343,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71803388",
    "article-71804862",
    "article-71805040",
    "article-71804559",
@@ -1641,8 +1642,7 @@
    "article-71800376",
    "article-71800454",
    "article-71800632",
-   "article-71800908",
-   "article-71799981"
+   "article-71800908"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/pm-narendra-modi-in-canada-we-dream-we-deliver-pm-modis-mantra-to-indian-community-in-canada-mark-carney-pm-modi-12452716#publisher=newsstand",
@@ -2249,6 +2249,9 @@
    "https://www.hindustantimes.com/india-news/supreme-court-deepathoon-tamil-nadu-urs-madurai-thiruparankundram-hill-lamp-lighting-festival-dargah-101796801329714.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/vive-lamiti-pm-modis-french-touch-at-indian-diasporas-address/articleshow/136670801.cms",
+   "https://timesofindia.indiatimes.com/sports/chess/v-for-vakhidov-the-father-son-duo-behind-javokhir-sindarovs-world-championship-triumph/articleshow/136670949.cms",
+   "https://timesofindia.indiatimes.com/world/europe/putin-zelenskyy-signal-support-for-trumps-christmas-and-new-year-ceasefire-proposal/articleshow/136670887.cms",
    "https://timesofindia.indiatimes.com/city/navi-mumbai/a-kerala-bca-student-hacked-sbis-navi-mumbai-data-centre-using-malicious-code-stealing-3-75-lakh-customer-records-across-32-csv-files-2-json-files-and-2721-pdfs-including-loan-applications-some-of-which-later-surfaced-on-dark-web/articleshow/136670485.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/must-discuss-foreign-interference-at-top-level-canadian-pm-mark-carney/articleshow/136670676.cms",
    "https://timesofindia.indiatimes.com/sports/chess/gukesh-reveals-how-virat-kohlis-eye-opening-advice-helped-him-during-tough-times/articleshow/136670611.cms",
@@ -2545,10 +2548,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/at-23-asha-de-vos-spotted-something-unusual-floating-in-the-indian-ocean-and-challenged-a-long-held-belief-about-blue-whales-how-sri-lankas-first-marine-mammal-phd-holder-changed-whale-conservation/articleshow/136595795.cms",
    "https://timesofindia.indiatimes.com/world/europe/italian-man-returning-from-miami-via-istanbul-stopped-at-airport-with-dried-crocodile-head-wrapped-in-paper-inside-suitcase-customs-officials-seize-protected-wildlife-specimen-as-he-faces-possible-fine-of-up-to-200000/articleshow/136622666.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-hampshire-man-won-a-38-million-jury-verdict-against-the-state-in-2024-but-a-legal-cap-cut-his-award-to-475000-the-states-highest-court-has-now-ordered-a-new-trial-over-errors-in-the-jury-instructions/articleshow/136599326.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/new-israel-pm-gadi-eisenkot-unseats-netanyahu-after-winning-israel-confidence-vote-ends-far-right-rule/articleshow/136636221.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/at-6-he-found-an-injured-turtle-in-the-paddy-fields-of-telangana-30-years-later-sujeeth-anne-thalwar-has-rescued-over-10000-turtles-and-tortoises-and-rediscovered-freshwater-otters-in-his-home-district/articleshow/136591899.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/inspiring-story-of-the-day-i-said-yes-from-the-first-day-we-met-maria-sharapovas-journey-from-heartbreaks-to-finding-love-with-alexander-gilkes-and-embracing-motherhood/articleshow/136576169.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-minnesota-fathers-monthly-child-support-fell-from-3823-to-1277-when-his-adult-daughter-was-excluded-appeals-judges-now-say-her-disability-benefits-cannot-be-used-to-decide-whether-she-can-support-herself/articleshow/136599463.cms"
+   "https://timesofindia.indiatimes.com/world/middle-east/new-israel-pm-gadi-eisenkot-unseats-netanyahu-after-winning-israel-confidence-vote-ends-far-right-rule/articleshow/136636221.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms",
@@ -3478,6 +3478,7 @@
    "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71806776",
    "article-71805712",
    "article-71805688",
    "article-71805673",
@@ -3776,8 +3777,7 @@
    "article-71787269",
    "article-71786738",
    "article-71786811",
-   "article-71787123",
-   "article-71788409"
+   "article-71787123"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
@@ -5435,8 +5435,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 39,
-  "https://indianexpress.com/feed/": 4,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.business-standard.com/rss/latest.rss": 40,
+  "https://indianexpress.com/feed/": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
