@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796998850",
    "https://www.aljazeera.com/?t=1797044260",
    "https://www.aljazeera.com/?t=1797048025",
    "https://www.aljazeera.com/?t=1797043120",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796746277",
    "https://www.aljazeera.com/?t=1796738589",
    "https://www.aljazeera.com/?t=1796744980",
-   "https://www.aljazeera.com/?t=1796750718",
-   "https://www.aljazeera.com/?t=1796467859"
+   "https://www.aljazeera.com/?t=1796750718"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o#0",
@@ -784,6 +784,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
    "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
    "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
    "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
@@ -1082,8 +1083,7 @@
    "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
    "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
    "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-   "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-   "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+   "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
@@ -1346,6 +1346,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71806841",
    "article-71806853",
    "article-71803468",
    "article-71804280",
@@ -1644,10 +1645,11 @@
    "article-71800113",
    "article-71801664",
    "article-71800470",
-   "article-71800409",
-   "article-71800319"
+   "article-71800409"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/dombivli-man-bindas-mhatre-accused-of-harassing-woman-opens-fire-outside-her-thane-home-2-killed-12453167#publisher=newsstand",
+   "https://www.ndtv.com/chennai-news/tiger-escaped-in-chennai-runaway-man-eating-tiger-spotted-on-camera-in-vandalur-forest-area-12453035#publisher=newsstand",
    "https://www.ndtv.com/india-news/assam-bjp-seeks-probe-into-alleged-tablighi-jamaat-link-to-attack-on-officials-12453001#publisher=newsstand",
    "https://www.ndtv.com/world-news/pm-modi-halts-convoy-for-ambulance-after-canadian-personnel-in-his-motorcade-suffers-medical-emergency-12452549#publisher=newsstand",
    "https://www.ndtv.com/karnataka-news/tiger-kills-cow-in-karnatakas-coorg-sparks-fear-among-locals-and-tourists-12452823#publisher=newsstand",
@@ -1945,9 +1947,7 @@
    "https://www.ndtv.com/india-news/international-narco-network-busted-in-delhi-drugs-worth-rs-1-500-crore-seized-12441789#publisher=newsstand",
    "https://www.ndtv.com/india-news/man-19-burns-4-puppies-alive-in-delhi-revenge-over-dog-bite-suspected-12441518#publisher=newsstand",
    "https://www.ndtv.com/india-news/police-record-abhishek-banerjees-statement-over-birthday-violence-12441778#publisher=newsstand",
-   "https://www.ndtv.com/india-news/pavan-kapoor-the-diplomat-who-will-soon-take-charge-of-indias-foreign-policy-12441771#publisher=newsstand",
-   "https://www.ndtv.com/india-news/large-crowd-at-congress-office-as-amarinder-singh-makes-blockbuster-return-12441750#publisher=newsstand",
-   "https://www.ndtv.com/india-news/raped-pregnant-minor-turns-hostile-but-dna-lands-man-in-jail-for-20-years-12441745#publisher=newsstand"
+   "https://www.ndtv.com/india-news/pavan-kapoor-the-diplomat-who-will-soon-take-charge-of-indias-foreign-policy-12441771#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/sc-to-examine-whether-priest-can-be-punished-for-saying-christianity-is-best-religion-in-church-101797051533909.html",
@@ -2856,6 +2856,7 @@
    "https://economictimes.indiatimes.com/wealth/borrow/rbi-proposes-stricter-loan-interest-rate-disclosure-rules-wants-banks-to-disclose-minimum-maximum-and-weighted-interest-rates-on-loan-documents/articleshow/136581542.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/pm-modi-says-india-canada-expect-70-billion-in-trade-by-2030-as-two-sides-work-to-finalise-cepa-amid-strained-relations-11797051044932.html",
    "https://www.livemint.com/news/us-news/snowball-for-christmas-social-media-reacts-as-anthropic-cofounder-and-wife-pledge-2-3-billion-to-20-million-children-11797048121146.html",
    "https://www.livemint.com/news/us-news/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases-11797048658941.html",
    "https://www.livemint.com/news/us-news/us-senate-passes-bill-to-avert-government-shutdown-hours-before-deadline-sending-it-to-trump-11797044681519.html",
@@ -3187,6 +3188,17 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#3",
+   "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko#8",
+   "https://www.bbc.co.uk/sport/cricket/videos/cm4gn53305ydo#8",
+   "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o#8",
+   "https://www.bbc.co.uk/sport/american-football/videos/cjkgkrxnv254o#8",
+   "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#8",
+   "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo#10",
+   "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo#10",
+   "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo#10",
+   "https://www.bbc.co.uk/sport/snooker/videos/cmx20ed97kkjo#10",
+   "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o#10",
    "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo#8",
    "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#10",
    "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo#2",
@@ -3475,20 +3487,10 @@
    "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo#11",
    "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo#11",
    "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#0",
-   "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo#1",
-   "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo#3",
-   "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o#4",
-   "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o#6",
-   "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo#6",
-   "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o#8",
-   "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o#8",
-   "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o#9",
-   "https://www.bbc.co.uk/sport/cricket/videos/cm4gn53305ydo#11",
-   "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o#13"
+   "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71806915",
    "article-71806916",
    "article-71806901",
    "article-71806896",
@@ -3787,8 +3789,7 @@
    "article-71788845",
    "article-71788769",
    "article-71788768",
-   "article-71788756",
-   "article-71788619"
+   "article-71788756"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
@@ -5451,6 +5452,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 49
+  "https://www.business-standard.com/rss/latest.rss": 50,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
