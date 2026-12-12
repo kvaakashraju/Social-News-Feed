@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797101365",
+   "https://www.aljazeera.com/?t=1797096183",
    "https://www.aljazeera.com/?t=1797098312",
    "https://www.aljazeera.com/?t=1797092281",
    "https://www.aljazeera.com/?t=1797095641",
@@ -298,11 +300,10 @@
    "https://www.aljazeera.com/?t=1796826954",
    "https://www.aljazeera.com/?t=1796807488",
    "https://www.aljazeera.com/?t=1796824000",
-   "https://www.aljazeera.com/?t=1796810586",
-   "https://www.aljazeera.com/?t=1796822115",
-   "https://www.aljazeera.com/?t=1796818632"
+   "https://www.aljazeera.com/?t=1796810586"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0",
    "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo#2",
    "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0",
    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#1",
@@ -828,6 +829,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
    "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
    "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
    "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
@@ -1126,8 +1128,7 @@
    "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
    "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
    "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
-   "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp",
-   "https://www.theguardian.com/society/2026/dec/08/louise-casey-report-adult-social-care-england-families-first"
+   "https://www.theguardian.com/uk-news/2026/dec/08/fires-leaks-power-cuts-mice-westminster-awaits-revamp"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
@@ -1416,6 +1417,10 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71808600",
+   "article-71808285",
+   "article-71807875",
+   "article-71807519",
    "article-71808532",
    "article-71808215",
    "article-71807866",
@@ -1711,11 +1716,7 @@
    "article-71804682",
    "article-71804591",
    "article-71804346",
-   "article-71800935",
-   "article-71804425",
-   "article-71804662",
-   "article-71804207",
-   "article-71803767"
+   "article-71800935"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-refuses-to-assume-top-shia-authority-post-12455880#publisher=newsstand",
@@ -3134,6 +3135,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1566761.html",
    "https://www.cricinfo.com/ci/content/story/1566759.html",
    "https://www.cricinfo.com/ci/content/story/1566746.html",
    "https://www.cricinfo.com/ci/content/story/1566735.html",
@@ -3296,6 +3298,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o#14",
    "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#0",
    "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#0",
    "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#3",
@@ -3594,8 +3597,7 @@
    "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o#1",
    "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#4",
    "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#6",
-   "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo#8",
-   "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#6"
+   "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo#8"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71808848",
@@ -4310,6 +4312,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237248964",
    "https://deadline.com/?p=1237248926",
    "https://deadline.com/?p=1237248919",
    "https://deadline.com/?p=1237248907",
@@ -4569,6 +4572,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236775218",
    "https://www.hollywoodreporter.com/?p=1236775405",
    "https://www.hollywoodreporter.com/?p=1236769981",
    "https://www.hollywoodreporter.com/?p=1236775371",
@@ -5611,6 +5615,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
