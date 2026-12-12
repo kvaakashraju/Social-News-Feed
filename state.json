@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797103870",
+   "https://www.aljazeera.com/?t=1797102344",
    "https://www.aljazeera.com/?t=1797101365",
    "https://www.aljazeera.com/?t=1797096183",
    "https://www.aljazeera.com/?t=1797098312",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796828529",
    "https://www.aljazeera.com/?t=1796823444",
    "https://www.aljazeera.com/?t=1796826954",
-   "https://www.aljazeera.com/?t=1796807488",
-   "https://www.aljazeera.com/?t=1796824000",
-   "https://www.aljazeera.com/?t=1796810586"
+   "https://www.aljazeera.com/?t=1796807488"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0",
@@ -1417,6 +1417,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71808202",
    "article-71808600",
    "article-71808285",
    "article-71807875",
@@ -1715,8 +1716,7 @@
    "article-71804856",
    "article-71804682",
    "article-71804591",
-   "article-71804346",
-   "article-71800935"
+   "article-71804346"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-refuses-to-assume-top-shia-authority-post-12455880#publisher=newsstand",
@@ -2323,6 +2323,10 @@
    "https://www.hindustantimes.com/india-news/ugc-proposes-police-certification-for-drug-free-campuses-optional-student-screening-101796867442088.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/new-yorks-suffolk-county-charged-motorists-an-additional-30-on-red-light-camera-tickets-a-fee-ruled-unlawful-in-2023-a-judge-has-now-approved-a-settlement-worth-up-to-45-million-for-eligible-claimants/articleshow/136647246.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-idaho-widow-took-her-neighbours-to-court-over-a-disputed-boundary-after-they-began-clearing-land-to-build-a-home-the-states-top-court-has-now-upheld-legal-fee-awards-against-her-and-sanctions-on-her-lawyer/articleshow/136687597.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-died-in-jail-in-2023-while-awaiting-trial-a-federal-jury-has-awarded-5-million-against-the-jails-medical-provider-and-two-nurses-finding-they-disregarded-his-serious-medical-needs/articleshow/136688018.cms",
+   "https://timesofindia.indiatimes.com/world/australia/hundreds-of-australian-buyers-paid-deposits-for-apartments-in-two-sydney-developments-a-former-solicitor-has-now-admitted-taking-the-money-with-around-a19-million-missing-and-285-buyers-affected/articleshow/136642928.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/canadian-pm-mark-carney-said-the-us-and-canada-had-made-no-progress-in-trade-negotiations-since-his-meeting-with-donald-trump-in-nov-trump-has-also-threatened-to-raise-tariffs-on-canadian-cars-trucks-and-parts-from-25-to-50-starting-january-1-2027/articleshow/136644919.cms",
    "https://timesofindia.indiatimes.com/india/miami-g20-visit-trump-confirms-bilateral-meeting-with-pm-modi-says-india-us-trade-deal-going-fine/articleshow/136687596.cms",
    "https://timesofindia.indiatimes.com/world/us/donald-trump-raises-voice-at-zelenskyy-in-tense-call-tells-him-to-negotiate-directly-with-putin-report/articleshow/136686981.cms",
@@ -2618,13 +2622,10 @@
    "https://timesofindia.indiatimes.com/sports/nfl/news/before-patrick-mahomes-three-children-brittany-mahomes-had-steel-and-silver-how-her-dogs-prepared-her-for-motherhood/articleshow/136620431.cms",
    "https://timesofindia.indiatimes.com/sports/nhl/news/we-need-a-total-rebellion-why-does-sean-avery-believe-maple-leafs-supporters-must-stop-accepting-repeated-nhl-disappointments/articleshow/136649677.cms",
    "https://timesofindia.indiatimes.com/city/chennai/kumki-elephant-helps-corner-elusive-tiger-only-for-it-to-escape-again-hunt-for-kumar-continues/articleshow/136646903.cms",
-   "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/vinesh-phogat-takes-wfi-suspension-battle-to-delhi-high-court-seeks-stay-on-six-month-ban/articleshow/136657241.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-massachusetts-woman-was-told-she-needed-different-insurance-for-her-rental-property-but-wanted-to-shop-around-for-a-cheaper-policy-months-later-a-fire-destroyed-the-building-and-a-judge-ruled-against-her-claim/articleshow/136656332.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-man-arrived-in-the-us-with-just-12-and-turned-an-mba-class-project-into-a-multimillion-dollar-business-decades-later-his-family-announced-another-10-million-gift-to-the-university-where-he-studied/articleshow/136655372.cms",
-   "https://timesofindia.indiatimes.com/world/us/meet-mehul-and-gauri-agarwal-the-indian-origin-siblings-in-san-francisco-who-built-an-ai-tool-to-turn-audio-into-films-their-startup-has-raised-3-5-million-and-earned-them-a-place-on-the-forbes-30-under-30-list/articleshow/136655846.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/days-after-att-told-fcc-to-be-careful-about-spacexs-inexperience-elon-musks-company-makes-fun-of-att-its-partner-ast-spacemobile-in-a-letter-to-the-us-regulator/articleshow/136639577.cms"
+   "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/vinesh-phogat-takes-wfi-suspension-battle-to-delhi-high-court-seeks-stay-on-six-month-ban/articleshow/136657241.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/politics-and-nation/552-days-needed-to-clear-22-3l-sir-appeals-bengal-ceo-tells-sc/articleshow/136688491.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-countries-can-announce-substantial-conclusion-of-pact-on-g20-sidelines/articleshow/136684443.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/trump-accuses-zelenskiy-of-obstructing-ukraine-peace-efforts/articleshow/136687614.cms",
    "https://economictimes.indiatimes.com/news/india/one-new-nipah-case-detected-in-telangana-total-infections-rise-to-7/articleshow/136683977.cms",
@@ -2923,8 +2924,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/rashid-khans-rs-140-crore-afghanistan-bungalow-is-more-expensive-than-virat-kohlis-house-check-out-the-three-storey-property-featuring-eight-rooms-a-swimming-pool-a-lift-smart-security-and-luxurious-interiors/articleshow/136611393.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/fed-is-killing-americas-economy-trump-slams-rate-hike-demands-lower-interest-rates/articleshow/136607993.cms",
    "https://economictimes.indiatimes.com/news/india/west-bengal-govt-to-introduce-bill-to-rename-state-as-paschim-banga-assembly-to-discuss-132nd-amendment-bill/articleshow/136611470.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/hindalco-subsidiary-novelis-enters-financing-agreement-for-290-8-million-bonds/articleshow/136611156.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/canadas-pm-carney-to-skip-modis-toronto-rally-focus-on-trade-talks-during-ottawa-meeting/articleshow/136608065.cms"
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/hindalco-subsidiary-novelis-enters-financing-agreement-for-290-8-million-bonds/articleshow/136611156.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/explained-us-shutdown-averted-senate-passes-funding-bill-but-why-does-washington-face-recurring-budget-battles-11797098332211.html",
@@ -3298,6 +3298,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o#0",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c6782gzx5v2jo#5",
    "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o#14",
    "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#0",
    "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#0",
@@ -3595,9 +3597,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#8",
    "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o#15",
    "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o#1",
-   "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#6",
-   "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo#8"
+   "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71808848",
@@ -4042,6 +4042,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236972938",
    "https://variety.com/?p=1236968374",
    "https://variety.com/?p=1236973132",
    "https://variety.com/?p=1236973136",
@@ -5615,7 +5616,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
