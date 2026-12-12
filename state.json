@@ -830,6 +830,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
    "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
    "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
    "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
@@ -1128,8 +1129,7 @@
    "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
    "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
    "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
-   "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus",
-   "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say"
+   "https://www.theguardian.com/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
@@ -1422,6 +1422,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71809003",
    "article-71807592",
    "article-71808148",
    "article-71808154",
@@ -1720,8 +1721,7 @@
    "article-71804094",
    "article-71803796",
    "article-71804839",
-   "article-71804305",
-   "article-71804686"
+   "article-71804305"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/bjp-congress-launch-public-outreach-drives-to-shape-punjab-poll-manifestos-12455889#publisher=newsstand",
@@ -3303,6 +3303,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#15",
    "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#1",
    "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o#13",
    "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo#0",
@@ -3601,8 +3602,7 @@
    "https://www.bbc.co.uk/sport/boxing/videos/cmy86wq62pe1o#4",
    "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo#4",
    "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno#2",
-   "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#4",
-   "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo#4"
+   "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71808848",
@@ -5631,7 +5631,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 13,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 10
+  "https://indianexpress.com/feed/": 14,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 11
  }
 }
