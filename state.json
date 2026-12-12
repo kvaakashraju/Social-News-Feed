@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797007360",
    "https://www.aljazeera.com/?t=1796998359",
    "https://www.aljazeera.com/?t=1797104377",
    "https://www.aljazeera.com/?t=1797095123",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796832625",
    "https://www.aljazeera.com/?t=1796813608",
    "https://www.aljazeera.com/?t=1796796642",
-   "https://www.aljazeera.com/?t=1796829889",
-   "https://www.aljazeera.com/?t=1796828995"
+   "https://www.aljazeera.com/?t=1796829889"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0",
@@ -486,6 +486,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
@@ -1174,6 +1175,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "9471972c-f66a-11f1-8772-fd5cc9149a6b",
    "a4e9d63e-f64f-11f1-8b31-d74c878a1535",
    "2b424f14-f654-11f1-9a02-a31b8369c11d",
    "20ac2ece-f651-11f1-bd6c-c1a791fddef4",
@@ -3300,6 +3302,9 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo#3",
+   "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo#9",
+   "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#11",
    "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o#6",
    "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo#0",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o#13",
@@ -3596,10 +3601,7 @@
    "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo#4",
    "https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o#6",
    "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o#8",
-   "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o#13",
-   "https://www.bbc.co.uk/news/articles/ckreglqz01e2o#0",
-   "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#1",
-   "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno#4"
+   "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o#13"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71808848",
@@ -5623,7 +5625,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 9,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
+  "https://indianexpress.com/feed/": 10,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7
  }
 }
