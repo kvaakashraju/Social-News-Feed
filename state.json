@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797185975",
    "https://www.aljazeera.com/?t=1797182814",
    "https://www.aljazeera.com/?t=1797174592",
    "https://www.aljazeera.com/?t=1797180859",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796903856",
    "https://www.aljazeera.com/?t=1796895435",
    "https://www.aljazeera.com/?t=1796890443",
-   "https://www.aljazeera.com/?t=1796899067",
-   "https://www.aljazeera.com/?t=1796901996"
+   "https://www.aljazeera.com/?t=1796899067"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o#0",
@@ -1497,6 +1497,9 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71807741",
+   "article-71810563",
+   "article-71810985",
    "article-71811653",
    "article-71811628",
    "article-71811617",
@@ -1793,10 +1796,7 @@
    "article-71807675",
    "article-71807943",
    "article-71807733",
-   "article-71807877",
-   "article-71807672",
-   "article-71807484",
-   "article-71807506"
+   "article-71807877"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/jharkhand-house-of-main-accused-in-dhanbad-gang-rape-case-demolished-12458507#publisher=newsstand",
@@ -3007,6 +3007,7 @@
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedantas-rs-80000-crore-investment-in-rajasthan-aiming-to-double-hindustan-zinc-capacity-and-become-global-leader-in-zinc-and-silver-production/articleshow/136625079.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/world/explained-why-has-china-summoned-gm-other-automakers-over-a-us-bill-why-connected-car-technology-is-at-the-centre-11797186025536.html",
    "https://www.livemint.com/news/world/indiacanada-cepa-what-ottawa-s-100-billion-plus-investment-push-means-for-new-delhi-and-which-sectors-could-benefit-11797184631095.html",
    "https://www.livemint.com/news/india/why-did-salman-khan-mortgage-his-mumbai-building-to-get-rs-125-crore-despite-having-rs-3-000-crore-wealth-11797181973496.html",
    "https://www.livemint.com/news/trends/hard-work-pays-back-20-year-old-btech-student-earning-10-000-as-security-guard-lands-us-startup-internship-11797183421370.html",
@@ -3428,6 +3429,11 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo#1",
+   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo#6",
+   "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo#6",
+   "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo#8",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cmdx17y99g6lo#8",
    "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro#5",
    "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo#5",
    "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o#9",
@@ -3722,12 +3728,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po#5",
    "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o#7",
    "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo#0",
-   "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o#1",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cj3vg0k763veo#5",
-   "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo#7",
-   "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo#14",
-   "https://www.bbc.co.uk/sport/boxing/articles/cqe87kx374ywo#14",
-   "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go#2"
+   "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71811741",
@@ -4480,6 +4481,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237249142",
    "https://deadline.com/?p=1237249170",
    "https://deadline.com/?p=1237249137",
    "https://deadline.com/?p=1237249119",
@@ -5514,6 +5516,7 @@
    "https://indianexpress.com/?post_type=article&p=11002430"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/budget/news/medtech-mncs-seek-lower-import-duties-ahead-of-union-budget-2027-28-126121300761_1.html",
    "https://www.business-standard.com/economy/interviews/e20-programme-could-have-been-better-planned-sugar-industry-body-chief-126121300948_1.html",
    "https://www.business-standard.com/companies/news/kalyani-inheritance-feud-may-head-for-arbitration-as-mediation-fails-126121300946_1.html",
    "https://www.business-standard.com/companies/people/until-2028-m-as-are-not-a-priority-kwality-wall-s-india-chairperson-126121300712_1.html",
@@ -5812,8 +5815,7 @@
    "https://www.business-standard.com/companies/news/ril-settles-ongc-gas-migration-dispute-to-pay-16-371-cr-by-april-2027-126121100527_1.html",
    "https://www.business-standard.com/markets/news/volume-shocker-hpl-electric-zooms-36-in-two-days-hits-4-month-high-126121100515_1.html",
    "https://www.business-standard.com/sports/other-sports-news/wfi-panel-finds-vinesh-guilty-of-bout-disruption-recommends-6-month-ban-126121100479_1.html",
-   "https://www.business-standard.com/economy/news/el-nino-hormuz-supply-chain-disruptions-indian-economy-nirmala-sitharaman-inflation-126121100511_1.html",
-   "https://www.business-standard.com/education/news/icsi-cs-executive-professional-admit-card-2026-released-nc-126121100492_1.html"
+   "https://www.business-standard.com/economy/news/el-nino-hormuz-supply-chain-disruptions-indian-economy-nirmala-sitharaman-inflation-126121100511_1.html"
   ]
  },
  "fails": {
@@ -5821,6 +5823,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4
+  "https://indianexpress.com/feed/": 5
  }
 }
