@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797170716",
+   "https://www.aljazeera.com/?t=1797172999",
    "https://www.aljazeera.com/?t=1797172641",
    "https://www.aljazeera.com/?t=1797158777",
    "https://www.aljazeera.com/?t=1797160381",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796710277",
    "https://www.aljazeera.com/?t=1796890817",
    "https://www.aljazeera.com/?t=1796885350",
-   "https://www.aljazeera.com/?t=1796889372",
-   "https://www.aljazeera.com/?t=1796881645",
-   "https://www.aljazeera.com/?t=1796820630"
+   "https://www.aljazeera.com/?t=1796889372"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#0",
@@ -866,6 +866,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
    "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
    "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
    "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
@@ -1164,8 +1165,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
    "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
    "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-   "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026",
-   "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+   "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
@@ -1491,6 +1491,10 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71811115",
+   "article-71810604",
+   "article-71811294",
+   "article-71810418",
    "article-71811166",
    "article-71811111",
    "article-71810322",
@@ -1786,11 +1790,7 @@
    "article-71807438",
    "article-71807400",
    "article-71734816",
-   "article-71807444",
-   "article-71807434",
-   "article-71807446",
-   "article-71807452",
-   "article-71807449"
+   "article-71807444"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/property-prices-vs-salaries-why-young-indians-are-finding-homes-costlier-12458236#publisher=newsstand",
@@ -2095,6 +2095,8 @@
    "https://www.ndtv.com/india-news/pm-modi-congratulates-gadi-eisenkot-on-becoming-israel-new-prime-minister-12447710#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/anant-singh-claims-daughter-shivangis-instagram-account-hacked-amid-rumours-about-her-marriage-101797168909607.html",
+   "https://www.hindustantimes.com/india-news/jaishankar-congratulates-israel-s-new-foreign-minister-discusses-bilateral-ties-101797173159258.html",
    "https://www.hindustantimes.com/india-news/delhi-govt-declares-public-holiday-on-december-14-for-final-day-of-guru-tegh-bahadur-shaheedi-diwas-101797171818155.html",
    "https://www.hindustantimes.com/india-news/bengaluru-engineering-student-assaulted-twice-in-ragging-case-3-arrested-police-101797172018952.html",
    "https://www.hindustantimes.com/india-news/flag-belongs-to-us-kannada-paksha-to-challenge-karnataka-s-state-flag-bill-101797171479436.html",
@@ -2392,11 +2394,10 @@
    "https://www.hindustantimes.com/india-news/pooja-darshan-aashirwad-posters-outside-sp-headquarters-after-akhilesh-yadavs-ayodhya-visit-101796900579690.html",
    "https://www.hindustantimes.com/india-news/courts-not-playground-for-political-battles-sc-tells-rivals-reserves-order-on-revanth-reddy-plea-101796900448902.html",
    "https://www.hindustantimes.com/india-news/andhra-pradesh-signs-pact-for-30-50-cheaper-medicines-equipment-101796899908715.html",
-   "https://www.hindustantimes.com/india-news/gujarat-ats-busts-terror-recruitment-module-arrests-three-for-radicalising-youth-via-instagram-101796898521760.html",
-   "https://www.hindustantimes.com/india-news/madhya-pradesh-cm-suspends-11-police-personnel-after-inaction-in-minors-rape-murder-case-101796896763122.html",
-   "https://www.hindustantimes.com/india-news/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga-in-all-languages-101796897896355.html"
+   "https://www.hindustantimes.com/india-news/gujarat-ats-busts-terror-recruitment-module-arrests-three-for-radicalising-youth-via-instagram-101796898521760.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/this-one-had-so-many-messages-ashwin-makes-honest-admission-about-virat-kohlis-iconic-celebration/articleshow/136702703.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-police-probe-viral-dog-meat-video-register-fir-against-2-men-after-animals-body-is-found-cut-into-pieces-in-uttam-nagar/articleshow/136703134.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/china-summons-top-us-automakers-over-americas-connected-vehicle-security-bill-on-which-gm-ceo-sent-thanks-message-to-the-us-lawmakers-toyota-a-memo-to-its-dealers/articleshow/136702056.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-british-homeowner-won-a-ruling-in-may-cancelling-legal-charges-on-his-property-over-unpaid-council-tax-seven-months-later-a-judge-has-reinstated-the-charges-and-revived-the-councils-bid-to-sell-his-home/articleshow/136702034.cms",
@@ -2695,8 +2696,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/after-sliding-to-nearly-97-against-dollar-rupee-could-head-towards-90-as-rbi-curbs-narrowing-gap-between-dollar-purchases-and-sales-and-a-recovery-from-october-lows-raise-hopes-of-a-stronger-rupee-in-2027/articleshow/136650710.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/mercor-has-reportedly-lost-google-one-of-its-largest-customers-and-the-reason-is-china-billionaire-ceo-says-not-us/articleshow/136675558.cms",
    "https://timesofindia.indiatimes.com/science/discovery/scientists-used-ai-to-compare-the-faces-of-1822-celebrity-couples-and-found-that-partners-who-look-alike-are-no-more-likely-to-last-and-married-stars-looked-no-more-similar-than-those-who-were-not-married/articleshow/136647656.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-woman-invests-rs-9-07-lakh-after-whatsapp-messages-promise-daily-commissions-through-meesho-app-platform-displays-rs-16-34-lakh-returns-but-blocks-withdrawals-consumer-commission-orders-refund-with-9-interest/articleshow/136675210.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-salary-and-pension-hikes-could-cost-centre-0-4-0-6-of-gdp-in-fy28-icra-estimates-impact-assuming-30-40-hike-in-salaries-and-pensions-with-18-months-of-arrears-adding-to-the-bill/articleshow/136629547.cms"
+   "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-woman-invests-rs-9-07-lakh-after-whatsapp-messages-promise-daily-commissions-through-meesho-app-platform-displays-rs-16-34-lakh-returns-but-blocks-withdrawals-consumer-commission-orders-refund-with-9-interest/articleshow/136675210.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/udaipur-violence-section-163-imposed-mobile-internet-suspended-for-24-hours-over-20-year-old-rahul-gayaris-killing/articleshow/136703742.cms",
@@ -3001,6 +3001,7 @@
    "https://economictimes.indiatimes.com/wealth/tax/income-tax-data-of-ppf-ssy-account-holders-to-be-shared-with-dea-does-cbdts-latest-order-have-impact-on-small-savings-schemes-investors/articleshow/136620076.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/accenture-withdraws-22-23-lpa-iit-job-offers-what-triggered-the-online-assessment-malpractice-row-what-is-the-case-11797173578389.html",
    "https://www.livemint.com/news/india/delhi-gets-a-public-holiday-on-monday-december-14-for-guru-tegh-bahadur-shaheedi-diwas-what-s-open-and-what-s-closed-11797171312705.html",
    "https://www.livemint.com/news/india/reliance-partners-with-time-for-time100-next-india-event-in-mumbai-attended-by-nita-ambani-what-does-the-deal-mean-11797170200642.html",
    "https://www.livemint.com/news/world/pm-modi-s-toronto-motorcade-halted-by-medical-emergency-what-happened-to-canadian-convoy-personnel-11797166782481.html",
@@ -3409,6 +3410,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o#0",
    "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#1",
    "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#6",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cmdx17y99g6lo#15",
@@ -3707,10 +3709,10 @@
    "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o#0",
    "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no#2",
    "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo#5",
-   "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#7",
-   "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#3"
+   "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#7"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71810219",
    "article-71810890",
    "article-71811168",
    "article-71811134",
@@ -4009,10 +4011,10 @@
    "article-71795421",
    "article-71795403",
    "article-71794671",
-   "article-71795363",
-   "article-71794586"
+   "article-71795363"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
    "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl",
    "https://www.theguardian.com/football/blog/2026/dec/14/the-a-league-struggles-as-suburban-clubs-thrive-can-australian-football-afford-to-ignore-its-own-potential",
    "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football",
@@ -5782,6 +5784,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4
+  "https://indianexpress.com/feed/": 5
  }
 }
