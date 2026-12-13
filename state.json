@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797174592",
    "https://www.aljazeera.com/?t=1797180859",
    "https://www.aljazeera.com/?t=1797173018",
    "https://www.aljazeera.com/?t=1797179946",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796890443",
    "https://www.aljazeera.com/?t=1796899067",
    "https://www.aljazeera.com/?t=1796901996",
-   "https://www.aljazeera.com/?t=1796895406",
-   "https://www.aljazeera.com/?t=1796896724"
+   "https://www.aljazeera.com/?t=1796895406"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o#0",
@@ -1496,6 +1496,8 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71811513",
+   "article-71811553",
    "article-71811501",
    "article-71811611",
    "article-71791843",
@@ -1793,9 +1795,7 @@
    "article-71807768",
    "article-71807266",
    "article-71807756",
-   "article-71807470",
-   "article-71807707",
-   "article-71807496"
+   "article-71807470"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/pepsico-aims-to-double-india-business-in-5-years-commits-rs-5-700-crore-investment-by-2030-12458668#publisher=newsstand",
@@ -2100,6 +2100,7 @@
    "https://www.ndtv.com/world-news/anviksha-canada-2026-canadian-mp-shuvaloy-majumdar-backs-india-trade-pact-calls-for-immigration-reset-12447811#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/coal-mine-blast-in-asansol-west-bengal-several-feared-trapped-deaths-latest-updates-101797180164177.html",
    "https://www.hindustantimes.com/india-news/no-deadline-in-politics-akhilesh-yadav-dismisses-concerns-over-seat-sharing-talks-with-congress-in-up-101797174021829.html",
    "https://www.hindustantimes.com/india-news/key-bilateral-talks-meetings-with-top-global-ceos-pm-modi-s-agenda-for-g20-summit-in-miami-101797176214635.html",
    "https://www.hindustantimes.com/india-news/sanjay-jhas-dig-at-congress-after-taking-charge-as-jdu-president-this-is-not-family-party-101797176906175.html",
@@ -2398,10 +2399,11 @@
    "https://www.hindustantimes.com/india-news/kerala-home-minister-vows-arrests-over-sita-ravana-ad-row-they-want-to-divide-society-101796900080332.html",
    "https://www.hindustantimes.com/india-news/congress-mlas-walk-into-mp-assembly-with-chargesheet-suitcase-against-state-govt-101796900394314.html",
    "https://www.hindustantimes.com/india-news/1in10year-himalayan-floods-may-strike-every-2-years-by-2080-study-101796902490255.html",
-   "https://www.hindustantimes.com/india-news/major-criminal-network-busted-49-arrested-in-major-crackdown-on-cybercrime-amit-shah-101796901588208.html",
-   "https://www.hindustantimes.com/india-news/three-wild-born-cheetah-cubs-at-mp-s-kuno-declared-dead-a-week-after-going-missing-101796901350025.html"
+   "https://www.hindustantimes.com/india-news/major-criminal-network-busted-49-arrested-in-major-crackdown-on-cybercrime-amit-shah-101796901588208.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/what-did-india-have-to-lose-congress-questions-modis-canada-diaspora-event/articleshow/136705662.cms",
+   "https://timesofindia.indiatimes.com/city/lucknow/from-1974-to-2026-a-property-battle-over-a-500-square-yard-house-in-ups-amroha-witnessed-more-than-2500-hearings-before-two-families-finally-agreed-to-an-equal-split-through-the-national-lok-adalat/articleshow/136704382.cms",
    "https://timesofindia.indiatimes.com/city/kolkata/several-feared-trapped-after-blast-in-bengals-west-burdwan-ecl-colliery-mine/articleshow/136705487.cms",
    "https://timesofindia.indiatimes.com/world/us/a-massachusetts-mother-left-most-of-her-37-million-estate-equally-to-three-children-but-two-sons-had-used-her-power-of-attorney-to-give-themselves-5-57-million-appeals-judges-upheld-the-gifts/articleshow/136702403.cms",
    "https://timesofindia.indiatimes.com/india/jinnah-is-a-respected-man-sp-mp-defends-congress-leaders-remark-targets-bjp/articleshow/136705193.cms",
@@ -2699,9 +2701,7 @@
    "https://timesofindia.indiatimes.com/science/space/on-november-23-a-satellite-operated-by-an-american-company-captured-a-rare-photograph-of-chinas-secretive-shenlong-space-plane-with-its-payload-doors-open-revealing-previously-unseen-details-inside-the-spacecraft-/articleshow/136657830.cms",
    "https://timesofindia.indiatimes.com/world/us/us-judge-declines-to-release-15-year-old-girl-in-chinese-chefs-nyc-subway-murder-case/articleshow/136677887.cms",
    "https://timesofindia.indiatimes.com/business/india-business/advance-tax-made-simple-who-must-pay-how-to-calculate-it-deadlines-and-faqs/articleshow/136676991.cms",
-   "https://timesofindia.indiatimes.com/defence/international/global-scramble-for-artillery-shells-highlights-indias-need-for-ammunition-self-reliance/articleshow/136677490.cms",
-   "https://timesofindia.indiatimes.com/city/patna/32-started-6-remain-bihar-malls-touch-the-car-challenge-to-win-citroen-basalt-suv-enters-eighth-day/articleshow/136677388.cms",
-   "https://timesofindia.indiatimes.com/india/she-was-lying-on-street-for-2-hours-mamata-banerjee-alleges-bjp-workers-attacked-dola-sen-during-abhisheks-convoy-assault/articleshow/136677120.cms"
+   "https://timesofindia.indiatimes.com/defence/international/global-scramble-for-artillery-shells-highlights-indias-need-for-ammunition-self-reliance/articleshow/136677490.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/defence/overhauled-an-32-aircraft-formally-handed-over-to-iaf/articleshow/136704522.cms",
@@ -3006,6 +3006,7 @@
    "https://economictimes.indiatimes.com/world/us/gold-price-forecast-today-gold-rate-swings-after-fed-hike-as-us-cpi-could-decide-whether-it-clears-3870-or-slides-again/articleshow/136623209.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/trends/mrbeast-launches-tastebuds-his-first-big-bet-to-prove-it-can-make-money-without-jimmy-donaldson-ahead-of-ipo-11797177685195.html",
    "https://www.livemint.com/news/india/delhi-protest-pensioners-govt-employees-from-28-states-gather-at-ramlila-maidan-what-are-their-demands-check-list-11797173563761.html",
    "https://www.livemint.com/news/world/the-kerala-story-faces-legal-trouble-in-australia-why-did-a-tribunal-rule-against-two-cinema-chains-11797174869223.html",
    "https://www.livemint.com/news/accenture-withdraws-22-23-lpa-iit-job-offers-what-triggered-the-online-assessment-malpractice-row-what-is-the-case-11797173578389.html",
@@ -3720,6 +3721,8 @@
    "https://www.bbc.co.uk/sport/american-football/videos/c615e238z83po#3"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71811622",
+   "article-71811637",
    "article-71811604",
    "article-71811585",
    "article-71811579",
@@ -4017,9 +4020,7 @@
    "article-71796051",
    "article-71795870",
    "article-71795795",
-   "article-71795865",
-   "article-71795735",
-   "article-71795730"
+   "article-71795865"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/13/brighton-everton-premier-league-match-report",
@@ -4176,6 +4177,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236973416",
    "https://variety.com/?p=1236973402",
    "https://variety.com/?p=1236973337",
    "https://variety.com/?p=1236973381",
@@ -5495,6 +5497,9 @@
    "https://indianexpress.com/?post_type=article&p=11002122"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/opinion/columns/india-s-stock-returns-tell-little-about-how-its-economy-compares-with-china-126121300897_1.html",
+   "https://www.business-standard.com/world-news/vance-declares-era-of-globalism-is-over-urges-firms-to-reward-workers-126121300891_1.html",
+   "https://www.business-standard.com/india-news/explosion-in-west-bengal-coal-mine-leaves-several-workers-injured-asansol-126121300890_1.html",
    "https://www.business-standard.com/politics/bjp-revamps-key-national-committee-brings-in-j-p-nadda-and-raghav-chadha-126121300519_1.html",
    "https://www.business-standard.com/politics/sanjay-kumar-jha-succeeds-nitish-kumar-as-national-president-of-jd-u-126121300672_1.html",
    "https://www.business-standard.com/opinion/editorial/after-canada-trade-talks-india-should-consider-joining-the-cptpp-126121300875_1.html",
@@ -5791,10 +5796,7 @@
    "https://www.business-standard.com/markets/news/shadowfax-technologies-surges-5-on-heavy-huge-volume-zooms-231-since-feb-126121100409_1.html",
    "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html",
    "https://www.business-standard.com/technology/tech-news/the-game-awards-2026-gta-6-dominates-lady-gaga-the-witcher-4-trailer-injustice-3-more-126121100414_1.html",
-   "https://www.business-standard.com/india-news/rectify-error-of-opposing-women-s-quota-bill-adityanath-tells-oppn-126121100371_1.html",
-   "https://www.business-standard.com/content/specials/new-horizon-business-consultants-transforming-fmcg-brands-into-market-leaders-126120800816_1.html",
-   "https://www.business-standard.com/world-news/gadi-eisenkot-ex-army-chief-who-ended-netanyahu-s-long-political-reign-126121100359_1.html",
-   "https://www.business-standard.com/companies/news/tata-motors-to-hike-commercial-vehicle-prices-by-up-to-2-from-january-2027-126121100383_1.html"
+   "https://www.business-standard.com/india-news/rectify-error-of-opposing-women-s-quota-bill-adityanath-tells-oppn-126121100371_1.html"
   ]
  },
  "fails": {
@@ -5802,7 +5804,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 13,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://indianexpress.com/feed/": 14,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
