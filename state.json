@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797116888",
+   "https://www.aljazeera.com/?t=1797119289",
    "https://www.aljazeera.com/?t=1797118368",
    "https://www.aljazeera.com/?t=1797116443",
    "https://www.aljazeera.com/?t=1797110295",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796838770",
    "https://www.aljazeera.com/?t=1796835249",
    "https://www.aljazeera.com/?t=1796828989",
-   "https://www.aljazeera.com/?t=1796817609",
-   "https://www.aljazeera.com/?t=1796828934",
-   "https://www.aljazeera.com/?t=1796836545"
+   "https://www.aljazeera.com/?t=1796817609"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o#0",
@@ -836,6 +836,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
    "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
    "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor",
    "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
@@ -1134,8 +1135,7 @@
    "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
    "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
    "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
-   "https://www.theguardian.com/media/2026/dec/08/pigeon-hair-rust-and-beans-pinterest-predicts-2027-trends",
-   "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+   "https://www.theguardian.com/media/2026/dec/08/pigeon-hair-rust-and-beans-pinterest-predicts-2027-trends"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
@@ -1431,6 +1431,8 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71809864",
+   "article-71809019",
    "article-71808807",
    "article-71809016",
    "article-71809003",
@@ -1728,11 +1730,11 @@
    "article-71804884",
    "article-71804850",
    "article-71804531",
-   "article-71804698",
-   "article-71804094",
-   "article-71803796"
+   "article-71804698"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/man-eating-tiger-that-escaped-from-vandalur-zoo-safely-recaptured-alive-12456272#publisher=newsstand",
+   "https://www.ndtv.com/world-news/india-canada-trade-deal-no-concessions-on-dairy-poultry-meat-grains-under-india-canada-trade-deal-12456215#publisher=newsstand",
    "https://www.ndtv.com/world-news/india-canada-trade-deal-india-canada-seal-50-billion-trade-pact-pm-modi-calls-it-historic-milestone-12456187#publisher=newsstand",
    "https://www.ndtv.com/world-news/no-concessions-on-dairy-poultry-meat-grains-under-india-canada-trade-deal-12456215#publisher=newsstand",
    "https://www.ndtv.com/world-news/agriculture-to-space-how-india-canada-trade-deal-will-reshape-economies-12456169#publisher=newsstand",
@@ -2030,9 +2032,7 @@
    "https://www.ndtv.com/india-news/meghalaya-man-issues-death-threats-to-chief-minister-conrad-k-sangma-to-frame-rival-12445144#publisher=newsstand",
    "https://www.ndtv.com/india-news/alliance-on-cards-prashant-kishors-long-to-do-list-for-congress-12445082#publisher=newsstand",
    "https://www.ndtv.com/artificial-intelligence/an-openai-model-botched-a-task-and-asked-researchers-to-punish-it-12444970#publisher=newsstand",
-   "https://www.ndtv.com/opinion/ahead-of-modis-canada-visit-how-the-west-should-read-india-12444881#publisher=newsstand",
-   "https://www.ndtv.com/business-news/budget-2027-7-things-salaried-borrowers-must-do-before-february-1-12442565#publisher=newsstand",
-   "https://www.ndtv.com/india-news/cant-be-suicide-punjab-opposition-family-have-questions-on-ex-minister-laljit-bhullars-death-in-jail-12444714#publisher=newsstand"
+   "https://www.ndtv.com/opinion/ahead-of-modis-canada-visit-how-the-west-should-read-india-12444881#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/india-canada-conclude-talks-on-bilateral-trade-deal-that-will-eliminate-tariffs-on-over-99-products-101797116976036.html",
@@ -4336,6 +4336,7 @@
    "https://variety.com/?p=1236968521"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237248992",
    "https://deadline.com/?p=1237248975",
    "https://deadline.com/?p=1237248964",
    "https://deadline.com/?p=1237248926",
@@ -5643,6 +5644,8 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
