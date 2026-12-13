@@ -1,6 +1,11 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797180859",
+   "https://www.aljazeera.com/?t=1797173018",
+   "https://www.aljazeera.com/?t=1797179946",
+   "https://www.aljazeera.com/?t=1797162454",
+   "https://www.aljazeera.com/?t=1797179389",
    "https://www.aljazeera.com/?t=1797176422",
    "https://www.aljazeera.com/?t=1797171700",
    "https://www.aljazeera.com/?t=1797177446",
@@ -295,12 +300,7 @@
    "https://www.aljazeera.com/?t=1796899067",
    "https://www.aljazeera.com/?t=1796901996",
    "https://www.aljazeera.com/?t=1796895406",
-   "https://www.aljazeera.com/?t=1796896724",
-   "https://www.aljazeera.com/?t=1796895920",
-   "https://www.aljazeera.com/?t=1796889946",
-   "https://www.aljazeera.com/?t=1796899980",
-   "https://www.aljazeera.com/?t=1796886401",
-   "https://www.aljazeera.com/?t=1796894198"
+   "https://www.aljazeera.com/?t=1796896724"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o#0",
@@ -870,6 +870,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
    "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
    "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill",
    "https://www.theguardian.com/media/2026/dec/13/bbc-chief-matt-brittin-does-not-support-licence-fee-council-tax-levy",
@@ -1168,8 +1169,7 @@
    "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
    "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
    "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-   "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-   "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia"
+   "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
@@ -1496,6 +1496,8 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71811501",
+   "article-71811611",
    "article-71791843",
    "article-71811004",
    "article-71811191",
@@ -1793,9 +1795,7 @@
    "article-71807756",
    "article-71807470",
    "article-71807707",
-   "article-71807496",
-   "article-71807765",
-   "article-71807626"
+   "article-71807496"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/pepsico-aims-to-double-india-business-in-5-years-commits-rs-5-700-crore-investment-by-2030-12458668#publisher=newsstand",
@@ -2100,6 +2100,7 @@
    "https://www.ndtv.com/world-news/anviksha-canada-2026-canadian-mp-shuvaloy-majumdar-backs-india-trade-pact-calls-for-immigration-reset-12447811#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/no-deadline-in-politics-akhilesh-yadav-dismisses-concerns-over-seat-sharing-talks-with-congress-in-up-101797174021829.html",
    "https://www.hindustantimes.com/india-news/key-bilateral-talks-meetings-with-top-global-ceos-pm-modi-s-agenda-for-g20-summit-in-miami-101797176214635.html",
    "https://www.hindustantimes.com/india-news/sanjay-jhas-dig-at-congress-after-taking-charge-as-jdu-president-this-is-not-family-party-101797176906175.html",
    "https://www.hindustantimes.com/india-news/pm-modi-us-visit-live-updates-2026-miami-g20-summit-donald-trump-bilateral-meet-tim-cook-india-us-trade-deal-latest-news-101797169959586.html",
@@ -2398,10 +2399,13 @@
    "https://www.hindustantimes.com/india-news/congress-mlas-walk-into-mp-assembly-with-chargesheet-suitcase-against-state-govt-101796900394314.html",
    "https://www.hindustantimes.com/india-news/1in10year-himalayan-floods-may-strike-every-2-years-by-2080-study-101796902490255.html",
    "https://www.hindustantimes.com/india-news/major-criminal-network-busted-49-arrested-in-major-crackdown-on-cybercrime-amit-shah-101796901588208.html",
-   "https://www.hindustantimes.com/india-news/three-wild-born-cheetah-cubs-at-mp-s-kuno-declared-dead-a-week-after-going-missing-101796901350025.html",
-   "https://www.hindustantimes.com/india-news/allahabad-hc-orders-withdrawal-of-noida-dm-medha-roopams-nsa-detention-powers-highest-degree-derision-journalist-satyam-verma-101796900672911.html"
+   "https://www.hindustantimes.com/india-news/three-wild-born-cheetah-cubs-at-mp-s-kuno-declared-dead-a-week-after-going-missing-101796901350025.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/kolkata/several-feared-trapped-after-blast-in-bengals-west-burdwan-ecl-colliery-mine/articleshow/136705487.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-massachusetts-mother-left-most-of-her-37-million-estate-equally-to-three-children-but-two-sons-had-used-her-power-of-attorney-to-give-themselves-5-57-million-appeals-judges-upheld-the-gifts/articleshow/136702403.cms",
+   "https://timesofindia.indiatimes.com/india/jinnah-is-a-respected-man-sp-mp-defends-congress-leaders-remark-targets-bjp/articleshow/136705193.cms",
+   "https://timesofindia.indiatimes.com/city/lucknow/after-52-years-2500-hearings-and-a-dispute-that-outlasted-the-original-litigants-two-families-in-ups-amroha-finally-agree-to-split-a-500-square-yard-house-equally-news/articleshow/136704382.cms",
    "https://timesofindia.indiatimes.com/world/us/miami-heat-us-india-warm-up-trade-deal-but-donald-trump-still-cool-to-it/articleshow/136705344.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-jersey-man-named-his-wife-as-his-sole-heir-in-2017-but-died-five-months-after-their-divorce-without-changing-his-will-his-sister-became-his-sole-heir-and-judges-have-now-reopened-the-inheritance-fight/articleshow/136705028.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/a-big-decision-pat-cummins-reacts-to-mitchell-marshs-ipl-exit-opens-up-on-his-own-plans/articleshow/136704317.cms",
@@ -2697,11 +2701,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/advance-tax-made-simple-who-must-pay-how-to-calculate-it-deadlines-and-faqs/articleshow/136676991.cms",
    "https://timesofindia.indiatimes.com/defence/international/global-scramble-for-artillery-shells-highlights-indias-need-for-ammunition-self-reliance/articleshow/136677490.cms",
    "https://timesofindia.indiatimes.com/city/patna/32-started-6-remain-bihar-malls-touch-the-car-challenge-to-win-citroen-basalt-suv-enters-eighth-day/articleshow/136677388.cms",
-   "https://timesofindia.indiatimes.com/india/she-was-lying-on-street-for-2-hours-mamata-banerjee-alleges-bjp-workers-attacked-dola-sen-during-abhisheks-convoy-assault/articleshow/136677120.cms",
-   "https://timesofindia.indiatimes.com/city/raipur/a-chattisgarh-govt-employee-dies-during-electricity-repair-work-united-india-insurance-pays-only-rs-5-lakh-against-rs-8-lakh-accident-cover-consumer-commission-orders-insurer-to-pay-remaining-rs-3-lakh-with-interest-and-compensation/articleshow/136675916.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/hdfc-bank-glitch-caused-duplicate-sms-alerts/articleshow/136677431.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/google-co-founder-sergey-brin-once-thought-he-was-the-next-steve-jobs-and-had-skydivers-jump-from-an-airship-now-says-thats-the-mistake-i-would-avoid/articleshow/136673873.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/how-hardik-pandyas-advice-helped-andhra-pacer-satyanarayana-raju-find-his-footing/articleshow/136676920.cms"
+   "https://timesofindia.indiatimes.com/india/she-was-lying-on-street-for-2-hours-mamata-banerjee-alleges-bjp-workers-attacked-dola-sen-during-abhisheks-convoy-assault/articleshow/136677120.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/defence/overhauled-an-32-aircraft-formally-handed-over-to-iaf/articleshow/136704522.cms",
@@ -4022,6 +4022,7 @@
    "article-71795730"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/13/brighton-everton-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/13/arsenal-bournemouth-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/13/sunderland-nottingham-forest-premier-league-match-report",
    "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
@@ -4740,6 +4741,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236775588",
    "https://www.hollywoodreporter.com/?p=1236775592",
    "https://www.hollywoodreporter.com/?p=1236774843",
    "https://www.hollywoodreporter.com/?p=1236775554",
@@ -5493,6 +5495,9 @@
    "https://indianexpress.com/?post_type=article&p=11002122"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/politics/bjp-revamps-key-national-committee-brings-in-j-p-nadda-and-raghav-chadha-126121300519_1.html",
+   "https://www.business-standard.com/politics/sanjay-kumar-jha-succeeds-nitish-kumar-as-national-president-of-jd-u-126121300672_1.html",
+   "https://www.business-standard.com/opinion/editorial/after-canada-trade-talks-india-should-consider-joining-the-cptpp-126121300875_1.html",
    "https://www.business-standard.com/opinion/columns/won-a-consumer-case-getting-paid-is-harder-as-legal-hurdles-mount-126121300475_1.html",
    "https://www.business-standard.com/markets/interviews/wealth-transition-earnings-key-themes-for-families-markets-rohit-sarin-126121300468_1.html",
    "https://www.business-standard.com/markets/news/project-jagrook-sebi-allocates-nearly-100-cr-for-investor-literacy-drive-126121300847_1.html",
@@ -5789,10 +5794,7 @@
    "https://www.business-standard.com/india-news/rectify-error-of-opposing-women-s-quota-bill-adityanath-tells-oppn-126121100371_1.html",
    "https://www.business-standard.com/content/specials/new-horizon-business-consultants-transforming-fmcg-brands-into-market-leaders-126120800816_1.html",
    "https://www.business-standard.com/world-news/gadi-eisenkot-ex-army-chief-who-ended-netanyahu-s-long-political-reign-126121100359_1.html",
-   "https://www.business-standard.com/companies/news/tata-motors-to-hike-commercial-vehicle-prices-by-up-to-2-from-january-2027-126121100383_1.html",
-   "https://www.business-standard.com/finance/news/cumulative-tax-gains-don-t-reveal-recent-monthly-drops-across-most-heads-126121100372_1.html",
-   "https://www.business-standard.com/education/news/up-police-recruitment-2026-upprpb-announces-2-954-constable-vacancies-registration-begins-nc-126121100364_1.html",
-   "https://www.business-standard.com/technology/tech-news/electronics-makers-rethink-product-features-rising-memory-component-costs-126121100367_1.html"
+   "https://www.business-standard.com/companies/news/tata-motors-to-hike-commercial-vehicle-prices-by-up-to-2-from-january-2027-126121100383_1.html"
   ]
  },
  "fails": {
@@ -5800,7 +5802,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 12,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 13,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
