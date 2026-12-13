@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797158777",
+   "https://www.aljazeera.com/?t=1797160381",
    "https://www.aljazeera.com/?t=1797158994",
    "https://www.aljazeera.com/?t=1797169074",
    "https://www.aljazeera.com/?t=1797165274",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796889372",
    "https://www.aljazeera.com/?t=1796881645",
    "https://www.aljazeera.com/?t=1796820630",
-   "https://www.aljazeera.com/?t=1796889812",
-   "https://www.aljazeera.com/?t=1796883704",
-   "https://www.aljazeera.com/?t=1796885976"
+   "https://www.aljazeera.com/?t=1796889812"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#0",
@@ -1220,6 +1220,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "f17e2408-f6bf-11f1-be3b-25a6301a1898",
    "ff8b3894-f6f9-11f1-8e9c-abba87cdaa1e",
    "86d5ea6a-f6fa-11f1-b26b-2be30fa15bb6",
    "6cb2ed1c-f6f1-11f1-a98b-7b4f918a753c",
@@ -1489,6 +1490,11 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71811026",
+   "article-71811011",
+   "article-71810507",
+   "article-71810567",
+   "article-71811029",
    "article-71811150",
    "article-71810877",
    "article-71810489",
@@ -1783,12 +1789,7 @@
    "article-71807324",
    "article-71807282",
    "article-71805150",
-   "article-71807294",
-   "article-71807299",
-   "article-71764984",
-   "article-71807122",
-   "article-71794899",
-   "article-71807181"
+   "article-71807294"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/property-prices-vs-salaries-why-young-indians-are-finding-homes-costlier-12458236#publisher=newsstand",
@@ -2093,6 +2094,10 @@
    "https://www.ndtv.com/india-news/pm-modi-congratulates-gadi-eisenkot-on-becoming-israel-new-prime-minister-12447710#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-govt-declares-public-holiday-on-december-14-for-final-day-of-guru-tegh-bahadur-shaheedi-diwas-101797171818155.html",
+   "https://www.hindustantimes.com/india-news/bengaluru-engineering-student-assaulted-twice-in-ragging-case-3-arrested-police-101797172018952.html",
+   "https://www.hindustantimes.com/india-news/flag-belongs-to-us-kannada-paksha-to-challenge-karnataka-s-state-flag-bill-101797171479436.html",
+   "https://www.hindustantimes.com/india-news/i-am-a-tamilian-says-rahul-gandhi-targets-bjp-over-delimitation-101797168981600.html",
    "https://www.hindustantimes.com/india-news/5-of-ncp-sp-10-mlas-write-to-fadnavis-seeking-entry-into-mahayuti-govt-101797167947563.html",
    "https://www.hindustantimes.com/india-news/algorithm-cannot-substitute-judicial-mind-sc-judge-vikram-nath-101797166199635.html",
    "https://www.hindustantimes.com/india-news/delhi-cancels-licences-of-2-establishments-over-food-safety-violations-during-wedding-season-inspections-101797164944201.html",
@@ -2388,13 +2393,10 @@
    "https://www.hindustantimes.com/india-news/andhra-pradesh-signs-pact-for-30-50-cheaper-medicines-equipment-101796899908715.html",
    "https://www.hindustantimes.com/india-news/gujarat-ats-busts-terror-recruitment-module-arrests-three-for-radicalising-youth-via-instagram-101796898521760.html",
    "https://www.hindustantimes.com/india-news/madhya-pradesh-cm-suspends-11-police-personnel-after-inaction-in-minors-rape-murder-case-101796896763122.html",
-   "https://www.hindustantimes.com/india-news/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga-in-all-languages-101796897896355.html",
-   "https://www.hindustantimes.com/india-news/45day-multi-state-probe-busts-international-drug-syndicate-rs-109-cr-narcotics-seized-12-held-101796897020358.html",
-   "https://www.hindustantimes.com/india-news/our-stand-vindicated-tamil-nadu-bjp-welcomes-sc-ruling-restricting-flag-hoisting-at-disputed-site-atop-madurai-hill-101796892897088.html",
-   "https://www.hindustantimes.com/india-news/west-bengal-moves-resolution-to-adopt-paschim-banga-as-state-name-101796894831555.html",
-   "https://www.hindustantimes.com/india-news/delhi-hc-denies-bail-to-rape-accused-who-demanded-car-money-to-marry-victim-101796893561942.html"
+   "https://www.hindustantimes.com/india-news/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga-in-all-languages-101796897896355.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-biotech-ceo-whose-father-grew-up-in-india-as-the-youngest-of-13-children-and-never-finished-college-set-up-a-us-scholarship-in-his-memory-it-helped-a-student-who-lost-grants-stay-in-college/articleshow/136702935.cms",
    "https://timesofindia.indiatimes.com/india/rahuls-veiled-warning-to-dmk-sparks-stalins-angry-response/articleshow/136702107.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-bride-relatives-vanish-hours-after-wedding-with-gold-motorcycle-grooms-family-suspects-drugging/articleshow/136700004.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/the-ro-ko-show-rohit-sharma-virat-kohli-break-sangakkara-jayawardenes-odi-partnership-record/articleshow/136701439.cms",
@@ -2693,8 +2695,7 @@
    "https://timesofindia.indiatimes.com/business/international-business/from-record-ipo-to-nasdaq-100-anthropic-to-join-tech-heavy-index-on-december-21/articleshow/136675546.cms",
    "https://timesofindia.indiatimes.com/india/if-it-doesnt-happen-it-doesnt-happen-imran-masood-warns-sp-over-alliance-says-congress-wont-wait-longer/articleshow/136675669.cms",
    "https://timesofindia.indiatimes.com/sports/chess/leave-the-rest-to-god-d-gukesh-reveals-details-of-eye-opening-call-with-virat-kohli/articleshow/136675113.cms",
-   "https://timesofindia.indiatimes.com/world/us/trump-signs-an-executive-order-seeking-tougher-state-laws-on-violent-crime-including-prosecuting-minors-as-adults-and-allowing-life-sentences-for-some-repeat-offenders-the-white-house-says/articleshow/136645114.cms",
-   "https://timesofindia.indiatimes.com/defence/international/radar-lock-mistaken-identity-what-may-have-caused-us-f-16-loss-near-hormuz/articleshow/136675285.cms"
+   "https://timesofindia.indiatimes.com/world/us/trump-signs-an-executive-order-seeking-tougher-state-laws-on-violent-crime-including-prosecuting-minors-as-adults-and-allowing-life-sentences-for-some-repeat-offenders-the-white-house-says/articleshow/136645114.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-flags-production-disruption-at-haryana-plants-after-suppliers-factory-fire/articleshow/136696124.cms",
@@ -2999,6 +3000,8 @@
    "https://economictimes.indiatimes.com/wealth/legal/will/after-30-years-of-suspension-employee-retired-employer-paid-rs-42-lakh-salary-pf-dues-but-he-sought-18-interest-on-arrears-gets-relief-in-sc/articleshow/136613805.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/delhi-gets-a-public-holiday-on-monday-december-14-for-guru-tegh-bahadur-shaheedi-diwas-what-s-open-and-what-s-closed-11797171312705.html",
+   "https://www.livemint.com/news/india/reliance-partners-with-time-for-time100-next-india-event-in-mumbai-attended-by-nita-ambani-what-does-the-deal-mean-11797170200642.html",
    "https://www.livemint.com/news/world/pm-modi-s-toronto-motorcade-halted-by-medical-emergency-what-happened-to-canadian-convoy-personnel-11797166782481.html",
    "https://www.livemint.com/news/jaipurs-new-railway-subway-how-a-special-construction-technique-prevents-waterlogging-during-rains-11797163924339.html",
    "https://www.livemint.com/news/trends/one-family-six-gold-medals-how-iit-alumnus-wife-and-two-daughters-made-powerlifting-history-at-andhra-championship-11797160982413.html",
@@ -3404,6 +3407,22 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#2",
+   "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo#2",
+   "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo#2",
+   "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#2",
+   "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo#3",
+   "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o#3",
+   "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo#3",
+   "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o#3",
+   "https://www.bbc.co.uk/iplayer/episode/m0035m4p#3",
+   "https://www.bbc.co.uk/sport/boxing/videos/cqlyk8p8k3njo#5",
+   "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o#5",
+   "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po#5",
+   "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o#5",
+   "https://www.bbc.co.uk/sport/football/videos/cr93042q48j8o#5",
+   "https://www.bbc.co.uk/sport/snooker/articles/cjdx17kd956yo#6",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cxm2mg433r6po#8",
    "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o#1",
    "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo#3",
    "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#3",
@@ -3687,23 +3706,7 @@
    "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#3",
    "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko#8",
    "https://www.bbc.co.uk/sport/cricket/videos/cm4gn53305ydo#8",
-   "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o#8",
-   "https://www.bbc.co.uk/sport/american-football/videos/cjkgkrxnv254o#8",
-   "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#8",
-   "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo#10",
-   "https://www.bbc.co.uk/sport/snooker/videos/c862p46lk71zo#10",
-   "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo#10",
-   "https://www.bbc.co.uk/sport/snooker/videos/cmx20ed97kkjo#10",
-   "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o#10",
-   "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo#8",
-   "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo#10",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo#2",
-   "https://www.bbc.co.uk/sport/boxing/videos/cmkg50ng9rwyo#3",
-   "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo#2",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cj3vg0k763veo#2",
-   "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o#2",
-   "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#2"
+   "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o#8"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71811168",
@@ -4008,6 +4011,7 @@
    "article-71794929"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl",
    "https://www.theguardian.com/football/blog/2026/dec/14/the-a-league-struggles-as-suburban-clubs-thrive-can-australian-football-afford-to-ignore-its-own-potential",
    "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football",
    "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
@@ -4717,6 +4721,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236774843",
    "https://www.hollywoodreporter.com/?p=1236775554",
    "https://www.hollywoodreporter.com/?p=1236775535",
    "https://www.hollywoodreporter.com/?p=1236775477",
@@ -5468,6 +5473,8 @@
    "https://indianexpress.com/?post_type=article&p=11002122"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html",
+   "https://www.business-standard.com/world-news/pope-leo-xiv-announces-1st-new-cardinals-adding-7-princes-of-the-church-126121300717_1.html",
    "https://www.business-standard.com/industry/news/india-canada-trade-deal-medtech-pharma-sectors-see-limited-gains-126121300602_1.html",
    "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
    "https://www.business-standard.com/budget/news/cii-pitches-expenditure-review-for-fy28-budget-ahead-of-pay-panel-hikes-126121300702_1.html",
@@ -5765,9 +5772,7 @@
    "https://www.business-standard.com/markets/commodities/gold-silver-slide-sharply-on-fears-of-further-us-interest-rate-hikes-126121100331_1.html",
    "https://www.business-standard.com/finance/personal-finance/bitcoin-in-2027-experts-predict-price-range-key-triggers-and-risks-126121100317_1.html",
    "https://www.business-standard.com/companies/news/reliance-industries-centre-settlement-krishna-godavari-basin-gas-dispute-126121100312_1.html",
-   "https://www.business-standard.com/markets/interviews/pricey-indian-stocks-vulnerable-to-higher-rates-spark-capital-s-rama-rao-126121100200_1.html",
-   "https://www.business-standard.com/markets/news/auto-stocks-outperform-eicher-motors-hits-new-tata-motors-pv-m-m-gain-2-126121100281_1.html",
-   "https://www.business-standard.com/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+   "https://www.business-standard.com/markets/interviews/pricey-indian-stocks-vulnerable-to-higher-rates-spark-capital-s-rama-rao-126121100200_1.html"
   ]
  },
  "fails": {
@@ -5775,6 +5780,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3
  }
 }
