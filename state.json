@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797141911",
+   "https://www.aljazeera.com/?t=1796631133",
    "https://www.aljazeera.com/?t=1797135815",
    "https://www.aljazeera.com/?t=1797143134",
    "https://www.aljazeera.com/?t=1797092863",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796855210",
    "https://www.aljazeera.com/?t=1796856845",
    "https://www.aljazeera.com/?t=1796842081",
-   "https://www.aljazeera.com/?t=1796849661",
-   "https://www.aljazeera.com/?t=1796853299",
-   "https://www.aljazeera.com/?t=1796854235"
+   "https://www.aljazeera.com/?t=1796849661"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo#3",
@@ -1453,6 +1453,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71810235",
    "article-71810196",
    "article-71810174",
    "article-71810106",
@@ -1751,8 +1752,7 @@
    "article-71805159",
    "article-71805385",
    "article-71804909",
-   "article-71804891",
-   "article-71804105"
+   "article-71804891"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/south/ys-sharmila-releases-2019-family-deal-accuses-brother-jagan-reddy-of-denying-property-share-12457091#publisher=newsstand",
@@ -2359,6 +2359,7 @@
    "https://www.hindustantimes.com/india-news/laljit-singh-bhullar-death-news-live-updates-punjab-half-day-state-mourning-amritsar-jail-cm-bhagwant-mann-aap-101796882881872.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/defence/news/no-one-should-doubt-pakistan-defence-minister-confirms-chinas-j-35-stealth-fighter-plan/articleshow/136696717.cms",
    "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-state-trials-weigh-in/articleshow/136696495.cms",
    "https://timesofindia.indiatimes.com/city/bhopal/14-year-old-girl-abducted-from-bhopal-gang-raped-in-shujalpur-seven-arrested/articleshow/136688805.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/mark-zuckerberg-and-priscilla-chan-expect-fourth-child-couple-donated-over-4-million-to-hawaii-hospital-providing-maternity-and-advanced-medical-care/articleshow/136651837.cms",
@@ -2657,10 +2658,13 @@
    "https://timesofindia.indiatimes.com/world/rest-of-world/must-discuss-foreign-interference-at-top-level-canadian-pm-mark-carney/articleshow/136670676.cms",
    "https://timesofindia.indiatimes.com/sports/chess/gukesh-reveals-how-virat-kohlis-eye-opening-advice-helped-him-during-tough-times/articleshow/136670611.cms",
    "https://timesofindia.indiatimes.com/science/discovery/two-australian-labradors-once-trained-to-detect-covid-19-are-now-using-their-noses-to-protect-historical-artefacts-from-insects-since-2023-they-have-screened-more-than-25000-items-in-a-government-storage-facility/articleshow/136625559.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/married-young-and-struggling-to-support-her-family-she-took-to-selling-pickles-on-a-bicycle-how-padma-shri-awardee-kisan-chachi-transformed-the-lives-of-over-300-rural-women/articleshow/136646185.cms",
-   "https://timesofindia.indiatimes.com/india/you-must-be-missing-masala-chai-filter-coffee-pm-modi-addresses-indian-diaspora-in-toronto-top-quotes/articleshow/136670329.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/married-young-and-struggling-to-support-her-family-she-took-to-selling-pickles-on-a-bicycle-how-padma-shri-awardee-kisan-chachi-transformed-the-lives-of-over-300-rural-women/articleshow/136646185.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/transportation/railways/ashwini-vaishnaw-says-indian-railways-will-add-more-trains-manufacture-12000-non-ac-coaches-to-benefit-poor-and-middle-class-passengers/articleshow/136695903.cms",
+   "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/jailed-preacher-gangsters-wife-and-jailbreak-convict-voters-in-punjabs-border-districts-look-beyond-the-familiar/articleshow/136696229.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/fii-sell-rs-1500-crore-worth-of-indian-shares-last-week-will-falling-oil-prices-offer-a-year-end-reprieve/articleshow/136694678.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/from-election-day-petition-to-vindication-ongcs-13-year-gas-migrationbattle-ends-with-rs-16371-cr-reliance-settlement/articleshow/136696056.cms",
    "https://economictimes.indiatimes.com/news/new-updates/bengaluru-vs-delhi-what-does-a-rs-50-lakh-salary-get-you-viral-post-compares-rent-traffic-weather-and-lifestyle/articleshow/136693695.cms",
    "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-calendar-carlsberg-svatantra-microfin-to-lead-rs-5000-crore-plus-fundraising-week/articleshow/136695430.cms",
@@ -2956,11 +2960,7 @@
    "https://economictimes.indiatimes.com/news/india/ed-attaches-rs-1414-cr-assets-linked-to-businessman-valia-in-yes-bank-money-laundering-case/articleshow/136618353.cms",
    "https://economictimes.indiatimes.com/news/defence/delhi-to-lahore-in-3-minutes-india-developing-faster-than-brahmos-missile-that-could-destory-any-target-in-pakistan-in-less-than-10-minutes/articleshow/136616939.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/delimitation-bill-congress-cwc-accuses-modi-govt-of-conspiracy-against-democracy-flags-sc/st-obc-concerns/articleshow/136618310.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/khan-sir-accident-what-happened-to-the-popular-educator-and-youtuber-who-met-with-a-accident-and-crictically-injured-in-bihar/articleshow/136617905.cms",
-   "https://economictimes.indiatimes.com/industry/cons-products/fmcg/nestle-identifies-unauthorised-access-to-company-data-including-employee-information/articleshow/136617723.cms",
-   "https://economictimes.indiatimes.com/news/india/telangana-advises-temporary-suspension-of-toddy-tapping-sale-in-nipah-affected-districts/articleshow/136617675.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/real-estate-crash-started-in-bangalore-social-media-claims-top-developers-from-prestige-to-nambiar-offer-huge-discounts-and-flexible-payment-plans-as-resale-opportunities-increase/articleshow/136617179.cms",
-   "https://economictimes.indiatimes.com/wealth/legal/will/bank-pays-rs-1-47-crore-to-senior-citizen-as-settlement-of-dispute-regarding-10-55-fd-investment-know-why-bombay-hc-allowed-this-settlement/articleshow/136617131.cms"
+   "https://economictimes.indiatimes.com/news/new-updates/khan-sir-accident-what-happened-to-the-popular-educator-and-youtuber-who-met-with-a-accident-and-crictically-injured-in-bihar/articleshow/136617905.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/up-school-holiday-on-december-14-are-colleges-banks-govt-offices-shut-on-monday-all-you-need-to-know-11797144288039.html",
@@ -3652,6 +3652,8 @@
    "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#16"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71810267",
+   "article-71810254",
    "article-71810241",
    "article-71810218",
    "article-71810170",
@@ -3949,11 +3951,10 @@
    "article-71794072",
    "article-71794053",
    "article-71794041",
-   "article-71794027",
-   "article-71792958",
-   "article-71792138"
+   "article-71794027"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
    "https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis",
    "https://www.theguardian.com/football/2026/dec/12/ghosts-of-1972-are-knocking-as-spooked-united-face-a-palace-side-showing-signs-of-life",
    "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
@@ -5399,6 +5400,7 @@
    "https://indianexpress.com/?post_type=article&p=11001876"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/news/mutual-fund-lite-tax-clarity-cbdt-scheme-migration-capital-gains-126121300343_1.html",
    "https://www.business-standard.com/economy/news/india-secures-canada-fdi-commitment-significantly-above-efta-s-100-billion-126121300320_1.html",
    "https://www.business-standard.com/world-news/ai-bust-fears-grab-xi-s-attention-as-china-braces-for-us-spending-fallout-126121300328_1.html",
    "https://www.business-standard.com/companies/news/sc-liberty-to-reapproach-nclat-cannot-extend-ibc-appeal-beyond-45-days-126121300272_1.html",
@@ -5697,8 +5699,7 @@
    "https://www.business-standard.com/external-affairs-defence-security/news/india-czech-republic-elevate-ties-to-strategic-level-target-triple-trade-126121100019_1.html",
    "https://www.business-standard.com/markets/news/tech-charts-derivatives-data-hint-at-bearish-bias-for-nifty-analysts-126121100090_1.html",
    "https://www.business-standard.com/world-news/uk-imposes-first-blanket-visa-ban-on-eritreans-over-deportation-row-126121000897_1.html",
-   "https://www.business-standard.com/world-news/gadi-eisenkot-sworn-in-as-israel-pm-netanyahu-ousted-after-confidence-vote-126121100043_1.html",
-   "https://www.business-standard.com/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html"
+   "https://www.business-standard.com/world-news/gadi-eisenkot-sworn-in-as-israel-pm-netanyahu-ousted-after-confidence-vote-126121100043_1.html"
   ]
  },
  "fails": {
@@ -5706,7 +5707,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
-  "https://indianexpress.com/feed/": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
+  "https://indianexpress.com/feed/": 3
  }
 }
