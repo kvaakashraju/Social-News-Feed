@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797167241",
+   "https://www.aljazeera.com/?t=1797157781",
    "https://www.aljazeera.com/?t=1797158064",
    "https://www.aljazeera.com/?t=1797170716",
    "https://www.aljazeera.com/?t=1797172999",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796897411",
    "https://www.aljazeera.com/?t=1796896979",
    "https://www.aljazeera.com/?t=1796896529",
-   "https://www.aljazeera.com/?t=1796710277",
-   "https://www.aljazeera.com/?t=1796890817",
-   "https://www.aljazeera.com/?t=1796885350"
+   "https://www.aljazeera.com/?t=1796710277"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#0",
@@ -507,6 +507,8 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/as-trump-welcomes-russia-to-g20-zelenskyy-appeals-to-ukraine-s-allies/a-80212564?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/zelenskyy-urges-allies-not-to-embrace-russia-as-attacks-continue/a-80212564?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf",
@@ -1491,6 +1493,10 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71810946",
+   "article-71811326",
+   "article-71811305",
+   "article-71811427",
    "article-71810702",
    "article-71811231",
    "article-71811148",
@@ -1786,11 +1792,7 @@
    "article-71807632",
    "article-71807618",
    "article-71807524",
-   "article-71807594",
-   "article-71807418",
-   "article-71805615",
-   "article-71807601",
-   "article-71807527"
+   "article-71807594"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/pepsico-aims-to-double-india-business-in-5-years-commits-rs-5-700-crore-investment-by-2030-12458668#publisher=newsstand",
@@ -2095,6 +2097,8 @@
    "https://www.ndtv.com/world-news/anviksha-canada-2026-canadian-mp-shuvaloy-majumdar-backs-india-trade-pact-calls-for-immigration-reset-12447811#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/pm-modi-us-visit-live-updates-2026-miami-g20-summit-donald-trump-bilateral-meet-tim-cook-india-us-trade-deal-latest-news-101797169959586.html",
+   "https://www.hindustantimes.com/india-news/missing-photographer-found-dead-2-days-after-boat-capsizes-during-photoshoot-in-keralam-101797175740147.html",
    "https://www.hindustantimes.com/india-news/india-canada-trade-agreement-cepa-to-help-exporters-diversify-amid-us-tariff-uncertainty-experts-101797174368926.html",
    "https://www.hindustantimes.com/india-news/anant-singh-claims-daughter-shivangis-instagram-account-hacked-amid-rumours-about-her-marriage-101797168909607.html",
    "https://www.hindustantimes.com/india-news/jaishankar-congratulates-israel-s-new-foreign-minister-discusses-bilateral-ties-101797173159258.html",
@@ -2392,11 +2396,14 @@
    "https://www.hindustantimes.com/india-news/three-wild-born-cheetah-cubs-at-mp-s-kuno-declared-dead-a-week-after-going-missing-101796901350025.html",
    "https://www.hindustantimes.com/india-news/allahabad-hc-orders-withdrawal-of-noida-dm-medha-roopams-nsa-detention-powers-highest-degree-derision-journalist-satyam-verma-101796900672911.html",
    "https://www.hindustantimes.com/india-news/delhi-police-stop-10-cyber-fraud-attempts-across-6-states-prevent-additional-losses-of-5-35-crore-101796898783971.html",
-   "https://www.hindustantimes.com/india-news/pooja-darshan-aashirwad-posters-outside-sp-headquarters-after-akhilesh-yadavs-ayodhya-visit-101796900579690.html",
-   "https://www.hindustantimes.com/india-news/courts-not-playground-for-political-battles-sc-tells-rivals-reserves-order-on-revanth-reddy-plea-101796900448902.html",
-   "https://www.hindustantimes.com/india-news/andhra-pradesh-signs-pact-for-30-50-cheaper-medicines-equipment-101796899908715.html"
+   "https://www.hindustantimes.com/india-news/pooja-darshan-aashirwad-posters-outside-sp-headquarters-after-akhilesh-yadavs-ayodhya-visit-101796900579690.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/india-is-a-hindu-nation-rss-chief-mohan-bhagwat-calls-for-social-unity-and-discipline/articleshow/136704361.cms",
+   "https://timesofindia.indiatimes.com/world/europe/unease-and-speculation-serbia-boosts-security-after-factory-blasts-hint-sabotage/articleshow/136704822.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/womens-u19-asia-cup-india-crush-pakistan-by-99-runs-to-storm-into-semifinals/articleshow/136702112.cms",
+   "https://timesofindia.indiatimes.com/world/us/claviculars-7-million-mansion-controversy-takes-a-new-turn-as-landlord-drops-lawsuit-over-alleged-damage-influencer-still-faces-separate-rape-charges/articleshow/136703935.cms",
+   "https://timesofindia.indiatimes.com/city/lucknow/after-52-years-2500-hearings-and-a-dispute-that-outlasted-the-original-litigants-two-families-in-ups-amroha-finally-agree-to-split-a-500-square-yard-house-equally/articleshow/136704382.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/class-is-permanent-anushka-sharmas-special-message-for-virat-kohli-after-record-breaking-century/articleshow/136703228.cms",
    "https://timesofindia.indiatimes.com/world/us/a-california-man-recovered-about-20-million-in-an-asbestos-lawsuit-and-left-his-father-375000-through-a-family-trust-his-widow-sought-the-money-back-after-a-legal-challenge-and-judges-reopened-the-dispute/articleshow/136703782.cms",
    "https://timesofindia.indiatimes.com/india/gaddar-smeared-on-bjp-mps-house-amid-up-ministers-quota-demand-for-nishads/articleshow/136704378.cms",
@@ -2691,12 +2698,7 @@
    "https://timesofindia.indiatimes.com/india/wanted-to-name-abdul-ghaffar-khan-rajendra-pal-gautam-apologises-for-jinnah-ji-remark-again/articleshow/136676927.cms",
    "https://timesofindia.indiatimes.com/business/india-business/bengaluru-couple-pay-rs-1-68-crore-for-flat-to-begin-with-but-allege-delayed-possession-they-accept-rs-7-5-lakh-under-settlement-deed-with-builder-only-to-discover-construction-defects-after-moving-in-karnataka-real-estate-appellate-tribunal-upholds-rs-6-lakh-compensation/articleshow/136649245.cms",
    "https://timesofindia.indiatimes.com/world/canada/two-canadian-ranches-had-an-old-fence-in-the-wrong-place-for-more-than-60-years-a-judge-has-allowed-the-rightful-owners-to-reclaim-the-disputed-land-while-preserving-their-neighbours-water-access/articleshow/136633150.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-children-who-constantly-ask-why-may-be-developing-an-important-life-skill-how-curiosity-questioning-and-independent-thinking-contribute-to-cognitive-development/articleshow/136657237.cms",
-   "https://timesofindia.indiatimes.com/defence/news/sher-roars-from-amethi-india-makes-first-100-indigenous-ak-203-rifle/articleshow/136676176.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-ex-wife-mackenzie-scott-who-sold-half-of-her-amazon-shares-donates-20-million-to-heard-museum-largest-private-nonprofit-in-the-world-dedicated-to-american-indian-art-joins-countless-people-who-have-/articleshow/136675975.cms",
-   "https://timesofindia.indiatimes.com/india/modern-day-muslim-league-bjp-targets-congress-over-jinnah-remark-at-rahul-gandhis-mathura-rally/articleshow/136675858.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/all-sports-should-grow-in-india-if-we-really-talk-about-hosting-olympics-kapil-dev/articleshow/136675901.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/i-could-not-afford-to-buy-him-a-new-bat-he-works-as-a-security-guard-at-arun-jaitley-stadium-once-struggled-to-buy-his-sons-cricket-equipment-now-brijpal-singhs-15-year-old-son-has-made-delhi-under-16-debut/articleshow/136675426.cms"
+   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-children-who-constantly-ask-why-may-be-developing-an-important-life-skill-how-curiosity-questioning-and-independent-thinking-contribute-to-cognitive-development/articleshow/136657237.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/piyush-goyal-joins-pm-modi-on-us-visit-amid-india-us-trade-deal-announcement-hopes/articleshow/136703685.cms",
@@ -3001,6 +3003,7 @@
    "https://economictimes.indiatimes.com/wealth/invest/icici-bank-hikes-fd-interest-rates-by-up-to-45-bps-senior-citizens-get-7-5-as-highest-rate/articleshow/136624172.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/delhi-protest-pensioners-govt-employees-from-28-states-gather-at-ramlila-maidan-what-are-their-demands-check-list-11797173563761.html",
    "https://www.livemint.com/news/world/the-kerala-story-faces-legal-trouble-in-australia-why-did-a-tribunal-rule-against-two-cinema-chains-11797174869223.html",
    "https://www.livemint.com/news/accenture-withdraws-22-23-lpa-iit-job-offers-what-triggered-the-online-assessment-malpractice-row-what-is-the-case-11797173578389.html",
    "https://www.livemint.com/news/india/delhi-gets-a-public-holiday-on-monday-december-14-for-guru-tegh-bahadur-shaheedi-diwas-what-s-open-and-what-s-closed-11797171312705.html",
@@ -3236,6 +3239,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1566876.html",
    "https://www.cricinfo.com/ci/content/story/1566871.html",
    "https://www.cricinfo.com/ci/content/story/1566176.html",
    "https://www.cricinfo.com/ci/content/story/1566839.html",
@@ -3411,6 +3415,18 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o#0",
+   "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#1",
+   "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo#2",
+   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#2",
+   "https://www.bbc.co.ukundefined/#2",
+   "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo#6",
+   "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo#6",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cmdx17y99g6lo#6",
+   "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#8",
+   "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#8",
+   "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o#8",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo#8",
    "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o#1",
    "https://www.bbc.co.uk/iplayer/episode/m0035lly#1",
    "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o#6",
@@ -3698,21 +3714,10 @@
    "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo#14",
    "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo#0",
    "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po#2",
-   "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#7",
-   "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko#1",
-   "https://www.bbc.co.uk/news/articles/ckreglqz01e2o#2",
-   "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo#2",
-   "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo#5",
-   "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#5",
-   "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o#7",
-   "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo#0",
-   "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo#3",
-   "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo#3",
-   "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo#10",
-   "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko#10"
+   "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71811493",
    "article-71811267",
    "article-71811398",
    "article-71811475",
@@ -4011,8 +4016,7 @@
    "article-71795683",
    "article-71795582",
    "article-71795501",
-   "article-71795404",
-   "article-71795347"
+   "article-71795404"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
@@ -4166,6 +4170,8 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236973337",
+   "https://variety.com/?p=1236973381",
    "https://variety.com/?p=1236973375",
    "https://variety.com/?p=1236965954",
    "https://variety.com/?p=1236973362",
@@ -5478,6 +5484,8 @@
    "https://indianexpress.com/?post_type=article&p=11002122"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/statsguru-human-development-index-milestone-masks-widening-spending-gap-126121300822_1.html",
+   "https://www.business-standard.com/opinion/columns/india-eu-free-trade-agreement-from-market-access-to-shared-prosperity-126121300810_1.html",
    "https://www.business-standard.com/finance/news/bajaj-finance-shriram-finance-raise-fd-rates-by-up-to-40-basis-points-126121300797_1.html",
    "https://www.business-standard.com/economy/news/india-canada-agree-on-annual-summits-sign-pacts-for-cepa-implementation-126121300752_1.html",
    "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html",
@@ -5775,9 +5783,7 @@
    "https://www.business-standard.com/markets/news/shilpa-medicare-shares-up-4-after-arm-inks-pact-with-fujifilm-and-itochu-126121100348_1.html",
    "https://www.business-standard.com/companies/news/tvs-family-feud-venu-srinivasan-son-reject-mediation-in-property-dispute-126121100332_1.html",
    "https://www.business-standard.com/india-news/ec-reconstitutes-panel-to-review-ecinet-s-compliance-with-legal-provisions-126121100274_1.html",
-   "https://www.business-standard.com/india-news/fcra-amendment-bill-can-ngos-lose-property-if-their-registration-lapses-126121100333_1.html",
-   "https://www.business-standard.com/markets/commodities/gold-silver-slide-sharply-on-fears-of-further-us-interest-rate-hikes-126121100331_1.html",
-   "https://www.business-standard.com/finance/personal-finance/bitcoin-in-2027-experts-predict-price-range-key-triggers-and-risks-126121100317_1.html"
+   "https://www.business-standard.com/india-news/fcra-amendment-bill-can-ngos-lose-property-if-their-registration-lapses-126121100333_1.html"
   ]
  },
  "fails": {
@@ -5785,6 +5791,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 7
+  "https://indianexpress.com/feed/": 8
  }
 }
