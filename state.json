@@ -3451,6 +3451,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#0",
+   "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#0",
    "https://www.bbc.co.uk/iplayer/episode/m0035lq3#0",
    "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko#0",
    "https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo#3",
@@ -3748,9 +3750,7 @@
    "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o#6",
    "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o#2",
    "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#6",
-   "https://www.bbc.co.uk/news/articles/c6e9k73r9243o#8",
-   "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o#4",
-   "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do#9"
+   "https://www.bbc.co.uk/news/articles/c6e9k73r9243o#8"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71811741",
@@ -4055,6 +4055,7 @@
    "article-71796051"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
    "https://www.theguardian.com/football/2026/dec/13/manchester-city-chelsea-arsenal-premier-league-title-race",
    "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting",
    "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
@@ -5867,6 +5868,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
