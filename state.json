@@ -512,6 +512,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eisenkot-government-seeks-reset-of-israel-s-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf",
@@ -878,6 +879,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
    "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system",
    "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
    "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
@@ -1176,8 +1178,7 @@
    "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
    "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
    "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-   "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
-   "https://www.theguardian.com/uk-news/2026/dec/09/cardiff-anthony-joshua-tyson-fury-fight-boxing"
+   "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
@@ -1236,6 +1237,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "7108b096-f745-11f1-96b0-41d21db0591c",
    "89c8673c-f733-11f1-93dc-4d7764b62b1f",
    "badf6d4c-f734-11f1-ad45-4f2b5b6001d0",
    "01b58010-f70f-11f1-8529-ad5b8fe82d5f",
@@ -3451,6 +3453,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo#9",
+   "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#12",
    "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#0",
    "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#0",
    "https://www.bbc.co.uk/iplayer/episode/m0035lq3#0",
@@ -3748,9 +3752,7 @@
    "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo#2",
    "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo#3",
    "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o#6",
-   "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o#2",
-   "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#6",
-   "https://www.bbc.co.uk/news/articles/c6e9k73r9243o#8"
+   "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71811741",
@@ -5868,7 +5870,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 4
  }
 }
