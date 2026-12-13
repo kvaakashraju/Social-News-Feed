@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797172641",
    "https://www.aljazeera.com/?t=1797158777",
    "https://www.aljazeera.com/?t=1797160381",
    "https://www.aljazeera.com/?t=1797158994",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796885350",
    "https://www.aljazeera.com/?t=1796889372",
    "https://www.aljazeera.com/?t=1796881645",
-   "https://www.aljazeera.com/?t=1796820630",
-   "https://www.aljazeera.com/?t=1796889812"
+   "https://www.aljazeera.com/?t=1796820630"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#0",
@@ -1220,6 +1220,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "4ddaf266-f6fd-11f1-b2ae-918e774509fe",
    "f17e2408-f6bf-11f1-be3b-25a6301a1898",
    "ff8b3894-f6f9-11f1-8e9c-abba87cdaa1e",
    "86d5ea6a-f6fa-11f1-b26b-2be30fa15bb6",
@@ -1490,6 +1491,16 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71811166",
+   "article-71811111",
+   "article-71810322",
+   "article-71810937",
+   "article-71811114",
+   "article-71810836",
+   "article-71810995",
+   "article-71810862",
+   "article-71739047",
+   "article-71810974",
    "article-71811026",
    "article-71811011",
    "article-71810507",
@@ -1779,17 +1790,7 @@
    "article-71807434",
    "article-71807446",
    "article-71807452",
-   "article-71807449",
-   "article-71807403",
-   "article-71807271",
-   "article-71807395",
-   "article-71807409",
-   "article-71807325",
-   "article-71804461",
-   "article-71807324",
-   "article-71807282",
-   "article-71805150",
-   "article-71807294"
+   "article-71807449"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/property-prices-vs-salaries-why-young-indians-are-finding-homes-costlier-12458236#publisher=newsstand",
@@ -2396,6 +2397,11 @@
    "https://www.hindustantimes.com/india-news/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga-in-all-languages-101796897896355.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-police-probe-viral-dog-meat-video-register-fir-against-2-men-after-animals-body-is-found-cut-into-pieces-in-uttam-nagar/articleshow/136703134.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/china-summons-top-us-automakers-over-americas-connected-vehicle-security-bill-on-which-gm-ceo-sent-thanks-message-to-the-us-lawmakers-toyota-a-memo-to-its-dealers/articleshow/136702056.cms",
+   "https://timesofindia.indiatimes.com/world/uk/a-british-homeowner-won-a-ruling-in-may-cancelling-legal-charges-on-his-property-over-unpaid-council-tax-seven-months-later-a-judge-has-reinstated-the-charges-and-revived-the-councils-bid-to-sell-his-home/articleshow/136702034.cms",
+   "https://timesofindia.indiatimes.com/world/us/entire-police-force-resigns-in-oklahoma-after-bodycam-shows-officer-pepper-spraying-and-tasering-70-year-old-woman-during-traffic-stop-fbi-investigation-underway/articleshow/136702287.cms",
+   "https://timesofindia.indiatimes.com/world/uk/in-2023-seila-levi-was-ordered-to-pay-her-ex-husband-440000-in-their-divorce-three-years-later-the-court-of-appeal-upheld-reopening-the-settlement-after-he-was-found-to-have-concealed-a-business-fund-worth-more-than-1-2-million/articleshow/136702175.cms",
    "https://timesofindia.indiatimes.com/world/us/an-indian-origin-biotech-ceo-whose-father-grew-up-in-india-as-the-youngest-of-13-children-and-never-finished-college-set-up-a-us-scholarship-in-his-memory-it-helped-a-student-who-lost-grants-stay-in-college/articleshow/136702935.cms",
    "https://timesofindia.indiatimes.com/india/rahuls-veiled-warning-to-dmk-sparks-stalins-angry-response/articleshow/136702107.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-bride-relatives-vanish-hours-after-wedding-with-gold-motorcycle-grooms-family-suspects-drugging/articleshow/136700004.cms",
@@ -2690,14 +2696,11 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/mercor-has-reportedly-lost-google-one-of-its-largest-customers-and-the-reason-is-china-billionaire-ceo-says-not-us/articleshow/136675558.cms",
    "https://timesofindia.indiatimes.com/science/discovery/scientists-used-ai-to-compare-the-faces-of-1822-celebrity-couples-and-found-that-partners-who-look-alike-are-no-more-likely-to-last-and-married-stars-looked-no-more-similar-than-those-who-were-not-married/articleshow/136647656.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-woman-invests-rs-9-07-lakh-after-whatsapp-messages-promise-daily-commissions-through-meesho-app-platform-displays-rs-16-34-lakh-returns-but-blocks-withdrawals-consumer-commission-orders-refund-with-9-interest/articleshow/136675210.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-salary-and-pension-hikes-could-cost-centre-0-4-0-6-of-gdp-in-fy28-icra-estimates-impact-assuming-30-40-hike-in-salaries-and-pensions-with-18-months-of-arrears-adding-to-the-bill/articleshow/136629547.cms",
-   "https://timesofindia.indiatimes.com/india/will-meet-you-soon-amit-shah-calls-sharad-pawar-to-wish-him-on-birthday-watch/articleshow/136675644.cms",
-   "https://timesofindia.indiatimes.com/business/international-business/from-record-ipo-to-nasdaq-100-anthropic-to-join-tech-heavy-index-on-december-21/articleshow/136675546.cms",
-   "https://timesofindia.indiatimes.com/india/if-it-doesnt-happen-it-doesnt-happen-imran-masood-warns-sp-over-alliance-says-congress-wont-wait-longer/articleshow/136675669.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/leave-the-rest-to-god-d-gukesh-reveals-details-of-eye-opening-call-with-virat-kohli/articleshow/136675113.cms",
-   "https://timesofindia.indiatimes.com/world/us/trump-signs-an-executive-order-seeking-tougher-state-laws-on-violent-crime-including-prosecuting-minors-as-adults-and-allowing-life-sentences-for-some-repeat-offenders-the-white-house-says/articleshow/136645114.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-salary-and-pension-hikes-could-cost-centre-0-4-0-6-of-gdp-in-fy28-icra-estimates-impact-assuming-30-40-hike-in-salaries-and-pensions-with-18-months-of-arrears-adding-to-the-bill/articleshow/136629547.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/udaipur-violence-section-163-imposed-mobile-internet-suspended-for-24-hours-over-20-year-old-rahul-gayaris-killing/articleshow/136703742.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/railways/superfast-namo-bharat-trains-win-over-delhi-meerut-commuters-5-stops-50-minute-journeys-and-up-to-12-minutes-saved/articleshow/136703172.cms",
    "https://economictimes.indiatimes.com/industry/auto/auto-news/maruti-suzuki-flags-production-disruption-at-haryana-plants-after-suppliers-factory-fire/articleshow/136696124.cms",
    "https://economictimes.indiatimes.com/news/new-updates/udaipur-murder-police-arrest-4-detain-minor-after-road-rage-killing-triggers-arson-stone-pelting/articleshow/136699970.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/m-k-stalin-hits-back-at-rahul-gandhi-over-betrayal-charge-defends-dmks-stand-on-delimitation/articleshow/136700874.cms",
@@ -2995,9 +2998,7 @@
    "https://economictimes.indiatimes.com/world/us/gold-price-forecast-today-gold-rate-swings-after-fed-hike-as-us-cpi-could-decide-whether-it-clears-3870-or-slides-again/articleshow/136623209.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/singapores-changi-airport-data-breach-exposes-1-7-million-passengers-data/articleshow/136624540.cms",
    "https://economictimes.indiatimes.com/wealth/invest/icici-bank-hikes-fd-interest-rates-by-up-to-45-bps-senior-citizens-get-7-5-as-highest-rate/articleshow/136624172.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/income-tax-data-of-ppf-ssy-account-holders-to-be-shared-with-dea-does-cbdts-latest-order-have-impact-on-small-savings-schemes-investors/articleshow/136620076.cms",
-   "https://economictimes.indiatimes.com/wealth/save/cghs-mandatory-enrolment-rule-clarified-government-gives-relief-to-employees-living-outside-notified-cghs-areas/articleshow/136613194.cms",
-   "https://economictimes.indiatimes.com/wealth/legal/will/after-30-years-of-suspension-employee-retired-employer-paid-rs-42-lakh-salary-pf-dues-but-he-sought-18-interest-on-arrears-gets-relief-in-sc/articleshow/136613805.cms"
+   "https://economictimes.indiatimes.com/wealth/tax/income-tax-data-of-ppf-ssy-account-holders-to-be-shared-with-dea-does-cbdts-latest-order-have-impact-on-small-savings-schemes-investors/articleshow/136620076.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/delhi-gets-a-public-holiday-on-monday-december-14-for-guru-tegh-bahadur-shaheedi-diwas-what-s-open-and-what-s-closed-11797171312705.html",
@@ -3233,6 +3234,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1566871.html",
    "https://www.cricinfo.com/ci/content/story/1566176.html",
    "https://www.cricinfo.com/ci/content/story/1566839.html",
    "https://www.cricinfo.com/ci/content/story/1566831.html",
@@ -3407,6 +3409,9 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#1",
+   "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#6",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cmdx17y99g6lo#15",
    "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#2",
    "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo#2",
    "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo#2",
@@ -3703,12 +3708,10 @@
    "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no#2",
    "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo#5",
    "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#7",
-   "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#3",
-   "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko#8",
-   "https://www.bbc.co.uk/sport/cricket/videos/cm4gn53305ydo#8",
-   "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o#8"
+   "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro#3"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71810890",
    "article-71811168",
    "article-71811134",
    "article-71811046",
@@ -4007,8 +4010,7 @@
    "article-71795403",
    "article-71794671",
    "article-71795363",
-   "article-71794586",
-   "article-71794929"
+   "article-71794586"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl",
@@ -5473,6 +5475,7 @@
    "https://indianexpress.com/?post_type=article&p=11002122"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/india-canada-agree-on-annual-summits-sign-pacts-for-cepa-implementation-126121300752_1.html",
    "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html",
    "https://www.business-standard.com/world-news/pope-leo-xiv-announces-1st-new-cardinals-adding-7-princes-of-the-church-126121300717_1.html",
    "https://www.business-standard.com/industry/news/india-canada-trade-deal-medtech-pharma-sectors-see-limited-gains-126121300602_1.html",
@@ -5771,8 +5774,7 @@
    "https://www.business-standard.com/india-news/fcra-amendment-bill-can-ngos-lose-property-if-their-registration-lapses-126121100333_1.html",
    "https://www.business-standard.com/markets/commodities/gold-silver-slide-sharply-on-fears-of-further-us-interest-rate-hikes-126121100331_1.html",
    "https://www.business-standard.com/finance/personal-finance/bitcoin-in-2027-experts-predict-price-range-key-triggers-and-risks-126121100317_1.html",
-   "https://www.business-standard.com/companies/news/reliance-industries-centre-settlement-krishna-godavari-basin-gas-dispute-126121100312_1.html",
-   "https://www.business-standard.com/markets/interviews/pricey-indian-stocks-vulnerable-to-higher-rates-spark-capital-s-rama-rao-126121100200_1.html"
+   "https://www.business-standard.com/companies/news/reliance-industries-centre-settlement-krishna-godavari-basin-gas-dispute-126121100312_1.html"
   ]
  },
  "fails": {
@@ -5780,6 +5782,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4
  }
 }
