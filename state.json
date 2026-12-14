@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797216659",
    "https://www.aljazeera.com/?t=1797205767",
    "https://www.aljazeera.com/?t=1797214075",
    "https://www.aljazeera.com/?t=1797213876",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796914757",
    "https://www.aljazeera.com/?t=1796914234",
    "https://www.aljazeera.com/?t=1796912680",
-   "https://www.aljazeera.com/?t=1796919716",
-   "https://www.aljazeera.com/?t=1796913933"
+   "https://www.aljazeera.com/?t=1796919716"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro#0",
@@ -521,6 +521,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf",
@@ -819,8 +820,7 @@
    "https://www.dw.com/en/controversial-kinship-from-colonial-rule-to-the-holocaust/a-79902228?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-electrification-is-the-climate-game-changer-we-need/a-79615979?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/will-australia-push-for-fossil-fuel-exit-at-un-talks/a-79782066?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-malnutrition-can-go-unnoticed-and-what-that-means-for-our-health/a-79871016?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/iran-war-oil-shock-drives-dip-in-global-emissions-study-shows/a-79905937?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/why-malnutrition-can-go-unnoticed-and-what-that-means-for-our-health/a-79871016?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168986",
@@ -888,6 +888,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2026/dec/14/teenager-in-australia-pleads-guilty-foxtrot-criminal-network-sweden-ntwnfb",
    "https://www.theguardian.com/australia-news/2026/dec/14/victoria-election-final-seats-count-coalition-secures-majority-in-history-labor-wiped-out",
    "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
    "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
@@ -1186,8 +1187,7 @@
    "https://www.theguardian.com/us-news/2026/dec/09/douglas-carter-utah-murder-conviction-overturned",
    "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
    "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
-   "https://www.theguardian.com/uk-news/2026/dec/09/john-healey-pledges-cut-cost-multibillion-houses-of-parliament-repairs",
-   "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls"
+   "https://www.theguardian.com/uk-news/2026/dec/09/john-healey-pledges-cut-cost-multibillion-houses-of-parliament-repairs"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
@@ -1530,6 +1530,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71812671",
    "article-71812653",
    "article-71812632",
    "article-71812634",
@@ -1828,8 +1829,7 @@
    "article-71808179",
    "article-71807933",
    "article-71808053",
-   "article-71807872",
-   "article-71807712"
+   "article-71807872"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/microsoft-azure-outage-indigo-systems-up-and-running-affected-passengers-to-get-full-refund-12459735#publisher=newsstand",
@@ -2436,6 +2436,7 @@
    "https://www.hindustantimes.com/india-news/west-bengal-ratifies-delimitation-bill-suvendu-adhikari-plans-new-assembly-campus-for-441-mlas-101796921452096.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-woman-pays-rs-1-3-lakh-through-a-loan-for-65-weight-loss-sessions-quits-after-10-saying-she-saw-no-results-consumer-commission-calls-clinics-no-refund-clause-unfair-orders-rs-1-lakh-refund-with-9-interest-and-rs-5000-costs/articleshow/136713800.cms",
    "https://timesofindia.indiatimes.com/world/china/snow-covered-rubble-destroyed-homes-visuals-emerge-from-china-earthquake-that-killed-16/articleshow/136713498.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/8-killed-18-injured-as-mini-goods-vehicle-carrying-30-people-collides-with-tempo-traveller-in-karnataka/articleshow/136713903.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-man-died-without-a-will-leaving-his-sister-entitled-to-his-a315000-estate-a-woman-he-had-dated-on-and-off-for-nine-years-won-the-entire-estate-and-appeals-judges-upheld-the-award/articleshow/136696246.cms",
@@ -2734,10 +2735,13 @@
    "https://timesofindia.indiatimes.com/world/us/two-texas-couples-who-had-known-each-other-for-years-agreed-on-a-1-2-million-loan-in-2010-but-later-disputed-whether-it-was-an-investment-16-years-later-appeals-judges-have-upheld-a-700000-repayment-judgment/articleshow/136683326.cms",
    "https://timesofindia.indiatimes.com/world/europe/watch-thousands-protest-in-turkey-against-inflation-rising-living-costs-and-erdogan-government/articleshow/136683202.cms",
    "https://timesofindia.indiatimes.com/india/rahul-gandhi-arrives-in-jaipur-for-congress-camp-holds-roadshow-from-airport-to-jawahar-circle/articleshow/136683658.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-louisiana-son-signed-a-document-giving-his-share-of-his-late-fathers-property-to-his-stepmother-rather-than-letting-it-pass-to-his-own-children-appeals-judges-have-ruled-that-his-gift-was-legally-valid/articleshow/136682597.cms",
-   "https://timesofindia.indiatimes.com/etimes/trending/they-work-early-long-days-lead-and-make-decisions-finnish-man-shares-what-he-has-noticed-about-indian-women-since-moving-to-india/articleshow/136626212.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-louisiana-son-signed-a-document-giving-his-share-of-his-late-fathers-property-to-his-stepmother-rather-than-letting-it-pass-to-his-own-children-appeals-judges-have-ruled-that-his-gift-was-legally-valid/articleshow/136682597.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/tax/bangle-traders-deposit-rs-3-69-crore-cash-in-businesswomans-bank-a/c-treated-as-unexplained-by-income-tax-dept-know-why-itat-agra-rules-in-her-favour/articleshow/136713300.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-appoints-new-auditor-in-latest-move-to-avert-financial-crisis/articleshow/136713508.cms",
+   "https://economictimes.indiatimes.com/news/india/gaming-firm-octro-challenges-watchdogs-move-to-block-teen-patti-over-virtual-chips/articleshow/136713377.cms",
+   "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-fixes-ipo-price-band-for-rs-3673-crore-ipo-check-key-dates-financials-other-details/articleshow/136713741.cms",
    "https://economictimes.indiatimes.com/news/new-updates/indigo-flight-status-today-269-flights-cancelled-amid-microsoft-outage-airline-issues-fresh-travel-update-check-list-of-affected-flights/articleshow/136713150.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/former-canadian-prime-minister-paul-martin-who-helped-create-the-g20-dies-at-88/articleshow/136713144.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-negotiations-getting-very-close-says-trump/articleshow/136712747.cms",
@@ -3033,13 +3037,11 @@
    "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-formally-informs-rbi-of-listing-plans/articleshow/136628528.cms",
    "https://economictimes.indiatimes.com/news/india/us-india-trade-deal-unlikely-at-miami-g20-summit-marco-rubio/articleshow/136635595.cms",
    "https://economictimes.indiatimes.com/news/india/cyber-fraud-trail-leads-to-49-arrests-across-8-states/articleshow/136635534.cms",
-   "https://economictimes.indiatimes.com/news/india/supreme-court-allows-festivities-restricts-flag-hoisting-to-dargah-premises/articleshow/136635481.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/roadways/canadian-funds-backed-highway-companies-roadis-and-interise-plan-merger-combined-highway-operations-generate-rs-5000-crore-in-operating-revenue/articleshow/136635012.cms",
-   "https://economictimes.indiatimes.com/industry/auto/cars-uvs/jsw-hikes-stake-in-jv-co-with-chinese-partner-saic-to-47-5/articleshow/136634294.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/race-for-savers-funds-federal-south-indian-banks-latest-to-hike-deposit-rates/articleshow/136635323.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/takeover-of-eastern-donetsk-inevitable-our-nukes-stronger-than-nato-putin/articleshow/136633951.cms"
+   "https://economictimes.indiatimes.com/news/india/supreme-court-allows-festivities-restricts-flag-hoisting-to-dargah-premises/articleshow/136635481.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/delhi-air-quality-turns-severe-at-258-west-bengal-s-raiganj-becomes-the-world-s-most-polluted-city-11797216547179.html",
+   "https://www.livemint.com/news/world/china-earthquake-37-killed-88-injured-after-5-8-magnitude-quake-hits-gansu-province-11797216244984.html",
    "https://www.livemint.com/news/india/indigo-says-operations-progressively-stabilising-after-cancelling-269-flights-across-major-cities-check-full-list-11797214757534.html",
    "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-14-check-latest-rates-in-delhi-mumbai-bengaluru-and-other-cities-11797213791585.html",
    "https://www.livemint.com/news/india/indiaus-trade-deal-donald-trump-says-negotiations-getting-very-close-ahead-of-meeting-with-pm-narendra-modi-11797212751077.html",
@@ -3773,6 +3775,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71812678",
    "article-71812633",
    "article-71812652",
    "article-71811967",
@@ -4071,8 +4074,7 @@
    "article-71796677",
    "article-71796168",
    "article-71796453",
-   "article-71796180",
-   "article-71796244"
+   "article-71796180"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall",
@@ -5586,6 +5588,8 @@
    "https://indianexpress.com/?post_type=article&p=11002638"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html",
+   "https://www.business-standard.com/markets/commodities/oil-prices-rebound-from-four-month-lows-on-fear-of-more-houthi-attack-126121400081_1.html",
    "https://www.business-standard.com/india-news/delhi-air-quality-worsens-to-348-as-imd-predicts-more-foggy-mornings-ahead-126121400095_1.html",
    "https://www.business-standard.com/markets/news/stocks-to-watch-december-14-sun-pharma-bhel-ntpc-green-energy-maruti-black-box-126121400094_1.html",
    "https://www.business-standard.com/world-news/paul-martin-ex-canadian-prime-minister-and-finance-minister-dies-at-88-126121400037_1.html",
@@ -5883,9 +5887,7 @@
    "https://www.business-standard.com/industry/agriculture/odisha-signs-ficci-pact-to-attract-investment-in-agriculture-sector-126121100593_1.html",
    "https://www.business-standard.com/markets/news/crompton-greaves-consumer-gains-6-on-foray-into-industrial-motor-segment-126121100653_1.html",
    "https://www.business-standard.com/india-news/gauri-khan-s-torii-moves-bombay-hc-against-fda-s-suspension-notice-126121100649_1.html",
-   "https://www.business-standard.com/industry/news/domestic-steel-industry-s-future-depends-on-cutting-emissions-kumaraswamy-126121100596_1.html",
-   "https://www.business-standard.com/india-news/fresh-snowfall-disrupts-ladakh-air-road-links-all-leh-flights-cancelled-126121100573_1.html",
-   "https://www.business-standard.com/india-news/india-s-ageing-offices-offer-over-50-000-crore-upgrade-opportunity-report-126121100605_1.html"
+   "https://www.business-standard.com/industry/news/domestic-steel-industry-s-future-depends-on-cutting-emissions-kumaraswamy-126121100596_1.html"
   ]
  },
  "fails": {
@@ -5893,6 +5895,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4
  }
 }
