@@ -523,6 +523,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-modi-arrives-in-miamiam-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
@@ -821,8 +822,7 @@
    "https://www.dw.com/en/what-are-fossil-fuels/a-67970540?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/intelligent-women-get-less-help-at-work-study-finds/a-79910881?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-global-leaders-put-their-money-where-their-mouth-is-on-climate/a-79918744?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/dw-science-explainer-on-the-default-mode-network-what-your-brain-does-when-you-aren-t-focusing-on-anything-and-why-it-s-important/a-79908787?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-slips-in-climate-protection-rankings-as-other-countries-make-gains/a-79913635?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/dw-science-explainer-on-the-default-mode-network-what-your-brain-does-when-you-aren-t-focusing-on-anything-and-why-it-s-important/a-79908787?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168986",
@@ -1248,6 +1248,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "b65d0c1a-f785-11f1-ae20-5bf792a74cae",
+   "1bdd31ba-f785-11f1-b168-bfd81b2e3572",
    "6dd4c68c-f76b-11f1-a657-97f2703ea704",
    "b40d3e20-f74a-11f1-9161-e323754baae0",
    "073f7360-f746-11f1-80e8-8bfc5d391e14",
@@ -1533,6 +1535,8 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71803501",
+   "article-71810956",
    "article-71812939",
    "article-71812956",
    "article-71812949",
@@ -1830,9 +1834,7 @@
    "article-71808346",
    "article-71808175",
    "article-71808422",
-   "article-71808005",
-   "article-71808153",
-   "article-71803732"
+   "article-71808005"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/trump-picks-daughter-ivanka-as-next-un-ambassador-her-reply-12460018#publisher=newsstand",
@@ -3298,6 +3300,8 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1566947.html",
+   "https://www.cricinfo.com/ci/content/story/1566948.html",
    "https://www.cricinfo.com/ci/content/story/1566930.html",
    "https://www.cricinfo.com/ci/content/story/1566009.html",
    "https://www.cricinfo.com/ci/content/story/1566907.html",
@@ -3481,6 +3485,14 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#0",
+   "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o#3",
+   "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go#3",
+   "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo#5",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o#5",
+   "https://www.bbc.co.uk/sport/darts/articles/ckvg2494gn34o#5",
+   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#8",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c6evrwxd04rko#10",
    "https://www.bbc.co.uk/sport/olympics/articles/cxvg2ye92jl0o#5",
    "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o#6",
    "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo#6",
@@ -3772,17 +3784,10 @@
    "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo#1",
    "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo#3",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo#6",
-   "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#8",
-   "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo#1",
-   "https://www.bbc.co.uk/sport/boxing/videos/cqlyk8p8k3njo#4",
-   "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo#9",
-   "https://www.bbc.co.uk/iplayer/episode/m0036dhq#11",
-   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#0",
-   "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#3",
-   "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo#6",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cxm2mg433r6po#6"
+   "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#8"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71813022",
    "article-71812861",
    "article-71812871",
    "article-71812801",
@@ -4081,8 +4086,7 @@
    "article-71797667",
    "article-71797094",
    "article-71797102",
-   "article-71797089",
-   "article-71797058"
+   "article-71797089"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall",
@@ -4551,6 +4555,7 @@
    "https://variety.com/?p=1236968526"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237249316",
    "https://deadline.com/?p=1237249297",
    "https://deadline.com/?p=1237249288",
    "https://deadline.com/?p=1237249264",
@@ -5301,6 +5306,10 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11004360",
+   "https://indianexpress.com/?post_type=article&p=11004892",
+   "https://indianexpress.com/?post_type=article&p=11004850",
+   "https://indianexpress.com/?post_type=article&p=11004674",
    "https://indianexpress.com/?post_type=article&p=11004808",
    "https://indianexpress.com/?post_type=article&p=11004733",
    "https://indianexpress.com/?post_type=article&p=11004724",
@@ -5596,13 +5605,13 @@
    "https://indianexpress.com/?post_type=article&p=11003048",
    "https://indianexpress.com/?post_type=article&p=11003017",
    "https://indianexpress.com/?post_type=article&p=11003035",
-   "https://indianexpress.com/?post_type=article&p=11003037",
-   "https://indianexpress.com/?post_type=article&p=11002992",
-   "https://indianexpress.com/?post_type=article&p=11003012",
-   "https://indianexpress.com/?post_type=article&p=11003003",
-   "https://indianexpress.com/article//president-murmu-gives-assent-delimitation-bills-linked-womens-quota/"
+   "https://indianexpress.com/?post_type=article&p=11003037"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/anthropic-ceo-warns-tech-leaders-are-underestimating-risks-of-ai-systems-126121400367_1.html",
+   "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slides-over-2-pnb-down-4-what-s-behind-the-fall-126121400366_1.html",
+   "https://www.business-standard.com/companies/news/bombay-hc-upholds-1-4-bn-tax-demand-against-automaker-skoda-volkswagen-126121400344_1.html",
+   "https://www.business-standard.com/companies/news/sagar-defence-prepares-to-launch-3-400-crore-ipo-as-early-as-next-week-126121400357_1.html",
    "https://www.business-standard.com/india-news/delhi-suspends-fssai-licenses-of-2-food-establishments-after-inspections-126121400298_1.html",
    "https://www.business-standard.com/technology/tech-news/apple-s-2027-roadmap-iphone-20-ai-smart-glasses-airpods-with-cameras-126121400341_1.html",
    "https://www.business-standard.com/world-news/merriam-webster-names-agency-its-2026-word-of-the-year-amid-ai-fears-126121400309_1.html",
@@ -5898,18 +5907,13 @@
    "https://www.business-standard.com/education/news/university-of-western-australia-opens-chennai-campus-eyes-regional-hub-126121101141_1.html",
    "https://www.business-standard.com/economy/news/india-israel-conclude-third-round-of-talks-on-proposed-free-trade-pact-126121101130_1.html",
    "https://www.business-standard.com/markets/ipo/svatantra-microfin-sets-104-110-price-band-for-ipo-opening-december-16-126121101120_1.html",
-   "https://www.business-standard.com/world-news/pakistan-us-hold-bilateral-talks-after-decade-focus-on-trade-security-126121100188_1.html",
-   "https://www.business-standard.com/india-news/meta-smart-glasses-under-privacy-lens-after-delhi-cafe-recording-incident-126121101101_1.html",
-   "https://www.business-standard.com/external-affairs-defence-security/news/india-czech-republic-elevate-ties-aim-to-double-trade-by-2030-with-fta-126121101091_1.html",
-   "https://www.business-standard.com/economy/news/it-sector-gccs-too-small-to-meet-india-s-growing-employment-needs-cea-126121101079_1.html",
-   "https://www.business-standard.com/world-news/us-lawmakers-blast-nvidia-despite-fresh-move-to-curb-chip-smuggling-126121101055_1.html"
+   "https://www.business-standard.com/world-news/pakistan-us-hold-bilateral-talks-after-decade-focus-on-trade-security-126121100188_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
