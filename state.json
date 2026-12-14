@@ -540,6 +540,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-dozens-feared-trapped-after-deadly-coal-mine-explosion/a-80217375?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf",
@@ -838,8 +839,7 @@
    "https://www.dw.com/en/cop31-draft-deal-calls-for-immediate-shift-away-from-fossil-fuels/a-79960705?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-a-coalition-of-the-willing-create-momentum-for-a-fossil-fuel-phaseout/a-79926748?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/wolf-biermann-at-90-the-singer-who-defied-east-germany/a-79915297?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/what-s-going-on-with-the-polar-vortex/a-79943105?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/could-lack-of-money-sink-tfff-rainforest-fund-before-it-even-launches/a-79878673?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/what-s-going-on-with-the-polar-vortex/a-79943105?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168986",
@@ -1573,6 +1573,12 @@
    "26861a48-f2bf-11f1-ac69-6b7f72822078"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71813475",
+   "article-71813923",
+   "article-71813726",
+   "article-71813946",
+   "article-71813970",
+   "article-71813466",
    "article-71813773",
    "article-71813638",
    "article-71751285",
@@ -1866,13 +1872,7 @@
    "article-71808538",
    "article-71810056",
    "article-71809997",
-   "article-71809954",
-   "article-71809973",
-   "article-71807197",
-   "article-71807485",
-   "article-71808903",
-   "article-71809932",
-   "article-71809879"
+   "article-71809954"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/myanmars-21-year-opium-poppy-high-in-unodc-2026-report-is-a-warning-sign-for-indias-northeast-12462106#publisher=newsstand",
@@ -2479,6 +2479,10 @@
    "https://www.hindustantimes.com/india-news/more-than-3-crore-female-voters-in-up-to-get-rs-10-000-assistance-says-cm-yogi-adityanath-101796973263655.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/2-indian-crew-members-missing-after-vessel-incident-near-oman/articleshow/136727559.cms",
+   "https://timesofindia.indiatimes.com/city/chennai/two-tamil-nadu-mps-urge-president-to-withdraw-republic-day-invite-to-sri-lankan-president-anura-kumara-dissanayake/articleshow/136727388.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/a-landlord-in-mathura-sells-land-and-claims-section-54f-tax-exemption-on-rs-1-09-crore-capital-gains-despite-owning-3-other-properties-income-tax-department-imposes-200-penalty-but-itat-agra-cancels-it-after-finding-no-deliberate-misreporting/articleshow/136719726.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-couple-bought-a-home-in-a-private-lake-community-in-2020-and-listed-it-on-airbnb-a-year-later-seven-neighbours-and-their-homeowners-association-have-won-another-chance-to-challenge-the-rentals/articleshow/136682794.cms",
    "https://timesofindia.indiatimes.com/india/made-son-minister-on-merit-upendra-kushwaha-rejects-nepotisim-charge-by-party-mlas/articleshow/136723865.cms",
    "https://timesofindia.indiatimes.com/city/kochi/seven-students-arrested-for-ragging-mbbs-student-in-kochi/articleshow/136703972.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/possible-because-of-so-called-captain-ajinkya-rahane-hits-back-at-gautam-gambhir-over-virat-kohli-remark/articleshow/136721972.cms",
@@ -2774,11 +2778,7 @@
    "https://timesofindia.indiatimes.com/city/hyderabad/teen-takes-family-suv-for-a-spin-in-city-gated-community-kills-2-women/articleshow/136688277.cms",
    "https://timesofindia.indiatimes.com/india/throw-these-people-out-dmk-tells-rahul-gandhi-to-dump-manickam-tagore-warns-of-congresss-destruction/articleshow/136694932.cms",
    "https://timesofindia.indiatimes.com/world/us/trumps-plan-to-transform-historic-washington-golf-course-blocked-by-us-judge/articleshow/136695228.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/21000-runs-600-sixes-can-rohit-sharma-create-history-five-records-the-hitman-could-achieve-against-sri-lanka/articleshow/136694835.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/rbi-shredded-over-100-billion-soiled-banknotes-in-five-years-with-disposal-hitting-23-9-billion-in-fy25-now-plastic-notes-could-reduce-replacement-needs-as-india-explores-rs-10-and-rs-20-polymer-notes-from-april-2027/articleshow/136648056.cms",
-   "https://timesofindia.indiatimes.com/city/bhopal/bhopal-man-buys-s1x-4kwh-ola-electric-scooter-for-rs-1-25-lakh-motor-develops-fault-within-months-consumer-commission-orders-firm-to-refund-rs-93999-with-9-annual-interest-and-pay-rs-15000-in-compensation/articleshow/136693736.cms",
-   "https://timesofindia.indiatimes.com/world/us/texas-neighbours-refused-to-waive-land-restrictions-dating-back-to-the-1960s-when-developers-proposed-around-48-homes-on-half-acre-plots-appeals-judges-have-upheld-a-temporary-halt-to-construction/articleshow/136674418.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-repeatedly-check-whether-they-sent-a-message-to-the-right-person-may-fear-the-consequences-of-one-small-mistake-more-than-the-mistake-itself-what-drives-this-habit/articleshow/136655818.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/21000-runs-600-sixes-can-rohit-sharma-create-history-five-records-the-hitman-could-achieve-against-sri-lanka/articleshow/136694835.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/seven-arrested-after-mbbs-student-allegedly-ragged-assaulted-in-kochi-college/articleshow/136727246.cms",
@@ -3843,6 +3843,8 @@
    "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71814026",
+   "article-71814049",
    "article-71813903",
    "article-71813942",
    "article-71813943",
@@ -4140,11 +4142,10 @@
    "article-71799050",
    "article-71798958",
    "article-71798917",
-   "article-71783406",
-   "article-71798820",
-   "article-71798809"
+   "article-71783406"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox",
    "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
    "https://www.theguardian.com/sport/2026/dec/14/power-to-the-people-how-udinese-stadium-became-renewable-energy-community-hub-the-hotspot-newsletter",
    "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
@@ -4313,6 +4314,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236972394",
    "https://variety.com/?p=1236973684",
    "https://variety.com/?p=1236973698",
    "https://variety.com/?p=1236973614",
@@ -4611,8 +4613,7 @@
    "https://variety.com/?p=1236969166",
    "https://variety.com/?p=1236969070",
    "https://variety.com/?p=1236969187",
-   "https://variety.com/?p=1236967930",
-   "https://variety.com/?p=1236968101"
+   "https://variety.com/?p=1236967930"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237249305",
@@ -5313,6 +5314,9 @@
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142"
   ],
   "https://www.sebi.gov.in/sebirss.xml": [
+   "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
+   "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html",
+   "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
    "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
@@ -5680,6 +5684,8 @@
    "https://indianexpress.com/?post_type=article&p=11003403"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/petronet-lng-s-qatar-supply-contract-faces-33-volume-reduction-for-2027-126121400968_1.html",
+   "https://www.business-standard.com/markets/news/kumiai-s-weak-sales-outlook-to-weigh-on-pi-industries-revenue-earnings-126121400957_1.html",
    "https://www.business-standard.com/companies/news/ed-warns-walmart-unit-myntra-tiger-global-of-penalties-in-ecom-probe-126121400933_1.html",
    "https://www.business-standard.com/technology/artificial-intelligence/can-ai-led-cyberattacks-be-stopped-by-tricking-agents-into-playing-games-126121400930_1.html",
    "https://www.business-standard.com/technology/tech-news/ai-pcs-and-smartphones-in-2026-what-delivered-and-what-fell-short-126121400925_1.html",
@@ -5977,9 +5983,7 @@
    "https://www.business-standard.com/economy/news/odisha-clears-rs-459-5-crore-shrimp-mission-targets-rs-15-000-cr-exports-126121200510_1.html",
    "https://www.business-standard.com/india-news/amit-shah-unveils-20-417-crore-projects-in-bihar-revives-two-sugar-mills-126121200485_1.html",
    "https://www.business-standard.com/finance/news/rbi-likely-to-hold-rates-rupee-may-strengthen-to-90-92-sbi-research-126121200456_1.html",
-   "https://www.business-standard.com/india-news/reasonable-to-hold-heavy-vehicle-entirely-negligent-in-road-accidents-sc-126121200460_1.html",
-   "https://www.business-standard.com/companies/news/shriram-properties-appoints-adimoolam-as-independent-director-on-its-board-126121200449_1.html",
-   "https://www.business-standard.com/industry/news/rbi-s-draft-nbfc-ownership-rules-what-they-mean-for-investors-and-trusts-126121200454_1.html"
+   "https://www.business-standard.com/india-news/reasonable-to-hold-heavy-vehicle-entirely-negligent-in-road-accidents-sc-126121200460_1.html"
   ]
  },
  "fails": {
@@ -5987,6 +5991,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 5
+  "https://indianexpress.com/feed/": 6,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
