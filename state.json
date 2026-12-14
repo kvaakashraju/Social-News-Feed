@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797285411",
+   "https://www.aljazeera.com/?t=1797276377",
    "https://www.aljazeera.com/?t=1797262384",
    "https://www.aljazeera.com/?t=1797277623",
    "https://www.aljazeera.com/?t=1797283259",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796992931",
    "https://www.aljazeera.com/?t=1796980048",
    "https://www.aljazeera.com/?t=1796729551",
-   "https://www.aljazeera.com/?t=1796979182",
-   "https://www.aljazeera.com/?t=1796981904",
-   "https://www.aljazeera.com/?t=1796966014"
+   "https://www.aljazeera.com/?t=1796979182"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cw8084m18ry3o#1",
@@ -550,6 +550,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-s-women-s-football-team-take-stand-against-domestic-violence/a-70907974?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/german-auto-workers-on-back-foot-as-costs-competition-bite/a-80036111?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-cautious-investors-are-struggling-to-avoid-the-ai-bubble/a-80016412?maca=en-rss-en-all-1573-rdf",
@@ -848,8 +849,7 @@
    "https://www.dw.com/en/joshua-kimmich-critcizes-bayern-bosses-over-musiala-health-comments/a-80060155?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-cologne-court-awards-record-damages-in-catholic-sex-abuse-case/live-80056746?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ice-hockey-prospect-max-calce-follows-leon-draisaitl-s-path-leaving-mannheim-for-canada/a-80049458?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/ice-hockey-prospect-max-calce-follows-leon-draisaitl-s-path-leaving-mannheim-for-canada/a-80049458?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168998",
@@ -921,6 +921,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit",
    "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
    "https://www.theguardian.com/us-news/2026/dec/14/emilie-keuning-killers-wife-jumps-window-baby-robbery",
    "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
@@ -1219,8 +1220,7 @@
    "https://www.theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52",
    "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
    "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-   "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-   "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water"
+   "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
@@ -2496,6 +2496,10 @@
    "https://www.hindustantimes.com/india-news/khandu-calls-for-branding-bagra-pineapple-expanding-market-access-for-farmers-101796983286931.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/thank-you-pm-modi-canadas-carney-highlights-india-trade-pact-at-g20-summit/articleshow/136739842.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-massachusetts-landlord-returned-a-2150-security-deposit-one-day-late-and-deducted-60-appeals-judges-upheld-a-40429-judgment-covering-triple-deposit-damages-other-claims-and-legal-costs/articleshow/136718556.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-wisconsin-couple-of-young-teachers-knocked-on-a-strangers-door-in-1980-and-bought-the-118-acre-farm-and-46-years-later-they-have-protected-it-forever-with-more-than-50-kinds-of-breeding-birds-now-recorded-there/articleshow/136723680.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-prefer-calling-rather-than-texting-may-have-these-interesting-communication-and-personality-traits/articleshow/136694313.cms",
    "https://timesofindia.indiatimes.com/business/india-business/india-us-sign-historic-trade-deal-after-pm-modi-trump-meet-on-sidelines-of-g20-summit/articleshow/136733690.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/before-becoming-patrick-mahomes-wife-brittany-mahomes-was-breaking-soccer-records-at-texas-tyler-with-31-career-goals-and-16-assists/articleshow/136678479.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/mumbai-may-get-marathi-cinema-halls-with-300-to-400-seats-at-select-best-bus-depots-minister-ashish-shelar-says-they-will-also-host-state-cultural-events-aims-to-open-within-3-years/articleshow/136730586.cms",
@@ -2791,11 +2795,7 @@
    "https://timesofindia.indiatimes.com/city/lucknow/after-52-years-2500-hearings-and-a-dispute-that-outlasted-the-original-litigants-two-families-in-ups-amroha-finally-agree-to-split-a-500-square-yard-house-equally/articleshow/136704382.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/class-is-permanent-anushka-sharmas-special-message-for-virat-kohli-after-record-breaking-century/articleshow/136703228.cms",
    "https://timesofindia.indiatimes.com/world/us/a-california-man-recovered-about-20-million-in-an-asbestos-lawsuit-and-left-his-father-375000-through-a-family-trust-his-widow-sought-the-money-back-after-a-legal-challenge-and-judges-reopened-the-dispute/articleshow/136703782.cms",
-   "https://timesofindia.indiatimes.com/india/gaddar-smeared-on-bjp-mps-house-amid-up-ministers-quota-demand-for-nishads/articleshow/136704378.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-new-jersey-woman-rented-a-1650-a-month-apartment-but-stopped-paying-rent-when-her-landlord-removed-kitchen-appliances-following-a-code-inspection-appeals-judges-upheld-a-3578-30-judgment-against-her/articleshow/136703362.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/this-one-had-so-many-messages-ashwin-makes-honest-admission-about-virat-kohlis-iconic-celebration/articleshow/136702703.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/delhi-police-probe-viral-dog-meat-video-register-fir-against-2-men-after-animals-body-is-found-cut-into-pieces-in-uttam-nagar/articleshow/136703134.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/china-summons-top-us-automakers-over-americas-connected-vehicle-security-bill-on-which-gm-ceo-sent-thanks-message-to-the-us-lawmakers-toyota-a-memo-to-its-dealers/articleshow/136702056.cms"
+   "https://timesofindia.indiatimes.com/india/gaddar-smeared-on-bjp-mps-house-amid-up-ministers-quota-demand-for-nishads/articleshow/136704378.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/services/travel/ixigo-to-buy-controlling-stake-in-yatra-for-about-rs-1000-crore/articleshow/136738352.cms",
@@ -4369,6 +4369,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236973829",
    "https://variety.com/?p=1236973926",
    "https://variety.com/?p=1236974213",
    "https://variety.com/?p=1236974247",
@@ -4667,8 +4668,7 @@
    "https://variety.com/?p=1236968746",
    "https://variety.com/?p=1236968310",
    "https://variety.com/?p=1236969925",
-   "https://variety.com/?p=1236968920",
-   "https://variety.com/?p=1236969769"
+   "https://variety.com/?p=1236968920"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237249690",
@@ -6098,6 +6098,8 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
