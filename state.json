@@ -920,6 +920,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
    "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
    "https://www.theguardian.com/society/2026/dec/14/gisele-pelicot-joanne-young-meet-first-time",
    "https://www.theguardian.com/business/2026/dec/14/south-east-water-shelves-cash-plan-as-investors-balk-at-regulatory-uncertainty",
@@ -1218,8 +1219,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
    "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
    "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-   "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
-   "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown"
+   "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
@@ -1589,6 +1589,7 @@
    "4efefd04-f31a-11f1-9d75-4bdbe332ba95"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71814895",
    "article-71814878",
    "article-71814737",
    "article-71814860",
@@ -1887,8 +1888,7 @@
    "article-71811030",
    "article-71811513",
    "article-71811553",
-   "article-71811501",
-   "article-71811611"
+   "article-71811501"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/russia-ready-to-work-with-ukraine-us-europe-on-peace-settlement-vladimir-putin-12464303#publisher=newsstand",
@@ -3883,6 +3883,7 @@
    "https://www.bbc.co.uk/sport/videos/cr15e8q9w05qo#10"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71815439",
    "article-71815448",
    "article-71815432",
    "article-71815414",
@@ -4181,8 +4182,7 @@
    "article-71800735",
    "article-71799534",
    "article-71800509",
-   "article-71800493",
-   "article-71799129"
+   "article-71800493"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
@@ -4367,6 +4367,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236974229",
    "https://variety.com/?p=1236974108",
    "https://variety.com/?p=1236974184",
    "https://variety.com/?post_type=pmc_list&p=1236970450",
@@ -4665,10 +4666,11 @@
    "https://variety.com/?p=1236969927",
    "https://variety.com/?p=1236969746",
    "https://variety.com/?p=1236970026",
-   "https://variety.com/?p=1236970015",
-   "https://variety.com/?p=1236968800"
+   "https://variety.com/?p=1236970015"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237249835",
+   "https://deadline.com/?p=1237249885",
    "https://deadline.com/?p=1237249507",
    "https://deadline.com/?p=1237242798",
    "https://deadline.com/?p=1237249821",
@@ -4966,11 +4968,10 @@
    "https://deadline.com/?p=1237245368",
    "https://deadline.com/?p=1237245345",
    "https://deadline.com/?p=1237242775",
-   "https://deadline.com/?p=1237245355",
-   "https://deadline.com/?p=1237245354",
-   "https://deadline.com/?p=1237245341"
+   "https://deadline.com/?p=1237245355"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236776169",
    "https://www.hollywoodreporter.com/?p=1236776130",
    "https://www.hollywoodreporter.com/?p=1236776110",
    "https://www.hollywoodreporter.com/?p=1236776056",
@@ -6086,6 +6087,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 8,
+  "https://indianexpress.com/feed/": 1
  }
 }
