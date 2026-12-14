@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797268404",
    "https://www.aljazeera.com/?t=1797266465",
    "https://www.aljazeera.com/?t=1797263946",
    "https://www.aljazeera.com/?t=1797262776",
@@ -299,10 +300,10 @@
    "https://www.aljazeera.com/?t=1796908279",
    "https://www.aljazeera.com/?t=1796965005",
    "https://www.aljazeera.com/?t=1796967629",
-   "https://www.aljazeera.com/?t=1796825306",
-   "https://www.aljazeera.com/?t=1796812573"
+   "https://www.aljazeera.com/?t=1796825306"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cw7823kyn30xo#1",
    "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#1",
    "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o#0",
    "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#0",
@@ -544,6 +545,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/have-we-missed-our-chance-to-stop-climate-change/a-79986199?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/no-mention-of-fossil-fuels-in-latest-cop31-draft-deal/a-79992394?maca=en-rss-en-all-1573-rdf",
@@ -842,8 +844,7 @@
    "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/cop31-no-agreement-on-climate-science-disinformation-spreading/a-80004894?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/has-the-parthenon-puzzle-been-solved-the-long-quest-to-reassemble-lost-eastern-pediment/a-79982098?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/measles-in-america-here-s-a-constructive-approach-to-beating-the-disease-based-on-brazil-s-experience/a-79990626?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-face-belgium-in-nations-league-quarterfinals-klopp-plays-down-favorites-tag/a-80004794?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/measles-in-america-here-s-a-constructive-approach-to-beating-the-disease-based-on-brazil-s-experience/a-79990626?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168995",
@@ -1580,6 +1581,8 @@
    "54bf0f68-f2fc-11f1-b72a-dfd67071a775"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71815392",
+   "article-71815380",
    "article-71815251",
    "article-71815165",
    "article-71814376",
@@ -1877,9 +1880,7 @@
    "article-71811231",
    "article-71811148",
    "article-71811282",
-   "article-71811362",
-   "article-71811351",
-   "article-71811207"
+   "article-71811362"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/in-rg-kar-case-high-court-seeks-records-meeting-minutes-on-hospital-repair-12463874#publisher=newsstand",
@@ -2184,6 +2185,7 @@
    "https://www.ndtv.com/india-news/how-punjab-doctor-turned-rehab-centres-into-rs-417-crore-drug-racket-12452304#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/trump-strikes-a-thumbs-up-meloni-poses-for-a-selfie-pm-modi-s-g20-photo-roundup-in-florida-101797267214317.html",
    "https://www.hindustantimes.com/india-news/modi-trump-xi-together-arrive-for-traditional-family-photo-in-miami-watch-101797264357797.html",
    "https://www.hindustantimes.com/india-news/tech-snags-cause-upheaval-as-indigo-grounds-nearly-300-flights-amid-microsoft-azure-outage-meta-apps-suffer-glitch-101797261074249.html",
    "https://www.hindustantimes.com/india-news/buzz-over-india-us-trade-deal-grows-as-pm-modi-visits-miami-for-g20-summit-101797259082569.html",
@@ -2482,10 +2484,12 @@
    "https://www.hindustantimes.com/india-news/new-aiims-institutions-record-84-pc-rise-in-research-publications-grants-more-than-double-101796981919109.html",
    "https://www.hindustantimes.com/india-news/trinamool-stalwart-subrata-bakshi-quits-politics-over-health-wife-tells-mamata-banerjee-101796981644696.html",
    "https://www.hindustantimes.com/india-news/trained-crew-aircraft-readiness-and-real-time-flight-monitoring-air-india-steps-up-winter-fog-preparedness-101796979167156.html",
-   "https://www.hindustantimes.com/india-news/nearly-1-8-of-delhi-ncr-produce-samples-tested-had-pesticide-residues-101796955710559.html",
-   "https://www.hindustantimes.com/india-news/nagaland-assembly-moves-resolution-to-ratify-constitution-132nd-amendment-bill-101796980443077.html"
+   "https://www.hindustantimes.com/india-news/nearly-1-8-of-delhi-ncr-produce-samples-tested-had-pesticide-residues-101796955710559.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+   "https://timesofindia.indiatimes.com/sports/wwe/top-stories/austin-theorys-wwe-contract-and-career-earnings-how-his-early-main-roster-push-and-wrestlemania-appearances-boosted-his-reported-3-5m-annual-salary/articleshow/136729739.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/is-bo-nix-coming-for-russell-wilsons-nfl-record-after-pulling-off-another-denver-broncos-comeback/articleshow/136733723.cms",
    "https://timesofindia.indiatimes.com/world/us/miami-vice-us-wields-vietnam-card-to-nudge-india-towards-deal/articleshow/136735528.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/how-the-speed-of-light-could-help-the-us-catch-nvidia-chips-smuggled-into-china/articleshow/136729808.cms",
    "https://timesofindia.indiatimes.com/india/watch-pm-modi-trump-and-xis-power-walk-sets-stage-for-g20-summit/articleshow/136734830.cms",
@@ -2782,10 +2786,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharma-scripts-history-breaks-sanath-jayasuriyas-17-year-old-record-with-stunning-odi-century/articleshow/136700382.cms",
    "https://timesofindia.indiatimes.com/india/sunk-so-low-morally-nitin-nabin-slams-congress-rahul-over-party-leaders-jinnah-remark/articleshow/136700356.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/from-high-school-sweethearts-to-a-family-of-four-how-trevor-lawrence-and-marissa-built-a-life-beyond-football/articleshow/136697417.cms",
-   "https://timesofindia.indiatimes.com/world/uk/rishi-sunak-hints-at-contesting-2029-uk-general-election-says-voters-support-made-decision-easy/articleshow/136700258.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/wont-sell-illusions-israels-new-fm-says-palestinian-state-not-feasible-in-the-coming-years/articleshow/136700354.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/is-travis-kelce-playing-against-the-cincinnati-bengals-today-latest-injury-update-on-the-kansas-city-chiefs-star-qb/articleshow/136694649.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/openai-opens-its-first-ever-subsidiary-in-china-a-region-where-sam-altmans-company-does-not-offer-services-and-10-months-after-it-took-pledge-to-make-in-the-us/articleshow/136699426.cms"
+   "https://timesofindia.indiatimes.com/world/uk/rishi-sunak-hints-at-contesting-2029-uk-general-election-says-voters-support-made-decision-easy/articleshow/136700258.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/nri/latest-updates/uae-flagged-vessel-carrying-11-indians-attacked-off-oman-six-rescued-two-missing/articleshow/136730631.cms",
@@ -3563,6 +3564,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko#0",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo#0",
    "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o#1",
    "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo#2",
@@ -3861,10 +3863,11 @@
    "https://www.bbc.co.uk/sport/olympics/articles/cxvg2ye92jl0o#14",
    "https://www.bbc.co.uk/sport/articles/cq36gl0d6kxdo#14",
    "https://www.bbc.co.uk/iplayer/episode/m0035lyf?at_mid=rlHWJaJY1U&at_campaign=Dungeons_and_Dragons_Honour_Among_Thieves&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035lyf&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Dungeons_and_Dragons_Honour_Among_Thieves&at_bbc_team=BBC#15",
-   "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#16",
-   "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo#16"
+   "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#16"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71815385",
+   "article-71815341",
    "article-71815281",
    "article-71815301",
    "article-71815194",
@@ -4162,9 +4165,7 @@
    "article-71800141",
    "article-71800173",
    "article-71799996",
-   "article-71799637",
-   "article-71799998",
-   "article-71799899"
+   "article-71799637"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
@@ -4347,6 +4348,8 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236972751",
+   "https://variety.com/?p=1236973999",
    "https://variety.com/?p=1236735912",
    "https://variety.com/?p=1236973940",
    "https://variety.com/?p=1236972880",
@@ -4644,11 +4647,10 @@
    "https://variety.com/?p=1236966506",
    "https://variety.com/?p=1236969805",
    "https://variety.com/?p=1236969886",
-   "https://variety.com/?p=1236969837",
-   "https://variety.com/?p=1236969871",
-   "https://variety.com/?p=1236969823"
+   "https://variety.com/?p=1236969837"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237249645",
    "https://deadline.com/?p=1237249646",
    "https://deadline.com/?p=1237248993",
    "https://deadline.com/?p=1237249576",
@@ -4947,10 +4949,11 @@
    "https://deadline.com/?p=1237241778",
    "https://deadline.com/?p=1237233995",
    "https://deadline.com/?p=1237226584",
-   "https://deadline.com/?p=1237233956",
-   "https://deadline.com/?p=1237244024"
+   "https://deadline.com/?p=1237233956"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236769898",
+   "https://www.hollywoodreporter.com/?p=1236775963",
    "https://www.hollywoodreporter.com/?p=1236775962",
    "https://www.hollywoodreporter.com/?p=1236775934",
    "https://www.hollywoodreporter.com/?p=1236775727",
@@ -6052,8 +6055,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
-  "https://indianexpress.com/feed/": 6,
-  "https://www.france24.com/en/rss": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
+  "https://indianexpress.com/feed/": 7
  }
 }
