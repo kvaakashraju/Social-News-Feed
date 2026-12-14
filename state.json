@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797194622",
+   "https://www.aljazeera.com/?t=1796702516",
+   "https://www.aljazeera.com/?t=1797191988",
+   "https://www.aljazeera.com/?t=1797205662",
    "https://www.aljazeera.com/?t=1797187058",
    "https://www.aljazeera.com/?t=1797193908",
    "https://www.aljazeera.com/?t=1797199084",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1796910406",
    "https://www.aljazeera.com/?t=1796908982",
    "https://www.aljazeera.com/?t=1796902548",
-   "https://www.aljazeera.com/?t=1796902752",
-   "https://www.aljazeera.com/?t=1796911883",
-   "https://www.aljazeera.com/?t=1796906442",
-   "https://www.aljazeera.com/?t=1796905601",
-   "https://www.aljazeera.com/?t=1796909299"
+   "https://www.aljazeera.com/?t=1796902752"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#3",
@@ -880,6 +880,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
    "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
    "https://www.theguardian.com/society/2026/dec/13/burnham-rules-out-scottish-style-model-for-english-social-care-system",
    "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
@@ -1178,8 +1179,7 @@
    "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
    "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
    "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation",
-   "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid",
-   "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms"
+   "https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
@@ -1519,6 +1519,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71811969",
    "article-71811825",
    "article-71811818",
    "article-71811814",
@@ -1817,8 +1818,7 @@
    "article-71790447",
    "article-71807760",
    "article-71807619",
-   "article-71807984",
-   "article-71807932"
+   "article-71807984"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/exclusive-indias-envoy-to-canada-dinesh-patnaik-praises-reset-in-ties-trade-deal-12459146#publisher=newsstand",
@@ -2425,6 +2425,11 @@
    "https://www.hindustantimes.com/india-news/congress-mlas-walk-into-mp-assembly-with-chargesheet-suitcase-against-state-govt-101796900394314.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/bsf-unearths-150-metre-cross-border-tunnel-in-j-ks-samba/articleshow/136712458.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-texas-mother-of-three-was-taken-to-court-over-visible-trash-cans-tree-stumps-paving-stones-and-algae-on-her-house-appeals-judges-have-upheld-a-12000-legal-fee-award-and-most-of-the-cleanup-order/articleshow/136694074.cms",
+   "https://timesofindia.indiatimes.com/defence/news/were-building-two-nuclear-powered-attack-submarines-that-will-be-fast-mobile-and-good-for-ior-navy-chief/articleshow/136706741.cms",
+   "https://timesofindia.indiatimes.com/world/australia/meet-revant-pandey-16-year-old-student-who-developed-an-adaptive-traffic-light-system-that-uses-ai-powered-cameras-to-fix-traffic-congestion-in-australia-his-invention-got-him-the-2026-geelong-youth-innovation-awards/articleshow/136693729.cms",
+   "https://timesofindia.indiatimes.com/science/earth/scientists-borrow-a-gene-from-a-fungus-growing-on-rocks-and-introduce-it-into-major-food-crops-wheat-rice-and-maize-produce-up-to-42-4-more-grain-despite-water-shortages/articleshow/136695264.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/a-singapore-couple-planned-to-move-into-their-s1-45-million-flat-after-their-wedding-but-the-sellers-wife-refused-to-sign-a-form-a-judge-ordered-the-seller-to-complete-the-sale-and-pay-8-annual-interest/articleshow/136693829.cms",
    "https://timesofindia.indiatimes.com/world/us/scientists-studying-fossils-from-idaho-have-identified-a-cat-sized-crocodile-relative-that-hunted-on-land-100-million-years-ago-the-first-known-north-american-member-of-a-group-previously-found-in-asia-and-europe/articleshow/136688673.cms",
    "https://timesofindia.indiatimes.com/nri/us-canada-news/former-canadian-pm-paul-martin-who-helped-create-g20-dies-at-88/articleshow/136712119.cms",
@@ -2719,12 +2724,7 @@
    "https://timesofindia.indiatimes.com/world/us/jensen-huangs-ties-with-trump-slowed-us-probes-into-nvidia-chip-smuggling-report/articleshow/136678538.cms",
    "https://timesofindia.indiatimes.com/business/international-business/nvidia-chip-smuggling-row-alice-huang-ran-megaspeed-linked-business-months-after-official-exit-says-report/articleshow/136679241.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-cofounder-tom-brown-sends-thanks-note-to-michael-dell-and-elon-musk-as-he-and-his-wife-michelle-announce-donating-company-shares-to-nearly-20-million-children-via-trump-accounts/articleshow/136681523.cms",
-   "https://timesofindia.indiatimes.com/tv/news/hindi/taarak-mehta-ka-ooltah-chashmah-title-track-singer-vijay-gatlewar-passes-away-at-49-after-suffering-stroke/articleshow/136679835.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/i-want-to-have-loads-anthony-joshuas-plans-for-a-big-family-resurface-amid-complicated-relationship-with-nicole-osbourne/articleshow/136681911.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-mahomes-and-brittany-mahomes-donate-15000-to-ensure-no-child-in-kansas-city-has-to-sleep-on-the-floor-ahead-of-bengals-clash/articleshow/136681183.cms",
-   "https://timesofindia.indiatimes.com/world/us/all-photo-op-no-deal-cabinet-infighting-over-ai-chips-overshadows-trumps-miami-g20/articleshow/136681563.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-virat-kohli-chases-history-as-sachin-tendulkar-ricky-ponting-and-don-bradman-records-come-into-sight/articleshow/136677816.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/when-founders-step-aside-the-difficult-business-of-succession/articleshow/136680644.cms"
+   "https://timesofindia.indiatimes.com/tv/news/hindi/taarak-mehta-ka-ooltah-chashmah-title-track-singer-vijay-gatlewar-passes-away-at-49-after-suffering-stroke/articleshow/136679835.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/shrinking-liquidity-mounts-pressure-banks-may-hike-deposit-rates-as-credit-flow-rises/articleshow/136708563.cms",
@@ -3029,6 +3029,7 @@
    "https://economictimes.indiatimes.com/world/us/time-person-of-the-year-2026-last-year-dario-amodei-shared-times-cover-with-seven-other-ai-leaders-this-year-the-anthropic-ceo-has-it-to-himself-what-changed-in-12-months/articleshow/136625818.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/fda-anda-priority-review-indian-pharma-us-manufacturing-generics-tariffs-drugs-11797145283323.html",
    "https://www.livemint.com/news/kimchi-b-n-ch-and-asia-s-battle-for-soft-power-11797195420787.html",
    "https://www.livemint.com/news/india/who-is-anjali-bhardwaj-meet-the-rti-activist-who-has-received-fresh-delhi-police-notices-after-a-protest-11797186887042.html",
    "https://www.livemint.com/news/world/explained-why-has-china-summoned-gm-other-automakers-over-a-us-bill-why-connected-car-technology-is-at-the-centre-11797186025536.html",
@@ -5871,6 +5872,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 5
+  "https://indianexpress.com/feed/": 6
  }
 }
