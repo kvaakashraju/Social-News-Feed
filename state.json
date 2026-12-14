@@ -921,6 +921,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/society/2026/dec/14/caesareans-under-general-anaesthetic-60-more-likely-in-deprived-areas",
+   "https://www.theguardian.com/us-news/2026/dec/14/pilot-leaflets-cuba-arrested-florida",
    "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
    "https://www.theguardian.com/us-news/2026/dec/14/san-francisco-hostage-shooting",
    "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
@@ -1218,9 +1220,7 @@
    "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
    "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
    "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
-   "https://www.theguardian.com/uk-news/2026/dec/09/sadiq-khan-london-campaign-challenge-trump-disinformation",
-   "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
-   "https://www.theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52"
+   "https://www.theguardian.com/uk-news/2026/dec/09/sadiq-khan-london-campaign-challenge-trump-disinformation"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
@@ -2496,6 +2496,8 @@
    "https://www.hindustantimes.com/india-news/khandu-calls-for-branding-bagra-pineapple-expanding-market-access-for-farmers-101796983286931.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-florida-couple-spent-thousands-of-dollars-building-free-holiday-displays-for-their-community-over-six-years-their-homeowners-association-has-now-demanded-an-end-to-public-viewings-sparking-a-petition/articleshow/136718722.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/australia-has-opened-a-national-park-adding-178000-hectares-of-state-forest-and-other-public-land-to-its-protected-estate-providing-habitat-protection-for-around-12000-koalas-and-more-than-100-other-threatened-species/articleshow/136696632.cms",
    "https://timesofindia.indiatimes.com/world/us/a-montana-family-placed-its-cabin-in-a-trust-giving-four-siblings-equal-rights-but-one-brother-blocked-the-others-from-using-it-the-states-top-court-has-upheld-an-order-ending-the-trust-and-selling-the-property/articleshow/136725477.cms",
    "https://timesofindia.indiatimes.com/world/europe/he-does-not-listen-world-leaders-slam-putin-over-ukraine-war-at-g20-plenary-chaired-by-trump/articleshow/136740043.cms",
    "https://timesofindia.indiatimes.com/world/us/us-china-talks-hog-limelight-at-g20-summit/articleshow/136742595.cms",
@@ -2793,9 +2795,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/a-big-decision-pat-cummins-reacts-to-mitchell-marshs-ipl-exit-opens-up-on-his-own-plans/articleshow/136704317.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-ex-wife-mackenzie-scott-who-sold-half-of-her-amazon-shares-donates-20-million-to-heard-museum-largest-private-nonprofit-in-the-world-dedicated-to-american-indian-art-joins-countless-people-who-have-/articleshow/136675975.cms",
    "https://timesofindia.indiatimes.com/city/lucknow/up-woman-offers-lover-rs-30000-to-kill-father-in-law-over-property-both-arrested-6-months-after-shooting/articleshow/136702366.cms",
-   "https://timesofindia.indiatimes.com/india/india-is-a-hindu-nation-rss-chief-mohan-bhagwat-calls-for-social-unity-and-discipline/articleshow/136704361.cms",
-   "https://timesofindia.indiatimes.com/world/europe/unease-and-speculation-serbia-boosts-security-after-factory-blasts-hint-sabotage/articleshow/136704822.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/womens-u19-asia-cup-india-crush-pakistan-by-99-runs-to-storm-into-semifinals/articleshow/136702112.cms"
+   "https://timesofindia.indiatimes.com/india/india-is-a-hindu-nation-rss-chief-mohan-bhagwat-calls-for-social-unity-and-discipline/articleshow/136704361.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/nvidia-invests-rs-218-6-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india/articleshow/136733156.cms",
@@ -3584,6 +3584,13 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o#0",
+   "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o#2",
+   "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo#3",
+   "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o#4",
+   "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o#4",
+   "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#6",
+   "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo#8",
    "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo#0",
    "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo#1",
    "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo#2",
@@ -3876,14 +3883,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cw62p1p5vr2jo#7",
    "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o#2",
    "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo#9",
-   "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o#2",
-   "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o#3",
-   "https://www.bbc.co.uk/sport/videos/cvrlg6x26gwdo#3",
-   "https://www.bbc.co.uk/sport/golf/videos/cvy0ezd8rwx4o#3",
-   "https://www.bbc.co.uk/sport/boxing/videos/c6742kepeypqo#3",
-   "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo#3",
-   "https://www.bbc.co.uk/sport/cycling/articles/c9p8302m3y27o#4",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cw62p1p5vr2jo#4"
+   "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71815439",
@@ -6104,7 +6104,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
-  "https://indianexpress.com/feed/": 4
+  "https://indianexpress.com/feed/": 5
  }
 }
