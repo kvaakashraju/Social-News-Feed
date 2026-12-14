@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797227326",
+   "https://www.aljazeera.com/?t=1797233054",
+   "https://www.aljazeera.com/?t=1797177321",
    "https://www.aljazeera.com/?t=1797225154",
    "https://www.aljazeera.com/?t=1797219234",
    "https://www.aljazeera.com/?t=1797230810",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1796933258",
    "https://www.aljazeera.com/?t=1796933000",
    "https://www.aljazeera.com/?t=1796931829",
-   "https://www.aljazeera.com/?t=1796926759",
-   "https://www.aljazeera.com/?t=1796922868",
-   "https://www.aljazeera.com/?t=1796851476",
-   "https://www.aljazeera.com/?t=1796925196"
+   "https://www.aljazeera.com/?t=1796926759"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#0",
@@ -892,6 +892,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
    "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
    "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
    "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
@@ -1190,8 +1191,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
    "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
    "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
-   "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-   "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
+   "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
@@ -1539,6 +1539,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71813066",
    "article-71813055",
    "article-71813127",
    "article-71810801",
@@ -1837,8 +1838,7 @@
    "article-71808498",
    "article-71808566",
    "article-71808542",
-   "article-71808608",
-   "article-71808408"
+   "article-71808608"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/what-is-microsoft-azure-outage-why-do-businesses-depend-on-it-indigo-flight-cancelled-12460849#publisher=newsstand",
@@ -2143,6 +2143,8 @@
    "https://www.ndtv.com/world-news/europeans-divided-on-teslas-self-drive-technology-finds-survey-ahead-of-crucial-vote-12449006#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/five-killed-as-speeding-hybrid-car-crashes-into-tree-bursts-into-flames-in-up-s-pilibhit-101797233026482.html",
+   "https://www.hindustantimes.com/india-news/we-do-not-act-based-on-name-maharashtra-fda-s-tukaram-mundhe-rejects-celebrity-targeting-claims-101797233889713.html",
    "https://www.hindustantimes.com/india-news/shivakumar-promises-to-constitute-panel-to-examine-private-sector-job-quotas-for-kannadigas-101797234071897.html",
    "https://www.hindustantimes.com/india-news/backup-systems-2-hour-reporting-indigo-disruptions-bring-dgcas-december-10-advisory-into-focus-101797233591895.html",
    "https://www.hindustantimes.com/india-news/sc-sets-aside-order-denying-bail-to-suspended-punjab-dig-bhullar-asks-hc-to-reconsider-plea-101797232319530.html",
@@ -2440,11 +2442,11 @@
    "https://www.hindustantimes.com/india-news/pnb-fraud-case-mumbai-court-may-decide-today-on-declaring-mehul-choksi-a-fugitive-economic-offender-ed-probe-101796958464671.html",
    "https://www.hindustantimes.com/india-news/congress-sounds-2029-lok-sabha-poll-bugle-plans-pan-india-campaign-against-delimitation-101796957557235.html",
    "https://www.hindustantimes.com/india-news/panel-in-principle-clears-164-66-hectare-forest-land-diversion-for-madhya-pradesh-project-101796957939989.html",
-   "https://www.hindustantimes.com/india-news/vandalur-tiger-hit-by-tranquilliser-dart-after-7-day-search-escapes-into-thicket-again-a-timeline-in-chennai-tamil-nadu-101796957115018.html",
-   "https://www.hindustantimes.com/india-news/centre-launches-online-portal-maitri-to-resolve-cross-border-child-custody-disputes-101796956314427.html",
-   "https://www.hindustantimes.com/india-news/differences-in-india-bloc-congress-eyes-rjd-ncp-sp-exit-cpi-m-pushes-for-unity-delimitation-bjp-cross-voting-101796956022363.html"
+   "https://www.hindustantimes.com/india-news/vandalur-tiger-hit-by-tranquilliser-dart-after-7-day-search-escapes-into-thicket-again-a-timeline-in-chennai-tamil-nadu-101796957115018.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/trump-meeting-trade-deal-g20-talks-pm-modis-high-stakes-miami-agenda-what-to-expect/articleshow/136718184.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/progressively-stabilising-indigo-confirms-restoration-of-systems-after-global-microsoft-outage/articleshow/136719202.cms",
    "https://timesofindia.indiatimes.com/india/is-keralam-taliban-bjp-demands-apology-after-ram-temple-archaeologist-kk-muhammeds-speech-cancelled-at-university/articleshow/136717466.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-man-paid-rs-59200-to-dr-fixit-contractor-for-terrace-and-wall-waterproofing-workers-abandoned-work-within-days-and-ignored-his-calls-consumer-panel-orders-refund-with-8-interest-rs-5000-compensation-and-rs-3000-costs/articleshow/136718019.cms",
    "https://timesofindia.indiatimes.com/legal/news/long-possession-alone-cannot-make-you-landowner-chhattisgarh-hc-rejects-mans-adverse-possession-claim/articleshow/136718315.cms",
@@ -2742,9 +2744,7 @@
    "https://timesofindia.indiatimes.com/india/sc-ex-judge-cautions-against-rush-to-effect-changes/articleshow/136689632.cms",
    "https://timesofindia.indiatimes.com/defence/news/rajnath-handed-over-first-100-desi-ak-203-rifl/articleshow/136689682.cms",
    "https://timesofindia.indiatimes.com/india/govt-notifies-3-bills-all-eyes-now-on-delimitation-panel/articleshow/136691567.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-talks-conclude-tariffs-on-almost-100-products-to-be-eliminated-pm-narendra-modi-mark-carney/articleshow/136687601.cms",
-   "https://timesofindia.indiatimes.com/world/australia/two-australian-neighbours-agreed-to-remove-a-tree-that-had-damaged-a-garage-and-proposed-a10000-in-compensation-a-court-has-now-rejected-both-requests-finding-the-garage-needed-demolition-regardless-of-the-tree/articleshow/136648022.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/with-rain-so-scarce-that-he-left-10-acres-uncultivated-a-maharashtra-farmer-spent-rs-1-4-lakh-on-drip-irrigation-for-his-pigeon-pea-crop-he-now-expects-yields-to-rise-from-16-to-20-quintals-per-acre/articleshow/136650460.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-talks-conclude-tariffs-on-almost-100-products-to-be-eliminated-pm-narendra-modi-mark-carney/articleshow/136687601.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/chinakuri-colliery-explosion-one-dead-four-rescued-as-50-60-remain-trapped-in-bengals-paschim-bardhaman-district/articleshow/136716659.cms",
@@ -3492,6 +3492,14 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o#4",
+   "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go#4",
+   "https://www.bbc.co.uk/sport/articles/cm0qjx1978wyo#4",
+   "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo#4",
+   "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o#7",
+   "https://www.bbc.co.uk/sport/darts/articles/ckvg2494gn34o#7",
+   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#7",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p9wrzp9go#14",
    "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#0",
    "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#3",
    "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o#5",
@@ -3783,15 +3791,7 @@
    "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#2",
    "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo#3",
    "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o#3",
-   "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo#3",
-   "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o#3",
-   "https://www.bbc.co.uk/iplayer/episode/m0035m4p#3",
-   "https://www.bbc.co.uk/sport/boxing/videos/cqlyk8p8k3njo#5",
-   "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o#5",
-   "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po#5",
-   "https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o#5",
-   "https://www.bbc.co.uk/sport/football/videos/cr93042q48j8o#5",
-   "https://www.bbc.co.uk/sport/snooker/articles/cjdx17kd956yo#6"
+   "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo#3"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71813096",
@@ -4260,6 +4260,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236973672",
    "https://variety.com/?p=1236973659",
    "https://variety.com/?p=1236973638",
    "https://variety.com/?p=1236973623",
@@ -4558,8 +4559,7 @@
    "https://variety.com/?p=1236968583",
    "https://variety.com/?p=1236968559",
    "https://variety.com/?p=1236968409",
-   "https://variety.com/?p=1236968537",
-   "https://variety.com/?p=1236967586"
+   "https://variety.com/?p=1236968537"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237249334",
@@ -5617,6 +5617,8 @@
    "https://indianexpress.com/?post_type=article&p=11003037"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/sebi-likely-to-drop-additional-disclosure-rules-for-foreign-investors-126121400473_1.html",
+   "https://www.business-standard.com/industry/news/solar-panel-makers-seek-one-year-extension-for-importing-chinese-cells-126121400472_1.html",
    "https://www.business-standard.com/economy/news/india-canada-trade-deal-cepa-what-gets-cheaper-sectors-benefits-zero-duty-126121400459_1.html",
    "https://www.business-standard.com/immigration/h-1b-salaries-to-rise-by-up-to-33-in-us-but-who-stands-to-gain-126121400450_1.html",
    "https://www.business-standard.com/content/specials/fenesta-wins-india-s-iconic-brand-award-at-the-indian-brand-leadership-conclave-2026-by-the-brand-story-126121200764_1.html",
@@ -5914,9 +5916,7 @@
    "https://www.business-standard.com/opinion/columns/young-people-face-career-choices-with-fewer-reliable-paths-to-success-126121101338_1.html",
    "https://www.business-standard.com/opinion/editorial/an-ai-enabled-tool-exposes-errors-and-gaps-in-india-s-constitution-126121101351_1.html",
    "https://www.business-standard.com/opinion/columns/india-can-shape-trade-regional-diplomacy-and-global-ai-governance-in-2027-126121101325_1.html",
-   "https://www.business-standard.com/book/band-baaja-bhava-exploring-the-rich-diversity-shared-rhythm-of-music-126121101355_1.html",
-   "https://www.business-standard.com/companies/news/a-rare-recast-after-an-ordeal-tata-steel-s-apl-apollo-pact-eases-debt-woes-126121101349_1.html",
-   "https://www.business-standard.com/economy/news/odisha-unveils-six-point-roadmap-to-become-500-billion-economy-by-2036-126121101315_1.html"
+   "https://www.business-standard.com/book/band-baaja-bhava-exploring-the-rich-diversity-shared-rhythm-of-music-126121101355_1.html"
   ]
  },
  "fails": {
@@ -5924,6 +5924,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4
+  "https://indianexpress.com/feed/": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
