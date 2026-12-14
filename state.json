@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797234672",
    "https://www.aljazeera.com/?t=1797227326",
    "https://www.aljazeera.com/?t=1797233054",
    "https://www.aljazeera.com/?t=1797177321",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796905761",
    "https://www.aljazeera.com/?t=1796933258",
    "https://www.aljazeera.com/?t=1796933000",
-   "https://www.aljazeera.com/?t=1796931829",
-   "https://www.aljazeera.com/?t=1796926759"
+   "https://www.aljazeera.com/?t=1796931829"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#0",
@@ -1540,6 +1540,10 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71813183",
+   "article-71813105",
+   "article-71813206",
+   "article-71813080",
    "article-71813212",
    "article-71813066",
    "article-71813055",
@@ -1835,11 +1839,7 @@
    "article-71808584",
    "article-71808403",
    "article-71808512",
-   "article-71808042",
-   "article-71807802",
-   "article-71808498",
-   "article-71808566",
-   "article-71808542"
+   "article-71808042"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/what-is-microsoft-azure-outage-why-do-businesses-depend-on-it-indigo-flight-cancelled-12460849#publisher=newsstand",
@@ -2144,6 +2144,7 @@
    "https://www.ndtv.com/world-news/europeans-divided-on-teslas-self-drive-technology-finds-survey-ahead-of-crucial-vote-12449006#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/tension-outside-bengal-coal-mine-as-families-of-trapped-miners-and-police-clash-101797236260079.html",
    "https://www.hindustantimes.com/india-news/sc-suggests-former-cji-as-arbitrator-to-resolve-1-lakh-crore-kalyani-family-dispute-101797235691217.html",
    "https://www.hindustantimes.com/india-news/newlywed-arrested-in-bihar-for-allegedly-biting-husband-s-tongue-off-claims-was-forced-to-marry-101797234597002.html",
    "https://www.hindustantimes.com/india-news/mercedes-car-crash-sc-issues-notice-on-plea-against-anticipatory-bail-to-keralam-judge-101797234462730.html",
@@ -2442,10 +2443,15 @@
    "https://www.hindustantimes.com/india-news/france-likely-to-integrate-indian-weapons-on-rafale-jets-in-rs-3-25-lakh-crore-deal-101796961295914.html",
    "https://www.hindustantimes.com/india-news/india-czech-republic-elevate-ties-to-strategic-partnership-aim-to-triple-trade-in-5-years-101796956476456.html",
    "https://www.hindustantimes.com/india-news/tamil-nadu-chennai-zoo-missing-tiger-found-tranquilised-latest-news-101796958898466.html",
-   "https://www.hindustantimes.com/india-news/no-final-nod-for-amazon-lodha-data-centres-till-panel-report-says-maharashtra-minister-uday-samant-thane-101796959402693.html",
-   "https://www.hindustantimes.com/india-news/cji-surya-kant-bats-for-all-india-judicial-service-on-lines-of-civil-services-exam-is-it-not-high-time-101796958626322.html"
+   "https://www.hindustantimes.com/india-news/no-final-nod-for-amazon-lodha-data-centres-till-panel-report-says-maharashtra-minister-uday-samant-thane-101796959402693.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/51000-flyers-affected-all-airports-alerted-civil-aviation-minister-on-indigo-chaos/articleshow/136719810.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/kotak-bank-outage-upi-payment-failed-but-money-debited-heres-what-you-should-do/articleshow/136718710.cms",
+   "https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms",
+   "https://timesofindia.indiatimes.com/world/europe/putins-african-empire-shakes-how-us-is-exploiting-russias-troubles/articleshow/136719555.cms",
+   "https://timesofindia.indiatimes.com/legal/news/man-buys-rs-21984-sofa-during-flipkart-big-billion-sale-never-gets-delivery-consumer-court-in-shimla-orders-flipkart-wakefit-to-refund-him-with-interest-and-pay-rs-25000-compensation-and-costs/articleshow/136719565.cms",
+   "https://timesofindia.indiatimes.com/life-style/parenting/psychology-says-that-young-children-who-went-to-a-park-or-playground-with-a-parent-at-least-once-a-week-had-fewer-emotional-and-behaviour-problems/articleshow/136685768.cms",
    "https://timesofindia.indiatimes.com/world/us/families-who-donated-loved-ones-bodies-to-harvard-for-medical-education-discovered-in-2023-that-a-former-morgue-manager-had-stolen-human-remains-a-judge-has-now-given-final-approval-to-a-53-million-settlement/articleshow/136714615.cms",
    "https://timesofindia.indiatimes.com/world/us/meet-raina-jain-the-indian-origin-entrepreneur-from-greenwich-connecticut-who-began-keeping-bees-at-14-and-invented-a-device-to-protect-hives-her-honey-based-brand-is-now-sold-in-over-4000-us-stores/articleshow/136685012.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-mexico-family-has-cared-for-land-overlooking-the-rio-grande-since-1914-112-years-later-the-sale-of-1585-acres-to-a-land-trust-is-helping-fulfil-a-familys-dream-of-returning-it-to-public-use/articleshow/136699813.cms",
@@ -2739,13 +2745,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/meet-abraham-george-indian-army-veteran-who-left-a-successful-wall-street-career-to-build-a-school-for-indias-poorest-children-with-97-graduating-high-school-and-98-completing-college-degrees/articleshow/136650525.cms",
    "https://timesofindia.indiatimes.com/life-style/people/when-medical-bills-force-poor-families-to-postpone-treatment-one-doctor-in-andhra-pradesh-chose-a-different-path-dr-noori-parveen-of-kadapa-charges-just-10-for-consultations-and-treats-some-patients-completely-free/articleshow/136651338.cms",
    "https://timesofindia.indiatimes.com/business/india-business/historic-milestone-in-economic-relations-pm-modi-mark-carney-announce-conclusion-of-india-canada-cepa-negotiations/articleshow/136691679.cms",
-   "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-pms-aide-hasina-acquired-indian-citizenship/articleshow/136689484.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-chicago-man-was-16-when-he-was-sentenced-to-50-years-in-prison-for-murder-despite-no-physical-evidence-linking-him-to-the-crime-his-conviction-was-overturned-in-2022-and-the-city-has-now-approved-a-10-million-settlement/articleshow/136648136.cms",
-   "https://timesofindia.indiatimes.com/india/pm-reaches-out-to-sikhs-in-bid-to-shrug-past-separatists/articleshow/136689643.cms",
-   "https://timesofindia.indiatimes.com/world/us/from-tech-giants-to-varsities-54k-us-employers-reliant-on-h-1b-visa-talent/articleshow/136689495.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/russia-is-scaling-up-drones-using-ai-to-identify-targets-in-ukraine-but-experts-warn-the-system-can-mistake-landmarks-and-put-civilians-at-greater-risk-in-densely-populated-urban-areas/articleshow/136674332.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-describe-one-child-as-the-responsible-sibling-may-unintentionally-create-expectations-that-make-it-difficult-for-that-child-to-ask-for-help-how-a-family-label-can-shape-a-childs-behaviour/articleshow/136651888.cms",
-   "https://timesofindia.indiatimes.com/india/sc-ex-judge-cautions-against-rush-to-effect-changes/articleshow/136689632.cms"
+   "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-pms-aide-hasina-acquired-indian-citizenship/articleshow/136689484.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/chinakuri-mine-blast-workers-allege-safety-lapses-warnings-ignored-as-58-stays-trapped/articleshow/136719260.cms",
@@ -3493,6 +3493,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o#14",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o#0",
    "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko#3",
    "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko#4",
@@ -3791,10 +3792,11 @@
    "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o#6",
    "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo#8",
    "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o#0",
-   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#1",
-   "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#6"
+   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71813300",
+   "article-71813290",
    "article-71813242",
    "article-71813211",
    "article-71813096",
@@ -4092,9 +4094,7 @@
    "article-71798261",
    "article-71798248",
    "article-71798244",
-   "article-71798240",
-   "article-71798221",
-   "article-71798211"
+   "article-71798240"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
@@ -5620,6 +5620,11 @@
    "https://indianexpress.com/?post_type=article&p=11003037"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/constl-raises-60-million-equity-investment-from-360-one-asset-126121400528_1.html",
+   "https://www.business-standard.com/india-news/ghazipur-toll-plaza-goes-barrier-free-as-delhi-rolls-out-new-mlff-system-126121400521_1.html",
+   "https://www.business-standard.com/finance/personal-finance/rbi-proposes-rs-50-lakh-wilful-default-limit-what-changes-for-borrowers-126121400518_1.html",
+   "https://www.business-standard.com/world-news/how-unilever-is-quietly-carving-out-a-corner-of-the-luxury-beauty-market-126121400408_1.html",
+   "https://www.business-standard.com/industry/aviation/microsoft-azure-outage-disrupts-indigo-287-flights-cancelled-moca-126121400517_1.html",
    "https://www.business-standard.com/finance/personal-finance/annapurna-scheme-s-rs-3-000-payments-begin-today-check-status-eligibility-126121400507_1.html",
    "https://www.business-standard.com/industry/aviation/51k-passengers-hit-by-indigo-flight-cancellations-after-azure-outage-naidu-126121400484_1.html",
    "https://www.business-standard.com/markets/news/patanjali-foods-soars-8-on-share-buyback-plan-board-to-meet-on-dec-16-126121400475_1.html",
@@ -5914,12 +5919,7 @@
    "https://www.business-standard.com/technology/artificial-intelligence/as-indian-gccs-lag-in-ai-play-parent-companies-take-a-hard-look-126121101418_1.html",
    "https://www.business-standard.com/world-news/don-mclean-singer-songwriter-who-penned-american-pie-dies-at-81-126121101407_1.html",
    "https://www.business-standard.com/world-news/uk-aims-to-win-trump-s-support-for-safety-regulators-inside-ai-labs-126121101402_1.html",
-   "https://www.business-standard.com/world-news/nigeria-confirms-large-scale-breach-of-world-leaders-travel-documents-126121101400_1.html",
-   "https://www.business-standard.com/markets/news/markets-log-weekly-gains-amid-inflation-concerns-as-oil-prices-decline-126121101327_1.html",
-   "https://www.business-standard.com/world-news/fake-time-cover-sends-mamdani-betting-odds-soaring-on-prediction-markets-126121101393_1.html",
-   "https://www.business-standard.com/finance/news/missed-itr-deadline-know-costs-rules-of-filing-a-belated-return-by-dec-31-126121101377_1.html",
-   "https://www.business-standard.com/opinion/columns/heritage-on-the-block-a-piece-of-the-taj-mahal-and-the-price-of-history-126121101364_1.html",
-   "https://www.business-standard.com/opinion/columns/young-people-face-career-choices-with-fewer-reliable-paths-to-success-126121101338_1.html"
+   "https://www.business-standard.com/world-news/nigeria-confirms-large-scale-breach-of-world-leaders-travel-documents-126121101400_1.html"
   ]
  },
  "fails": {
@@ -5927,6 +5927,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 6
+  "https://indianexpress.com/feed/": 7,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
