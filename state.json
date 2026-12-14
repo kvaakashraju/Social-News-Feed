@@ -522,6 +522,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
@@ -820,8 +821,7 @@
    "https://www.dw.com/en/dw-science-explainer-on-the-default-mode-network-what-your-brain-does-when-you-aren-t-focusing-on-anything-and-why-it-s-important/a-79908787?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-slips-in-climate-protection-rankings-as-other-countries-make-gains/a-79913635?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/controversial-kinship-from-colonial-rule-to-the-holocaust/a-79902228?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-electrification-is-the-climate-game-changer-we-need/a-79615979?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/will-australia-push-for-fossil-fuel-exit-at-un-talks/a-79782066?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/why-electrification-is-the-climate-game-changer-we-need/a-79615979?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168986",
@@ -1532,6 +1532,9 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71807265",
+   "article-71812891",
+   "article-71812874",
    "article-71812890",
    "article-71812855",
    "article-71812851",
@@ -1828,10 +1831,7 @@
    "article-71808128",
    "article-71807533",
    "article-71808130",
-   "article-71808070",
-   "article-71807944",
-   "article-71808190",
-   "article-71808096"
+   "article-71808070"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/woman-strangled-by-married-lover-after-heated-argument-in-bengaluru-flat-12460287#publisher=newsstand",
@@ -2438,6 +2438,8 @@
    "https://www.hindustantimes.com/india-news/india-uk-move-to-resolve-scotch-whisky-tariff-row-50-000-litres-to-be-released-101796953540404.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/bhopal/a-mp-woman-loses-rs-39998-in-two-online-transactions-in-2017-consumer-commission-rejects-her-cyber-fraud-complaint-against-central-bank-of-india-cites-no-evidence-of-bank-negligence/articleshow/136715696.cms",
+   "https://timesofindia.indiatimes.com/science/in-science-of-writing-why-the-pen-still-outperforms-the-keyboard-and-ai/articleshow/136716322.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/meta-outage-facebook-instagram-messenger-down-for-thousands-of-users/articleshow/136716049.cms",
    "https://timesofindia.indiatimes.com/defence/news/securing-the-depths-why-nuclear-powered-project-77-submarines-are-important-for-india/articleshow/136716005.cms",
    "https://timesofindia.indiatimes.com/legal/news/car-owner-paid-rs-1-48-lakh-for-repairs-after-accident-but-insurer-settled-only-rs-52750-shimla-consumer-commission-orders-fresh-assessment-within-60-days-and-rs-25000-in-relief/articleshow/136715926.cms",
@@ -2735,11 +2737,16 @@
    "https://timesofindia.indiatimes.com/city/mumbai/amid-mva-tensions-supriya-sule-hints-at-third-front-says-parties-between-bjp-and-congress-should-come-together/articleshow/136680994.cms",
    "https://timesofindia.indiatimes.com/city/hyderabad/nipah-cases-rise-to-7-in-telangana-299-under-home-quarantine-and-280-in-hospital-isolation-haryana-issues-advisory-on-symptoms-food-precautions-surveillance-and-hospital-preparedness/articleshow/136684680.cms",
    "https://timesofindia.indiatimes.com/world/us/a-us-appeals-court-rules-the-trump-administration-unlawfully-withheld-highway-funds-from-california-over-licences-issued-to-non-citizen-truck-drivers-allowing-the-state-to-resume-issuing-them/articleshow/136675084.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-delaware-woman-agreed-to-spend-59900-on-solar-panels-in-2022-but-the-system-was-later-shut-off-over-safety-concerns-a-judge-has-awarded-her-10000-to-fix-defects-instead-of-the-77079-she-sought/articleshow/136685481.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/government-confirms-january-1-as-start-date-for-sim-binding-on-messaging-apps-what-it-means-for-whatsapp-and-telegram-users/articleshow/136685567.cms",
-   "https://timesofindia.indiatimes.com/world/europe/never-again-thousands-protest-across-germany-after-far-right-afd-candidate-wins-historic-election/articleshow/136685661.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-delaware-woman-agreed-to-spend-59900-on-solar-panels-in-2022-but-the-system-was-later-shut-off-over-safety-concerns-a-judge-has-awarded-her-10000-to-fix-defects-instead-of-the-77079-she-sought/articleshow/136685481.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/tax/businessmen-get-income-tax-notice-over-12-45-lakh-singapore-property-and-bank-deposits-why-they-won-case-in-itat-mumbai/articleshow/136716126.cms",
+   "https://economictimes.indiatimes.com/wealth/borrow/credit-card-refund-delayed-why-you-may-still-have-to-pay-your-bill-and-what-happens-to-your-reward-points/articleshow/136716284.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/microsoft-azure-stalled-indigo-flights-this-year-cloudflare-brought-internet-to-a-standstill-last-year-how-small-tech-glitches-affected-millions/articleshow/136714654.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/whatsapp-down-reason-users-report-messaging-and-media-sharing-issues-as-meta-services-face-disruption/articleshow/136716098.cms",
+   "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-14-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136715221.cms",
+   "https://economictimes.indiatimes.com/news/india/asansol-mine-blast-hazardous-gas-delays-rescue-as-suvendu-adhikari-calls-in-nagpur-team/articleshow/136715949.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/essar-groups-black-box-shares-in-focus-as-it-bags-rs-5000-cr-data-centre-deal-from-us-hyperscaler/articleshow/136715047.cms",
    "https://economictimes.indiatimes.com/news/india/india-turns-to-neighbourhood-invites-sri-lankan-president-as-chief-guest-for-the-republic-day-celebrations/articleshow/136707963.cms",
    "https://economictimes.indiatimes.com/wealth/insure/lost-your-life-insurance-policy-document-how-can-nominees-trace-it-and-claim-money/articleshow/136715751.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/strong-earthquake-hits-chinas-gansu-province-killing-at-least-14/articleshow/136713283.cms",
@@ -3032,14 +3039,7 @@
    "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms",
    "https://economictimes.indiatimes.com/tech/technology/data-centre-boom-fuels-demand-for-specialised-talent/articleshow/136633006.cms",
    "https://economictimes.indiatimes.com/news/india/pm-modi-congratulates-gadi-eisenkot-on-becoming-israels-pm-looks-forward-to-taking-india-israel-ties-to-new-heights/articleshow/136639485.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/nvidia-ceo-jensen-huangs-apology-does-little-to-calm-roiling-anger-on-capitol-hill/articleshow/136640492.cms",
-   "https://economictimes.indiatimes.com/tech/funding/banking-infrastructure-startup-tbx-raises-30-million-led-by-shravin-mittals-unbound/articleshow/136631548.cms",
-   "https://economictimes.indiatimes.com/tech/technology/banking-gccs-cut-6000-jobs-while-hiring-over-1-lakh/articleshow/136631945.cms",
-   "https://economictimes.indiatimes.com/news/india/a-book-on-bata-tagores-letter-pm-modi-gifts-czech-pm-babis-a-slice-of-shared-history-at-kramars-villa-dinner/articleshow/136640600.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/fed-rate-hike-exposes-trumps-dimming-influence-over-us-central-bank/articleshow/136640356.cms",
-   "https://economictimes.indiatimes.com/nri/work/us-raises-minimum-salary-requirements-for-h-1b-workers-making-foreign-hiring-costlier/articleshow/136640277.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/trump-to-host-g20-summit-five-flashpoints-to-watch-at-florida-meet/articleshow/136640078.cms",
-   "https://economictimes.indiatimes.com/opinion/et-commentary/the-next-clean-energy-challenge-isnt-generation-its-transmission/articleshow/136633075.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/nvidia-ceo-jensen-huangs-apology-does-little-to-calm-roiling-anger-on-capitol-hill/articleshow/136640492.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/unpaid-traffic-challans-rajasthan-tightens-rules-vehicle-services-may-be-blocked-after-120-days-check-fines-and-rules-11797224085806.html",
@@ -5599,6 +5599,10 @@
    "https://indianexpress.com/?post_type=article&p=11002918"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/govt-eases-cctv-hardware-rules-as-memory-chip-shortages-hit-manufacturers-126121400280_1.html",
+   "https://www.business-standard.com/immigration/follow-ibm-s-lead-on-h-1b-visas-stop-sponsorship-jd-vance-to-us-firms-126121400279_1.html",
+   "https://www.business-standard.com/markets/news/endurance-soars-11-nears-record-high-what-s-driving-auto-parts-stock-126121400252_1.html",
+   "https://www.business-standard.com/industry/auto/hyundai-motor-india-hikes-vehicle-prices-by-up-to-30k-effective-jan-2027-126121400277_1.html",
    "https://www.business-standard.com/markets/news/multibagger-stock-black-box-share-price-surges-8-on-5-000-crore-data-centre-order-126121400275_1.html",
    "https://www.business-standard.com/markets/ipo/hotel-polo-towers-to-launch-418-cr-ipo-on-dec-17-valuation-at-1-800-cr-126121400249_1.html",
    "https://www.business-standard.com/world-news/trump-wants-denuclearisation-but-china-appears-to-seek-the-opposite-126121400260_1.html",
@@ -5894,17 +5898,14 @@
    "https://www.business-standard.com/finance/news/bank-credit-growth-tops-20-for-first-time-in-32-months-outpaces-deposits-126121101040_1.html",
    "https://www.business-standard.com/world-news/anthropic-raises-ai-catastrophe-risk-ceo-criticises-tech-industry-leaders-126121100981_1.html",
    "https://www.business-standard.com/technology/artificial-intelligence/meta-blocks-ai-assistant-instinct-from-whatsapp-ahead-of-muse-s-launch-126121101028_1.html",
-   "https://www.business-standard.com/markets/news/strong-ac-demand-easing-input-costs-to-drive-volume-gains-for-blue-star-126121101009_1.html",
-   "https://www.business-standard.com/finance/personal-finance/fd-interest-rates-up-to-8-25-15-banks-offering-the-highest-returns-126121100734_1.html",
-   "https://www.business-standard.com/industry/news/platform-jobs-boost-domestic-workers-earnings-but-pose-new-risks-study-126121101007_1.html",
-   "https://www.business-standard.com/industry/banking/rbi-repo-rate-terminal-rate-6-5-per-cent-mpc-monetary-tightening-bank-margins-deposit-rates-126121101002_1.html",
-   "https://www.business-standard.com/immigration/uk-visitor-visa-ban-britain-sends-warning-to-nations-over-migrant-returns-126121100797_1.html"
+   "https://www.business-standard.com/markets/news/strong-ac-demand-easing-input-costs-to-drive-volume-gains-for-blue-star-126121101009_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
