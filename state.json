@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797261289",
    "https://www.aljazeera.com/?t=1797261362",
    "https://www.aljazeera.com/?t=1797268404",
    "https://www.aljazeera.com/?t=1797266465",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796883330",
    "https://www.aljazeera.com/?t=1796971616",
    "https://www.aljazeera.com/?t=1796908279",
-   "https://www.aljazeera.com/?t=1796965005",
-   "https://www.aljazeera.com/?t=1796967629"
+   "https://www.aljazeera.com/?t=1796965005"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo#0",
@@ -548,6 +548,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/rembrandt-s-the-night-watch-is-more-alive-than-you-d-expect/a-79972540?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/rule-breaking-is-contagious-and-good-examples-barely-help/a-79980025?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-midterms-in-charts-democrats-win-republicans-take-last-two-seats/a-79841886?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf",
@@ -846,8 +847,7 @@
    "https://www.dw.com/en/gukesh-to-defend-chess-crown-against-rising-star-sindarov/a-80021806?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nvidia-reinstates-jensen-huang-as-ceo-despite-china-scandal/a-80021926?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uganda-minister-at-cop31-we-need-a-just-transition/a-79997209?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/cop-deadlock-prompts-calls-for-a-reset-of-climate-diplomacy/a-80020494?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ai-dispute-divides-germany-s-dubbing-industry/a-80004381?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/cop-deadlock-prompts-calls-for-a-reset-of-climate-diplomacy/a-80020494?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168998",
@@ -1221,6 +1221,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/10/exceptional-dangerous-heatwave-forecast-australia-eastern-states"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
    "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
    "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
    "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
@@ -1587,6 +1588,10 @@
    "30c4bb38-f308-11f1-9dbc-c5753f9222f7"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71814879",
+   "article-71815370",
+   "article-71815228",
+   "article-71815400",
    "article-71814369",
    "article-71796224",
    "article-71814767",
@@ -1882,11 +1887,7 @@
    "article-71811468",
    "article-71811281",
    "article-71811338",
-   "article-71811558",
-   "article-71811147",
-   "article-71811414",
-   "article-71811215",
-   "article-71811247"
+   "article-71811558"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/excellence-in-journalism-not-measured-by-story-alone-chief-justice-surya-kant-12463720#publisher=newsstand",
@@ -2493,6 +2494,7 @@
    "https://www.hindustantimes.com/india-news/new-aiims-institutions-record-84-pc-rise-in-research-publications-grants-more-than-double-101796981919109.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/international-business/growth-that-delivers-for-people-pm-modi-calls-for-redefining-gdp-proposes-three-initiatives-at-g20-summit/articleshow/136739052.cms",
    "https://timesofindia.indiatimes.com/world/us/a-retired-doctor-leased-his-former-medical-practice-in-west-virginia-in-2015-he-and-his-wife-later-failed-to-post-a-500000-bond-to-stop-foreclosure-and-appeals-judges-upheld-the-refusal-to-undo-the-sale/articleshow/136737664.cms",
    "https://timesofindia.indiatimes.com/sports/mlb/news/new-york-yankees-star-aaron-judge-and-his-wife-agree-to-pay-143000-in-design-fees-for-two-homes-the-couple-sues-the-interior-designer-alleging-losses-exceeding-750000-from-hidden-charges/articleshow/136716979.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/it-was-really-my-brother-and-i-our-whole-lives-jason-kelces-emotional-retirement-speech-reveals-the-childhood-bond-that-shaped-his-relationship-with-travis-kelce/articleshow/136738079.cms",
@@ -2791,8 +2793,7 @@
    "https://timesofindia.indiatimes.com/sports/nfl/news/mom-always-put-trav-and-i-first-jason-kelce-and-travis-kelce-on-the-sacrifices-donna-kelce-made-to-give-them-a-better-upbringing/articleshow/136688785.cms",
    "https://timesofindia.indiatimes.com/india/in-politics-deadlines-are-always-pushed-akhilesh-after-congresss-dec-17-ultimatum/articleshow/136702061.cms",
    "https://timesofindia.indiatimes.com/business/india-business/trade-deal-with-canada-how-will-india-benefit-from-free-trade-agreement-explained/articleshow/136701222.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-remembers-close-friend-warren-buffet-says-went-to-him-in-october-with-photos-of-fun-things-they-had-done-together-says-it-is-a-real-shame-not-to-/articleshow/136701897.cms",
-   "https://timesofindia.indiatimes.com/city/gurgaon/35-stitches-on-forehead-severed-nerves-khan-sir-undergoes-microsurgery-after-bihar-road-accident/articleshow/136701741.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-remembers-close-friend-warren-buffet-says-went-to-him-in-october-with-photos-of-fun-things-they-had-done-together-says-it-is-a-real-shame-not-to-/articleshow/136701897.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/railways/indian-railways-announces-six-special-train-services-on-delhi-patna-mumbai-routes/articleshow/136728982.cms",
@@ -3577,6 +3578,11 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o#0",
+   "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#1",
+   "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o#2",
+   "https://www.bbc.co.uk/sport/articles/c6regr1jw5x2o#4",
+   "https://www.bbc.co.uk/sport/boxing/articles/cxvg2yj6y6y4o#12",
    "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cmn90wpl5jv3o#2",
    "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#2",
@@ -3871,12 +3877,7 @@
    "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo#7",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c6evrwxd04rko#7",
    "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo#9",
-   "https://www.bbc.co.uk/sport/videos/cr15e8q9w05qo#10",
-   "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo#10",
-   "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#12",
-   "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o#12",
-   "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o#12",
-   "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#12"
+   "https://www.bbc.co.uk/sport/videos/cr15e8q9w05qo#10"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71815448",
@@ -4181,6 +4182,7 @@
    "article-71799129"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/14/only-two-fifa-council-members-took-chance-to-read-world-cup-sell-off-documents",
    "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates",
    "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
    "https://www.theguardian.com/football/2026/dec/14/football-daily-email-ipswich-newcastle",
@@ -4362,6 +4364,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236974082",
    "https://variety.com/?p=1236974102",
    "https://variety.com/?p=1236974110",
    "https://variety.com/?p=1236972742",
@@ -4660,8 +4663,7 @@
    "https://variety.com/?p=1236968800",
    "https://variety.com/?p=1236969775",
    "https://variety.com/?p=1236969335",
-   "https://variety.com/?p=1236969741",
-   "https://variety.com/?p=1236969648"
+   "https://variety.com/?p=1236969741"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237249763",
@@ -6081,6 +6083,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
+  "https://indianexpress.com/feed/": 1
  }
 }
