@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797143540",
+   "https://www.aljazeera.com/?t=1797200735",
    "https://www.aljazeera.com/?t=1797204897",
    "https://www.aljazeera.com/?t=1797197034",
    "https://www.aljazeera.com/?t=1797207693",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796913933",
    "https://www.aljazeera.com/?t=1796908124",
    "https://www.aljazeera.com/?t=1796914895",
-   "https://www.aljazeera.com/?t=1796916857",
-   "https://www.aljazeera.com/?t=1796915759",
-   "https://www.aljazeera.com/?t=1796910406"
+   "https://www.aljazeera.com/?t=1796916857"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6lym1534vj5o#3",
@@ -880,6 +880,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+   "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
    "https://www.theguardian.com/us-news/2026/dec/13/bloomington-indiana-shooting-report-mall-police",
    "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
    "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
@@ -1177,9 +1179,7 @@
    "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
    "https://www.theguardian.com/uk-news/2026/dec/09/john-healey-pledges-cut-cost-multibillion-houses-of-parliament-repairs",
    "https://www.theguardian.com/us-news/2026/dec/09/ohio-mother-shoots-dead-two-girls",
-   "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death",
-   "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
-   "https://www.theguardian.com/us-news/2026/dec/09/first-thing-supreme-court-challenge-trump-deportation"
+   "https://www.theguardian.com/us-news/2026/dec/09/gabby-petito-utah-court-death"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
@@ -1522,6 +1522,10 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71810544",
+   "article-71810680",
+   "article-71811025",
+   "article-71810320",
    "article-71812621",
    "article-71811534",
    "article-71811969",
@@ -1817,11 +1821,7 @@
    "article-71808088",
    "article-71807125",
    "article-71807687",
-   "article-71808091",
-   "article-71808048",
-   "article-71808041",
-   "article-71790447",
-   "article-71807760"
+   "article-71808091"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/5-8-magnitude-earthquake-hits-northwest-china-14-killed-report-12459678#publisher=newsstand",
@@ -2428,6 +2428,7 @@
    "https://www.hindustantimes.com/india-news/ensure-technology-serves-humanity-not-becomes-our-master-rss-chief-mohan-bhagwat-at-iit-dhanbad-101796905129402.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/gold-loan-lenders-step-up-recoveries-as-prices-fall-35-from-january-peak-borrowers-face-demands-for-extra-jewellery-or-partial-repayment-with-auctions-lined-up-for-december-and-january/articleshow/136705625.cms",
    "https://timesofindia.indiatimes.com/world/china/14-killed-in-5-8-magnitude-earthquake-in-northwest-china/articleshow/136713001.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/5-innings-vs-13-sri-lankas-pavan-rathnayake-equals-virat-kohlis-big-odi-record/articleshow/136713075.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/we-have-to-find-a-way-india-coach-refuses-to-blame-dew-for-sri-lanka-defeat/articleshow/136712857.cms",
@@ -2726,8 +2727,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/tushar-deshpande-i-want-to-create-fear-in-batters-minds-exclusive/articleshow/136681820.cms",
    "https://timesofindia.indiatimes.com/india/the-changing-face-of-ink-how-india-wears-its-tattoos/articleshow/136681901.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-indian-origin-woman-living-in-london-said-she-discovered-in-2023-that-her-husband-had-divorced-her-in-india-a-year-earlier-british-appeals-judges-have-now-refused-to-recognise-that-divorce-allowing-her-uk-case-to-continue/articleshow/136681825.cms",
-   "https://timesofindia.indiatimes.com/world/us/federal-prosecutors-seek-life-sentence-for-luigi-mangione-over-killing-of-unitedhealthcare-ceo-brian-thompson/articleshow/136681750.cms",
-   "https://timesofindia.indiatimes.com/world/us/arizona-gave-qualifying-families-up-to-750-in-tax-rebates-in-2023-to-ease-the-impact-of-inflation-then-the-irs-treated-the-payments-as-taxable-income-appeals-judges-have-now-rejected-the-states-challenge/articleshow/136682402.cms"
+   "https://timesofindia.indiatimes.com/world/us/federal-prosecutors-seek-life-sentence-for-luigi-mangione-over-killing-of-unitedhealthcare-ceo-brian-thompson/articleshow/136681750.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/markets/stocks/news/d-street-rebound-rides-on-a-few-stocks-masks-wider-fatigue/articleshow/136712636.cms",
@@ -5879,7 +5879,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 11,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 1
+  "https://indianexpress.com/feed/": 12
  }
 }
