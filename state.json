@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797260146",
+   "https://www.aljazeera.com/?t=1797245576",
    "https://www.aljazeera.com/?t=1797251073",
    "https://www.aljazeera.com/?t=1797251709",
    "https://www.aljazeera.com/?t=1797255280",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1796965445",
    "https://www.aljazeera.com/?t=1796929960",
    "https://www.aljazeera.com/?t=1796931348",
-   "https://www.aljazeera.com/?t=1796804332",
-   "https://www.aljazeera.com/?t=1796964641",
-   "https://www.aljazeera.com/?t=1796910935"
+   "https://www.aljazeera.com/?t=1796804332"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#0",
@@ -542,6 +542,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/how-a-green-economy-could-help-reverse-climate-change/a-79874576?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nasa-s-voyager-1-reaches-a-light-day-away-from-earth/a-79961817?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-has-changed-in-james-bond-films-over-the-decades/a-63332001?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-all-1573-rdf",
@@ -840,8 +841,7 @@
    "https://www.dw.com/en/lufthansa-to-cut-1-000-jobs-citing-ongoing-losses-reports/a-80000062?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/have-we-missed-our-chance-to-stop-climate-change/a-79986199?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/no-mention-of-fossil-fuels-in-latest-cop31-draft-deal/a-79992394?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/anthropic-trading-tests-investors-appetite-for-ai/a-79993163?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/alexander-zverev-faces-fresh-lawsuit-from-ex-girlfriend/a-79990005?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/anthropic-trading-tests-investors-appetite-for-ai/a-79993163?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168995",
@@ -910,6 +910,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
+   "https://www.theguardian.com/us-news/2026/dec/14/ivanka-trump-united-nations",
    "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas",
    "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
    "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
@@ -1207,9 +1209,7 @@
    "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
    "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
    "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
-   "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
-   "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
-   "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+   "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
@@ -1578,6 +1578,18 @@
    "42e4a05a-f2f2-11f1-9026-5332dc6a08fd"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71814114",
+   "article-71814110",
+   "article-71814787",
+   "article-71814642",
+   "article-71814649",
+   "article-71814201",
+   "article-71814779",
+   "article-71814954",
+   "article-71814832",
+   "article-71814511",
+   "article-71814452",
+   "article-71814060",
    "article-71814682",
    "article-71814403",
    "article-71814488",
@@ -1865,19 +1877,7 @@
    "article-71810660",
    "article-71811053",
    "article-71810773",
-   "article-71810814",
-   "article-71810845",
-   "article-71810916",
-   "article-71810852",
-   "article-71810470",
-   "article-71811117",
-   "article-71810610",
-   "article-71810611",
-   "article-71811040",
-   "article-71810881",
-   "article-71811051",
-   "article-71810894",
-   "article-71810930"
+   "article-71810814"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/russia-announces-third-holiday-truce-with-ukraine-from-december-24-to-26-12462831#publisher=newsstand",
@@ -2484,6 +2484,8 @@
    "https://www.hindustantimes.com/india-news/rjds-conduct-on-delimitation-bill-created-unease-within-india-bloc-chirag-paswan-101796977372543.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-repeats-his-china-warning-on-ai-tells-americans-i-dont-think-we-should-allow-dictatorships-to-lead-in-the-development-of-this-technology/articleshow/136728557.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-texas-woman-filed-for-divorce-in-2025-after-nearly-47-years-of-marriage-then-tried-to-withdraw-from-a-settlement-she-had-signed-with-her-husband-appeals-judges-have-upheld-the-agreement-and-final-divorce-decree/articleshow/136731496.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/caught-off-guard-by-jansen-and-marshs-ipl-retirements-bcci-promises-to-work-out-something-to-prevent-repeat/articleshow/136730014.cms",
    "https://timesofindia.indiatimes.com/world/us/asian-woman-threatened-at-boston-subway-station-over-poster-supporting-jacky-liang-video-goes-viral/articleshow/136733026.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/from-nightclub-arrest-to-england-recall-brydon-carse-returns-to-test-and-odi-squads/articleshow/136726934.cms",
@@ -2781,11 +2783,16 @@
    "https://timesofindia.indiatimes.com/world/europe/intellexa-founder-tells-greek-court-intelligence-service-bought-and-operated-predator-spyware-a-claim-that-directly-contradicts-the-governments-account-of-the-scandal/articleshow/136674427.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/a-marine-biologist-in-brazil-filmed-a-tiny-octopus-laying-eggs-inside-a-discarded-aluminium-can-in-2019-years-of-observations-now-show-the-species-using-plastic-bottles-as-homes-as-its-natural-shell-shelters-disappear/articleshow/136675317.cms",
    "https://timesofindia.indiatimes.com/india/bjp-rejigs-95-member-national-executive-brings-in-raghav-chadda-jakhar-and-others/articleshow/136696695.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/majority-of-billionaires-who-have-signed-giving-pledge-a-written-promise-to-give-most-of-their-wealth-to-charity-during-their-lifetimes-or-after-they-die-say-they-are-inspired-or-influenced-by-/articleshow/136694638.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/corey-rocchiccioli-ruled-out-of-new-zealand-tests-but-australia-snub-nathan-lyon-again/articleshow/136698091.cms",
-   "https://timesofindia.indiatimes.com/city/mumbai/a-fathers-custody-agreement-kept-him-away-from-his-14-year-old-son-for-years-after-divorce-bombay-hc-permits-video-calls-after-mother-moved-to-us-in-2018-says-he-is-entitled-to-know-childs-whereabouts/articleshow/136698149.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/majority-of-billionaires-who-have-signed-giving-pledge-a-written-promise-to-give-most-of-their-wealth-to-charity-during-their-lifetimes-or-after-they-die-say-they-are-inspired-or-influenced-by-/articleshow/136694638.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/cons-products/food/dmart-rice-flour-found-unsafe-over-pesticide-residue-fssai-approves-prosecution/articleshow/136733400.cms",
+   "https://economictimes.indiatimes.com/world/business/bitcoin-market-cap-crashes-below-1-trillion-why-peter-schiff-warns-btc-usd-holders-of-record-losses-in-2026/articleshow/136731975.cms",
+   "https://economictimes.indiatimes.com/world/us/the-fed-just-raised-rates-instead-of-cutting-them-why-this-weeks-retail-sales-and-wholesale-inflation-data-matter-more-for-your-money/articleshow/136729498.cms",
+   "https://economictimes.indiatimes.com/world/business/since-1928-stocks-have-risen-in-late-december-75-of-the-time-can-the-santa-claus-rally-survive-a-fed-rate-hike-this-year/articleshow/136727021.cms",
+   "https://economictimes.indiatimes.com/world/business/your-whatsapp-account-is-suspended-verify-now-how-scammers-use-fake-alerts-after-major-outages-and-how-to-spot-them/articleshow/136728994.cms",
+   "https://economictimes.indiatimes.com/world/us/is-it-your-phone-or-is-the-app-down-how-to-check-in-10-seconds-and-why-instagram-reports-jumped-from-14-to-32900-overnight/articleshow/136729089.cms",
+   "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-at-6-17-in-november-up-from-6-09-in-october/articleshow/136724139.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-flight-disruptions-civil-aviation-minister-reveals-how-microsoft-azure-outage-cancelled-282-flights-affected-51000-passengers/articleshow/136721082.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/meta-says-internal-technical-glitch-not-cyberattack-caused-global-outage/articleshow/136731738.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/putin-virtual-zelenskyy-absent-a-look-at-high-profile-no-shows-at-donald-trumps-g20-summit/articleshow/136730922.cms",
@@ -3078,14 +3085,7 @@
    "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co/articleshow/136658976.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/meet-eaton-zveare-the-ethical-hacker-who-leaked-passport-details-of-celebrities-politicians-including-modi-and-macron-he-had-earlier-hacked-pokmon-and-halo-games/articleshow/136658390.cms",
    "https://economictimes.indiatimes.com/industry/transportation/roadways/new-highway-deal-is-on-the-table-govt-has-a-new-bot-model-for-national-highway-projects-with-low-traffic-and-toll-revenue/articleshow/136657804.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-credit-surges-20-3-at-november-end-highest-pace-since-april-2024/articleshow/136658006.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/railways/mumbais-ltt-could-soon-become-a-much-bigger-railway-hub-railways-approves-rs-468-crore-plan-with-capacity-for-47-additional-pairs-of-trains-7-lifts-7-escalators/articleshow/136657196.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/citi-injects-record-2-4-billion-into-india-business/articleshow/136651526.cms",
-   "https://economictimes.indiatimes.com/world/us/government-shutdown-2026-explained-why-the-senate-faces-a-midnight-deadline-how-the-funding-bill-could-keep-agencies-open-until-march-19-trumps-role-and-what-happens-next/articleshow/136654632.cms",
-   "https://economictimes.indiatimes.com/tech/startups/new-age-firms-oyo-atomberg-fibe-raising-rs-6100-crore-in-ipos-this-week/articleshow/136655945.cms",
-   "https://economictimes.indiatimes.com/wealth/borrow/bank-of-baroda-canara-bank-hike-mclr-rates-check-revised-lending-rates-across-tenures-and-why-loan-emis-for-many-borrowers-will-increase/articleshow/136654381.cms",
-   "https://economictimes.indiatimes.com/news/economy/indicators/indias-forex-reserves-fall-by-802-million-to-698-59-billion-gold-reserves-rise/articleshow/136655077.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-free-trade-pact-with-canada-an-explainer/articleshow/136654622.cms"
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-credit-surges-20-3-at-november-end-highest-pace-since-april-2024/articleshow/136658006.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/mumbai-university-s-new-anti-paper-leak-system-what-is-it-and-how-will-it-prevent-exam-fraud-all-you-need-to-know-11797259192038.html",
@@ -3857,6 +3857,7 @@
    "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71815007",
    "article-71815003",
    "article-71814589",
    "article-71814708",
@@ -4155,10 +4156,10 @@
    "article-71798626",
    "article-71799410",
    "article-71799253",
-   "article-71799311",
-   "article-71799141"
+   "article-71799311"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/14/is-var-worth-the-cost-perhaps-not",
    "https://www.theguardian.com/football/video/2026/dec/14/mateta-downs-united-villa-knock-coventry-and-arsenal-blitz-bournemouth-football-weekly-video",
    "https://www.theguardian.com/football/2026/dec/14/mikey-moore-koln-rb-leipzig-bundesliga",
    "https://www.theguardian.com/football/2026/dec/14/psg-paris-fc-derby-matter-ligue-1-luis-enrique",
@@ -4938,6 +4939,7 @@
    "https://deadline.com/?p=1237243979"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236775915",
    "https://www.hollywoodreporter.com/?p=1236775888",
    "https://www.hollywoodreporter.com/?p=1236775886",
    "https://www.hollywoodreporter.com/?p=1236774941",
@@ -5181,6 +5183,7 @@
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236771003"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
+   "https://www.bollywoodhungama.com/news/bollywood/janhvi-kapoor-launches-beauty-brand-jahn-in-partnership-with-purplle/",
    "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-confirms-king-trailer-release-on-december-15-to-be-out-at-1215-pm/",
    "https://www.bollywoodhungama.com/news/bollywood/gauri-khan-withdraws-plea-against-fda-action-on-torii-restaurant-amid-food-safety-controversy-report/",
    "https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khan-starrer-king-on-track-to-release-on-december-24-trailer-to-release-on-december-15/",
@@ -5423,6 +5426,8 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11005611",
+   "https://indianexpress.com/?post_type=article&p=9525662",
    "https://indianexpress.com/?post_type=article&p=11005577",
    "https://indianexpress.com/?post_type=article&p=11005596",
    "https://indianexpress.com/?post_type=article&p=11005593",
@@ -5720,11 +5725,11 @@
    "https://indianexpress.com/?post_type=article&p=11003845",
    "https://indianexpress.com/?post_type=article&p=11003836",
    "https://indianexpress.com/?post_type=article&p=11003825",
-   "https://indianexpress.com/?post_type=article&p=11003809",
-   "https://indianexpress.com/?post_type=article&p=11003804",
-   "https://indianexpress.com/?post_type=article&p=10988555"
+   "https://indianexpress.com/?post_type=article&p=11003809"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/india-us-trade-deal-likely-to-be-announced-soon-says-commerce-secretary-126121401343_1.html",
+   "https://www.business-standard.com/industry/banking/bank-of-baroda-icici-bank-revise-deposit-rates-following-rbi-repo-hike-126121401337_1.html",
    "https://www.business-standard.com/companies/news/hsbc-launches-india-s-first-multi-currency-bank-account-at-gift-city-126121401304_1.html",
    "https://www.business-standard.com/technology/tech-news/azure-meta-outages-underscore-need-for-stronger-business-continuity-plans-126121401297_1.html",
    "https://www.business-standard.com/health/scientists-discover-new-protein-that-helps-regulate-muscle-development-126121401286_1.html",
@@ -6022,9 +6027,7 @@
    "https://www.business-standard.com/world-news/trump-signs-bill-to-avert-us-govt-shutdown-funds-agencies-till-march-126121201086_1.html",
    "https://www.business-standard.com/economy/news/india-to-get-better-access-to-canadian-potash-under-trade-pact-goyal-126121300087_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/carney-hails-india-s-transformation-says-modi-s-visit-at-unique-moment-126121300091_1.html",
-   "https://www.business-standard.com/world-news/era-of-globalism-over-follow-america-first-vance-tells-business-leaders-126121300094_1.html",
-   "https://www.business-standard.com/external-affairs-defence-security/news/from-diplomatic-fallout-to-reset-a-timeline-of-india-canada-relations-126121300095_1.html",
-   "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html"
+   "https://www.business-standard.com/world-news/era-of-globalism-over-follow-america-first-vance-tells-business-leaders-126121300094_1.html"
   ]
  },
  "fails": {
