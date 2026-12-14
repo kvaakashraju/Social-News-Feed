@@ -1,6 +1,11 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797262384",
+   "https://www.aljazeera.com/?t=1797277623",
+   "https://www.aljazeera.com/?t=1797283259",
+   "https://www.aljazeera.com/?t=1797282459",
+   "https://www.aljazeera.com/?t=1797282214",
    "https://www.aljazeera.com/?t=1797280910",
    "https://www.aljazeera.com/?t=1797267778",
    "https://www.aljazeera.com/?t=1797271067",
@@ -295,12 +300,7 @@
    "https://www.aljazeera.com/?t=1796729551",
    "https://www.aljazeera.com/?t=1796979182",
    "https://www.aljazeera.com/?t=1796981904",
-   "https://www.aljazeera.com/?t=1796966014",
-   "https://www.aljazeera.com/?t=1796388920",
-   "https://www.aljazeera.com/?t=1796977076",
-   "https://www.aljazeera.com/?t=1796503379",
-   "https://www.aljazeera.com/?t=1796979711",
-   "https://www.aljazeera.com/?t=1796970081"
+   "https://www.aljazeera.com/?t=1796966014"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cw8084m18ry3o#1",
@@ -550,6 +550,8 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/how-cautious-investors-are-struggling-to-avoid-the-ai-bubble/a-80016412?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/german-directors-doc-on-stolen-film-wins-international-emmy-award/a-76103455?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-happens-if-a-nuclear-weapon-explodes-in-space/a-80025827?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/g20-germany-s-merz-confronts-russia-s-lavrov-over-pointless-war/live-80214236?maca=en-rss-en-all-1573-rdf",
@@ -847,9 +849,7 @@
    "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ice-hockey-prospect-max-calce-follows-leon-draisaitl-s-path-leaving-mannheim-for-canada/a-80049458?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-s-women-s-football-team-take-stand-against-domestic-violence/a-70907974?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/german-auto-workers-on-back-foot-as-costs-competition-bite/a-80036111?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/cas-reinstates-senegal-as-2025-afcon-champions/a-80021027?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-s-women-s-football-team-take-stand-against-domestic-violence/a-70907974?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168998",
@@ -2194,6 +2194,8 @@
    "https://www.ndtv.com/india-news/india-is-run-by-bihar-governor-syed-ata-hasnain-at-ndtv-indias-badalta-bihar-summit-12453245#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/indiaus-trade-deal-opens-new-chapter-in-ties-creates-opportunities-for-farmers-youth-pm-modi-101797283589863.html",
+   "https://www.hindustantimes.com/india-news/india-us-sign-trade-deal-after-pm-modi-meets-donald-trump-at-g20-summit-500-billion-101797279323389.html",
    "https://www.hindustantimes.com/india-news/trade-tariffs-and-india-us-negotiations-a-look-back-at-the-20-month-rollercoaster-101797259207393.html",
    "https://www.hindustantimes.com/india-news/aspiring-actor-anjali-vermas-sister-shared-copy-of-fir-with-pakistan-cops-tell-court-in-arms-smuggling-case-101797277517383.html",
    "https://www.hindustantimes.com/india-news/donald-trump-says-he-ll-sign-trade-deal-with-india-at-g20-101797277104189.html",
@@ -2491,11 +2493,10 @@
    "https://www.hindustantimes.com/india-news/suspect-in-sexual-assault-murder-of-8-year-old-shot-dead-in-encounter-with-tamil-nadu-police-101796983176605.html",
    "https://www.hindustantimes.com/india-news/tata-motors-to-raise-commercial-vehicle-prices-by-up-to-2-from-january-1-2027-101796983365065.html",
    "https://www.hindustantimes.com/india-news/after-arrest-over-supernova-base-jump-video-monu-sharma-says-won-t-perform-stunts-in-noida-101796983545945.html",
-   "https://www.hindustantimes.com/india-news/khandu-calls-for-branding-bagra-pineapple-expanding-market-access-for-farmers-101796983286931.html",
-   "https://www.hindustantimes.com/india-news/india-enters-second-stage-of-three-stage-nuclear-programme-as-kalpakkam-reactor-attains-criticality-101796969760205.html",
-   "https://www.hindustantimes.com/india-news/maharashtra-govt-announces-2-schemes-for-rs-15-50-cr-aid-to-folk-artistes-in-316-drought-hit-talukas-101796983152437.html"
+   "https://www.hindustantimes.com/india-news/khandu-calls-for-branding-bagra-pineapple-expanding-market-access-for-farmers-101796983286931.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/india-us-sign-historic-trade-deal-after-pm-modi-trump-meet-on-sidelines-of-g20-summit/articleshow/136733690.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/before-becoming-patrick-mahomes-wife-brittany-mahomes-was-breaking-soccer-records-at-texas-tyler-with-31-career-goals-and-16-assists/articleshow/136678479.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/mumbai-may-get-marathi-cinema-halls-with-300-to-400-seats-at-select-best-bus-depots-minister-ashish-shelar-says-they-will-also-host-state-cultural-events-aims-to-open-within-3-years/articleshow/136730586.cms",
    "https://timesofindia.indiatimes.com/world/us/two-new-jersey-brothers-were-the-sole-heirs-to-their-mothers-1-18-million-estate-an-earlier-agreement-over-165000-owed-by-one-brother-led-judges-to-uphold-inheritance-shares-of-619690-and-401373/articleshow/136718641.cms",
@@ -2794,8 +2795,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-new-jersey-woman-rented-a-1650-a-month-apartment-but-stopped-paying-rent-when-her-landlord-removed-kitchen-appliances-following-a-code-inspection-appeals-judges-upheld-a-3578-30-judgment-against-her/articleshow/136703362.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/this-one-had-so-many-messages-ashwin-makes-honest-admission-about-virat-kohlis-iconic-celebration/articleshow/136702703.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-police-probe-viral-dog-meat-video-register-fir-against-2-men-after-animals-body-is-found-cut-into-pieces-in-uttam-nagar/articleshow/136703134.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/china-summons-top-us-automakers-over-americas-connected-vehicle-security-bill-on-which-gm-ceo-sent-thanks-message-to-the-us-lawmakers-toyota-a-memo-to-its-dealers/articleshow/136702056.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-british-homeowner-won-a-ruling-in-may-cancelling-legal-charges-on-his-property-over-unpaid-council-tax-seven-months-later-a-judge-has-reinstated-the-charges-and-revived-the-councils-bid-to-sell-his-home/articleshow/136702034.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/china-summons-top-us-automakers-over-americas-connected-vehicle-security-bill-on-which-gm-ceo-sent-thanks-message-to-the-us-lawmakers-toyota-a-memo-to-its-dealers/articleshow/136702056.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/nri/latest-updates/nithya-raman-sworn-in-as-los-angeles-mayor/articleshow/136739531.cms",
@@ -4670,6 +4670,7 @@
    "https://variety.com/?p=1236957546"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237249920",
    "https://deadline.com/?p=1237249355",
    "https://deadline.com/?p=1237249673",
    "https://deadline.com/?p=1237248890",
@@ -4968,8 +4969,7 @@
    "https://deadline.com/?p=1237240843",
    "https://deadline.com/?p=1237245183",
    "https://deadline.com/?p=1237245421",
-   "https://deadline.com/?p=1237245065",
-   "https://deadline.com/?p=1237244479"
+   "https://deadline.com/?p=1237245065"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236776135",
@@ -6098,7 +6098,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 3
  }
 }
