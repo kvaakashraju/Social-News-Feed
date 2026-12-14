@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797237991",
+   "https://www.aljazeera.com/?t=1797125709",
+   "https://www.aljazeera.com/?t=1797228537",
    "https://www.aljazeera.com/?t=1797234672",
    "https://www.aljazeera.com/?t=1797227326",
    "https://www.aljazeera.com/?t=1797233054",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1796935199",
    "https://www.aljazeera.com/?t=1796897493",
    "https://www.aljazeera.com/?t=1796909838",
-   "https://www.aljazeera.com/?t=1796905761",
-   "https://www.aljazeera.com/?t=1796933258",
-   "https://www.aljazeera.com/?t=1796933000",
-   "https://www.aljazeera.com/?t=1796931829"
+   "https://www.aljazeera.com/?t=1796905761"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#0",
@@ -529,6 +529,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
@@ -827,8 +828,7 @@
    "https://www.dw.com/en/what-s-going-on-with-the-polar-vortex/a-79943105?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/could-lack-of-money-sink-tfff-rainforest-fund-before-it-even-launches/a-79878673?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iranian-activist-and-nobel-peace-prize-winner-narges-mohammadi-shares-her-story-in-memoir/a-79868167?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/what-are-fossil-fuels/a-67970540?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/intelligent-women-get-less-help-at-work-study-finds/a-79910881?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/what-are-fossil-fuels/a-67970540?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168986",
@@ -896,6 +896,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
    "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
    "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
    "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
@@ -1194,8 +1195,7 @@
    "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
    "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
    "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
-   "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
-   "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests"
+   "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
@@ -1544,6 +1544,7 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71813260",
    "article-71813351",
    "article-71813339",
    "article-71813012",
@@ -1842,10 +1843,23 @@
    "article-71808744",
    "article-71808710",
    "article-71808493",
-   "article-71807790",
-   "article-71808230"
+   "article-71807790"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/supreme-court-notice-to-kerala-judge-over-bail-in-mercedes-crash-case-12461071#publisher=newsstand",
+   "https://www.ndtv.com/world-news/3-indian-sailors-injured-2-missing-in-missile-attack-on-ship-off-oman-coast-12461089#publisher=newsstand",
+   "https://www.ndtv.com/india-news/assam-police-conviction-rate-climbs-to-33-pending-cases-drop-to-9-636-12461148#publisher=newsstand",
+   "https://www.ndtv.com/world-news/pakistans-gwadar-port-in-deep-trouble-as-chinese-operators-shift-base-to-karachi-12461132#publisher=newsstand",
+   "https://www.ndtv.com/india-news/microsoft-azure-outage-282-indigo-flights-cancelled-51-000-passengers-affected-aviation-minister-12460898#publisher=newsstand",
+   "https://www.ndtv.com/world-news/sheikh-hasina-may-move-to-europe-with-indian-passport-bangladesh-pms-aide-12460407#publisher=newsstand",
+   "https://www.ndtv.com/india-news/samajwadi-party-to-gift-10-grams-of-gold-on-birth-of-girl-child-in-up-12460333#publisher=newsstand",
+   "https://www.ndtv.com/world-news/pm-modi-meets-google-ceo-sundar-pichai-what-they-discussed-12460931#publisher=newsstand",
+   "https://www.ndtv.com/india-news/up-launches-women-empowerment-financial-aid-scheme-3-crore-to-be-benefited-12459703#publisher=newsstand",
+   "https://www.ndtv.com/india-news/bangladeshi-man-wife-their-4-kids-detained-in-assam-near-bangladesh-border-12461020#publisher=newsstand",
+   "https://www.ndtv.com/india-news/rs-200-for-sabarimala-darshan-fake-passes-racket-under-scanner-in-kerala-12460684#publisher=newsstand",
+   "https://www.ndtv.com/india-news/19-year-old-medical-student-brutally-tortured-for-6-hours-in-kerala-hostel-12460944#publisher=newsstand",
+   "https://www.ndtv.com/world-news/how-did-usha-vance-agree-to-have-a-fourth-child-us-vice-president-jd-vance-has-a-funny-story-trump-accounts-programme-trump-savings-scheme-12460611#publisher=newsstand",
+   "https://www.ndtv.com/world-news/how-do-ai-models-work-claude-ai-anthropic-ceo-dario-amodei-says-we-dont-know-explains-why-12459775#publisher=newsstand",
    "https://www.ndtv.com/business-news/what-is-microsoft-azure-outage-why-do-businesses-depend-on-it-indigo-flight-cancelled-12460849#publisher=newsstand",
    "https://www.ndtv.com/opinion/india-has-bent-enough-trumps-trade-deal-must-now-come-with-guarantees-12460844#publisher=newsstand",
    "https://www.ndtv.com/india-news/2-men-dance-with-dog-on-delhi-street-hours-later-its-meat-found-in-their-fridge-12460712#publisher=newsstand",
@@ -2131,23 +2145,10 @@
    "https://www.ndtv.com/india-news/2027-up-assembly-elections-yogi-adityanaths-bihar-like-pre-poll-sop-rs-10-000-each-for-3-crore-women-12450594#publisher=newsstand",
    "https://www.ndtv.com/world-news/iran-declares-saturday-a-public-holiday-to-save-energy-curb-flu-outbreak-12450079#publisher=newsstand",
    "https://www.ndtv.com/world-news/not-going-anywhere-benjamin-netanyahus-big-message-to-iran-after-losing-pm-post-12450333#publisher=newsstand",
-   "https://www.ndtv.com/business-news/big-whatsapp-update-incoming-meta-plans-massive-changes-for-india-users-12450280#publisher=newsstand",
-   "https://www.ndtv.com/india-news/on-rahul-gandhis-indian-economy-remark-bjp-cites-telangana-investments-example-12450238#publisher=newsstand",
-   "https://www.ndtv.com/india-news/jinnah-ko-naman-by-congress-leader-at-rahul-gandhis-mathura-rally-ignites-row-12450221#publisher=newsstand",
-   "https://www.ndtv.com/india-news/displaced-manipur-voters-can-vote-through-postal-ballots-gyanesh-kumar-12450184#publisher=newsstand",
-   "https://www.ndtv.com/india-news/4-8-magnitude-earthquake-hits-arunachal-pradesh-second-in-3-days-12450018#publisher=newsstand",
-   "https://www.ndtv.com/artificial-intelligence/y2k-built-indian-it-indian-origin-ceo-nikesh-arora-says-a-y2k-like-rush-is-coming-12450042#publisher=newsstand",
-   "https://www.ndtv.com/business-news/loan-app-fraud-6-red-flags-to-spot-a-fake-lender-before-you-borrow-12442557#publisher=newsstand",
-   "https://www.ndtv.com/india-news/8-year-old-girl-raped-and-murdered-in-tamil-nadu-accused-shot-dead-by-cops-12450041#publisher=newsstand",
-   "https://www.ndtv.com/india-news/cbi-probes-alleged-midday-meal-scam-in-bengal-during-mamata-banerjees-rule-12449975#publisher=newsstand",
-   "https://www.ndtv.com/india-news/18-arrested-71-detained-over-violence-linked-to-defence-park-in-assams-morigaon-district-12449941#publisher=newsstand",
-   "https://www.ndtv.com/artificial-intelligence/claude-maker-says-it-can-no-longer-call-ai-building-smarter-ai-low-risk-12449905#publisher=newsstand",
-   "https://www.ndtv.com/world-news/why-canada-is-looking-beyond-us-for-new-partners-and-where-india-fits-in-12449692#publisher=newsstand",
-   "https://www.ndtv.com/opinion/india-and-the-sweet-irony-of-cheering-dhurandhar-then-falling-for-dar-e-nijaat-12449850#publisher=newsstand",
-   "https://www.ndtv.com/india-news/gauri-khans-restaurant-torii-challenges-licence-suspension-in-bombay-high-court-12449617#publisher=newsstand",
-   "https://www.ndtv.com/world-news/europeans-divided-on-teslas-self-drive-technology-finds-survey-ahead-of-crucial-vote-12449006#publisher=newsstand"
+   "https://www.ndtv.com/business-news/big-whatsapp-update-incoming-meta-plans-massive-changes-for-india-users-12450280#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/bsf-apprehends-four-pakistani-nationals-in-gujarats-kutch-seizes-fishing-boats-101797237660500.html",
    "https://www.hindustantimes.com/india-news/up-ips-transfers-kheri-budaun-bulandshahr-sonbhadra-among-9-districts-to-get-new-police-chiefs-101797236854604.html",
    "https://www.hindustantimes.com/india-news/indian-mine-managers-association-demands-impartial-probe-into-asansol-mine-explosion-101797237491561.html",
    "https://www.hindustantimes.com/india-news/supreme-court-rejects-anand-mohan-s-plea-for-more-time-asks-him-to-surrender-by-dec-26-101797237372298.html",
@@ -2446,10 +2447,13 @@
    "https://www.hindustantimes.com/india-news/rahul-gandhi-to-launch-up-poll-campaign-in-mathura-amid-differences-with-sp-over-seat-sharing-101796963760144.html",
    "https://www.hindustantimes.com/india-news/indian-anti-trafficking-crusader-wins-inaugural-iom-award-calls-courageous-survivors-heroes-101796963551090.html",
    "https://www.hindustantimes.com/india-news/bail-conditions-cannot-defeat-grant-of-bail-says-sc-101796962740058.html",
-   "https://www.hindustantimes.com/india-news/ht-morning-brief-december-11-eisenkot-unseats-netanyahu-tn-tiger-tranquillised-and-more-101796961278765.html",
-   "https://www.hindustantimes.com/india-news/france-likely-to-integrate-indian-weapons-on-rafale-jets-in-rs-3-25-lakh-crore-deal-101796961295914.html"
+   "https://www.hindustantimes.com/india-news/ht-morning-brief-december-11-eisenkot-unseats-netanyahu-tn-tiger-tranquillised-and-more-101796961278765.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/an-alabama-man-made-his-future-wife-the-beneficiary-of-his-350000-life-insurance-policy-two-days-before-their-wedding-in-2008-the-states-top-court-has-cut-his-former-wifes-761250-award-to-140000-plus-interest/articleshow/136699671.cms",
+   "https://timesofindia.indiatimes.com/india/56-cities-4-days-congress-launches-nationwide-pc-campaign-against-delimitation/articleshow/136721496.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-california-teenager-could-not-find-a-stem-cell-donor-for-his-grandfather-in-south-korea-the-nonprofit-he-co-founded-in-2023-has-since-recruited-more-than-100000-potential-donors-and-helped-34-patients-find-matches/articleshow/136718588.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-2027-auction-marco-jansens-rs-7-crore-fee-restored-punjab-kings-purse-rises-to-rs-25-6-crore/articleshow/136721222.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/teslas-cybercab-got-stopped-by-a-cat-in-miami-making-elon-musk-smile-and-promise-/articleshow/136713904.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharmavirat-kohlis-incredible-records-against-sri-lanka-come-crashing-down-after-16-years/articleshow/136715774.cms",
    "https://timesofindia.indiatimes.com/india/51000-flyers-affected-all-airports-alerted-civil-aviation-minister-on-indigo-chaos/articleshow/136719810.cms",
@@ -2745,13 +2749,14 @@
    "https://timesofindia.indiatimes.com/india/escaped-man-eating-tiger-recaptured-alive-at-tamil-nadus-vandalur-zoo/articleshow/136692099.cms",
    "https://timesofindia.indiatimes.com/world/us/a-texas-father-said-he-earned-620000-in-2016-but-was-borrowing-money-to-pay-rent-by-2024-judges-upheld-a-divorce-ruling-giving-his-former-wife-55-of-the-net-proceeds-from-a-property-worth-around-1-million/articleshow/136648569.cms",
    "https://timesofindia.indiatimes.com/world/uk/british-twin-brothers-were-beneficiaries-of-a-family-land-trust-that-generated-7-9-million-in-sales-a-judge-has-rejected-a-companys-bid-to-buy-three-more-fields-for-900000-after-finding-signature-pages-were-reused/articleshow/136650750.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-widow-inherited-a-third-of-a-rhode-island-holiday-home-in-2013-and-her-in-laws-later-offered-her-315000-for-her-share-a-judge-rejected-their-bid-to-enforce-a-340000-deal-and-ordered-the-2-85-million-home-sold/articleshow/136658363.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-announced-zero-tariffs-for-almost-all-indian-exports-50-billion-target-top-10-things-to-know-pm-narendra-modi/articleshow/136691690.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-colorado-man-and-his-neighbours-split-the-cost-of-a-fence-in-2001-but-its-replacement-20-years-later-extended-an-extra-three-inches-onto-his-land-appeals-judges-upheld-an-order-to-move-parts-of-the-fence/articleshow/136649251.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/meet-abraham-george-indian-army-veteran-who-left-a-successful-wall-street-career-to-build-a-school-for-indias-poorest-children-with-97-graduating-high-school-and-98-completing-college-degrees/articleshow/136650525.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/when-medical-bills-force-poor-families-to-postpone-treatment-one-doctor-in-andhra-pradesh-chose-a-different-path-dr-noori-parveen-of-kadapa-charges-just-10-for-consultations-and-treats-some-patients-completely-free/articleshow/136651338.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-widow-inherited-a-third-of-a-rhode-island-holiday-home-in-2013-and-her-in-laws-later-offered-her-315000-for-her-share-a-judge-rejected-their-bid-to-enforce-a-340000-deal-and-ordered-the-2-85-million-home-sold/articleshow/136658363.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/invest/bank-stocks-back-in-business-is-there-more-upside-left-in-icici-bank-axis-bank-and-hdfc-bank/articleshow/136660536.cms",
+   "https://economictimes.indiatimes.com/wealth/real-estate/shreya-ghoshal-bought-2-luxury-apartments-in-2015-for-rs-3-80-crore-in-mumbai-goregaon-east-sells-them-now-after-308-price-appreciation/articleshow/136720856.cms",
+   "https://economictimes.indiatimes.com/ai/ai-insights/ai-made-engineers-more-productive-so-we-hired-more-cult-fit-cto-santhosh-kumar/articleshow/136715973.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/khan-sir-health-update-35-stitches-after-microsurgery-forehead-muscles-paralysed-for-3-months-what-we-know-so-far/articleshow/136718856.cms",
+   "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-critical-minerals-contract-with-canada-hits-a-china-reality-check-cepa-rare-earth-magnet-ev-battery-electric-vehicle/articleshow/136719637.cms",
    "https://economictimes.indiatimes.com/news/india/chinakuri-mine-blast-workers-allege-safety-lapses-warnings-ignored-as-58-stays-trapped/articleshow/136719260.cms",
    "https://economictimes.indiatimes.com/wealth/save/icra-8th-pay-commission-estimate-lates-salary-news-18-months-of-arrears-and-up-to-40-rise-in-payouts-rating-agency-says/articleshow/136718700.cms",
    "https://economictimes.indiatimes.com/news/new-updates/railways-to-remove-1st-ac-from-trains-ashwini-vaishnaw-makes-big-announcement-for-general-sleeper-and-3rd-ac-passengers/articleshow/136718427.cms",
@@ -3046,14 +3051,11 @@
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/25-gold-price-crash-isnt-dooms-call-for-indian-shadow-lenders-but-thats-for-just-now/articleshow/136644884.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/sachin-bansals-fintech-navi-limited-files-drhp-with-sebi-for-rs-3000-crore-ipo/articleshow/136644917.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/tmc-transformers-shares-hit-10-upper-circuit-after-modest-d-street-debut/articleshow/136645250.cms",
-   "https://economictimes.indiatimes.com/news/sports/other-sports/vinesh-phogat-urges-authorities-to-intervene-over-delay-in-haryana-wrestling-trials-ahead-of-nationals/articleshow/136643850.cms",
-   "https://economictimes.indiatimes.com/news/how-to/lpg-cylinder-delivered-at-home-check-its-expiry-date-weight-and-safety-seal-before-accepting-it/articleshow/136644414.cms",
-   "https://economictimes.indiatimes.com/et-awards/product-of-the-year/et-product-awards-19-categories-recognising-products-shaping-indias-markets/articleshow/136643239.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/sovereign-gold-bond-delivers-310-return-rs-1-lakh-investment-grows-to-rs-4-10-lakh-on-premature-redemption/articleshow/136644271.cms",
-   "https://economictimes.indiatimes.com/industry/auto/lcv-hcv/tata-trucks-to-get-2-costlier-from-january-1-2027/articleshow/136644111.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/want-to-invest-in-foreign-stocks-indian-investors-can-now-hold-overseas-securities-in-demat-accounts-through-iid/articleshow/136643723.cms"
+   "https://economictimes.indiatimes.com/news/sports/other-sports/vinesh-phogat-urges-authorities-to-intervene-over-delay-in-haryana-wrestling-trials-ahead-of-nationals/articleshow/136643850.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/indigo-flight-cancellations-10-000-passengers-still-await-assistance-says-aviation-minister-11797236988103.html",
+   "https://www.livemint.com/news/sc-gives-baba-kalyani-more-time-to-decide-on-arbitration-to-resolve-family-feud-11797233177392.html",
    "https://www.livemint.com/news/trends/absolute-ezhuthachan-how-a-16th-century-poet-and-father-of-modern-malayalam-language-broke-internet-memes-and-fandom-11797237372014.html",
    "https://www.livemint.com/news/india/bihar-man-wins-16-lakh-suv-after-nine-day-touch-the-car-challenge-here-s-what-he-did-11797236227329.html",
    "https://www.livemint.com/news/us-news/era-of-globalism-is-over-says-jd-vance-as-he-urges-american-companies-to-give-employees-a-greater-stake-11797233227648.html",
@@ -3499,6 +3501,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#0",
+   "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#1",
+   "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#4",
+   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#9",
    "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o#1",
    "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko#1",
    "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#1",
@@ -3794,13 +3800,11 @@
    "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#0",
    "https://www.bbc.co.uk/iplayer/episode/m0035lly#2",
    "https://www.bbc.co.ukundefined/#6",
-   "https://www.bbc.co.uk/sport/snooker/articles/cjdx17kd956yo#8",
-   "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o#0",
-   "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo#1",
-   "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo#2",
-   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#2"
+   "https://www.bbc.co.uk/sport/snooker/articles/cjdx17kd956yo#8"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71813372",
+   "article-71813345",
    "article-71813312",
    "article-71813300",
    "article-71813290",
@@ -4098,9 +4102,7 @@
    "article-71798328",
    "article-71798313",
    "article-71798285",
-   "article-71798261",
-   "article-71798248",
-   "article-71798244"
+   "article-71798261"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
@@ -5626,6 +5628,9 @@
    "https://indianexpress.com/?post_type=article&p=11003037"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/fssai-finds-d-mart-premia-rice-flour-unsafe-after-pesticide-residue-found-126121400569_1.html",
+   "https://www.business-standard.com/india-news/bengal-mine-blast-coal-india-chief-heads-to-site-as-rescue-ops-continue-126121400550_1.html",
+   "https://www.business-standard.com/markets/news/angel-one-bse-capital-market-stks-rise-up-to-6-on-ltcg-tax-removal-buzz-126121400565_1.html",
    "https://www.business-standard.com/markets/news/sebi-not-to-challenge-sat-order-on-document-disclosure-in-jane-street-case-126121400551_1.html",
    "https://www.business-standard.com/companies/news/constl-raises-60-million-equity-investment-from-360-one-asset-126121400528_1.html",
    "https://www.business-standard.com/india-news/ghazipur-toll-plaza-goes-barrier-free-as-delhi-rolls-out-new-mlff-system-126121400521_1.html",
@@ -5922,10 +5927,7 @@
    "https://www.business-standard.com/economy/news/skill-ministry-s-finishing-school-programme-to-improve-employability-126121101033_1.html",
    "https://www.business-standard.com/industry/news/cheaper-chinese-drugs-find-takers-in-india-s-immunotherapy-market-126121100892_1.html",
    "https://www.business-standard.com/industry/news/nearly-60-corporate-r-d-spending-came-from-top-10-companies-in-fy25-126121100698_1.html",
-   "https://www.business-standard.com/industry/agriculture/wheat-sowing-lags-and-rapeseed-acreage-hits-record-high-shows-data-126121101419_1.html",
-   "https://www.business-standard.com/technology/artificial-intelligence/as-indian-gccs-lag-in-ai-play-parent-companies-take-a-hard-look-126121101418_1.html",
-   "https://www.business-standard.com/world-news/don-mclean-singer-songwriter-who-penned-american-pie-dies-at-81-126121101407_1.html",
-   "https://www.business-standard.com/world-news/uk-aims-to-win-trump-s-support-for-safety-regulators-inside-ai-labs-126121101402_1.html"
+   "https://www.business-standard.com/industry/agriculture/wheat-sowing-lags-and-rapeseed-acreage-hits-record-high-shows-data-126121101419_1.html"
   ]
  },
  "fails": {
@@ -5933,8 +5935,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 8,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 1
+  "https://indianexpress.com/feed/": 9
  }
 }
