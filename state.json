@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797225215",
    "https://www.aljazeera.com/?t=1797220229",
    "https://www.aljazeera.com/?t=1797207159",
    "https://www.aljazeera.com/?t=1797210905",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796921747",
    "https://www.aljazeera.com/?t=1796922732",
    "https://www.aljazeera.com/?t=1796921964",
-   "https://www.aljazeera.com/?t=1796921030",
-   "https://www.aljazeera.com/?t=1796914757"
+   "https://www.aljazeera.com/?t=1796921030"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo#2",
@@ -522,6 +522,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf",
@@ -820,8 +821,7 @@
    "https://www.dw.com/en/germany-slips-in-climate-protection-rankings-as-other-countries-make-gains/a-79913635?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/controversial-kinship-from-colonial-rule-to-the-holocaust/a-79902228?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-electrification-is-the-climate-game-changer-we-need/a-79615979?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/will-australia-push-for-fossil-fuel-exit-at-un-talks/a-79782066?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-malnutrition-can-go-unnoticed-and-what-that-means-for-our-health/a-79871016?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/will-australia-push-for-fossil-fuel-exit-at-un-talks/a-79782066?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1168986",
@@ -889,6 +889,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+   "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
    "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
    "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
    "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
@@ -1186,9 +1188,7 @@
    "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
    "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
    "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-   "https://www.theguardian.com/world/2026/dec/09/the-afds-victory-in-germany-has-sent-shockwaves-across-the-continent",
-   "https://www.theguardian.com/us-news/2026/dec/09/suit-bribes-adelanto-california-cannabis-business",
-   "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch"
+   "https://www.theguardian.com/world/2026/dec/09/the-afds-victory-in-germany-has-sent-shockwaves-across-the-continent"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
@@ -1532,6 +1532,10 @@
    "cb58599c-f2b4-11f1-b2a0-e184449c5f17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71812890",
+   "article-71812855",
+   "article-71812851",
+   "article-71812872",
    "article-71812848",
    "article-71812831",
    "article-71812822",
@@ -1827,11 +1831,7 @@
    "article-71808070",
    "article-71807944",
    "article-71808190",
-   "article-71808096",
-   "article-71807719",
-   "article-71807468",
-   "article-71808185",
-   "article-71807736"
+   "article-71808096"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/woman-strangled-by-married-lover-after-heated-argument-in-bengaluru-flat-12460287#publisher=newsstand",
@@ -2136,6 +2136,10 @@
    "https://www.ndtv.com/world-news/australian-rmit-university-creates-font-ai-cant-read-to-fool-bots-12448968#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/kerala-hc-acquits-tn-native-sentenced-to-life-for-killing-friend-in-2004-101797225495515.html",
+   "https://www.hindustantimes.com/india-news/whatsapp-instagram-down-live-updates-meta-services-report-outage-today-users-report-disruption-across-platform-101797224702047.html",
+   "https://www.hindustantimes.com/india-news/delhis-aqi-remains-moderate-minimum-temperature-at-92c-101797225189081.html",
+   "https://www.hindustantimes.com/india-news/cbi-probing-drug-network-links-of-mansa-medical-store-owner-who-shot-punjab-anti-drug-activist-parvinder-singh-jhota-101797224150973.html",
    "https://www.hindustantimes.com/india-news/indigo-system-outage-throws-pune-flyers-into-chaos-five-flights-cancelled-101797222816636.html",
    "https://www.hindustantimes.com/india-news/pm-modi-carney-albanese-to-hold-trilateral-meeting-at-g20-leaders-summit-101797222548372.html",
    "https://www.hindustantimes.com/india-news/centres-ramp-conclave-aimed-at-strengthening-the-country-s-msme-ecosystem-today-101797221568301.html",
@@ -2431,11 +2435,7 @@
    "https://www.hindustantimes.com/india-news/ktaka-closer-to-repeal-of-anti-conversion-law-101796930032829.html",
    "https://www.hindustantimes.com/india-news/sc-order-on-flag-hoisting-one-sided-dargah-panel-plans-statewide-strike-today-101796954185733.html",
    "https://www.hindustantimes.com/india-news/du-vc-calls-for-featuring-alumni-in-university-s-literature-festival-in-feb-next-year-101796954458511.html",
-   "https://www.hindustantimes.com/india-news/india-uk-move-to-resolve-scotch-whisky-tariff-row-50-000-litres-to-be-released-101796953540404.html",
-   "https://www.hindustantimes.com/india-news/pwd-begins-construction-work-on-loni-underpass-project-to-be-completed-in-18-months-101796953738783.html",
-   "https://www.hindustantimes.com/india-news/4-for-pigs-6-for-donkeys-archaic-levies-still-linger-on-delhi-civic-body-tax-books-101796952709185.html",
-   "https://www.hindustantimes.com/india-news/canadian-pm-carney-to-skip-modis-toronto-rally-bilateral-meetings-planned-separately-101796953271306.html",
-   "https://www.hindustantimes.com/india-news/cyber-fraudsters-use-common-service-centre-platform-to-divert-stolen-money-2-held-101796952418519.html"
+   "https://www.hindustantimes.com/india-news/india-uk-move-to-resolve-scotch-whisky-tariff-row-50-000-litres-to-be-released-101796953540404.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/technology/tech-news/meta-outage-facebook-instagram-messenger-down-for-thousands-of-users/articleshow/136716049.cms",
@@ -3042,6 +3042,7 @@
    "https://economictimes.indiatimes.com/opinion/et-commentary/the-next-clean-energy-challenge-isnt-generation-its-transmission/articleshow/136633075.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/unpaid-traffic-challans-rajasthan-tightens-rules-vehicle-services-may-be-blocked-after-120-days-check-fines-and-rules-11797224085806.html",
    "https://www.livemint.com/news/india/i-love-prime-minister-modi-apple-boss-tim-cook-reacts-to-meeting-indian-pm-at-21st-g20-leaders-summit-11797219615842.html",
    "https://www.livemint.com/news/india/delhi-weather-today-imd-warns-of-very-dense-fog-cold-day-conditions-rain-likely-in-several-states-11797219272314.html",
    "https://www.livemint.com/news/india/delhi-air-quality-turns-severe-at-258-west-bengal-s-raiganj-becomes-the-world-s-most-polluted-city-11797216547179.html",
@@ -3478,6 +3479,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c9143dnnp00lo#14",
    "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o#5",
    "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo#5",
    "https://www.bbc.co.uk/sport/golf/videos/cvy0ezd8rwx4o#9",
@@ -3776,8 +3778,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o#2",
    "https://www.bbc.co.uk/sport/horse-racing/articles/ckyvdl8gr3j0o#6",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p1pd0knwo#8",
-   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo#0",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo#2"
+   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71812801",
@@ -5296,6 +5297,28 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11004755",
+   "https://indianexpress.com/?post_type=article&p=11004767",
+   "https://indianexpress.com/?post_type=article&p=11004669",
+   "https://indianexpress.com/?post_type=article&p=11004746",
+   "https://indianexpress.com/?post_type=article&p=11004661",
+   "https://indianexpress.com/?post_type=article&p=11004085",
+   "https://indianexpress.com/?post_type=article&p=11004770-11004770/",
+   "https://indianexpress.com/article//facebook-whatsapp-instagram-down-downdetector-shows-spike-in-outage-reports/",
+   "https://indianexpress.com/?post_type=article&p=11004727",
+   "https://indianexpress.com/?post_type=article&p=11004747",
+   "https://indianexpress.com/?post_type=article&p=11004159",
+   "https://indianexpress.com/?post_type=article&p=11004656",
+   "https://indianexpress.com/?post_type=article&p=11004649",
+   "https://indianexpress.com/?post_type=article&p=11004725",
+   "https://indianexpress.com/?post_type=article&p=11004714",
+   "https://indianexpress.com/?post_type=article&p=11004734-11004734/",
+   "https://indianexpress.com/?post_type=article&p=10988981",
+   "https://indianexpress.com/?post_type=article&p=11004686",
+   "https://indianexpress.com/?post_type=article&p=11004644",
+   "https://indianexpress.com/?post_type=article&p=11004627",
+   "https://indianexpress.com/?post_type=article&p=11004653",
+   "https://indianexpress.com/?post_type=article&p=11004680-11004680/",
    "https://indianexpress.com/?post_type=article&p=11004633",
    "https://indianexpress.com/?post_type=article&p=11004651",
    "https://indianexpress.com/?post_type=article&p=11004543",
@@ -5573,31 +5596,16 @@
    "https://indianexpress.com/?post_type=article&p=11002954-11002954/",
    "https://indianexpress.com/?post_type=article&p=11002791",
    "https://indianexpress.com/?post_type=article&p=10991791",
-   "https://indianexpress.com/?post_type=article&p=11002918",
-   "https://indianexpress.com/?post_type=article&p=11002915",
-   "https://indianexpress.com/?post_type=article&p=11002935-11002935/",
-   "https://indianexpress.com/?post_type=article&p=11002707",
-   "https://indianexpress.com/?post_type=article&p=11002803",
-   "https://indianexpress.com/?post_type=article&p=11002861",
-   "https://indianexpress.com/?post_type=article&p=11002848",
-   "https://indianexpress.com/?post_type=article&p=11002864-11002864/",
-   "https://indianexpress.com/?post_type=article&p=11002852-11002852/",
-   "https://indianexpress.com/?post_type=article&p=11002842-11002842/",
-   "https://indianexpress.com/?post_type=article&p=11002845",
-   "https://indianexpress.com/?post_type=article&p=10979049",
-   "https://indianexpress.com/?post_type=article&p=11002773",
-   "https://indianexpress.com/?post_type=article&p=11002802-11002802/",
-   "https://indianexpress.com/?post_type=article&p=11002588",
-   "https://indianexpress.com/?post_type=article&p=11002811",
-   "https://indianexpress.com/?post_type=article&p=11002788",
-   "https://indianexpress.com/?post_type=article&p=11002735",
-   "https://indianexpress.com/article//serbia-factory-blast-injured-town-evacuated-multiple-explosions/",
-   "https://indianexpress.com/?post_type=article&p=10986563",
-   "https://indianexpress.com/?post_type=article&p=11002737",
-   "https://indianexpress.com/?post_type=article&p=11002585",
-   "https://indianexpress.com/?post_type=article&p=11002637"
+   "https://indianexpress.com/?post_type=article&p=11002918"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/multibagger-stock-black-box-share-price-surges-8-on-5-000-crore-data-centre-order-126121400275_1.html",
+   "https://www.business-standard.com/markets/ipo/hotel-polo-towers-to-launch-418-cr-ipo-on-dec-17-valuation-at-1-800-cr-126121400249_1.html",
+   "https://www.business-standard.com/world-news/trump-wants-denuclearisation-but-china-appears-to-seek-the-opposite-126121400260_1.html",
+   "https://www.business-standard.com/education/news/jkbose-class-10-result-2026-to-be-announce-soon-at-website-know-steps-nc-126121400240_1.html",
+   "https://www.business-standard.com/technology/tech-news/meta-s-whatsapp-instagram-facebook-down-as-users-report-worldwide-outage-126121400257_1.html",
+   "https://www.business-standard.com/education/news/upmsp-pre-board-exam-2027-dates-out-check-class-10-and-12-timetable-nc-126121400234_1.html",
+   "https://www.business-standard.com/finance/personal-finance/year-end-review-is-your-health-insurance-ready-for-rising-medical-costs-126121400256_1.html",
    "https://www.business-standard.com/markets/news/maruti-suzuki-shares-fall-over-3-as-supplier-fire-threatens-production-126121400241_1.html",
    "https://www.business-standard.com/companies/news/aurionpro-secures-7-million-deal-to-revamp-southeast-asian-bank-s-platform-126121400235_1.html",
    "https://www.business-standard.com/world-news/vietnam-approves-plans-for-920-mn-trump-tower-in-hanoi-show-documents-126121400216_1.html",
@@ -5890,22 +5898,13 @@
    "https://www.business-standard.com/finance/personal-finance/fd-interest-rates-up-to-8-25-15-banks-offering-the-highest-returns-126121100734_1.html",
    "https://www.business-standard.com/industry/news/platform-jobs-boost-domestic-workers-earnings-but-pose-new-risks-study-126121101007_1.html",
    "https://www.business-standard.com/industry/banking/rbi-repo-rate-terminal-rate-6-5-per-cent-mpc-monetary-tightening-bank-margins-deposit-rates-126121101002_1.html",
-   "https://www.business-standard.com/immigration/uk-visitor-visa-ban-britain-sends-warning-to-nations-over-migrant-returns-126121100797_1.html",
-   "https://www.business-standard.com/companies/news/bertelsmann-india-investments-looks-to-deepen-bets-on-deep-tech-startups-126121100991_1.html",
-   "https://www.business-standard.com/companies/news/sandbox-to-invest-40-crore-in-startup-and-technology-hub-in-kozhikode-126121100965_1.html",
-   "https://www.business-standard.com/economy/news/guf-to-invest-2-700-crore-in-hyderabad-research-university-and-hospital-126121100959_1.html",
-   "https://www.business-standard.com/industry/news/mbd-group-plans-3-new-hotel-signings-by-jan-feb-2027-under-radisson-tie-up-126121100939_1.html",
-   "https://www.business-standard.com/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html",
-   "https://www.business-standard.com/world-news/netanyahu-may-face-october-7-reckoning-as-eisenkot-lines-up-state-probe-126121100912_1.html",
-   "https://www.business-standard.com/industry/auto/gujarat-startup-eneg-mobility-bets-on-6-5-lakh-ev-to-take-on-cng-taxis-126121100908_1.html"
+   "https://www.business-standard.com/immigration/uk-visitor-visa-ban-britain-sends-warning-to-nations-over-migrant-returns-126121100797_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 8,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 1
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
