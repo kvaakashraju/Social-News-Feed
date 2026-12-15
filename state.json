@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797337088",
+   "https://www.aljazeera.com/?t=1797350010",
+   "https://www.aljazeera.com/?t=1797350277",
+   "https://www.aljazeera.com/?t=1797343862",
    "https://www.aljazeera.com/?t=1797271575",
    "https://www.aljazeera.com/?t=1797347949",
    "https://www.aljazeera.com/?t=1797346808",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1797055227",
    "https://www.aljazeera.com/?t=1797051778",
    "https://www.aljazeera.com/?t=1797057896",
-   "https://www.aljazeera.com/?t=1797054276",
-   "https://www.aljazeera.com/?t=1797007567",
-   "https://www.aljazeera.com/?t=1797056783",
-   "https://www.aljazeera.com/?t=1796898156",
-   "https://www.aljazeera.com/?t=1797056352"
+   "https://www.aljazeera.com/?t=1797054276"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo#0",
@@ -592,6 +592,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/g20-germany-s-merz-says-eu-is-raising-pressure-on-moscow/live-80214236?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-all-1573-rdf",
@@ -890,8 +891,7 @@
    "https://www.dw.com/en/germany-s-plans-for-rwanda-deportations-face-criticism/a-80117312?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/a-lesson-for-netflix-why-ancient-statues-have-small-penises/a-65151780?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/nba-s-\u20ac10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/nba-s-\u20ac10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169003",
@@ -967,6 +967,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/15/new-york-surveillance-pricing-ban",
    "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
    "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
    "https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
@@ -1265,8 +1266,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
    "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb",
    "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge",
-   "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
-   "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+   "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
@@ -1344,6 +1344,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "3b59817c-f89f-11f1-a2b4-25aa12d8353f",
    "29905080-f89d-11f1-bf3a-f3fe5018426b",
    "6b16457a-f86e-11f1-b8e4-65e2903cd7c2",
    "8260df3c-f892-11f1-9f37-6176898d6a48",
@@ -1642,10 +1643,14 @@
    "98cbd8b6-f3a7-11f1-bc54-452b02a57ffa",
    "b06f818a-f39c-11f1-adea-6f2615553ded",
    "53d37940-f39c-11f1-bf17-dd1ada6c7ea4",
-   "c7863a76-f383-11f1-8149-af0d9ce01f1b",
-   "757b8878-f36d-11f1-8787-2f75681ea513"
+   "c7863a76-f383-11f1-8149-af0d9ce01f1b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71810605",
+   "article-71819115",
+   "article-71818446",
+   "article-71818079",
+   "article-71819153",
    "article-71819009",
    "article-71819088",
    "article-71819049",
@@ -1940,12 +1945,7 @@
    "article-71814716",
    "article-71815231",
    "article-71807725",
-   "article-71814919",
-   "article-71815001",
-   "article-71814828",
-   "article-71814713",
-   "article-71814378",
-   "article-71814554"
+   "article-71814919"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/bullets-fired-outside-producer-ekta-kapoors-balaji-telefilms-office-in-mumbai-lawrence-bishnoi-gang-takes-responsibility-12468721#publisher=newsstand",
@@ -3686,6 +3686,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c5wy4r09z238o#12",
    "https://www.bbc.co.uk/iplayer/episode/p0kn39qw?at_mid=F0OO0IsxeY&at_campaign=The_Rise_of_Luke_Littler&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=p0kn39qw&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Rise_of_Luke_Littler&at_bbc_team=BBC#7",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c5wy4r09z238o#1",
    "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o#2",
@@ -3984,10 +3985,10 @@
    "https://www.bbc.co.uk/sport/darts/articles/ckvg2494gn34o#7",
    "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#7",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p9wrzp9go#14",
-   "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#3"
+   "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71819416",
    "article-71819074",
    "article-71819143",
    "article-71819016",
@@ -4286,8 +4287,7 @@
    "article-71804273",
    "article-71804157",
    "article-71804075",
-   "article-71804140",
-   "article-71804058"
+   "article-71804140"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/15/video-assistant-referees-var-speed-accuracy-football-var",
@@ -5390,6 +5390,7 @@
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236771003"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
+   "https://www.bollywoodhungama.com/news/bollywood/breaking-ajay-devgn-akshay-kumar-starrer-golmaal-5-trailer-passed-with-u-a-16-certificate-to-be-a-3-minute-44-second-long-laugh-riot/",
    "https://www.bollywoodhungama.com/news/bollywood/sunita-ahuja-makes-acting-debut-with-son-yashvardhan-in-ektaa-kapoors-hero-ki-horrorine/",
    "https://www.bollywoodhungama.com/news/bollywood/breaking-ajay-devgn-and-luv-films-ranger-to-release-on-may-14-2027/",
    "https://www.bollywoodhungama.com/news/bollywood/hitman-release-date-preponed-tiger-shroff-starrer-to-arrive-in-theatres-on-february-19-2027/",
@@ -6262,8 +6263,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 33,
-  "https://indianexpress.com/feed/": 8,
-  "https://www.france24.com/en/rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 34,
+  "https://indianexpress.com/feed/": 9,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
