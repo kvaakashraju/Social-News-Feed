@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797237727",
+   "https://www.aljazeera.com/?t=1797304431",
    "https://www.aljazeera.com/?t=1797294027",
    "https://www.aljazeera.com/?t=1797296321",
    "https://www.aljazeera.com/?t=1797255210",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797002085",
    "https://www.aljazeera.com/?t=1797001840",
    "https://www.aljazeera.com/?t=1797007107",
-   "https://www.aljazeera.com/?t=1797006065",
-   "https://www.aljazeera.com/?t=1796995882",
-   "https://www.aljazeera.com/?t=1797000252"
+   "https://www.aljazeera.com/?t=1797006065"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c615e85zzq7lo#0",
@@ -1604,6 +1604,7 @@
    "0c3163e8-f326-11f1-b74e-5f442091cca6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71816477",
    "article-71816449",
    "article-71816419",
    "article-71816416",
@@ -1902,8 +1903,7 @@
    "article-71811814",
    "article-71810509",
    "article-71811542",
-   "article-71811791",
-   "article-71811807"
+   "article-71811791"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/our-farmers-are-protected-piyush-goyal-on-historic-india-us-trade-deal-12464936#publisher=newsstand",
@@ -2510,6 +2510,8 @@
    "https://www.hindustantimes.com/india-news/india-admitted-as-full-member-state-ancient-civilizations-forum-shekhawat-101797014296013.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/nitin-gadkari-says-barrier-free-fastag-enabled-highway-tolling-will-add-rs-15000-crore-a-year-to-nhai-revenue-multi-lane-free-flow-technology-is-expected-to-save-motorists-time-and-fuel-while-reducing-logistics-costs-and-pollution/articleshow/136721955.cms",
+   "https://timesofindia.indiatimes.com/world/uk/a-joke-about-getting-lost-inside-ikea-became-a-real-42-km-marathon-120-runners-raced-through-a-london-stores-showrooms-warehouse-and-checkout-lanes-with-finishers-receiving-medals-they-had-to-assemble-themselves/articleshow/136729586.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/from-rs-3-4-crore-in-ipl-to-rs-25-80-crore-in-psl-mitchell-marsh-hits-jackpot/articleshow/136745259.cms",
    "https://timesofindia.indiatimes.com/city/pune/ketan-agarwal-murder-case-ujjwal-nikam-says-accused-meticulously-planned-killing-evidence-destruction/articleshow/136739369.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-sends-a-message-to-dario-amodei-after-his-public-criticism-of-mark-zuckerberg-you-are-a-legend-of-the-industry-show-some-/articleshow/136745282.cms",
@@ -2807,11 +2809,11 @@
    "https://timesofindia.indiatimes.com/india/stem-cell-therapy-for-autism-barred-government/articleshow/136710299.cms",
    "https://timesofindia.indiatimes.com/world/canada/a-canadian-mother-discovered-her-husband-had-lost-his-ceo-job-three-years-earlier-when-he-was-hospitalised-in-2025-a-judge-has-now-ordered-c373086-50-in-lump-sum-child-and-spousal-support/articleshow/136681508.cms",
    "https://timesofindia.indiatimes.com/world/us/a-27-year-old-guinean-man-seeking-asylum-in-the-us-was-deported-to-the-dominican-republic-a-country-he-had-never-visited-the-government-admitted-its-mistake-and-paid-to-bring-him-back-to-minnesota/articleshow/136682399.cms",
-   "https://timesofindia.indiatimes.com/world/us/trump-zelenskyy-frustrated-over-lack-of-peace-deal-ukraine-president-unhappy-over-no-g20-invite/articleshow/136710016.cms",
-   "https://timesofindia.indiatimes.com/world/us/weakened-trump-hosts-g20-in-florida-in-search-of-victory/articleshow/136709895.cms",
-   "https://timesofindia.indiatimes.com/world/us/trump-downplays-reports-of-cuba-attack-planning-havana-boosts-def/articleshow/136709904.cms"
+   "https://timesofindia.indiatimes.com/world/us/trump-zelenskyy-frustrated-over-lack-of-peace-deal-ukraine-president-unhappy-over-no-g20-invite/articleshow/136710016.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/jobs/fresher/india-inc-may-see-9-pay-rise-in-2027-amid-a-reshaping-of-jobs/articleshow/136745524.cms",
+   "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/india-plans-to-phase-out-mercury-thermometers-blood-pressure-monitors-by-2030/articleshow/136745345.cms",
    "https://economictimes.indiatimes.com/news/india/g20-summit-pm-modi-conveys-condolences-to-xi-jinping-as-earthquake-kills-at-least-61-in-chinas-gansu/articleshow/136745268.cms",
    "https://economictimes.indiatimes.com/news/new-updates/before-travel-vlogs-took-over-instagram-she-took-viewers-across-india-on-star-plus-dharmendras-daughter-in-law-deepti-bhatnagar-returns-with-yatra-2-after-24-years/articleshow/136745199.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/seven-more-countries-want-trade-talks-with-india-but-piyush-goyal-is-running-out-of-bandwidth/articleshow/136745087.cms",
@@ -3109,9 +3111,7 @@
    "https://economictimes.indiatimes.com/news/international/business/ryanair-other-european-airlines-hit-by-cyberattacks-data-of-over-5-75-lakh-passengers-affected/articleshow/136673320.cms",
    "https://economictimes.indiatimes.com/markets/commodities/news/gold-prices-on-course-to-log-worst-year-since-2013-as-prices-crash-15-what-should-bullion-investors-do-in-2027/articleshow/136673616.cms",
    "https://economictimes.indiatimes.com/mf/analysis/these-6-equity-mutual-fund-categories-received-inflows-in-november-smallcap-leads-check-details/drop-in-inflows/slideshow/136673582.cms",
-   "https://economictimes.indiatimes.com/industry/telecom/tanla-platforms-karix-mobile-and-valuefirst-rope-in-ip-messenger-truecaller-flout-contractual-terms-whistleblower-says/articleshow/136673115.cms",
-   "https://economictimes.indiatimes.com/news/india/maharashtra-5-workers-killed-in-suspected-nitric-acid-gas-leak-at-chemical-plant-in-sambhajinagar/articleshow/136673142.cms",
-   "https://economictimes.indiatimes.com/wealth/save/national-lok-adalat-on-december-12-2026-which-cases-can-be-settled-and-what-will-happen-to-your-pending-traffic-challans/articleshow/136673116.cms"
+   "https://economictimes.indiatimes.com/industry/telecom/tanla-platforms-karix-mobile-and-valuefirst-rope-in-ip-messenger-truecaller-flout-contractual-terms-whistleblower-says/articleshow/136673115.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/trends/from-10-000-security-guard-job-to-us-startup-internship-btech-student-s-story-wins-hearts-online-11797305301495.html",
@@ -3907,6 +3907,7 @@
    "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#5"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71816501",
    "article-71816458",
    "article-71816442",
    "article-71816413",
@@ -4205,8 +4206,7 @@
    "article-71801123",
    "article-71801131",
    "article-71801025",
-   "article-71801080",
-   "article-71801060"
+   "article-71801080"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
@@ -5825,6 +5825,9 @@
    "https://indianexpress.com/?post_type=article&p=11004208"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/india-us-trade-deal-opaque-in-content-favours-us-more-says-jairam-ramesh-126121500197_1.html",
+   "https://www.business-standard.com/industry/news/us-industry-bodies-hail-india-us-trade-deal-seek-comprehensive-pact-126121500142_1.html",
+   "https://www.business-standard.com/markets/news/motilal-oswal-sector-of-the-week-capital-markets-top-pick-nuvama-wealth-126121500185_1.html",
    "https://www.business-standard.com/india-news/bengal-coal-mine-blast-57-workers-feared-trapped-rescue-ops-continue-126121500168_1.html",
    "https://www.business-standard.com/markets/news/asian-stocks-near-3-week-low-as-oracle-results-fail-to-ease-ai-concerns-126121500119_1.html",
    "https://www.business-standard.com/technology/tech-news/apple-delays-watch-ai-listening-features-indefinitely-amid-privacy-concerns-126121500160_1.html",
@@ -6121,10 +6124,7 @@
    "https://www.business-standard.com/industry/news/india-canada-cepa-to-boost-minerals-tech-access-exports-industry-126121300375_1.html",
    "https://www.business-standard.com/markets/news/cpi-wpi-inflation-crude-oil-prices-fii-flows-to-guide-markets-this-week-126121300399_1.html",
    "https://www.business-standard.com/industry/auto/india-canada-fta-zero-duty-auto-components-exports-cepa-126121300413_1.html",
-   "https://www.business-standard.com/world-news/israelis-hold-rallies-as-police-arrest-anti-govt-protesters-in-tel-aviv-126121300367_1.html",
-   "https://www.business-standard.com/budget/news/cii-seeks-4-fiscal-deficit-target-12-7-trillion-capex-in-budget-2027-28-126121300340_1.html",
-   "https://www.business-standard.com/world-news/europe-s-turbulent-power-markets-are-a-warning-of-winter-price-shocks-126121300402_1.html",
-   "https://www.business-standard.com/companies/news/andersen-group-appoints-sandeepp-jhunjhunwala-head-india-tax-practice-126121300400_1.html"
+   "https://www.business-standard.com/world-news/israelis-hold-rallies-as-police-arrest-anti-govt-protesters-in-tel-aviv-126121300367_1.html"
   ]
  },
  "fails": {
@@ -6132,6 +6132,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3
  }
 }
