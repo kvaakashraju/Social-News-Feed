@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797325894",
+   "https://www.aljazeera.com/?t=1797314840",
+   "https://www.aljazeera.com/?t=1797324108",
    "https://www.aljazeera.com/?t=1797315621",
    "https://www.aljazeera.com/?t=1797319798",
    "https://www.aljazeera.com/?t=1797325256",
@@ -297,12 +300,10 @@
    "https://www.aljazeera.com/?t=1797023378",
    "https://www.aljazeera.com/?t=1797000951",
    "https://www.aljazeera.com/?t=1797019678",
-   "https://www.aljazeera.com/?t=1797020026",
-   "https://www.aljazeera.com/?t=1797018223",
-   "https://www.aljazeera.com/?t=1797017140",
-   "https://www.aljazeera.com/?t=1797019662"
+   "https://www.aljazeera.com/?t=1797020026"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo#1",
    "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#0",
    "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#0",
    "https://www.bbc.co.uk/news/articles/c615e85zzq7lo#1",
@@ -577,6 +578,8 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/saxony-anhalt-afd-premier-wants-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf",
@@ -874,9 +877,7 @@
    "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/baby-boomers-hit-retirement-age-and-germany-s-pension-system-is-running-out-of-workers-to-fund-it/a-80096866?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169003",
@@ -1326,6 +1327,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "3ecd33bc-f7e6-11f1-9671-15e9431bb6a1",
    "bfcfc040-f865-11f1-84aa-51174ed49814",
    "921f300a-f864-11f1-a43b-fbf4263847ca",
    "59be3f12-f855-11f1-b4b4-a5f023918d80",
@@ -1624,10 +1626,12 @@
    "e8a79fde-f346-11f1-81bd-fbb0aab708f5",
    "70863674-f345-11f1-89ea-b93aef1c9d65",
    "821431c4-f341-11f1-afb3-a51f40795c13",
-   "336e7698-f340-11f1-a05b-f9372fed4c00",
-   "1728e17e-f338-11f1-a4b5-d79aaf22db99"
+   "336e7698-f340-11f1-a05b-f9372fed4c00"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71817431",
+   "article-71817698",
+   "article-71813546",
    "article-71817702",
    "article-71817700",
    "article-71817616",
@@ -1924,10 +1928,7 @@
    "article-71813845",
    "article-71810857",
    "article-71813851",
-   "article-71813624",
-   "article-71813725",
-   "article-71813702",
-   "article-71813746"
+   "article-71813624"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/karnataka-news/prostitution-racket-uncovered-at-karnataka-spa-7-women-rescued-5-arrested-12466438#publisher=newsstand",
@@ -2232,6 +2233,7 @@
    "https://www.ndtv.com/india-news/3-injured-in-clash-between-sects-over-religious-event-in-gujarats-mehsana-12455460#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/promised-crackdown-on-gangsters-got-sidhu-moose-wala-killed-rahul-gandhi-slams-punjabs-aap-govt-101797330618508.html",
    "https://www.hindustantimes.com/india-news/imd-warns-of-dense-fog-over-punjab-other-parts-of-north-india-likely-to-persist-till-saturday-101797330541433.html",
    "https://www.hindustantimes.com/india-news/delhi-circle-rates-explained-how-they-work-why-they-are-being-revised-after-12-years-101797329907934.html",
    "https://www.hindustantimes.com/india-news/bent-tracks-wrecked-machinery-toxic-gases-rescuers-describe-destruction-inside-bengal-mine-101797329668818.html",
@@ -2530,10 +2532,10 @@
    "https://www.hindustantimes.com/india-news/70-of-india-s-road-fatalities-in-2025-linked-to-over-speeding-morth-101797078518130.html",
    "https://www.hindustantimes.com/india-news/president-droupadi-murmu-gives-assent-to-delimitation-womens-quota-linked-bills-parliament-101797076706782.html",
    "https://www.hindustantimes.com/india-news/rs-35-lakh-in-7-days-vandalur-zoo-bears-loss-as-tigers-search-continues-elusive-tiger-t37-101797071650328.html",
-   "https://www.hindustantimes.com/india-news/nagaland-assembly-ratifies-constitution-132nd-amendment-bill-101797075997356.html",
-   "https://www.hindustantimes.com/india-news/amit-shah-slams-congress-over-jinnah-comment-during-bihar-visit-says-people-won-t-forgive-partition-101797075097298.html"
+   "https://www.hindustantimes.com/india-news/nagaland-assembly-ratifies-constitution-132nd-amendment-bill-101797075997356.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/south-asia/three-russian-workers-die-at-bangladesh-nuclear-plant-in-10-days-51-deaths-reported-in-9-years/articleshow/136754827.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/perplexity-ceo-aravind-srinivas-whose-18-billion-startup-made-an-uninvited-all-cash-offer-of-34-5-billion-for-google-chrome-last-year-on-how-2026-went-chrome-bid-didnt-work-so-i-pivoted-to-being-a-/articleshow/136754221.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-man-left-darwin-by-sailboat-in-2014-hoping-to-reach-london-without-taking-a-flight-12-years-and-nearly-60-countries-later-he-has-returned-home-after-travelling-all-the-way-around-the-world/articleshow/136753828.cms",
    "https://timesofindia.indiatimes.com/india/he-would-reek-of-alcohol-rahul-gandhi-cites-personal-experience-to-attack-bhagwant-mann-in-punjab-top-quotes/articleshow/136754058.cms",
@@ -2832,8 +2834,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-new-mexico-family-has-cared-for-land-overlooking-the-rio-grande-since-1914-112-years-later-the-sale-of-1585-acres-to-a-land-trust-is-helping-fulfil-a-familys-dream-of-returning-it-to-public-use/articleshow/136699813.cms",
    "https://timesofindia.indiatimes.com/india/trump-meeting-trade-deal-g20-talks-pm-modis-high-stakes-miami-agenda-what-to-expect/articleshow/136718184.cms",
    "https://timesofindia.indiatimes.com/business/india-business/progressively-stabilising-indigo-confirms-restoration-of-systems-after-global-microsoft-outage/articleshow/136719202.cms",
-   "https://timesofindia.indiatimes.com/india/is-keralam-taliban-bjp-demands-apology-after-ram-temple-archaeologist-kk-muhammeds-speech-cancelled-at-university/articleshow/136717466.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-man-paid-rs-59200-to-dr-fixit-contractor-for-terrace-and-wall-waterproofing-workers-abandoned-work-within-days-and-ignored-his-calls-consumer-panel-orders-refund-with-8-interest-rs-5000-compensation-and-rs-3000-costs/articleshow/136718019.cms"
+   "https://timesofindia.indiatimes.com/india/is-keralam-taliban-bjp-demands-apology-after-ram-temple-archaeologist-kk-muhammeds-speech-cancelled-at-university/articleshow/136717466.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-has-a-plan-to-generate-10-crore-jobs-by-2031-but-says-states-uts-must-get-on-board-with-these-rules-to-make-it-happen/articleshow/136753185.cms",
@@ -3138,6 +3139,7 @@
    "https://economictimes.indiatimes.com/news/international/business/abu-dhabi-wants-wall-street-to-bring-more-than-just-money/articleshow/136680968.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/indias-17-us-tariff-may-give-exporters-an-edge-over-asian-rivals-11797320761725.html",
    "https://www.livemint.com/news/india/spicejet-extends-scheduled-flight-cancellations-till-december-31-amid-financial-crisis-11797327798288.html",
    "https://www.livemint.com/news/india/who-is-advocate-tanvi-dubey-supreme-court-s-aor-representing-faima-in-the-nta-reforms-case-all-you-need-to-know-11797323701263.html",
    "https://www.livemint.com/news/india/cm-kamal-yojana-apply-online-check-form-on-official-website-and-list-of-documents-to-fill-details-on-cmkamalupgovin-11797323473525.html",
@@ -3644,6 +3646,9 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o#2",
+   "https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po#4",
+   "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o#6",
    "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no#0",
    "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo#1",
    "https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po#2",
@@ -3940,12 +3945,10 @@
    "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#13",
    "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo#13",
    "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o#13",
-   "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o#13",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o#13",
-   "https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo#14",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c9143dnnp00lo#15"
+   "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o#13"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71817759",
    "article-71817447",
    "article-71817607",
    "article-71817504",
@@ -4244,8 +4247,7 @@
    "article-71802716",
    "article-71802698",
    "article-71802687",
-   "article-71802682",
-   "article-71802647"
+   "article-71802682"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
@@ -6188,7 +6190,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 12,
-  "https://indianexpress.com/feed/": 9
+  "https://www.business-standard.com/rss/latest.rss": 13,
+  "https://indianexpress.com/feed/": 10,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
