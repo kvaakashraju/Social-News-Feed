@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797283511",
+   "https://www.aljazeera.com/?t=1797295642",
    "https://www.aljazeera.com/?t=1797291681",
    "https://www.aljazeera.com/?t=1797294516",
    "https://www.aljazeera.com/?t=1797289658",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797000327",
    "https://www.aljazeera.com/?t=1796993212",
    "https://www.aljazeera.com/?t=1796995405",
-   "https://www.aljazeera.com/?t=1796988878",
-   "https://www.aljazeera.com/?t=1796980291",
-   "https://www.aljazeera.com/?t=1796996043"
+   "https://www.aljazeera.com/?t=1796988878"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#1",
@@ -927,6 +927,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
    "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
    "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
    "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
@@ -1225,8 +1226,7 @@
    "https://www.theguardian.com/us-news/2026/dec/10/luigi-mangione-new-york-state-charges",
    "https://www.theguardian.com/business/2026/dec/10/royal-mail-saturday-deliveries-ofcom-warning",
    "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
-   "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells",
-   "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+   "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/14/nx-s1-6078187/un-sounds-alarm-over-rising-civilian-deaths-in-ukraine",
@@ -1597,6 +1597,7 @@
    "a58284b0-f320-11f1-95d9-3b4b8aef8f9d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71813964",
    "article-71813709",
    "article-71816065",
    "article-71815706",
@@ -1895,8 +1896,7 @@
    "article-71810878",
    "article-71811755",
    "article-71811387",
-   "article-71811032",
-   "article-71807741"
+   "article-71811032"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/indigenous-amazon-leader-raoni-metuktire-dies-at-94-brazil-declares-national-mourning-12464736#publisher=newsstand",
@@ -4983,6 +4983,7 @@
    "https://deadline.com/?p=1237245391"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236776452",
    "https://www.hollywoodreporter.com/?p=1236776725",
    "https://www.hollywoodreporter.com/?p=1236776641",
    "https://www.hollywoodreporter.com/?p=1236776605",
@@ -6116,7 +6117,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
-  "https://indianexpress.com/feed/": 3
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
+  "https://indianexpress.com/feed/": 4
  }
 }
