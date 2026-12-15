@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797346718",
+   "https://www.aljazeera.com/?t=1797345632",
    "https://www.aljazeera.com/?t=1797344128",
    "https://www.aljazeera.com/?t=1797343615",
    "https://www.aljazeera.com/?t=1797335823",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797056352",
    "https://www.aljazeera.com/?t=1797034320",
    "https://www.aljazeera.com/?t=1797050717",
-   "https://www.aljazeera.com/?t=1796998850",
-   "https://www.aljazeera.com/?t=1797044260",
-   "https://www.aljazeera.com/?t=1797048025"
+   "https://www.aljazeera.com/?t=1796998850"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo#0",
@@ -967,6 +967,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+   "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
+   "https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations",
    "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
    "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca",
    "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
@@ -1263,10 +1266,7 @@
    "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
    "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
    "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-   "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-   "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
-   "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
-   "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie"
+   "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
@@ -1646,6 +1646,19 @@
    "654049b4-f348-11f1-a921-fd8a4bb92373"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71818837",
+   "article-71818781",
+   "article-71818895",
+   "article-71818973",
+   "article-71818898",
+   "article-71818566",
+   "article-71818802",
+   "article-71817691",
+   "article-71818707",
+   "article-71819006",
+   "article-71818668",
+   "article-71818832",
+   "article-71818969",
    "article-71817279",
    "article-71818191",
    "article-71818905",
@@ -1932,20 +1945,7 @@
    "article-71814832",
    "article-71814511",
    "article-71814452",
-   "article-71814060",
-   "article-71814682",
-   "article-71814403",
-   "article-71814488",
-   "article-71814728",
-   "article-71813641",
-   "article-71814018",
-   "article-71814739",
-   "article-71799378",
-   "article-71764786",
-   "article-71783906",
-   "article-71814801",
-   "article-71786855",
-   "article-71768803"
+   "article-71814060"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/what-2024-lok-sabha-results-reveal-about-5-states-going-into-polls-in-2027-12468198#publisher=newsstand",
@@ -2552,6 +2552,10 @@
    "https://www.hindustantimes.com/india-news/bihar-seeks-equitable-ganga-water-share-as-treaty-with-bangladesh-expires-101797088541226.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/trump-carpet-bombs-pm-modi-with-compliments-amid-interim-india-us-trade-deal/articleshow/136751256.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/virat-kohli-657-code-used-by-ed-officials-to-demand-rs-1-crore-bribe-from-delhi-businessman-3-arrested-by-cbi/articleshow/136761719.cms",
+   "https://timesofindia.indiatimes.com/world/us/she-wanted-to-bring-back-trees-and-native-plants-to-neighbourhoods-losing-their-natural-cover-michigan-teenager-nethanya-fonseka-mobilised-young-volunteers-to-plant-863-trees-and-more-than-9000-native-shrubs-through-her-initiative-plant-it-forward/articleshow/136758162.cms",
+   "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-discover-4000-year-old-goat-buried-with-bronze-bracelets-food-offerings-and-28-grave-goods-in-iran-researchers-believe-it-may-have-been-laid-to-rest-in-place-of-a-human/articleshow/136757868.cms",
    "https://timesofindia.indiatimes.com/india/chhattisgarh-assembly-protest-what-is-sarva-adivasi-samaj-why-thousands-of-tribal-protesters-storm-the-house/articleshow/136758263.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-2nd-odi-will-mohammed-siraj-get-a-go-at-familiar-chinnaswamy/articleshow/136761388.cms",
    "https://timesofindia.indiatimes.com/world/us/no-bad-deal-carney-draws-red-line-as-us-trade-talks-remain-in-limbo/articleshow/136763121.cms",
@@ -2847,11 +2851,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/a-landlord-in-mathura-sells-land-and-claims-section-54f-tax-exemption-on-rs-1-09-crore-capital-gains-despite-owning-3-other-properties-income-tax-department-imposes-200-penalty-but-itat-agra-cancels-it-after-finding-no-deliberate-misreporting/articleshow/136719726.cms",
    "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-couple-bought-a-home-in-a-private-lake-community-in-2020-and-listed-it-on-airbnb-a-year-later-seven-neighbours-and-their-homeowners-association-have-won-another-chance-to-challenge-the-rentals/articleshow/136682794.cms",
    "https://timesofindia.indiatimes.com/india/made-son-minister-on-merit-upendra-kushwaha-rejects-nepotisim-charge-by-party-mlas/articleshow/136723865.cms",
-   "https://timesofindia.indiatimes.com/city/kochi/seven-students-arrested-for-ragging-mbbs-student-in-kochi/articleshow/136703972.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/possible-because-of-so-called-captain-ajinkya-rahane-hits-back-at-gautam-gambhir-over-virat-kohli-remark/articleshow/136721972.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-says-it-interviewed-more-than-490000-people-across-180-countries-about-what-they-wanted-from-ai-these-are-the-two-key-findings/articleshow/136725994.cms",
-   "https://timesofindia.indiatimes.com/world/us/decoding-jeffreyland-how-epstein-traded-women-for-power-money-and-influence/articleshow/136726359.cms",
-   "https://timesofindia.indiatimes.com/india/indigo-flight-chaos-northern-railway-announces-2-special-trains-from-delhi-details/articleshow/136726135.cms"
+   "https://timesofindia.indiatimes.com/city/kochi/seven-students-arrested-for-ragging-mbbs-student-in-kochi/articleshow/136703972.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/ether-crashed-72-below-its-2025-peak-and-at-its-lowest-since-november-2022-what-it-means-for-eth-usd-investors-who-bought-at-the-top/articleshow/136759826.cms",
@@ -4282,6 +4282,8 @@
    "article-71803903"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/15/fifa-intercontinental-cup-final-football-daily-newsletter",
+   "https://www.theguardian.com/football/video/2026/dec/15/spurs-softened-up-by-tigers-and-what-next-for-trent-in-madrid-football-weekly-video",
    "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
    "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked",
    "https://www.theguardian.com/football/audio/2026/dec/15/england-learn-world-cup-fate-and-chelsea-make-a-statement-womens-football-weekly",
@@ -4471,6 +4473,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236975099",
    "https://variety.com/?post_type=pmc_list&p=1236801108",
    "https://variety.com/?p=1236973847",
    "https://variety.com/?p=1236974961",
@@ -4769,8 +4772,7 @@
    "https://variety.com/?p=1236969033",
    "https://variety.com/?p=1236970542",
    "https://variety.com/?p=1236970240",
-   "https://variety.com/?post_type=pmc_list&p=1236969488",
-   "https://variety.com/?p=1236969359"
+   "https://variety.com/?post_type=pmc_list&p=1236969488"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237249460",
@@ -5075,6 +5077,8 @@
    "https://deadline.com/?p=1237245510"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236774307",
+   "https://www.hollywoodreporter.com/?p=1236777082",
    "https://www.hollywoodreporter.com/?p=1236776383",
    "https://www.hollywoodreporter.com/?p=1236776878",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236776630",
@@ -6244,8 +6248,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 29,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
-  "https://indianexpress.com/feed/": 4
+  "https://www.business-standard.com/rss/latest.rss": 30,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5,
+  "https://indianexpress.com/feed/": 5
  }
 }
