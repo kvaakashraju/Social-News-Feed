@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797355116",
    "https://www.aljazeera.com/?t=1797364266",
    "https://www.aljazeera.com/?t=1797371851",
    "https://www.aljazeera.com/?t=1797369508",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797079696",
    "https://www.aljazeera.com/?t=1797084754",
    "https://www.aljazeera.com/?t=1797062881",
-   "https://www.aljazeera.com/?t=1797017092",
-   "https://www.aljazeera.com/?t=1796906516"
+   "https://www.aljazeera.com/?t=1797017092"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cjkgke6146yyo#0",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-monet-invites-us-to-slow-down-and-enjoy-the-moment/a-80051011?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169008",
@@ -1666,6 +1666,7 @@
    "d606ab06-f3b2-11f1-9d39-11feb82edc8f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71818627",
    "article-71818658",
    "article-71818757",
    "article-71818993",
@@ -1964,8 +1965,7 @@
    "article-71816784",
    "article-71814050",
    "article-71816722",
-   "article-71814337",
-   "article-71816749"
+   "article-71814337"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/volodymyr-zelensky-says-he-is-ready-to-step-aside-if-russia-stops-war-12469826#publisher=newsstand",
@@ -3710,6 +3710,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo#2",
+   "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o#4",
    "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o#2",
    "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#4",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cmq8lnzyj8v8o#4",
@@ -4007,9 +4009,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#1",
    "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko#3",
    "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko#3",
-   "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#3",
-   "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo#4",
-   "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o#4"
+   "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#3"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71819764",
@@ -4815,6 +4815,7 @@
    "https://variety.com/?p=1236971148"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237250667",
    "https://deadline.com/?p=1237250817",
    "https://deadline.com/?p=1237233632",
    "https://deadline.com/?p=1237251144",
@@ -5113,8 +5114,7 @@
    "https://deadline.com/?p=1237246249",
    "https://deadline.com/?p=1237245987",
    "https://deadline.com/?p=1237245282",
-   "https://deadline.com/?p=1237246117",
-   "https://deadline.com/?p=1237244705"
+   "https://deadline.com/?p=1237246117"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236777695",
@@ -6293,6 +6293,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4
+  "https://indianexpress.com/feed/": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
