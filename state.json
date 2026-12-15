@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797297944",
    "https://www.aljazeera.com/?t=1797283511",
    "https://www.aljazeera.com/?t=1797295642",
    "https://www.aljazeera.com/?t=1797291681",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797000844",
    "https://www.aljazeera.com/?t=1797000327",
    "https://www.aljazeera.com/?t=1796993212",
-   "https://www.aljazeera.com/?t=1796995405",
-   "https://www.aljazeera.com/?t=1796988878"
+   "https://www.aljazeera.com/?t=1796995405"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#1",
@@ -858,6 +858,9 @@
    "https://www.dw.com/en/joshua-kimmich-critcizes-bayern-bosses-over-musiala-health-comments/a-80060155?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
+   "https://news.un.org/en/story/2026/12/1169002",
+   "https://news.un.org/en/story/2026/12/1169001",
+   "https://news.un.org/en/story/2026/12/1169000",
    "https://news.un.org/en/story/2026/12/1168998",
    "https://news.un.org/en/story/2026/12/1168997",
    "https://news.un.org/en/story/2026/12/1168996",
@@ -1597,6 +1600,7 @@
    "a58284b0-f320-11f1-95d9-3b4b8aef8f9d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71814711",
    "article-71815340",
    "article-71815291",
    "article-71813964",
@@ -1895,10 +1899,16 @@
    "article-71811807",
    "article-71811749",
    "article-71811426",
-   "article-71810878",
-   "article-71811755"
+   "article-71810878"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/melania-trump-un-watchdog-international-atomic-energy-agency-to-teach-students-worldwide-about-nuclear-energy-12464885#publisher=newsstand",
+   "https://www.ndtv.com/world-news/nvidia-ceo-jensen-huang-to-skip-donald-trumps-g20-dinner-report-12464865#publisher=newsstand",
+   "https://www.ndtv.com/business-news/warren-buffett-will-revealed-millions-to-family-surprise-for-staffers-too-check-details-12464835#publisher=newsstand",
+   "https://www.ndtv.com/world-news/grains-dairy-out-tea-coffee-in-how-india-is-shielding-farmers-under-us-trade-deal-12464769#publisher=newsstand",
+   "https://www.ndtv.com/world-news/donald-trump-praises-pm-modi-after-india-us-trade-deal-12464786#publisher=newsstand",
+   "https://www.ndtv.com/world-news/uk-pm-pledges-ai-safety-to-be-g20-urgent-priority-in-2027-12464768#publisher=newsstand",
+   "https://www.ndtv.com/world-news/donald-trump-signs-trade-agreement-with-vietnam-12464757#publisher=newsstand",
    "https://www.ndtv.com/world-news/indigenous-amazon-leader-raoni-metuktire-dies-at-94-brazil-declares-national-mourning-12464736#publisher=newsstand",
    "https://www.ndtv.com/world-news/india-us-trade-pact-sealed-both-sides-release-joint-statement-full-text-12464609#publisher=newsstand",
    "https://www.ndtv.com/india-news/this-is-a-strong-deal-history-has-been-made-pm-modi-on-india-us-trade-pact-12464536#publisher=newsstand",
@@ -2191,14 +2201,7 @@
    "https://www.ndtv.com/india-news/captain-amarinder-singh-comeback-congress-revival-or-battle-for-punjabs-top-post-12453700#publisher=newsstand",
    "https://www.ndtv.com/business-news/buying-a-used-smartphone-dont-ignore-these-checks-or-risk-losing-money-12453677#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-senator-faces-backlash-over-christmas-decorations-featuring-500-pound-bomb-12453479#publisher=newsstand",
-   "https://www.ndtv.com/india-news/pakistans-isi-terror-module-busted-in-punjab-grenades-drone-recovered-12453390#publisher=newsstand",
-   "https://www.ndtv.com/india-news/india-reaches-out-to-nigerian-government-to-trace-pm-modis-visa-data-breach-12453615#publisher=newsstand",
-   "https://www.ndtv.com/india-news/abhishek-banerjees-convoy-attacked-trinamool-congress-blames-bjp-12453498#publisher=newsstand",
-   "https://www.ndtv.com/world-news/2-indian-ship-recycling-facilities-added-to-european-list-in-historic-moment-12453400#publisher=newsstand",
-   "https://www.ndtv.com/india-news/will-bjp-rjd-join-hands-delimitation-rituraj-sinha-replies-with-bihar-assembly-numbers-ndtv-india-badalta-bihar-summit-12453521#publisher=newsstand",
-   "https://www.ndtv.com/world-news/massive-explosion-in-serbias-belgrade-residents-told-to-evacuate-12453480#publisher=newsstand",
-   "https://www.ndtv.com/india-news/ndtv-bihar-samvaad-amid-family-feud-rjd-leader-rohini-acharya-opens-up-on-donating-kidney-to-father-lalu-yadav-rjd-chief-12453384#publisher=newsstand",
-   "https://www.ndtv.com/india-news/badalta-bihar-summit-bihar-never-chose-samrat-choudhary-rjds-rohini-acharya-jabs-chief-minister-12453434#publisher=newsstand"
+   "https://www.ndtv.com/india-news/pakistans-isi-terror-module-busted-in-punjab-grenades-drone-recovered-12453390#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/retail-inflation-tops-6-again-in-november-may-trigger-more-rate-hikes-101797298441141.html",
@@ -2503,6 +2506,8 @@
    "https://www.hindustantimes.com/india-news/not-based-on-names-tukaram-mundhe-says-fda-acts-on-inspections-after-gauri-khan-s-restaurant-shut-101796986960841.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mahesh-babu-says-ss-rajamoulis-varanasi-will-be-five-or-six-times-bigger-than-rrr-promises-indiana-jones-style-adventure/articleshow/136743298.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/mom-always-put-trav-and-i-first-jason-kelce-and-travis-kelce-on-the-sacrifices-donna-kelce-made-to-give-them-a-better-upbringing/articleshow/136688785.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/where-is-all-the-money-coming-from-ex-england-captain-questions-psls-big-money-deals/articleshow/136743895.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-poem-born-of-oscar-wildes-time-in-jail-echoes-in-courtroom-more-than-a-century-later-as-delhi-high-court-grants-3-weeks-furlough-to-a-jaish-e-mohammad-convict-faiyaz-ahmed-lone-who-has-spent-more-than-14-years-behind-bars/articleshow/136735777.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-sooryavanshi-scripts-history-with-unique-list-a-hat-trick-of-sub-50-ball-centuries/articleshow/136736169.cms",
@@ -2800,9 +2805,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-michigan-woman-was-ordered-to-leave-her-childhood-home-within-30-days-after-her-partner-died-appeals-judges-overturned-the-decision-finding-she-had-become-the-sole-owner-when-he-died-before-the-sale/articleshow/136672342.cms",
    "https://timesofindia.indiatimes.com/world/us/a-3-year-old-electric-suv-can-save-buyers-about-13000-over-7-years-compared-with-buying-new-a-study-of-260000-car-ads-finds-making-used-evs-among-the-cheapest-cars-to-own-in-america/articleshow/136678798.cms",
    "https://timesofindia.indiatimes.com/world/us/a-california-baker-made-her-grandmothers-lemon-cake-using-a-recipe-her-family-had-followed-since-the-1960s-only-to-find-it-was-inedible-the-culprit-was-a-change-in-the-size-of-a-supermarket-cake-mix/articleshow/136695273.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/a-53-year-old-chinese-woman-was-refused-permission-to-stay-in-the-uk-she-won-her-immigration-appeal-after-a-tribunal-considered-her-british-partners-responsibilities-towards-his-three-children-/articleshow/136699706.cms",
-   "https://timesofindia.indiatimes.com/india/pm-modi-heads-to-us-for-g20-summit-from-trade-deal-to-donald-trump-meeting-whats-on-agenda/articleshow/136707594.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/israel-pm-eisenkot-planning-to-meet-trump-at-floridas-mar-a-lago-next-week-report/articleshow/136707546.cms"
+   "https://timesofindia.indiatimes.com/world/rest-of-world/a-53-year-old-chinese-woman-was-refused-permission-to-stay-in-the-uk-she-won-her-immigration-appeal-after-a-tribunal-considered-her-british-partners-responsibilities-towards-his-three-children-/articleshow/136699706.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/iran-drone-attack-kuwait-us-ali-al-salem-airbase-oil-exports-naval-blockade-economic-crisis-strait-of-hormuz-trump-saudi-arabia/articleshow/136731164.cms",
@@ -3107,6 +3110,8 @@
    "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-15-latest-rates-in-delhi-mumbai-bengaluru-and-other-cities-11797298194248.html",
+   "https://www.livemint.com/news/india/imd-weather-forecast-today-december-15-delhi-cold-wave-dense-fog-and-rain-in-these-states-11797298700213.html",
    "https://www.livemint.com/news/airtrunk-to-prioritise-states-offering-certainty-on-land-power-and-approvals-11797230409795.html",
    "https://www.livemint.com/news/india/indiaus-sign-trade-deal-on-the-sidelines-of-g20-weeks-after-washington-offered-discounted-tariff-rate-what-we-know-11797294810790.html",
    "https://www.livemint.com/news/india/india-us-interim-trade-deal-details-11797284818941.html",
@@ -4682,6 +4687,7 @@
    "https://variety.com/?p=1236969934"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237250173",
    "https://deadline.com/?p=1237250039",
    "https://deadline.com/?p=1237249940",
    "https://deadline.com/?p=1237248859",
@@ -4980,10 +4986,10 @@
    "https://deadline.com/?p=1237245438",
    "https://deadline.com/?p=1237245432",
    "https://deadline.com/?p=1237233557",
-   "https://deadline.com/?p=1237245337",
-   "https://deadline.com/?p=1237245391"
+   "https://deadline.com/?p=1237245337"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236776717",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236776452",
    "https://www.hollywoodreporter.com/?p=1236776725",
    "https://www.hollywoodreporter.com/?p=1236776641",
@@ -5509,6 +5515,21 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11005685",
+   "https://indianexpress.com/?post_type=article&p=11005823",
+   "https://indianexpress.com/?post_type=article&p=11005923",
+   "https://indianexpress.com/?post_type=article&p=11005832",
+   "https://indianexpress.com/?post_type=article&p=11005842",
+   "https://indianexpress.com/?post_type=article&p=11005815",
+   "https://indianexpress.com/?post_type=article&p=11005877",
+   "https://indianexpress.com/?post_type=article&p=11005714",
+   "https://indianexpress.com/?post_type=article&p=11005738",
+   "https://indianexpress.com/?post_type=article&p=11005737",
+   "https://indianexpress.com/?post_type=article&p=11005715",
+   "https://indianexpress.com/?post_type=article&p=11005844",
+   "https://indianexpress.com/?post_type=article&p=10978065",
+   "https://indianexpress.com/?post_type=article&p=11005624",
+   "https://indianexpress.com/?post_type=article&p=11005716",
    "https://indianexpress.com/?post_type=article&p=11005846",
    "https://indianexpress.com/?post_type=article&p=11005856",
    "https://indianexpress.com/?post_type=article&p=11005850",
@@ -5793,24 +5814,10 @@
    "https://indianexpress.com/?post_type=article&p=11004182",
    "https://indianexpress.com/?post_type=article&p=11004169",
    "https://indianexpress.com/?post_type=article&p=11004174",
-   "https://indianexpress.com/?post_type=article&p=11004160",
-   "https://indianexpress.com/?post_type=article&p=11004152",
-   "https://indianexpress.com/?post_type=article&p=11004130",
-   "https://indianexpress.com/?post_type=article&p=11004102",
-   "https://indianexpress.com/?post_type=article&p=11004126",
-   "https://indianexpress.com/?post_type=article&p=10963384",
-   "https://indianexpress.com/?post_type=article&p=11003986",
-   "https://indianexpress.com/?post_type=article&p=11004098",
-   "https://indianexpress.com/?post_type=article&p=11004064",
-   "https://indianexpress.com/?post_type=article&p=11004101",
-   "https://indianexpress.com/?post_type=article&p=11003989",
-   "https://indianexpress.com/?post_type=article&p=11004083",
-   "https://indianexpress.com/?post_type=article&p=11004065",
-   "https://indianexpress.com/?post_type=article&p=11003775",
-   "https://indianexpress.com/?post_type=article&p=11004054",
-   "https://indianexpress.com/?post_type=article&p=11004039"
+   "https://indianexpress.com/?post_type=article&p=11004160"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-17-percent-tariff-indian-exports-benefits-modi-trump-dairy-pharma-126121500110_1.html",
    "https://www.business-standard.com/companies/start-ups/astrm-raises-8-3-mn-to-develop-ai-battlefield-system-for-indian-defence-126121401222_1.html",
    "https://www.business-standard.com/companies/start-ups/dessert-brand-creme-castle-raises-5-million-to-expand-beyond-north-india-126121401271_1.html",
    "https://www.business-standard.com/economy/news/donald-trump-says-us-india-will-sign-trade-deal-at-g20-summit-126121500045_1.html",
@@ -6109,16 +6116,13 @@
    "https://www.business-standard.com/companies/news/pepsico-aims-to-double-india-business-in-5-yrs-plans-5-700-cr-investment-126121300187_1.html",
    "https://www.business-standard.com/markets/news/eicher-motors-share-price-royal-enfield-capacity-expansion-new-launches-126121300220_1.html",
    "https://www.business-standard.com/industry/news/india-canada-trade-deal-textile-apparel-exports-100-billion-target-2030-126121300217_1.html",
-   "https://www.business-standard.com/economy/news/india-canada-build-frameworks-to-speed-up-cepa-rollout-in-2027-mea-126121300182_1.html",
-   "https://www.business-standard.com/external-affairs-defence-security/news/india-canada-set-up-joint-task-force-to-tackle-terrorism-cyber-threats-126121300162_1.html"
+   "https://www.business-standard.com/economy/news/india-canada-build-frameworks-to-speed-up-cepa-rollout-in-2027-mea-126121300182_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5,
-  "https://indianexpress.com/feed/": 5
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
