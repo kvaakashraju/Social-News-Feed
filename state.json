@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797301875",
+   "https://www.aljazeera.com/?t=1797232866",
+   "https://www.aljazeera.com/?t=1797310383",
    "https://www.aljazeera.com/?t=1797303704",
    "https://www.aljazeera.com/?t=1797308668",
    "https://www.aljazeera.com/?t=1797306063",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1796994258",
    "https://www.aljazeera.com/?t=1797006189",
    "https://www.aljazeera.com/?t=1797002992",
-   "https://www.aljazeera.com/?t=1797005596",
-   "https://www.aljazeera.com/?t=1797001641",
-   "https://www.aljazeera.com/?t=1796932290",
-   "https://www.aljazeera.com/?t=1797002085"
+   "https://www.aljazeera.com/?t=1797005596"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#0",
@@ -1610,6 +1610,7 @@
    "0c3163e8-f326-11f1-b74e-5f442091cca6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71814776",
    "article-71816579",
    "article-71790518",
    "article-71816514",
@@ -1908,8 +1909,7 @@
    "article-71811534",
    "article-71811969",
    "article-71811825",
-   "article-71811818",
-   "article-71811814"
+   "article-71811818"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/our-farmers-are-protected-piyush-goyal-on-historic-india-us-trade-deal-12464936#publisher=newsstand",
@@ -2214,6 +2214,8 @@
    "https://www.ndtv.com/india-news/ndtv-indias-badalta-bihar-summit-remove-parties-working-with-bjp-vikassheel-insaan-party-vip-chief-mukesh-sahanis-message-to-rahul-gandhi-12453805#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/dairy-is-not-on-the-table-piyush-goyal-on-trade-talks-with-us-european-union-101797311235413.html",
+   "https://www.hindustantimes.com/india-news/from-farm-sector-to-job-creation-key-questions-faqs-on-india-us-trade-pact-answered-pm-modi-trump-g20-summit-101797310243513.html",
    "https://www.hindustantimes.com/india-news/india-bets-on-sustainable-aviation-fuel-as-global-output-trails-climate-targets-101797310168463.html",
    "https://www.hindustantimes.com/india-news/ai-compute-standards-supply-chains-india-us-trade-breakthrough-puts-tech-in-focus-101797309444077.html",
    "https://www.hindustantimes.com/india-news/if-health-permits-i-will-contest-in-2028-siddaramaiah-on-political-future-karnataka-101797308674367.html",
@@ -2511,11 +2513,13 @@
    "https://www.hindustantimes.com/india-news/2-women-dead-as-speeding-car-driven-by-boy-hits-people-in-hyderabad-police-101797046838177.html",
    "https://www.hindustantimes.com/india-news/four-killed-as-dumper-truck-rams-into-wedding-guests-in-up-jalaun-police-101797045166369.html",
    "https://www.hindustantimes.com/india-news/at-least-2-of-12-fake-universities-in-delhi-still-offering-admissions-ugc-honorary-degrees-101797042857789.html",
-   "https://www.hindustantimes.com/india-news/dead-injured-as-security-guard-opens-fire-outside-mumbai-residential-society-dombivali-east-101797043738125.html",
-   "https://www.hindustantimes.com/india-news/in-career-of-political-twists-pawar-ensures-he-s-still-in-the-reckoning-101797042951619.html",
-   "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-12-pm-modi-in-canada-lalu-reaches-out-to-sonia-rahul-amid-rjd-cross-voting-row-and-more-101797041910425.html"
+   "https://www.hindustantimes.com/india-news/dead-injured-as-security-guard-opens-fire-outside-mumbai-residential-society-dombivali-east-101797043738125.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/crab-cocktails-sea-bass-and-apple-mousse-whats-on-donald-trumps-lavish-g20-dinner-menu/articleshow/136746627.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/everything-you-need-to-know-about-using-whatsapp-after-sim-binding-goes-compulsory-from-january-1-what-happens-on-wi-fi-dual-sim-phones-linked-devices-travel-abroad-and-more/articleshow/136746608.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/ecb-says-no-to-harry-brooks-rs-92-crore-psl-deal-despite-ipl-absence/articleshow/136746847.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/rupee-rises-15-paise-to-92-02-against-us-dollar-india-us-trade-deal-lifts-sentiment/articleshow/136746762.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/australia-has-opened-a-national-park-adding-178000-hectares-of-state-forest-and-other-public-land-to-its-protected-estate-providing-habitat-protection-for-around-12000-koalas-and-more-than-100-other-threatened-species/articleshow/136697631.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-vs-psl-exodus-raises-hackles-ipl-chairman-says-salaries-not-an-issue/articleshow/136745404.cms",
    "https://timesofindia.indiatimes.com/india/melodi-moment-at-g20-pm-modi-giorgia-meloni-pose-for-a-selfie/articleshow/136746119.cms",
@@ -2811,13 +2815,11 @@
    "https://timesofindia.indiatimes.com/world/uk/a-british-landlord-bought-his-only-rental-property-in-1998-and-faced-a-4000-fine-over-its-licence-he-represented-himself-on-appeal-and-has-now-had-the-penalty-cancelled-after-the-council-delayed-its-final-notice/articleshow/136706462.cms",
    "https://timesofindia.indiatimes.com/business/india-business/gold-loan-lenders-step-up-recoveries-as-prices-fall-35-from-january-peak-borrowers-face-demands-for-extra-jewellery-or-partial-repayment-with-auctions-lined-up-for-december-and-january/articleshow/136705625.cms",
    "https://timesofindia.indiatimes.com/world/china/14-killed-in-5-8-magnitude-earthquake-in-northwest-china/articleshow/136713001.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/5-innings-vs-13-sri-lankas-pavan-rathnayake-equals-virat-kohlis-big-odi-record/articleshow/136713075.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/we-have-to-find-a-way-india-coach-refuses-to-blame-dew-for-sri-lanka-defeat/articleshow/136712857.cms",
-   "https://timesofindia.indiatimes.com/india/pm-modi-us-visit-miami-g20-leaders-summit-trump-xi-jinping-top-developments/articleshow/136712633.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-washington-boy-inherited-his-fathers-estate-at-15-and-was-taken-in-by-his-fathers-friend-five-years-later-judges-have-upheld-her-right-to-recover-27174-in-estate-expenses-despite-their-falling-out/articleshow/136694773.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-french-artist-created-three-wool-covered-sheep-sculptures-in-the-1960s-that-were-exhibited-in-chicago-in-1967-nearly-six-decades-later-they-have-sold-for-a-record-8-66-million-at-a-new-york-auction/articleshow/136695200.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/5-innings-vs-13-sri-lankas-pavan-rathnayake-equals-virat-kohlis-big-odi-record/articleshow/136713075.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/save/can-you-open-separate-ppf-accounts-for-both-parents-account-opening-operating-rules-investment-limits-and-tax-benefits-you-should-know/articleshow/136746664.cms",
+   "https://economictimes.indiatimes.com/news/india/trump-says-he-will-endorse-pm-modi-if-he-contests-2029-elections/articleshow/136743644.cms",
    "https://economictimes.indiatimes.com/news/new-updates/ipl-auction-2027-date-and-time-check-venue-live-telecast-online-streaming-team-wise-purse-and-available-slots-all-you-need-to-know/articleshow/136746182.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/g20-summit-exposes-global-divisions-on-ai-trade-and-ukraine-as-trump-hosts-leaders-in-florida/articleshow/136746190.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/are-you-trading-indias-future-rahul-gandhi-questions-modi-over-us-trade-deal/articleshow/136746189.cms",
@@ -3115,11 +3117,10 @@
    "https://economictimes.indiatimes.com/mf/analysis/jioblackrock-flexi-cap-fund-reduces-stake-in-sbi-dixon-technologies-hdfc-bank-and-17-others-exits-escorts-kubota-and-15-more/articleshow/136675402.cms",
    "https://economictimes.indiatimes.com/wealth/invest/many-hdfc-bank-customers-in-panic-mode-after-receiving-transaction-alerts-dated-november-bank-clarifies/articleshow/136674338.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/abhishek-banerjees-convoy-attacked-in-kolkatas-joka-tmc-mp-alleges-police-security-lapse/articleshow/136674819.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/hdfc-bank-says-technical-error-sent-duplicate-transaction-alerts-to-some-customers/articleshow/136674769.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/supriya-sules-unity-pitch-amid-india-bloc-rift-point-out-mistakes-whoever-does-it/articleshow/136674711.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-trusts-tata-sons-seek-legal-opinion-on-nbfc-control-proposal/articleshow/136666349.cms"
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/hdfc-bank-says-technical-error-sent-duplicate-transaction-alerts-to-some-customers/articleshow/136674769.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/cuba-in-talks-with-rbi-to-link-banking-systems-explore-india-upi-11797305013179.html",
    "https://www.livemint.com/news/india/you-cannot-simply-shut-them-down-congress-mla-tells-tukaram-mundhe-amid-maharashtra-fda-s-crackdown-on-eateries-11797310770979.html",
    "https://www.livemint.com/news/us-news/retired-couple-sells-3-000-sqft-house-to-choose-cruise-ships-as-their-home-spends-1-000-days-at-sea-11797307563994.html",
    "https://www.livemint.com/news/india/live-up-cm-kamal-yojana-apply-online-from-11-30-am-today-check-registration-form-on-cmkamal-up-gov-in-official-link-11797305784106.html",
@@ -5839,6 +5840,9 @@
    "https://indianexpress.com/?post_type=article&p=11004385"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/external-affairs-defence-security/news/lockheed-martin-plans-c-130j-manufacturing-hub-in-india-if-iaf-selects-it-126121500252_1.html",
+   "https://www.business-standard.com/india-news/india-us-trade-deal-gtri-flags-concerns-over-tariffs-import-commitments-126121500288_1.html",
+   "https://www.business-standard.com/education/news/jkbose-class-10th-result-2026-to-be-out-check-scorcard-nc-126121500264_1.html",
    "https://www.business-standard.com/markets/ipo/anjali-labtech-to-launch-1-100-cr-ipo-on-dec-18-valuation-at-9-000-cr-126121500231_1.html",
    "https://www.business-standard.com/markets/news/india-us-trade-deal-could-fuel-further-gains-for-rupee-says-analyst-126121500282_1.html",
    "https://www.business-standard.com/education/news/clat-result-2027-check-result-date-direct-link-and-steps-to-download-nc-126121500258_1.html",
@@ -6135,10 +6139,7 @@
    "https://www.business-standard.com/companies/news/data-analytics-business-key-to-hgs-growth-says-ceo-venkatesh-korla-126121300643_1.html",
    "https://www.business-standard.com/economy/news/canada-s-fdi-commitment-to-surpass-efta-bloc-s-100-bn-investment-pledge-126121300638_1.html",
    "https://www.business-standard.com/industry/news/india-s-first-integrated-rare-earth-magnet-plant-to-be-opened-on-monday-126121300635_1.html",
-   "https://www.business-standard.com/india-news/sri-lankan-president-dissanayake-to-be-india-s-republic-day-chief-guest-126121300633_1.html",
-   "https://www.business-standard.com/cricket/news/bcci-bars-personal-remarks-by-india-players-staff-after-gambhir-episode-126121300616_1.html",
-   "https://www.business-standard.com/companies/news/csm-technologies-wins-mospi-contract-to-build-national-survey-platform-126121300605_1.html",
-   "https://www.business-standard.com/external-affairs-defence-security/news/rajnath-singh-up-cm-launch-military-drone-technology-hub-at-iit-kanpur-126121300568_1.html"
+   "https://www.business-standard.com/india-news/sri-lankan-president-dissanayake-to-be-india-s-republic-day-chief-guest-126121300633_1.html"
   ]
  },
  "fails": {
@@ -6146,8 +6147,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
-  "https://indianexpress.com/feed/": 1,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 1
+  "https://indianexpress.com/feed/": 2
  }
 }
