@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-steinmeier-urges-israel-to-pursue-two-state-solution/live-80147897?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169008",
@@ -1666,6 +1666,8 @@
    "f442c35c-f3ad-11f1-af95-d5ce0af03f32"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71818475",
+   "article-71818355",
    "article-71818599",
    "article-71818627",
    "article-71818658",
@@ -1963,9 +1965,7 @@
    "article-71816886",
    "article-71814664",
    "article-71812671",
-   "article-71816784",
-   "article-71814050",
-   "article-71816722"
+   "article-71816784"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-house-panel-chief-jason-smith-backs-india-trade-pact-12469856#publisher=newsstand",
@@ -3710,6 +3710,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#0",
    "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo#2",
    "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o#4",
    "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o#2",
@@ -4008,8 +4009,7 @@
    "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o#0",
    "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#1",
    "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko#3",
-   "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko#3",
-   "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#3"
+   "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko#3"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71819764",
@@ -4514,6 +4514,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236976002",
    "https://variety.com/?p=1236974335",
    "https://variety.com/?p=1236975820",
    "https://variety.com/?p=1236976037",
@@ -4812,10 +4813,10 @@
    "https://variety.com/?p=1236970701",
    "https://variety.com/?p=1236971223",
    "https://variety.com/?p=1236971217",
-   "https://variety.com/?p=1236966512",
-   "https://variety.com/?p=1236971056"
+   "https://variety.com/?p=1236966512"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237250128",
    "https://deadline.com/?p=1237251153",
    "https://deadline.com/?p=1237251071",
    "https://deadline.com/?p=1237251244",
@@ -5114,8 +5115,7 @@
    "https://deadline.com/?p=1236035322",
    "https://deadline.com/?p=1237241394",
    "https://deadline.com/?p=1237246266",
-   "https://deadline.com/?p=1237246259",
-   "https://deadline.com/?p=1237246249"
+   "https://deadline.com/?p=1237246259"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236777702",
@@ -6294,7 +6294,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 7,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://indianexpress.com/feed/": 8,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
