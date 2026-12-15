@@ -588,6 +588,8 @@
    "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf",
@@ -885,9 +887,7 @@
    "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-s-small-parties-bsw-fdp-open-door-to-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-charges-2-with-spying-on-drone-executive-for-russia-preparing-for-assassination/a-80107788?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/greece-cyprus-israel-power-cable-faces-political-and-financial-hurdles/a-80105761?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-charges-2-with-spying-on-drone-executive-for-russia-preparing-for-assassination/a-80107788?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169003",
@@ -963,6 +963,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
    "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year",
    "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
    "https://www.theguardian.com/us-news/2026/dec/15/secretive-terrorism-court-deport-iraqi-man",
@@ -1261,8 +1262,7 @@
    "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
    "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
    "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-   "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
-   "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
+   "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
@@ -1641,6 +1641,18 @@
    "70863674-f345-11f1-89ea-b93aef1c9d65"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71818376",
+   "article-71818040",
+   "article-71818100",
+   "article-71807877",
+   "article-71818396",
+   "article-71818166",
+   "article-71817763",
+   "article-71818242",
+   "article-71818027",
+   "article-71818120",
+   "article-71818427",
+   "article-71818118",
    "article-71817707",
    "article-71818274",
    "article-71817468",
@@ -1928,19 +1940,7 @@
    "article-71814053",
    "article-71814056",
    "article-71814146",
-   "article-71814398",
-   "article-71814263",
-   "article-71813963",
-   "article-71811178",
-   "article-71814213",
-   "article-71814057",
-   "article-71810484",
-   "article-71814261",
-   "article-71813762",
-   "article-71814096",
-   "article-71814197",
-   "article-71814325",
-   "article-71814074"
+   "article-71814398"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/ugc-guidelines-dispute-can-be-resolved-before-up-polls-sources-12467973#publisher=newsstand",
@@ -2547,6 +2547,10 @@
    "https://www.hindustantimes.com/india-news/had-abdul-ghaffar-khan-in-mind-congress-leader-rajendra-gautams-fresh-apology-on-jinnah-remark-101797083988092.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/rest-of-world/video-chilling-moment-drone-strike-kills-160-wipes-out-rsf-training-camp-in-sudan/articleshow/136760532.cms",
+   "https://timesofindia.indiatimes.com/city/mumbai/fda-vs-mumbai-eateries-tukaram-mundhe-hits-back-as-eknath-shinde-calls-adulteration-white-poison-in-assembly-row-over-gauri-khan-karan-johar-malaika-arora-linked-eateries/articleshow/136758022.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelces-latest-performance-reveals-a-bigger-problem-for-kansas-city-chiefs-offense-that-goes-beyond-patrick-mahomes/articleshow/136757106.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-mahomes-finds-comfort-in-family-time-as-brittany-mahomes-shares-heartwarming-christmas-moment-with-their-three-children-after-bengals-loss/articleshow/136754155.cms",
    "https://timesofindia.indiatimes.com/world/us/a-woman-offered-an-administrative-job-in-louisiana-was-asked-for-private-medical-information-unrelated-to-her-ability-to-work-federal-officials-say-nalco-and-ecolab-have-agreed-to-pay-her-125000-to-settle-the-case/articleshow/136759272.cms",
    "https://timesofindia.indiatimes.com/world/us/a-cheetah-cub-was-separated-from-his-mother-at-a-virginia-zoo-keepers-paired-him-with-a-yellow-labrador-mix-puppy-and-the-two-became-inseparable/articleshow/136749854.cms",
    "https://timesofindia.indiatimes.com/india/tvs-smashed-offices-ransacked-protesters-run-riot-inside-chhattisgarh-assembly-videos-capture-chaos/articleshow/136758414.cms",
@@ -2842,11 +2846,7 @@
    "https://timesofindia.indiatimes.com/india/only-ram-lalla-to-be-hailed-in-up-no-place-for-jinnah-amit-shah-slams-rahul-akhilesh/articleshow/136723902.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/gauri-khan-associated-torii-withdraws-plea-in-bombay-high-court-challenging-maharashtra-fdas-licence-suspension/articleshow/136722498.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/kl-rahul-appointed-delhi-capitals-captain-for-ipl-2027/articleshow/136720433.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/india-not-keen-on-japans-older-refurbished-e-3-e-5-bullet-trains-as-it-makes-its-own-high-speed-train-wants-latest-e10-series-for-mumbai-ahmedabad-corridor-even-if-deliveries-come-only-by-2034/articleshow/136719638.cms",
-   "https://timesofindia.indiatimes.com/defence/news/china-showcases-hardened-bunkers-to-shield-fighter-jets-from-strikes-raising-concerns-for-india/articleshow/136723453.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/past-the-jam-plan-on-table-to-untangle-sunder-nurserys-winter-bottleneck/articleshow/136707471.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-american-woman-bought-a-350-vera-wang-wedding-dress-before-she-was-engaged-and-often-wore-it-for-her-grandfather-at-home-he-died-on-the-day-she-had-originally-planned-to-get-married-months-before-her-wedding/articleshow/136721805.cms",
-   "https://timesofindia.indiatimes.com/world/us/in-fairfax-county-police-drones-locate-three-critically-missing-people-in-three-days-including-two-boys-with-special-needs-and-a-woman-with-dementia-officers-reach-all-three-and-reunite-them-with-their-families/articleshow/136676565.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/india-not-keen-on-japans-older-refurbished-e-3-e-5-bullet-trains-as-it-makes-its-own-high-speed-train-wants-latest-e10-series-for-mumbai-ahmedabad-corridor-even-if-deliveries-come-only-by-2034/articleshow/136719638.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/india-could-meet-20-of-gold-demand-from-domestic-mines-says-wgc/articleshow/136750200.cms",
@@ -3462,6 +3462,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567093.html",
    "https://www.cricinfo.com/ci/content/story/1567095.html",
    "https://www.cricinfo.com/ci/content/story/1567097.html",
    "https://www.cricinfo.com/ci/content/story/1567091.html",
@@ -3667,6 +3668,11 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o#0",
+   "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo#1",
+   "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o#2",
+   "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo#4",
+   "https://www.bbc.co.uk/sport/boxing/articles/c61k9xxjlvk4o#6",
    "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo#4",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo#6",
    "https://www.bbc.co.uk/sport/football/articles/cxlyl4z1yl5eo#12",
@@ -3961,14 +3967,13 @@
    "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#0",
    "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o#3",
    "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go#3",
-   "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo#5",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o#5",
-   "https://www.bbc.co.uk/sport/darts/articles/ckvg2494gn34o#5",
-   "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o#8",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c6evrwxd04rko#10",
-   "https://www.bbc.co.uk/sport/olympics/articles/cxvg2ye92jl0o#5"
+   "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo#5"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71818539",
+   "article-71818452",
+   "article-71818504",
+   "article-71818265",
    "article-71818365",
    "article-71818325",
    "article-71818230",
@@ -4264,11 +4269,7 @@
    "article-71803631",
    "article-71803518",
    "article-71803441",
-   "article-71803394",
-   "article-71803361",
-   "article-71803348",
-   "article-71803210",
-   "article-71803172"
+   "article-71803394"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked",
@@ -5453,6 +5454,7 @@
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-eethas-first-audience-show-on-december-2-goes-full-30-minutes-after-shraddha-kapoors-announcement/"
   ],
   "https://www.rbi.org.in/pressreleases_rss.xml": [
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197",
@@ -6224,8 +6226,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 23,
-  "https://indianexpress.com/feed/": 3,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://www.business-standard.com/rss/latest.rss": 24,
+  "https://indianexpress.com/feed/": 4
  }
 }
