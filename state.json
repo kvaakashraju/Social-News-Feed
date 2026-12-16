@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797435653",
+   "https://www.aljazeera.com/?t=1797435243",
    "https://www.aljazeera.com/?t=1797434592",
    "https://www.aljazeera.com/?t=1797434587",
    "https://www.aljazeera.com/?t=1797432815",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797151912",
    "https://www.aljazeera.com/?t=1797150919",
    "https://www.aljazeera.com/?t=1797156193",
-   "https://www.aljazeera.com/?t=1797145462",
-   "https://www.aljazeera.com/?t=1796924146",
-   "https://www.aljazeera.com/?t=1797156845"
+   "https://www.aljazeera.com/?t=1797145462"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-news-afd-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169012",
@@ -1677,6 +1677,14 @@
    "efecc4b6-f3ed-11f1-9019-b3c9d6bcef21"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71823833",
+   "article-71823835",
+   "article-71824017",
+   "article-71822924",
+   "article-71823646",
+   "article-71823366",
+   "article-71823523",
+   "article-71823892",
    "article-71823576",
    "article-71823628",
    "article-71822067",
@@ -1968,15 +1976,7 @@
    "article-71818807",
    "article-71819005",
    "article-71818751",
-   "article-71818602",
-   "article-71818890",
-   "article-71818989",
-   "article-71819048",
-   "article-71818625",
-   "article-71818990",
-   "article-71818918",
-   "article-71818926",
-   "article-71818930"
+   "article-71818602"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/six-men-attack-bengaluru-techie-with-stone-rod-over-road-blocking-dispute-12473511#publisher=newsstand",
@@ -2583,6 +2583,10 @@
    "https://www.hindustantimes.com/india-news/yogi-adityanath-launches-cm-kamal-portal-offering-women-20-000-aid-interest-free-loans-up-to-10-lakh-101797230340630.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-washington-farming-family-has-worked-its-land-for-more-than-75-years-its-fourth-generation-has-now-been-paid-to-give-up-development-rights-on-88-acres-protecting-farmland-and-a-creek-where-salmon-return-each-year/articleshow/136789204.cms",
+   "https://timesofindia.indiatimes.com/world/us/meet-xavier-leonard-a-10-year-old-from-baltimore-who-began-donating-part-of-his-allowance-to-morgan-state-university-at-eight-he-has-become-its-youngest-donor-and-received-a-letter-of-pre-admission/articleshow/136782301.cms",
+   "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-rescued-old-photographs-from-her-apartment-buildings-rubbish-room-in-the-1980s-decades-later-her-grandsons-returned-them-to-an-arctic-family-who-recognised-relatives-in-the-1960s-images/articleshow/136781971.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/crews-have-spent-years-removing-invasive-carp-from-the-illinois-river-two-programmes-have-taken-out-more-than-54-million-pounds-of-fish-with-carp-abundance-falling-by-up-to-80-in-some-stretches-of-the-river/articleshow/136787272.cms",
    "https://timesofindia.indiatimes.com/business/india-business/india-eu-sign-historic-mother-of-all-deals-in-brussels/articleshow/136795839.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-responds-to-viral-video-of-a-group-of-cyclists-circling-cybercab-with-get-bored-message-as-the-post-says-make-sure-to-/articleshow/136788687.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/from-siddharth-joons-rs-19-75-crore-deal-to-gurbaz-and-sehwag-going-unsold-ipl-auctions-biggest-surprises/articleshow/136794623.cms",
@@ -2878,13 +2882,12 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/ai-engineer-faked-an-internet-where-humanity-died-in-2027-gets-impressed-as-shocked-google-gemini-goes-looking-for-survivors-while-chinese-ai-agent-refuses-to-/articleshow/136756462.cms",
    "https://timesofindia.indiatimes.com/world/us/a-tennessee-company-hired-a-blind-employee-who-worked-without-problems-for-over-a-year-federal-officials-say-but-allegedly-fired-him-after-a-fall-without-reassessing-his-abilities-it-will-now-pay-him-150000/articleshow/136758654.cms",
    "https://timesofindia.indiatimes.com/india/rahul-gandhi-faces-protests-black-flags-during-visit-to-golden-temple-in-amritsar-watch/articleshow/136759387.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-michigan-man-built-a-garage-near-an-ash-tree-in-1991-then-leased-the-disputed-land-for-1-for-10-years-the-state-supreme-court-has-ruled-that-the-old-tree-marked-the-boundary-between-the-lakefront-properties/articleshow/136758302.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/dairy-cereals-and-sugar-off-the-table-understanding-indias-red-lines-in-us-trade-deal/articleshow/136758678.cms",
-   "https://timesofindia.indiatimes.com/city/hyderabad/as-india-sees-dip-hyd-drives-up-drunk-crashes-tops-big-cities/articleshow/136739047.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-idaho-nurse-cared-for-military-veterans-for-26-years-before-health-problems-forced-her-to-retire-when-roof-repairs-threatened-her-ability-to-keep-her-home-insurance-a-secret-santa-came-forward-to-help/articleshow/136757413.cms",
-   "https://timesofindia.indiatimes.com/india/women-cannot-be-considered-abala-rss-chief-mohan-bhagwat-says-old-rigidities-must-go/articleshow/136758111.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-michigan-man-built-a-garage-near-an-ash-tree-in-1991-then-leased-the-disputed-land-for-1-for-10-years-the-state-supreme-court-has-ruled-that-the-old-tree-marked-the-boundary-between-the-lakefront-properties/articleshow/136758302.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/world/us/jensen-huang-is-now-100-billion-less-rich-since-admitting-to-adultery-as-nvidia-stock-plunges-over-50-from-october-peak/articleshow/136775830.cms",
+   "https://economictimes.indiatimes.com/news/economy/policy/india-budget-2027-beyond-chatgpt-union-budget-needs-to-get-indias-gen-z-tech-game-on-ai-adoption-in-india-deep-tech-startups-rd-innovation/articleshow/136784507.cms",
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-mother-of-all-trade-deals-explained-in-10-points/articleshow/136795890.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/perijove-covid-variant-detected-in-us-what-symptoms-should-you-watch-for-as-new-strain-now-accounts-for-20-of-cases-as-infections-rise-ahead-of-christmas/articleshow/136794077.cms",
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/congress-leader-kamal-kishore-sharma-shot-dead-outside-punjab-party-office-in-chandigarh/articleshow/136788590.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-motilal-oswal-picks-over-30-stocks-from-10-sectors-as-key-beneficiaries/articleshow/136783455.cms",
@@ -3181,12 +3184,11 @@
    "https://economictimes.indiatimes.com/world/business/your-whatsapp-account-is-suspended-verify-now-how-scammers-use-fake-alerts-after-major-outages-and-how-to-spot-them/articleshow/136728994.cms",
    "https://economictimes.indiatimes.com/world/us/is-it-your-phone-or-is-the-app-down-how-to-check-in-10-seconds-and-why-instagram-reports-jumped-from-14-to-32900-overnight/articleshow/136729089.cms",
    "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-at-6-17-in-november-up-from-6-09-in-october/articleshow/136724139.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-flight-disruptions-civil-aviation-minister-reveals-how-microsoft-azure-outage-cancelled-282-flights-affected-51000-passengers/articleshow/136721082.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/meta-says-internal-technical-glitch-not-cyberattack-caused-global-outage/articleshow/136731738.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/putin-virtual-zelenskyy-absent-a-look-at-high-profile-no-shows-at-donald-trumps-g20-summit/articleshow/136730922.cms",
-   "https://economictimes.indiatimes.com/news/economy/india-merchandise-trade-deficit-widens-to-49-63-billion-in-november/articleshow/136723876.cms"
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-flight-disruptions-civil-aviation-minister-reveals-how-microsoft-azure-outage-cancelled-282-flights-affected-51000-passengers/articleshow/136721082.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/nirmala-sitharaman-asks-chartered-accountants-take-advantage-indias-ftas-11797433671094.html",
+   "https://www.livemint.com/news/india-signs-landmark-eu-trade-pact-as-new-delhi-accelerates-global-trade-push-11797410091962.html",
    "https://www.livemint.com/news/india/indiaeu-free-trade-agreement-signed-implementation-expected-by-mid2027-11797434444679.html",
    "https://www.livemint.com/news/tvs-family-dispute-venu-srinivasan-assures-hc-of-protection-for-lakshmi-s-share-11797427202056.html",
    "https://www.livemint.com/news/india/auto-component-exports-north-america-us-trump-tariffs-11797425919623.html",
@@ -3484,9 +3486,7 @@
    "https://www.livemint.com/news/trends/founder-sells-company-for-3-crore-asks-reddit-how-to-retire-without-working-again-heres-what-people-advised-11796740839595.html",
    "https://www.livemint.com/news/india/crossborder-group-insolvency-frameworks-aim-get-right-corporate-affairs-secretary-pallavi-jain-govil-ibc-11796737076112.html",
    "https://www.livemint.com/news/india/delhi-records-cleaner-air-than-major-coastal-regions-like-mumbai-chennai-visakhapatnam-what-the-aqi-data-shows-11796740796382.html",
-   "https://www.livemint.com/news/morth-explores-highway-operating-system-integrate-digital-systems-highway-management-coordinate-response-11796720171263.html",
-   "https://www.livemint.com/news/india/who-is-pavithra-gowda-why-did-karnataka-hc-grant-5-day-interim-bail-to-actress-accused-in-the-renukaswamy-murder-case-11796726872725.html",
-   "https://www.livemint.com/news/india/delhi-government-approves-new-excise-policy-rollout-set-for-april-2027-11796727474652.html"
+   "https://www.livemint.com/news/morth-explores-highway-operating-system-integrate-digital-systems-highway-management-coordinate-response-11796720171263.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3506,6 +3506,8 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567339.html",
+   "https://www.cricinfo.com/ci/content/story/1567340.html",
    "https://www.cricinfo.com/ci/content/story/1567338.html",
    "https://www.cricinfo.com/ci/content/story/1567327.html",
    "https://www.cricinfo.com/ci/content/story/1567334.html",
@@ -3740,6 +3742,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/motorsport/articles/cq9vwxgyvgrwo#4",
+   "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o#12",
    "https://www.bbc.co.uk/sport/cycling/articles/c6y0xeewl2peo#12",
    "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o#0",
    "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#1",
@@ -4037,11 +4041,11 @@
    "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cmn90wpl5jv3o#2",
    "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#2",
-   "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo#1",
-   "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o#4"
+   "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71823937",
+   "article-71823582",
    "article-71823979",
    "article-71823947",
    "article-71823918",
@@ -4339,9 +4343,7 @@
    "article-71810290",
    "article-71810460",
    "article-71810434",
-   "article-71810360",
-   "article-71810340",
-   "article-71810338"
+   "article-71810360"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
@@ -4553,6 +4555,12 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236976255",
+   "https://variety.com/?p=1236975857",
+   "https://variety.com/?p=1236976011",
+   "https://variety.com/?p=1236975787",
+   "https://variety.com/?p=1236975377",
+   "https://variety.com/?p=1236976551",
    "https://variety.com/?p=1236976593",
    "https://variety.com/?p=1236976084",
    "https://variety.com/?post_type=pmc_list&p=1236972619",
@@ -4846,15 +4854,10 @@
    "https://variety.com/?p=1236971610",
    "https://variety.com/?p=1236971742",
    "https://variety.com/?p=1236971707",
-   "https://variety.com/?p=1236971563",
-   "https://variety.com/?p=1236971436",
-   "https://variety.com/?p=1236971673",
-   "https://variety.com/?p=1236970206",
-   "https://variety.com/?p=1236971594",
-   "https://variety.com/?p=1236971621",
-   "https://variety.com/?p=1236878518"
+   "https://variety.com/?p=1236971563"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237251849",
    "https://deadline.com/?p=1237252048",
    "https://deadline.com/?p=1237252037",
    "https://deadline.com/?p=1237251230",
@@ -5153,10 +5156,11 @@
    "https://deadline.com/?p=1237246280",
    "https://deadline.com/?p=1237246671",
    "https://deadline.com/?p=1237246609",
-   "https://deadline.com/?p=1237246708",
-   "https://deadline.com/?p=1237246627"
+   "https://deadline.com/?p=1237246708"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236774302",
+   "https://www.hollywoodreporter.com/?p=1236778236",
    "https://www.hollywoodreporter.com/?p=1236777560",
    "https://www.hollywoodreporter.com/?p=1236778144",
    "https://www.hollywoodreporter.com/?p=1236778228",
@@ -5454,9 +5458,7 @@
    "https://www.hollywoodreporter.com/?p=1236773005",
    "https://www.hollywoodreporter.com/?p=1236769983",
    "https://www.hollywoodreporter.com/?p=1236772017",
-   "https://www.hollywoodreporter.com/?p=1236772889",
-   "https://www.hollywoodreporter.com/?p=1236772260",
-   "https://www.hollywoodreporter.com/?p=1236772941"
+   "https://www.hollywoodreporter.com/?p=1236772889"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
@@ -5744,6 +5746,26 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11008978",
+   "https://indianexpress.com/?post_type=article&p=11008966",
+   "https://indianexpress.com/?post_type=article&p=11008965",
+   "https://indianexpress.com/?post_type=article&p=11008932",
+   "https://indianexpress.com/?post_type=article&p=11008954",
+   "https://indianexpress.com/article//golden-chapter-pm-modi-lauds-india-european-union-trade-deal/",
+   "https://indianexpress.com/?post_type=article&p=10999886",
+   "https://indianexpress.com/?post_type=article&p=11008943",
+   "https://indianexpress.com/?post_type=article&p=11008902",
+   "https://indianexpress.com/?post_type=article&p=11008919",
+   "https://indianexpress.com/?post_type=article&p=11008848",
+   "https://indianexpress.com/?post_type=article&p=11008808",
+   "https://indianexpress.com/?post_type=article&p=11008921",
+   "https://indianexpress.com/?post_type=article&p=11008822",
+   "https://indianexpress.com/?post_type=article&p=11008913",
+   "https://indianexpress.com/?post_type=article&p=11008905",
+   "https://indianexpress.com/?post_type=article&p=11008886",
+   "https://indianexpress.com/?post_type=article&p=11008842",
+   "https://indianexpress.com/?post_type=article&p=10994876",
+   "https://indianexpress.com/?post_type=article&p=11008669",
    "https://indianexpress.com/?post_type=article&p=11008826",
    "https://indianexpress.com/?post_type=article&p=11008871",
    "https://indianexpress.com/?post_type=article&p=11007190",
@@ -6023,27 +6045,7 @@
    "https://indianexpress.com/?post_type=article&p=11006899",
    "https://indianexpress.com/?post_type=article&p=11007000",
    "https://indianexpress.com/?post_type=article&p=11006946",
-   "https://indianexpress.com/?post_type=article&p=11007097",
-   "https://indianexpress.com/?post_type=article&p=11007109",
-   "https://indianexpress.com/?post_type=article&p=11007078",
-   "https://indianexpress.com/?post_type=article&p=11007076",
-   "https://indianexpress.com/?post_type=article&p=10998427",
-   "https://indianexpress.com/?post_type=article&p=11007034",
-   "https://indianexpress.com/?post_type=article&p=11007010",
-   "https://indianexpress.com/?post_type=article&p=11007052",
-   "https://indianexpress.com/?post_type=article&p=11007049",
-   "https://indianexpress.com/?post_type=article&p=11006620",
-   "https://indianexpress.com/?post_type=article&p=11006847",
-   "https://indianexpress.com/?post_type=article&p=11006836",
-   "https://indianexpress.com/?post_type=article&p=11007013",
-   "https://indianexpress.com/?post_type=article&p=11006911",
-   "https://indianexpress.com/?post_type=article&p=11006979",
-   "https://indianexpress.com/?post_type=article&p=10906625",
-   "https://indianexpress.com/?post_type=article&p=11007006",
-   "https://indianexpress.com/?post_type=article&p=11006995",
-   "https://indianexpress.com/?post_type=article&p=11006969",
-   "https://indianexpress.com/?post_type=article&p=11006666",
-   "https://indianexpress.com/?post_type=article&p=11006739"
+   "https://indianexpress.com/?post_type=article&p=11007097"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
    "https://www.business-standard.com/markets/news/cipla-glenmark-laurus-labs-5-pharma-stocks-trading-in-overbought-zone-on-charts-what-next-126121600316_1.html",
@@ -6353,7 +6355,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 40,
-  "https://indianexpress.com/feed/": 5
+  "https://www.business-standard.com/rss/latest.rss": 41,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
