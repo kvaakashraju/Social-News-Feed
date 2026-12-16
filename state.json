@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797454359",
    "https://www.aljazeera.com/?t=1797440199",
    "https://www.aljazeera.com/?t=1797440986",
    "https://www.aljazeera.com/?t=1797440124",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797158064",
    "https://www.aljazeera.com/?t=1797170716",
    "https://www.aljazeera.com/?t=1797172999",
-   "https://www.aljazeera.com/?t=1797172641",
-   "https://www.aljazeera.com/?t=1797158777"
+   "https://www.aljazeera.com/?t=1797172641"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o#2",
@@ -1680,6 +1680,9 @@
    "c99d6202-f497-11f1-bdbb-b7aeae4a63de"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71824671",
+   "article-71824668",
+   "article-71823099",
    "article-71823277",
    "article-71823319",
    "article-71823339",
@@ -1976,10 +1979,7 @@
    "article-71816419",
    "article-71819676",
    "article-71819269",
-   "article-71814711",
-   "article-71819502",
-   "article-71818619",
-   "article-71818297"
+   "article-71814711"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-ambassador-to-india-sergio-gor-praises-india-us-trade-deal-12475361#publisher=newsstand",
@@ -3749,6 +3749,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#2",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy4dyw15zwo#6",
    "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo#1",
    "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#1",
    "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo#2",
@@ -4046,9 +4048,7 @@
    "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#6",
    "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o#12",
    "https://www.bbc.co.uk/sport/boxing/articles/c61k9xxjlvk4o#12",
-   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5y4j3ndw3v0o#1",
-   "https://www.bbc.co.uk/sport/tennis/articles/c6gqxdwg2v74o#2",
-   "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o#6"
+   "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5y4j3ndw3v0o#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71824425",
@@ -4570,6 +4570,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236977215",
    "https://variety.com/?p=1236977087",
    "https://variety.com/?p=1236977164",
    "https://variety.com/?p=1236973705",
@@ -4868,8 +4869,7 @@
    "https://variety.com/?p=1236971388",
    "https://variety.com/?p=1236972277",
    "https://variety.com/?p=1236972298",
-   "https://variety.com/?p=1236972291",
-   "https://variety.com/?p=1236972273"
+   "https://variety.com/?p=1236972291"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237252587",
@@ -6370,7 +6370,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 10,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7
+  "https://indianexpress.com/feed/": 11,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 8
  }
 }
