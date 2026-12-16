@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cw23j99l87y8o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/far-right-afd-takes-aim-at-how-germany-remembers-the-holocaust/a-80159376?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169009",
@@ -986,6 +986,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
    "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
    "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
    "https://www.theguardian.com/us-news/2026/dec/16/delphica-society-right-wing-club-trump-republican-ties",
@@ -1284,8 +1285,7 @@
    "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
    "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
    "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
-   "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
-   "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan"
+   "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
@@ -1372,6 +1372,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "7e7bdc94-f94d-11f1-83d8-07b5f75b3546",
+   "74d5a5e0-f94c-11f1-945f-394d1fd1a741",
+   "c744355a-f936-11f1-8017-1f854e1be6e2",
    "c5c744fa-f946-11f1-bde5-ed333cffa636",
    "6550f196-f920-11f1-9e9e-5b7399fd0366",
    "afb88f9a-f93f-11f1-adca-edaaaa8f4c24",
@@ -1668,12 +1671,14 @@
    "abea33d4-f3cf-11f1-9408-05153ddd34f6",
    "7077cbec-f3cd-11f1-baa0-89b5ddfa96c8",
    "8516a71c-f3c3-11f1-9a08-01fa4d88dcf1",
-   "f6ca060c-f3c2-11f1-b145-9537d26a24e2",
-   "cec06cc2-f3c8-11f1-9b62-cd1f7631a961",
-   "1789c6b4-f3c5-11f1-ad9c-cddcd6576399",
-   "6280db20-f3cb-11f1-b290-4780ad06ec24"
+   "f6ca060c-f3c2-11f1-b145-9537d26a24e2"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71822665",
+   "article-71822591",
+   "article-71822365",
+   "article-71822237",
+   "article-71822415",
    "article-71822547",
    "article-71822542",
    "article-71822357",
@@ -1968,12 +1973,7 @@
    "article-71818274",
    "article-71817468",
    "article-71818177",
-   "article-71818199",
-   "article-71818037",
-   "article-71818192",
-   "article-71818346",
-   "article-71813645",
-   "article-71818197"
+   "article-71818199"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/who-was-kamal-kishore-sharma-punjab-congress-leader-shot-dead-in-chandigarh-12472952#publisher=newsstand",
@@ -2278,6 +2278,9 @@
    "https://www.ndtv.com/world-news/trump-picks-daughter-ivanka-as-next-un-ambassador-her-reply-12460018#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/telangana-police-seek-further-custody-of-accused-in-illegal-oocyte-extraction-racket-101797425685278.html",
+   "https://www.hindustantimes.com/india-news/congress-leaders-slam-bhagwant-mann-led-punjab-government-over-law-and-order-after-kamal-kishore-killing-101797422958395.html",
+   "https://www.hindustantimes.com/india-news/missing-lamp-records-ignored-gas-warnings-workers-allege-safety-lapses-at-chinakuri-3-mine-101797424665866.html",
    "https://www.hindustantimes.com/india-news/punjab-congress-leader-kamal-kishore-sharma-shot-dead-live-updates-chandigarh-assembly-elections-2027-kharar-bjp-aap-sad-101797421091117.html",
    "https://www.hindustantimes.com/india-news/sc-rules-general-tet-not-mandatory-for-special-educators-101797420884461.html",
    "https://www.hindustantimes.com/india-news/after-chhattisgarh-assembly-breach-resignation-calls-and-sharp-pushback-follow-101797420646340.html",
@@ -2574,12 +2577,11 @@
    "https://www.hindustantimes.com/india-news/whatsapp-instagram-down-live-updates-meta-services-report-outage-today-users-report-disruption-across-platform-101797224702047.html",
    "https://www.hindustantimes.com/india-news/delhis-aqi-remains-moderate-minimum-temperature-at-92c-101797225189081.html",
    "https://www.hindustantimes.com/india-news/cbi-probing-drug-network-links-of-mansa-medical-store-owner-who-shot-punjab-anti-drug-activist-parvinder-singh-jhota-101797224150973.html",
-   "https://www.hindustantimes.com/india-news/indigo-system-outage-throws-pune-flyers-into-chaos-five-flights-cancelled-101797222816636.html",
-   "https://www.hindustantimes.com/india-news/pm-modi-carney-albanese-to-hold-trilateral-meeting-at-g20-leaders-summit-101797222548372.html",
-   "https://www.hindustantimes.com/india-news/centres-ramp-conclave-aimed-at-strengthening-the-country-s-msme-ecosystem-today-101797221568301.html",
-   "https://www.hindustantimes.com/india-news/the-numbers-behind-india-bangladesh-ganga-water-treaty-amid-dispute-101797221269680.html"
+   "https://www.hindustantimes.com/india-news/indigo-system-outage-throws-pune-flyers-into-chaos-five-flights-cancelled-101797222816636.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/women-wont-be-happy-about-that-trumps-lunch-joke-at-g20-targets-japan-pm-mexico-president/articleshow/136788600.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-sliced-bread-in-a-us-bakery-and-worked-as-a-babysitter-to-pay-for-college-her-books-have-since-been-translated-into-30-languages-and-she-has-been-named-among-125-people-who-shaped-houston/articleshow/136779665.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/father-gave-up-business-to-fulfil-sons-cricketing-dream-siddharth-joon-hits-jackpot-with-rs-19-75-crore-ipl-deal/articleshow/136789868.cms",
    "https://timesofindia.indiatimes.com/world/us/a-utah-rancher-found-a-gate-his-cattle-used-to-reach-water-closed-in-2017-a-colorado-woman-faced-two-felony-and-two-misdemeanour-charges-all-were-dropped-but-she-has-now-lost-her-lawsuit-against-the-county-on-appeal/articleshow/136790295.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/from-late-entry-to-rs-15-crore-bonanza-nahid-rana-becomes-costliest-bangladesh-player-in-ipl-history/articleshow/136790609.cms",
@@ -2877,9 +2879,7 @@
    "https://timesofindia.indiatimes.com/legal/news/held-illegally-in-police-custody-for-3-days-allahabad-hc-orders-release-rs-25000-compensation-per-day/articleshow/136753901.cms",
    "https://timesofindia.indiatimes.com/india/jinnah-fought-for-independence-vip-chief-mukesh-sahani-blames-rss-for-partition/articleshow/136753959.cms",
    "https://timesofindia.indiatimes.com/world/us/two-ohio-siblings-inherited-their-mothers-home-in-2021-and-later-learned-it-had-been-stripped-of-copper-pipes-and-heating-equipment-appeals-judges-have-upheld-foreclosure-and-rejected-the-familys-claims/articleshow/136752122.cms",
-   "https://timesofindia.indiatimes.com/city/noida/noida-elderly-couple-pay-rs-10-92-lakh-upfront-to-paint-their-house-contractor-leaves-ground-floor-unpainted-and-uses-cheaper-paint-consumer-commission-orders-rs-3-9-lakh-refund-with-6-interest/articleshow/136752713.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-deal-why-is-it-still-interim-whats-pending-and-what-next/articleshow/136751656.cms",
-   "https://timesofindia.indiatimes.com/india/sc-grants-interim-protection-to-doctors-providing-gender-affirming-care-sets-2-day-hearing-on-transgender-law/articleshow/136752061.cms"
+   "https://timesofindia.indiatimes.com/city/noida/noida-elderly-couple-pay-rs-10-92-lakh-upfront-to-paint-their-house-contractor-leaves-ground-floor-unpainted-and-uses-cheaper-paint-consumer-commission-orders-rs-3-9-lakh-refund-with-6-interest/articleshow/136752713.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/sports/cricket/who-is-nahid-rana-bangladeshs-152-kmph-pacer-joins-rajasthan-royals-for-rs-15-crore/articleshow/136790528.cms",
@@ -3734,6 +3734,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#14",
+   "https://www.bbc.co.uk/sport/american-football/articles/cm0ev1d54n52o#14",
    "https://www.bbc.co.uk/sport/taekwondo/articles/crpdwljj0v89o#14",
    "https://www.bbc.co.uk/sport/formula1/articles/cqp9dr4kedd3o#14",
    "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo#14",
@@ -4031,11 +4033,13 @@
    "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#12",
    "https://www.bbc.co.uk/sport/cricket/articles/ckn90wzwneqyo#12",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c6z0kzg7n1lno#12",
-   "https://www.bbc.co.uk/iplayer/episode/m001mg0t/barry-humphries-at-the-bbc?at_mid=0YPJFFVFb6&at_campaign=Barry_Humphries_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001mg0t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Barry_Humphries_at_the_BBC&at_bbc_team=BBC#13",
-   "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#14",
-   "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo#14"
+   "https://www.bbc.co.uk/iplayer/episode/m001mg0t/barry-humphries-at-the-bbc?at_mid=0YPJFFVFb6&at_campaign=Barry_Humphries_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001mg0t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Barry_Humphries_at_the_BBC&at_bbc_team=BBC#13"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71822856",
+   "article-71822839",
+   "article-71822689",
+   "article-71822557",
    "article-71822657",
    "article-71822605",
    "article-71822538",
@@ -4331,11 +4335,7 @@
    "article-71809957",
    "article-71809939",
    "article-71809930",
-   "article-71809926",
-   "article-71809918",
-   "article-71809916",
-   "article-71809908",
-   "article-71808132"
+   "article-71809926"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
@@ -4546,6 +4546,8 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236976095",
+   "https://variety.com/?p=1236976313",
    "https://variety.com/?p=1236976419",
    "https://variety.com/?p=1236976402",
    "https://variety.com/?p=1236976395",
@@ -4843,11 +4845,12 @@
    "https://variety.com/?p=1236971361",
    "https://variety.com/?p=1236971348",
    "https://variety.com/?p=1236970640",
-   "https://variety.com/?p=1236971425",
-   "https://variety.com/?p=1236971091",
-   "https://variety.com/?p=1236855150"
+   "https://variety.com/?p=1236971425"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237251748",
+   "https://deadline.com/?p=1237251802",
+   "https://deadline.com/?p=1237249467",
    "https://deadline.com/?p=1237250072",
    "https://deadline.com/?p=1237251922",
    "https://deadline.com/?p=1237251914",
@@ -5144,12 +5147,11 @@
    "https://deadline.com/?p=1237245913",
    "https://deadline.com/?p=1237246574",
    "https://deadline.com/?p=1237246449",
-   "https://deadline.com/?p=1237246571",
-   "https://deadline.com/?p=1237245377",
-   "https://deadline.com/?p=1237234042",
-   "https://deadline.com/?p=1237246211"
+   "https://deadline.com/?p=1237246571"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236778053",
+   "https://www.hollywoodreporter.com/?p=1236777953",
    "https://www.hollywoodreporter.com/?p=1236777048",
    "https://www.hollywoodreporter.com/?p=1236778127",
    "https://www.hollywoodreporter.com/?p=1236777089",
@@ -5447,9 +5449,7 @@
    "https://www.hollywoodreporter.com/?p=1236772847",
    "https://www.hollywoodreporter.com/?p=1236772570",
    "https://www.hollywoodreporter.com/?p=1236766415",
-   "https://www.hollywoodreporter.com/?p=1236770390",
-   "https://www.hollywoodreporter.com/?p=1236768183",
-   "https://www.hollywoodreporter.com/?p=1236772901"
+   "https://www.hollywoodreporter.com/?p=1236770390"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
@@ -6346,9 +6346,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 28,
-  "https://indianexpress.com/feed/": 6,
-  "https://www.france24.com/en/rss": 2,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.business-standard.com/rss/latest.rss": 29,
+  "https://indianexpress.com/feed/": 7
  }
 }
