@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797408890",
    "https://www.aljazeera.com/?t=1797400743",
    "https://www.aljazeera.com/?t=1797403391",
    "https://www.aljazeera.com/?t=1797340844",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797116076",
    "https://www.aljazeera.com/?t=1797116888",
    "https://www.aljazeera.com/?t=1797119289",
-   "https://www.aljazeera.com/?t=1797118368",
-   "https://www.aljazeera.com/?t=1797116443"
+   "https://www.aljazeera.com/?t=1797118368"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o#3",
@@ -986,6 +986,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
    "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
    "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
    "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
@@ -1284,8 +1285,7 @@
    "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
    "https://www.theguardian.com/uk-news/2026/dec/11/police-romance-fraud-warning-sisters-cheat-elderly-man",
    "https://www.theguardian.com/us-news/2026/dec/11/john-bolton-prison-iran-threat",
-   "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-   "https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor"
+   "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
@@ -1669,6 +1669,9 @@
    "b2a97ab0-f3b9-11f1-b8c6-09f43eb0e841"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71821498",
+   "article-71821741",
+   "article-71821627",
    "article-71821418",
    "article-71821696",
    "article-71821662",
@@ -1965,10 +1968,7 @@
    "article-71817444",
    "article-71374071",
    "article-71369203",
-   "article-71365502",
-   "article-71360688",
-   "article-71817317",
-   "article-71817396"
+   "article-71365502"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rs-6-71-crore-transactions-telangana-human-egg-trafficking-probe-widens-12471613#publisher=newsstand",
@@ -2273,6 +2273,8 @@
    "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-14-december-oil-prices-12459814#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/rural-jobs-guarantee-scheme-generates-663-3-million-person-days-since-july-1-govt-101797408823799.html",
+   "https://www.hindustantimes.com/india-news/33kv-yachuli-yazali-transmission-line-commissioned-in-arunachal-101797408407759.html",
    "https://www.hindustantimes.com/india-news/full-list-of-delhi-circle-rates-revised-does-your-locality-fall-in-a-b-or-c-category-101797404807286.html",
    "https://www.hindustantimes.com/india-news/dmk-alleges-irregularities-in-grant-of-noc-to-cm-vijay-s-property-seeks-impartial-probe-101797407778824.html",
    "https://www.hindustantimes.com/india-news/up-woman-found-dead-family-alleges-murder-by-in-laws-over-dowry-demands-husband-held-101797403349260.html",
@@ -2570,11 +2572,11 @@
    "https://www.hindustantimes.com/india-news/21yearold-man-stabbed-to-death-at-delhi-wedding-for-refusing-to-share-beer-dakshinpuri-101797212628044.html",
    "https://www.hindustantimes.com/india-news/indigo-cancels-flights-revises-schedule-as-microsoft-azure-outage-disrupts-services-airline-aviation-ministry-101797210271051.html",
    "https://www.hindustantimes.com/india-news/sanjay-jha-elevation-in-jd-u-set-to-consolidate-ties-with-bjp-101797190022820.html",
-   "https://www.hindustantimes.com/india-news/i-love-modi-apple-chairman-tim-cook-after-meeting-pm-on-g20-sidelines-in-miami-101797210083301.html",
-   "https://www.hindustantimes.com/india-news/delhi-govt-begins-process-to-digitising-cabinet-proceedings-101797210546197.html",
-   "https://www.hindustantimes.com/india-news/abhishek-banerjee-s-driver-security-in-charge-sent-to-police-custody-for-allegedly-injuring-2-women-101797181638262.html"
+   "https://www.hindustantimes.com/india-news/i-love-modi-apple-chairman-tim-cook-after-meeting-pm-on-g20-sidelines-in-miami-101797210083301.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/jk-lgs-nomination-of-5-mlas-triggers-row-omar-abdullah-alleges-bid-to-distort-peoples-mandate/articleshow/136782979.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/haryana-man-pays-rs-4-23l-for-housing-board-flat-project-is-cancelled-he-refuses-to-shift-refund-comes-at-3-interest-consumer-commission-says-property-values-rose-orders-9-interest-and-rs-1-9l-more/articleshow/136783016.cms",
    "https://timesofindia.indiatimes.com/business/india-business/bmws-chocolates-wines-more-what-could-get-cheaper-in-india-after-india-eu-trade-deal/articleshow/136782382.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-businessman-arrested-for-raping-30-year-old-on-pretext-of-job-interview-at-dwarka-hotel/articleshow/136779165.cms",
    "https://timesofindia.indiatimes.com/india/up-elections-2027-mayawati-unveils-first-list-of-25-bsp-candidates/articleshow/136781910.cms",
@@ -2872,11 +2874,12 @@
    "https://timesofindia.indiatimes.com/science/wildlife/australia-has-opened-a-national-park-adding-178000-hectares-of-state-forest-and-other-public-land-to-its-protected-estate-providing-habitat-protection-for-around-12000-koalas-and-more-than-100-other-threatened-species/articleshow/136697631.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-vs-psl-exodus-raises-hackles-ipl-chairman-says-salaries-not-an-issue/articleshow/136745404.cms",
    "https://timesofindia.indiatimes.com/india/melodi-moment-at-g20-pm-modi-giorgia-meloni-pose-for-a-selfie/articleshow/136746119.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/what-does-the-interim-india-us-trade-deal-mean-for-india-12-key-faqs-answered/articleshow/136746102.cms",
-   "https://timesofindia.indiatimes.com/city/jaipur/jaipur-man-kills-wife-in-front-of-son-spends-night-beside-body-arrested/articleshow/136737140.cms",
-   "https://timesofindia.indiatimes.com/legal/news/68-year-old-buys-toyota-urban-cruiser-for-rs-6-45-lakh-via-olx-later-finds-accident-history-and-mileage-discrepancy-chandigarh-consumer-court-orders-rs-50000-compensation/articleshow/136746191.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/what-does-the-interim-india-us-trade-deal-mean-for-india-12-key-faqs-answered/articleshow/136746102.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-us-trade-deal-may-boost-lpg-lng-flows-but-crude-sourcing-to-hinge-on-economics/articleshow/136781669.cms",
+   "https://economictimes.indiatimes.com/news/sports/cricket/who-is-uday-saharan-former-india-u19-captain-bags-rs-6-4-cr-ipl-deal-with-lsg-after-bidding-war/articleshow/136782714.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/varanasi-may-make-ipl-debut-in-2027-as-lsg-set-to-play-two-home-matches-at-new-rs-450-crore-international-cricket-stadium-with-35000-seating-capacity/articleshow/136783197.cms",
    "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-ncr-beats-beijing-mumbai-and-bengaluru-make-global-top-20-ai-cities/articleshow/136782186.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/more-ai-agents-than-employees-anthropic-says-artificial-intelligence-is-outnumbering-human-employees-by-81/articleshow/136780801.cms",
    "https://economictimes.indiatimes.com/news/new-updates/matheesha-pathirana-his-mother-once-burnt-his-bat-for-not-studying-now-mumbai-indians-have-paid-28-crore-to-make-him-ipls-costliest-player/articleshow/136781595.cms",
@@ -3173,10 +3176,7 @@
    "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms",
    "https://economictimes.indiatimes.com/wealth/invest/equity-after-60-when-investing-more-helps-your-retirement-and-when-it-hurts/articleshow/136658988.cms",
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-digital-services-outage-net-banking-upi/articleshow/136716838.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/contra-funds-are-gaining-attention-smart-contrarian-bets-or-just-another-mutual-fund-on-the-shelf/articleshow/136671498.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/using-your-spouse-or-parents-to-save-tax-know-when-gifts-rent-and-investments-can-trigger-income-tax-notices/articleshow/136671698.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/microcaps-vs-large-caps-what-2026-returns-reveal-about-risk-appetite/articleshow/136671623.cms",
-   "https://economictimes.indiatimes.com/wealth/borrow/home-loan-borrowers-alert-4-ways-to-reduce-your-interest-burden-after-rbi-repo-rate-hike/articleshow/136671419.cms"
+   "https://economictimes.indiatimes.com/wealth/invest/contra-funds-are-gaining-attention-smart-contrarian-bets-or-just-another-mutual-fund-on-the-shelf/articleshow/136671498.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/supreme-court-ruling-hotels-must-obtain-separate-music-copyright-licence-for-cable-tv-in-rooms-pay-royalties-11797406130828.html",
@@ -3498,6 +3498,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567213.html",
    "https://www.cricinfo.com/ci/content/story/1567212.html",
    "https://www.cricinfo.com/ci/content/story/1567204.html",
    "https://www.cricinfo.com/ci/content/story/1567194.html",
@@ -3723,6 +3724,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro#0",
+   "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo#2",
+   "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo#4",
+   "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o#6",
    "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o#1",
    "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o#2",
    "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo#2",
@@ -4018,13 +4023,11 @@
    "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko#5",
    "https://www.bbc.co.uk/sport/golf/videos/c9vg2ydm5g60o#10",
    "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#12",
-   "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#1",
-   "https://www.bbc.co.uk/sport/american-football/videos/c639gm3mpnkvo#4",
-   "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo#10",
-   "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o#4",
-   "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo#4"
+   "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71821769",
+   "article-71821777",
    "article-71819709",
    "article-71821729",
    "article-71821697",
@@ -4322,11 +4325,12 @@
    "article-71807628",
    "article-71807667",
    "article-71807661",
-   "article-71807573",
-   "article-71807588",
-   "article-71807554"
+   "article-71807573"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
+   "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
+   "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
    "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
    "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose",
    "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
@@ -4830,6 +4834,7 @@
    "https://variety.com/?p=1236971240"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237251859",
    "https://deadline.com/?p=1237249510",
    "https://deadline.com/?p=1237251838",
    "https://deadline.com/?p=1237251831",
@@ -5128,8 +5133,7 @@
    "https://deadline.com/?p=1237245610",
    "https://deadline.com/?p=1237246463",
    "https://deadline.com/?p=1237242881",
-   "https://deadline.com/?p=1237246480",
-   "https://deadline.com/?p=1237246436"
+   "https://deadline.com/?p=1237246480"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236778096",
@@ -6317,7 +6321,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 10,
-  "https://indianexpress.com/feed/": 2
+  "https://www.business-standard.com/rss/latest.rss": 11,
+  "https://indianexpress.com/feed/": 3
  }
 }
