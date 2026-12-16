@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797447655",
    "https://www.aljazeera.com/?t=1797441589",
    "https://www.aljazeera.com/?t=1797446039",
    "https://www.aljazeera.com/?t=1797432121",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797158777",
    "https://www.aljazeera.com/?t=1797160381",
    "https://www.aljazeera.com/?t=1797158994",
-   "https://www.aljazeera.com/?t=1797169074",
-   "https://www.aljazeera.com/?t=1797165274"
+   "https://www.aljazeera.com/?t=1797169074"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c8wy599yl94no#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169015",
@@ -1377,6 +1377,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "32be06ae-f990-11f1-a3c5-8fac71835c13",
+   "256e3730-f990-11f1-85de-2d39d1ceea83",
+   "3500f136-f98d-11f1-8e06-e9608dba37c3",
    "a94202ea-f980-11f1-b04d-83f960565a86",
    "accf7f6e-f980-11f1-85e1-110699d978bf",
    "0ab233c6-f97a-11f1-baf0-abfbba0a146f",
@@ -1673,12 +1676,10 @@
    "8e886dca-f49b-11f1-b3ca-9588563ca017",
    "c99d6202-f497-11f1-bdbb-b7aeae4a63de",
    "ceec0598-f487-11f1-b3ec-a13f1f58218b",
-   "78220c46-f48a-11f1-9728-5db709664e60",
-   "27d7e688-f48b-11f1-85a4-49d2d40a5036",
-   "f550e7fe-f490-11f1-b2a4-8592530f9018",
-   "6a9fbc2a-f31e-11f1-b82d-798d8b253150"
+   "78220c46-f48a-11f1-9728-5db709664e60"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71823479",
    "article-71823480",
    "article-71823603",
    "article-71823819",
@@ -1977,8 +1978,7 @@
    "article-71818297",
    "article-71814796",
    "article-71815682",
-   "article-71819739",
-   "article-71819732"
+   "article-71819739"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/nitish-kumar-never-played-caste-politics-sanjay-jha-on-his-mandal-party-12475010#publisher=newsstand",
@@ -4871,6 +4871,8 @@
    "https://variety.com/?p=1236972226"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237249735",
+   "https://deadline.com/?p=1237252530",
    "https://deadline.com/?p=1237252563",
    "https://deadline.com/?p=1237252521",
    "https://deadline.com/?p=1237252534",
@@ -5168,11 +5170,10 @@
    "https://deadline.com/?p=1237247251",
    "https://deadline.com/?p=1237247246",
    "https://deadline.com/?p=1237247222",
-   "https://deadline.com/?p=1237247227",
-   "https://deadline.com/?p=1237247177",
-   "https://deadline.com/?p=1237246711"
+   "https://deadline.com/?p=1237247227"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236778686",
    "https://www.hollywoodreporter.com/?p=1236778576",
    "https://www.hollywoodreporter.com/?p=1236778660",
    "https://www.hollywoodreporter.com/?p=1236778664",
@@ -5471,8 +5472,7 @@
    "https://www.hollywoodreporter.com/?p=1236773616",
    "https://www.hollywoodreporter.com/?p=1236773350",
    "https://www.hollywoodreporter.com/?p=1236773488",
-   "https://www.hollywoodreporter.com/?p=1236771542",
-   "https://www.hollywoodreporter.com/?p=1236752104"
+   "https://www.hollywoodreporter.com/?p=1236771542"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
@@ -6369,7 +6369,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
