@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797436449",
    "https://www.aljazeera.com/?t=1797437613",
    "https://www.aljazeera.com/?t=1797428455",
    "https://www.aljazeera.com/?t=1797436086",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797164068",
    "https://www.aljazeera.com/?t=1797151759",
    "https://www.aljazeera.com/?t=1797070566",
-   "https://www.aljazeera.com/?t=1797150463",
-   "https://www.aljazeera.com/?t=1797154936"
+   "https://www.aljazeera.com/?t=1797150463"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ckj05l606jggo#1",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/articles/cq782zn2p104o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/deadly-attacks-against-journalists-declined-in-2026-rsf-report-shows/a-80175277?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmund-s-victory/live-80174550?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/is-the-russia-north-korea-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169012",
@@ -988,6 +988,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/16/triangle-playground-kennington-south-london-football-pitch-loss",
+   "https://www.theguardian.com/us-news/2026/dec/16/bread-recall-aluminum-contamination",
    "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
    "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
    "https://www.theguardian.com/us-news/2026/dec/16/young-park-new-mexico-man-killed",
@@ -1285,9 +1287,7 @@
    "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
    "https://www.theguardian.com/society/2026/dec/12/the-guardian-charity-telethon-2026-speak-to-our-journalists-and-donate",
    "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-   "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
-   "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
-   "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct"
+   "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
@@ -1677,6 +1677,8 @@
    "0294676a-f419-11f1-b12e-8f5f386bc3ae"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71824076",
+   "article-71823452",
    "article-71823095",
    "article-71824136",
    "article-71824033",
@@ -1974,9 +1976,7 @@
    "article-71819065",
    "article-71818859",
    "article-71819478",
-   "article-71817485",
-   "article-71818744",
-   "article-71819254"
+   "article-71817485"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/new-markets-more-jobs-pm-modi-after-signing-free-trade-deal-with-eu-12474385#publisher=newsstand",
@@ -2583,6 +2583,7 @@
    "https://www.hindustantimes.com/india-news/sc-sets-aside-order-denying-bail-to-suspended-punjab-dig-bhullar-asks-hc-to-reconsider-plea-101797232319530.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/walmart-opens-its-store-to-chatgpt-gemini-and-metas-muse-while-amazon-keeps-agents-out-ceo-john-furner-on-ads-it-is-a-big-market-it-is-/articleshow/136794525.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/yashasvi-jaiswal-explored-options-held-talks-with-other-franchises-but-is-now-fully-committed-to-rajasthan-royals-kumar-sangakkara/articleshow/136793993.cms",
    "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-how-mother-of-all-trade-deals-benefits-india-what-gets-cheaper-for-you-sector-wise-impact-top-10-points/articleshow/136793991.cms",
    "https://timesofindia.indiatimes.com/world/europe/russia-and-ukraine-exchange-1004-prisoners-in-biggest-swap-of-nearly-five-year-war/articleshow/136796279.cms",
@@ -2881,8 +2882,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-woman-offered-an-administrative-job-in-louisiana-was-asked-for-private-medical-information-unrelated-to-her-ability-to-work-federal-officials-say-nalco-and-ecolab-have-agreed-to-pay-her-125000-to-settle-the-case/articleshow/136759272.cms",
    "https://timesofindia.indiatimes.com/world/us/a-cheetah-cub-was-separated-from-his-mother-at-a-virginia-zoo-keepers-paired-him-with-a-yellow-labrador-mix-puppy-and-the-two-became-inseparable/articleshow/136749854.cms",
    "https://timesofindia.indiatimes.com/india/tvs-smashed-offices-ransacked-protesters-run-riot-inside-chhattisgarh-assembly-videos-capture-chaos/articleshow/136758414.cms",
-   "https://timesofindia.indiatimes.com/city/raipur/this-image-shows-a-sea-of-tribal-protesters-outside-chhattisgarh-assembly-premises-as-chaos-continues/articleshow/136759107.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/now-new-zealand-all-rounder-signs-pakistan-super-league-deal-despite-being-listed-for-ipl-2027-auction/articleshow/136758291.cms"
+   "https://timesofindia.indiatimes.com/city/raipur/this-image-shows-a-sea-of-tribal-protesters-outside-chhattisgarh-assembly-premises-as-chaos-continues/articleshow/136759107.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/snow-weather-forecast-december-22-25-christmas-storm-threatens-heavy-snow-rain-and-damaging-winds-in-midwest-rockies-and-new-york/articleshow/136796412.cms",
@@ -3744,6 +3744,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo#0",
+   "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#4",
    "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#0",
    "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo#1",
    "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#2",
@@ -4041,11 +4043,11 @@
    "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o#1",
    "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo#2",
    "https://www.bbc.co.uk/news/articles/cmkg5wlgw81wo#4",
-   "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#2",
-   "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo#0",
-   "https://www.bbc.co.uk/news/articles/ckeq48p5v379o#4"
+   "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71824232",
+   "article-71824110",
    "article-71824215",
    "article-71824185",
    "article-71824119",
@@ -4343,9 +4345,7 @@
    "article-71810527",
    "article-71810542",
    "article-71810519",
-   "article-71810373",
-   "article-71810494",
-   "article-71810290"
+   "article-71810373"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/16/prince-william-aston-villa-football-daily-newsletter",
@@ -4861,6 +4861,8 @@
    "https://variety.com/?p=1236971742"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237251385",
+   "https://deadline.com/?p=1237252087",
    "https://deadline.com/?p=1237251243",
    "https://deadline.com/?p=1237252065",
    "https://deadline.com/?p=1237252139",
@@ -5158,11 +5160,10 @@
    "https://deadline.com/?p=1237246776",
    "https://deadline.com/?p=1237235788",
    "https://deadline.com/?p=1237246787",
-   "https://deadline.com/?p=1237246640",
-   "https://deadline.com/?p=1237246634",
-   "https://deadline.com/?p=1237246280"
+   "https://deadline.com/?p=1237246640"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236777211",
    "https://www.hollywoodreporter.com/?p=1236778221",
    "https://www.hollywoodreporter.com/?p=1236776939",
    "https://www.hollywoodreporter.com/?p=1236774302",
@@ -5461,8 +5462,7 @@
    "https://www.hollywoodreporter.com/?p=1236772731",
    "https://www.hollywoodreporter.com/?p=1236771901",
    "https://www.hollywoodreporter.com/?p=1236773013",
-   "https://www.hollywoodreporter.com/?p=1236773005",
-   "https://www.hollywoodreporter.com/?p=1236769983"
+   "https://www.hollywoodreporter.com/?p=1236773005"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
@@ -6359,8 +6359,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 43,
-  "https://indianexpress.com/feed/": 2,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.business-standard.com/rss/latest.rss": 44,
+  "https://indianexpress.com/feed/": 3,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
