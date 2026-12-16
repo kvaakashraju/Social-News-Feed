@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797445948",
    "https://www.aljazeera.com/?t=1797445319",
    "https://www.aljazeera.com/?t=1797439380",
    "https://www.aljazeera.com/?t=1797442299",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797165274",
    "https://www.aljazeera.com/?t=1797158101",
    "https://www.aljazeera.com/?t=1797169489",
-   "https://www.aljazeera.com/?t=1796899075",
-   "https://www.aljazeera.com/?t=1797139955"
+   "https://www.aljazeera.com/?t=1796899075"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c8wy599yl94no#0",
@@ -990,6 +990,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/16/trump-timeline-year",
    "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
    "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x",
    "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
@@ -1288,8 +1289,7 @@
    "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
    "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
    "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team",
-   "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
-   "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
+   "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
@@ -1377,6 +1377,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "a94202ea-f980-11f1-b04d-83f960565a86",
+   "accf7f6e-f980-11f1-85e1-110699d978bf",
    "0ab233c6-f97a-11f1-baf0-abfbba0a146f",
    "b4d2e1e2-f895-11f1-a544-79d9ed9f1782",
    "07961f78-f8a2-11f1-bb54-d7bf39d751ca",
@@ -1674,11 +1676,10 @@
    "78220c46-f48a-11f1-9728-5db709664e60",
    "27d7e688-f48b-11f1-85a4-49d2d40a5036",
    "f550e7fe-f490-11f1-b2a4-8592530f9018",
-   "6a9fbc2a-f31e-11f1-b82d-798d8b253150",
-   "ef587d52-f491-11f1-9e58-c3dff6ad9acb",
-   "d051af06-f490-11f1-812b-fb10ac4cdeaf"
+   "6a9fbc2a-f31e-11f1-b82d-798d8b253150"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71823898",
    "article-71824301",
    "article-71824126",
    "article-71823744",
@@ -1977,8 +1978,7 @@
    "article-71819732",
    "article-71819468",
    "article-71819375",
-   "article-71818366",
-   "article-71819717"
+   "article-71818366"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/nitish-kumar-never-played-caste-politics-sanjay-jha-on-his-mandal-party-12475010#publisher=newsstand",
@@ -2585,6 +2585,10 @@
    "https://www.hindustantimes.com/india-news/indian-mine-managers-association-demands-impartial-probe-into-asansol-mine-explosion-101797237491561.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-minnesota-womans-home-insurance-policy-allowed-two-years-to-sue-over-most-types-of-damage-but-just-one-year-for-hail-she-sued-state-farm-exactly-two-years-after-a-storm-and-appeals-judges-have-rejected-her-case/articleshow/136748943.cms",
+   "https://timesofindia.indiatimes.com/world/us/jay-z-grew-up-in-brooklyns-marcy-houses-and-went-on-to-become-a-billionaire-the-foundation-he-co-founded-with-his-mother-has-now-handed-out-gifts-to-more-than-2300-children-and-teenagers-near-his-childhood-home/articleshow/136776513.cms",
+   "https://timesofindia.indiatimes.com/world/us/spacex-president-gwynne-shotwell-and-her-husband-pledged-shares-in-the-company-to-american-children-in-july-the-us-treasury-has-now-confirmed-that-the-first-deposits-reached-about-two-million-accounts/articleshow/136786251.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-california-man-deposited-900000-in-court-to-buy-his-co-owners-half-of-a-1-8-million-property-when-a-judge-ordered-the-money-released-without-accounting-for-his-mortgage-payments-he-won-a-fresh-hearing/articleshow/136799728.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelce-makes-surprising-admission-about-andy-reid-after-heated-chiefs-sideline-exchange-goes-viral/articleshow/136801212.cms",
    "https://timesofindia.indiatimes.com/science/discovery/engineers-at-the-university-of-washington-have-built-a-helicopter-weighing-approximately-one-gram-that-can-lift-more-than-four-times-its-own-weight-potentially-paving-the-way-for-tiny-flying-robots-that-carry-their-own-batteries/articleshow/136752931.cms",
    "https://timesofindia.indiatimes.com/world/us/detroit-pistons-owner-tom-gores-and-his-wife-began-supporting-michigan-holiday-toy-distributions-in-2006-their-efforts-have-since-provided-more-than-185000-gifts-and-a-local-giveaway-has-reached-a-record-800-families/articleshow/136785926.cms",
@@ -2880,11 +2884,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-president-brad-smith-to-corporate-america-all-of-us-are-living-on-borrowed-time-as-/articleshow/136752146.cms",
    "https://timesofindia.indiatimes.com/india/trump-carpet-bombs-pm-modi-with-compliments-amid-interim-india-us-trade-deal/articleshow/136751256.cms",
    "https://timesofindia.indiatimes.com/city/delhi/virat-kohli-657-code-used-by-ed-officials-to-demand-rs-1-crore-bribe-from-delhi-businessman-3-arrested-by-cbi/articleshow/136761719.cms",
-   "https://timesofindia.indiatimes.com/world/us/she-wanted-to-bring-back-trees-and-native-plants-to-neighbourhoods-losing-their-natural-cover-michigan-teenager-nethanya-fonseka-mobilised-young-volunteers-to-plant-863-trees-and-more-than-9000-native-shrubs-through-her-initiative-plant-it-forward/articleshow/136758162.cms",
-   "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-discover-4000-year-old-goat-buried-with-bronze-bracelets-food-offerings-and-28-grave-goods-in-iran-researchers-believe-it-may-have-been-laid-to-rest-in-place-of-a-human/articleshow/136757868.cms",
-   "https://timesofindia.indiatimes.com/india/chhattisgarh-assembly-protest-what-is-sarva-adivasi-samaj-why-thousands-of-tribal-protesters-storm-the-house/articleshow/136758263.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-2nd-odi-will-mohammed-siraj-get-a-go-at-familiar-chinnaswamy/articleshow/136761388.cms",
-   "https://timesofindia.indiatimes.com/world/us/no-bad-deal-carney-draws-red-line-as-us-trade-talks-remain-in-limbo/articleshow/136763121.cms"
+   "https://timesofindia.indiatimes.com/world/us/she-wanted-to-bring-back-trees-and-native-plants-to-neighbourhoods-losing-their-natural-cover-michigan-teenager-nethanya-fonseka-mobilised-young-volunteers-to-plant-863-trees-and-more-than-9000-native-shrubs-through-her-initiative-plant-it-forward/articleshow/136758162.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/houston-house-fire-family-escapes-ripplebrook-drive-blaze-but-suffers-heartbreaking-loss-as-fire-leaves-several-animals-dead/articleshow/136800804.cms",
@@ -5172,6 +5172,7 @@
    "https://deadline.com/?p=1237247022"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236778664",
    "https://www.hollywoodreporter.com/?p=1236776740",
    "https://www.hollywoodreporter.com/?p=1236778622",
    "https://www.hollywoodreporter.com/?p=1236777875",
@@ -5470,8 +5471,7 @@
    "https://www.hollywoodreporter.com/?p=1236771542",
    "https://www.hollywoodreporter.com/?p=1236752104",
    "https://www.hollywoodreporter.com/?p=1236773441",
-   "https://www.hollywoodreporter.com/?p=1236773328",
-   "https://www.hollywoodreporter.com/?p=1236773279"
+   "https://www.hollywoodreporter.com/?p=1236773328"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
@@ -6368,7 +6368,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.france24.com/en/rss": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://indianexpress.com/feed/": 2,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
