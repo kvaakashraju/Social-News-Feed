@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797403391",
+   "https://www.aljazeera.com/?t=1797340844",
+   "https://www.aljazeera.com/?t=1797375999",
    "https://www.aljazeera.com/?t=1797345037",
    "https://www.aljazeera.com/?t=1797338199",
    "https://www.aljazeera.com/?t=1797403578",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797119289",
    "https://www.aljazeera.com/?t=1797118368",
    "https://www.aljazeera.com/?t=1797116443",
-   "https://www.aljazeera.com/?t=1797110295",
-   "https://www.aljazeera.com/?t=1797108314",
-   "https://www.aljazeera.com/?t=1797111294",
-   "https://www.aljazeera.com/?t=1797110709"
+   "https://www.aljazeera.com/?t=1797110295"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o#3",
@@ -986,6 +986,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
    "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
    "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
    "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
@@ -1284,8 +1285,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/11/police-romance-fraud-warning-sisters-cheat-elderly-man",
    "https://www.theguardian.com/us-news/2026/dec/11/john-bolton-prison-iran-threat",
    "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-   "https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor",
-   "https://www.theguardian.com/business/2026/dec/11/thames-water-fighting-temporary-nationalisation-legal-fees"
+   "https://www.theguardian.com/books/2026/dec/11/thomas-meaney-leaves-granta-after-three-and-a-half-years-as-editor"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
@@ -1669,6 +1669,8 @@
    "b2a97ab0-f3b9-11f1-b8c6-09f43eb0e841"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71819333",
+   "article-71821337",
    "article-71821407",
    "article-71821560",
    "article-71821369",
@@ -1966,9 +1968,7 @@
    "article-71817396",
    "article-71817343",
    "article-71816704",
-   "article-71356684",
-   "article-71336853",
-   "article-71817288"
+   "article-71356684"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/sikh-woman-mother-of-uk-teen-henry-nowaks-killer-to-be-deported-to-india-12471163#publisher=newsstand",
@@ -2273,6 +2273,13 @@
    "https://www.ndtv.com/india-news/done-in-just-9-months-ex-envoy-on-why-india-canada-trade-deal-is-historic-12459201#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/dmk-alleges-irregularities-in-grant-of-noc-to-cm-vijay-s-property-seeks-impartial-probe-101797407778824.html",
+   "https://www.hindustantimes.com/india-news/up-woman-found-dead-family-alleges-murder-by-in-laws-over-dowry-demands-husband-held-101797403349260.html",
+   "https://www.hindustantimes.com/india-news/two-national-highways-among-71-blocked-roads-as-snowfall-rain-lash-himachal-lahaul-spiti-worst-hit-101797400278612.html",
+   "https://www.hindustantimes.com/india-news/tdb-chief-flays-misuse-of-aravana-for-social-media-reels-101797407219327.html",
+   "https://www.hindustantimes.com/india-news/rajnath-singh-credits-adityanath-with-changing-uttar-pradesh-s-image-tackling-criminal-networks-101797407081836.html",
+   "https://www.hindustantimes.com/india-news/tried-to-spread-confusion-bjp-attacks-rahul-gandhi-opposition-for-us-trade-deal-critique-101797405830064.html",
+   "https://www.hindustantimes.com/india-news/narendra-modi-india-european-union-trade-deal-news-us-g20-donald-trump-canada-101797405869069.html",
    "https://www.hindustantimes.com/india-news/security-cover-a-status-symbol-for-politicians-says-sc-on-abhishek-banerjee-plea-101797406721562.html",
    "https://www.hindustantimes.com/india-news/supreme-court-sets-december-31-deadline-for-delhi-voters-left-out-of-sir-to-submit-enumeration-forms-101797406166616.html",
    "https://www.hindustantimes.com/india-news/delhi-hc-declines-to-grant-z-category-security-to-pappu-yadav-101797406242521.html",
@@ -2565,16 +2572,12 @@
    "https://www.hindustantimes.com/india-news/i-love-modi-apple-chairman-tim-cook-after-meeting-pm-on-g20-sidelines-in-miami-101797210083301.html",
    "https://www.hindustantimes.com/india-news/delhi-govt-begins-process-to-digitising-cabinet-proceedings-101797210546197.html",
    "https://www.hindustantimes.com/india-news/abhishek-banerjee-s-driver-security-in-charge-sent-to-police-custody-for-allegedly-injuring-2-women-101797181638262.html",
-   "https://www.hindustantimes.com/india-news/electric-taxi-hits-multiple-vehicles-pedestrians-in-delhis-kalindi-kunj-5-injured-101797182145665.html",
-   "https://www.hindustantimes.com/india-news/coal-mine-blast-in-asansol-west-bengal-several-feared-trapped-deaths-latest-updates-101797180164177.html",
-   "https://www.hindustantimes.com/india-news/no-deadline-in-politics-akhilesh-yadav-dismisses-concerns-over-seat-sharing-talks-with-congress-in-up-101797174021829.html",
-   "https://www.hindustantimes.com/india-news/key-bilateral-talks-meetings-with-top-global-ceos-pm-modi-s-agenda-for-g20-summit-in-miami-101797176214635.html",
-   "https://www.hindustantimes.com/india-news/sanjay-jhas-dig-at-congress-after-taking-charge-as-jdu-president-this-is-not-family-party-101797176906175.html",
-   "https://www.hindustantimes.com/india-news/pm-modi-us-visit-live-updates-2026-miami-g20-summit-donald-trump-bilateral-meet-tim-cook-india-us-trade-deal-latest-news-101797169959586.html",
-   "https://www.hindustantimes.com/india-news/missing-photographer-found-dead-2-days-after-boat-capsizes-during-photoshoot-in-keralam-101797175740147.html",
-   "https://www.hindustantimes.com/india-news/india-canada-trade-agreement-cepa-to-help-exporters-diversify-amid-us-tariff-uncertainty-experts-101797174368926.html"
+   "https://www.hindustantimes.com/india-news/electric-taxi-hits-multiple-vehicles-pedestrians-in-delhis-kalindi-kunj-5-injured-101797182145665.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-businessman-arrested-for-raping-30-year-old-on-pretext-of-job-interview-at-dwarka-hotel/articleshow/136779165.cms",
+   "https://timesofindia.indiatimes.com/india/up-elections-2027-mayawati-unveils-first-list-of-25-bsp-candidates/articleshow/136781910.cms",
+   "https://timesofindia.indiatimes.com/life-style/parenting/moments/its-the-hardest-thing-ever-its-the-scariest-thing-ever-joseph-gordon-levitts-honest-advice-to-people-planning-to-have-children-reveals-why-he-keeps-his-childrens-faces-off-social-media/articleshow/136752890.cms",
    "https://timesofindia.indiatimes.com/india/has-security-cover-become-a-status-symbol-sc-asks-as-abhishek-banerjee-challenges-z-security-downgrade/articleshow/136781618.cms",
    "https://timesofindia.indiatimes.com/world/us/american-student-died-after-returning-from-north-korea-in-a-coma-in-2017-nearly-10-years-later-his-parents-win-3-27-million-in-frozen-iranian-bank-funds-linked-to-pyongyang-as-part-of-501-million-wrongful-death-judgment/articleshow/136779732.cms",
    "https://timesofindia.indiatimes.com/world/us/an-idaho-family-who-lost-their-9-year-old-son-matthew-suddenly-on-dec-3-opened-their-door-to-a-secret-santa-gift-of-10000-and-1000-for-groceries-part-of-a-1-million-giveaway-in-eastern-idaho/articleshow/136750085.cms",
@@ -2871,10 +2874,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/what-does-the-interim-india-us-trade-deal-mean-for-india-12-key-faqs-answered/articleshow/136746102.cms",
    "https://timesofindia.indiatimes.com/city/jaipur/jaipur-man-kills-wife-in-front-of-son-spends-night-beside-body-arrested/articleshow/136737140.cms",
    "https://timesofindia.indiatimes.com/legal/news/68-year-old-buys-toyota-urban-cruiser-for-rs-6-45-lakh-via-olx-later-finds-accident-history-and-mileage-discrepancy-chandigarh-consumer-court-orders-rs-50000-compensation/articleshow/136746191.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-tennessee-woman-fenced-land-near-a-lake-in-2014-and-kept-horses-and-mules-on-the-property-when-neighbours-challenged-her-boundary-after-buying-adjoining-land-in-2023-appeals-judges-backed-her-possession-claim/articleshow/136701588.cms",
-   "https://timesofindia.indiatimes.com/world/us/meet-masimba-nathan-masenda-the-14-year-old-texas-boy-who-began-raising-chickens-at-12-to-provide-eggs-for-his-family-and-now-uses-money-from-egg-sales-to-buy-school-supplies-for-children-in-zimbabwe/articleshow/136745588.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-ohio-teenager-began-taking-college-classes-in-seventh-grade-after-being-inspired-by-his-sister-he-is-now-set-to-become-the-ninth-student-in-the-state-to-earn-a-bachelors-degree-and-high-school-diploma-together/articleshow/136719290.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-cop-penalised-for-letting-ambulance-cross-ex-cm-siddaramaiahs-convoy-route-loses-karnataka-hc-appeal/articleshow/136743947.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-tennessee-woman-fenced-land-near-a-lake-in-2014-and-kept-horses-and-mules-on-the-property-when-neighbours-challenged-her-boundary-after-buying-adjoining-land-in-2023-appeals-judges-backed-her-possession-claim/articleshow/136701588.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/sports/cricket/lsg-squad-ipl-2027-auction-lucknow-super-giants-buy-deepak-chahar-for-rs-4-crore-check-full-squad-here/articleshow/136778615.cms",
@@ -3498,6 +3498,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567204.html",
    "https://www.cricinfo.com/ci/content/story/1567194.html",
    "https://www.cricinfo.com/ci/content/story/1567177.html",
    "https://www.cricinfo.com/ci/content/story/1566693.html",
@@ -3721,6 +3722,18 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o#1",
+   "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o#2",
+   "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo#2",
+   "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo#2",
+   "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#4",
+   "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o#4",
+   "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o#4",
+   "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#6",
+   "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo#6",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cr868zg94184o#6",
+   "https://www.bbc.co.uk/sport/articles/c6regr1jw5x2o#10",
+   "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#12",
    "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o#12",
    "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#0",
    "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro#0",
@@ -4008,21 +4021,13 @@
    "https://www.bbc.co.uk/sport/american-football/videos/c639gm3mpnkvo#4",
    "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo#10",
    "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o#4",
-   "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo#4",
-   "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#5",
-   "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#5",
-   "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#5",
-   "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo#6",
-   "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o#6",
-   "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo#6",
-   "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo#6",
-   "https://www.bbc.co.uk/sport/articles/c6y4j24mymj7o#6",
-   "https://www.bbc.co.uk/sport/articles/c6regr1jw5x2o#14",
-   "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo#14",
-   "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o#1"
+   "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71821697",
+   "article-71821663",
+   "article-71821668",
+   "article-71821634",
    "article-71821622",
    "article-71821571",
    "article-71821546",
@@ -4318,11 +4323,7 @@
    "article-71807588",
    "article-71807554",
    "article-71807488",
-   "article-71807028",
-   "article-71807442",
-   "article-71807110",
-   "article-71807430",
-   "article-71807346"
+   "article-71807028"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
@@ -5130,6 +5131,7 @@
    "https://deadline.com/?p=1237245948"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236778096",
    "https://www.hollywoodreporter.com/?p=1236777587",
    "https://www.hollywoodreporter.com/?p=1236777856",
    "https://www.hollywoodreporter.com/?p=1236778069",
@@ -5428,8 +5430,7 @@
    "https://www.hollywoodreporter.com/?p=1236772878",
    "https://www.hollywoodreporter.com/?p=1236772870",
    "https://www.hollywoodreporter.com/?p=1236772064",
-   "https://www.hollywoodreporter.com/?p=1236772399",
-   "https://www.hollywoodreporter.com/?p=1236772784"
+   "https://www.hollywoodreporter.com/?p=1236772399"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/chhoti-si-baat-and-kasautii-zindagii-kay-actor-nandita-thakur-passes-away/",
@@ -6315,6 +6316,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 8
+  "https://www.business-standard.com/rss/latest.rss": 9,
+  "https://indianexpress.com/feed/": 1
  }
 }
