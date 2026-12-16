@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797393988",
+   "https://www.aljazeera.com/?t=1797410474",
    "https://www.aljazeera.com/?t=1797400014",
    "https://www.aljazeera.com/?t=1797407630",
    "https://www.aljazeera.com/?t=1797404544",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797129173",
    "https://www.aljazeera.com/?t=1797116597",
    "https://www.aljazeera.com/?t=1797125892",
-   "https://www.aljazeera.com/?t=1797124341",
-   "https://www.aljazeera.com/?t=1797123441",
-   "https://www.aljazeera.com/?t=1797116076"
+   "https://www.aljazeera.com/?t=1797124341"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o#3",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/cmx2rveez66ko#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169009",
@@ -1673,6 +1673,7 @@
    "b2a97ab0-f3b9-11f1-b8c6-09f43eb0e841"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71817209",
    "article-71821924",
    "article-71821898",
    "article-71821921",
@@ -1971,8 +1972,7 @@
    "article-71817700",
    "article-71817616",
    "article-71817685",
-   "article-71817520",
-   "article-71817208"
+   "article-71817520"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rs-6-71-crore-transactions-telangana-human-egg-trafficking-probe-widens-12471613#publisher=newsstand",
@@ -2881,6 +2881,8 @@
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/top-heavy-titans-gills-gujarat-hunt-for-missing-middle-order-firepower-at-ipl-2027-auction/articleshow/136736108.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/at-rs-10000-crore-anil-ambanis-reliance-capital-recovery-may-be-only-43/articleshow/100459486.cms",
+   "https://economictimes.indiatimes.com/tech/technology/apple-faces-indian-engineers-bias-lawsuit/articleshow/81694292.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/ravi-shankar-prasad-questions-arnab-goswamis-arrest/articleshow/79035225.cms",
    "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms",
    "https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-is-openais-skydive-and-how-does-it-let-chatgpt-run-your-computer/articleshow/136778532.cms",
@@ -3178,9 +3180,7 @@
    "https://economictimes.indiatimes.com/news/india/chinakuri-colliery-explosion-one-dead-four-rescued-as-50-60-remain-trapped-in-bengals-paschim-bardhaman-district/articleshow/136716659.cms",
    "https://economictimes.indiatimes.com/news/new-updates/china-earthquake-shocking-videos-and-images-show-aftermath-of-5-8-magnitude-quake-that-killed-39-in-gansu/articleshow/136716602.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-slide-5-after-25-surge-in-3-days-what-are-charts-indicating/articleshow/136715900.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/office-realty-leasing-rises-30-on-track-to-beat-last-year-high/articleshow/71641557.cms",
-   "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/developers-may-face-liquidity-crisis-on-nbfc-woes-fitch/articleshow/70700244.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/adani-green-to-seek-board-nod-to-raise-up-to-1-billion/articleshow/100459690.cms"
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/office-realty-leasing-rises-30-on-track-to-beat-last-year-high/articleshow/71641557.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/bombay-hc-permits-producer-gauri-khan-co-owned-torii-restaurant-to-withdraw-plea-challenging-fda-action-details-11797412781908.html",
@@ -6328,7 +6328,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 15,
-  "https://indianexpress.com/feed/": 7
+  "https://www.business-standard.com/rss/latest.rss": 16,
+  "https://indianexpress.com/feed/": 8
  }
 }
