@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797429192",
    "https://www.aljazeera.com/?t=1797421221",
    "https://www.aljazeera.com/?t=1797423857",
    "https://www.aljazeera.com/?t=1797423687",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1797149295",
    "https://www.aljazeera.com/?t=1797147633",
    "https://www.aljazeera.com/?t=1797153077",
-   "https://www.aljazeera.com/?t=1797141310",
-   "https://www.aljazeera.com/?t=1797141911"
+   "https://www.aljazeera.com/?t=1797141310"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#0",
+   "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo#1",
    "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0",
    "https://www.bbc.co.uk/news/articles/cmpqrg33388yo#1",
    "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo#3",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo#1",
    "https://www.bbc.co.uk/news/articles/cmn503dlkgezo#1",
    "https://www.bbc.co.uk/news/articles/cq782zn2p104o#1",
-   "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#1",
-   "https://www.bbc.co.uk/news/articles/cj5y177legd0o#0",
-   "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo#0"
+   "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf",
@@ -986,6 +986,10 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
+   "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
+   "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+   "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
    "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
    "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
    "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
@@ -1281,11 +1285,7 @@
    "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
    "https://www.theguardian.com/uk-news/2026/dec/12/charles-king-of-kitsch-touts-copies-of-his-art",
    "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
-   "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-   "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
-   "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
-   "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-   "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies"
+   "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
@@ -1373,6 +1373,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "094ced7e-f8a7-11f1-9bdf-71696f4bb3e6",
    "974f2ac0-f95a-11f1-9919-3b72dc998493",
    "9b019d16-f940-11f1-bafb-2b555ddbae38",
    "3bb23848-f959-11f1-ac75-e1fad8672244",
@@ -1671,10 +1672,21 @@
    "db106496-f3eb-11f1-b6d9-a1adb0431622",
    "8ee6b4a2-f3ec-11f1-a7b1-231465b0f88d",
    "fcf52056-f3eb-11f1-83fe-ef59ce7b1a91",
-   "8ab075f8-f3dd-11f1-867f-5f084302e0e3",
-   "45af1616-f3e8-11f1-b68b-27cdbc067309"
+   "8ab075f8-f3dd-11f1-867f-5f084302e0e3"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71822667",
+   "article-71823335",
+   "article-71823618",
+   "article-71823687",
+   "article-71818722",
+   "article-71822450",
+   "article-71823631",
+   "article-71823382",
+   "article-71823418",
+   "article-71822599",
+   "article-71823536",
+   "article-71823225",
    "article-71822895",
    "article-71823593",
    "article-71823360",
@@ -1962,19 +1974,7 @@
    "article-71818969",
    "article-71817279",
    "article-71818191",
-   "article-71818905",
-   "article-71818831",
-   "article-71818639",
-   "article-71818229",
-   "article-71818363",
-   "article-71817663",
-   "article-71818695",
-   "article-71817605",
-   "article-71818754",
-   "article-71818303",
-   "article-71818423",
-   "article-71818490",
-   "article-71818560"
+   "article-71818905"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/six-men-attack-bengaluru-techie-with-stone-rod-over-road-blocking-dispute-12473511#publisher=newsstand",
@@ -2581,6 +2581,9 @@
    "https://www.hindustantimes.com/india-news/slain-udaipur-man-s-kin-agree-to-cremation-after-demolition-of-properties-linked-to-accused-101797229450040.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/chinakuri-coal-mine-blast-victims-families-to-get-rs-20-lakh-from-suvendu-govt-rs-77-lakh-from-coal-india/articleshow/136795064.cms",
+   "https://timesofindia.indiatimes.com/india/no-talks-no-trade-no-indus-waters-treaty-how-india-maintained-pressure-on-pakistan-in-2026/articleshow/136792705.cms",
+   "https://timesofindia.indiatimes.com/world/us/i-will-not-take-any-money-cnbc-anchor-becky-quick-turns-down-share-of-warren-buffetts-20-million-medical-trust/articleshow/136794286.cms",
    "https://timesofindia.indiatimes.com/science/nature/invasive-cattails-had-crowded-a-canadian-wetland-so-researchers-cut-them-twice-a-year-for-four-years-their-study-found-a-predicted-76-decline-in-underground-biomass-while-untouched-cattails-increased-by-96/articleshow/136787875.cms",
    "https://timesofindia.indiatimes.com/life-style/people/strength-runs-in-the-family-iit-alumnus-wife-and-two-daughters-script-powerlifting-history-by-winning-six-gold-medals-at-andhra-championship-turning-their-shared-passion-into-an-extraordinary-family-achievement/articleshow/136754345.cms",
    "https://timesofindia.indiatimes.com/sports/nba/top-stories/i-want-someone-who-could-push-me-in-my-faith-sophie-cunningham-is-looking-for-more-than-love-as-she-makes-faith-a-priority-when-choosing-her-future-husband/articleshow/136785507.cms",
@@ -2877,10 +2880,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/anil-kapoors-bald-villain-look-from-king-trailer-reminds-us-of-shakaal-kancha-cheena-lajja-shankar-pandey-voldemort-actors-who-embraced-bald-avatars/articleshow/136754322.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/bse-wins-rs-97-44-lakh-payout-after-consumer-commission-finds-oriental-insurance-deficient-in-service-for-rejecting-claim-over-a-2010-trading-software-failure-despite-surveyor-assessing-rs-94-94-lakh-loss/articleshow/136752589.cms",
    "https://timesofindia.indiatimes.com/city/raipur/tribal-protesters-storm-chhattisgarh-assembly-during-sitting-smash-windows-and-furniture/articleshow/136757073.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/vijay-hazare-trophy-sai-sudharsan-scripts-history-with-231-breaks-travis-heads-world-record/articleshow/136757725.cms",
-   "https://timesofindia.indiatimes.com/defence/news/india-moves-to-develop-smart-maritime-targets-for-testing-stand-off-missiles/articleshow/136757674.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-pittsburgh-steelers-exit-leaves-the-4-time-mvp-facing-a-decision-that-could-define-his-nfl-legacy/articleshow/136755938.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/tiger-woods-has-a-2027-major-ambition-but-jack-nicklaus-50-year-old-advice-could-change-his-approach/articleshow/136754828.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/vijay-hazare-trophy-sai-sudharsan-scripts-history-with-231-breaks-travis-heads-world-record/articleshow/136757725.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/perijove-covid-variant-detected-in-us-what-symptoms-should-you-watch-for-as-new-strain-now-accounts-for-20-of-cases-as-infections-rise-ahead-of-christmas/articleshow/136794077.cms",
@@ -3737,6 +3737,11 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro#1",
+   "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o#2",
+   "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro#2",
+   "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno#4",
+   "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo#6",
    "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo#4",
    "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo#0",
    "https://www.bbc.co.uk/sport/darts/articles/ckgdp8722pjo#1",
@@ -4031,14 +4036,10 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo#0",
    "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o#1",
    "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo#2",
-   "https://www.bbc.co.uk/sport/football/articles/c6d91wvevy01o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#10",
-   "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko#2",
-   "https://www.bbc.co.uk/news/articles/cmkg5wlgw81wo#2",
-   "https://www.bbc.co.uk/news/articles/ckeq48p5v379o#2",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o#2"
+   "https://www.bbc.co.uk/sport/football/articles/c6d91wvevy01o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71823829",
    "article-71823698",
    "article-71823604",
    "article-71823524",
@@ -4337,10 +4338,10 @@
    "article-71810305",
    "article-71810291",
    "article-71810203",
-   "article-71810267",
-   "article-71810254"
+   "article-71810267"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
    "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
    "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims",
    "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community",
@@ -4549,6 +4550,9 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236976547",
+   "https://variety.com/?p=1236974476",
+   "https://variety.com/?p=1236976554",
    "https://variety.com/?p=1236975749",
    "https://variety.com/?p=1236972623",
    "https://variety.com/?p=1236976280",
@@ -4845,10 +4849,7 @@
    "https://variety.com/?p=1236971066",
    "https://variety.com/?p=1236971424",
    "https://variety.com/?p=1236971562",
-   "https://variety.com/?p=1236971532",
-   "https://variety.com/?p=1236970738",
-   "https://variety.com/?p=1236971507",
-   "https://variety.com/?p=1236969696"
+   "https://variety.com/?p=1236971532"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237251230",
@@ -6349,8 +6350,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 37,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2,
-  "https://indianexpress.com/feed/": 2
+  "https://www.business-standard.com/rss/latest.rss": 38,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
+  "https://indianexpress.com/feed/": 3
  }
 }
