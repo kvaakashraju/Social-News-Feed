@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797416631",
+   "https://www.aljazeera.com/?t=1797402823",
    "https://www.aljazeera.com/?t=1797420719",
    "https://www.aljazeera.com/?t=1797422672",
    "https://www.aljazeera.com/?t=1797418373",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797093062",
    "https://www.aljazeera.com/?t=1797141797",
    "https://www.aljazeera.com/?t=1797092705",
-   "https://www.aljazeera.com/?t=1797138257",
-   "https://www.aljazeera.com/?t=1797133127",
-   "https://www.aljazeera.com/?t=1797128447"
+   "https://www.aljazeera.com/?t=1797138257"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cw23j99l87y8o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/far-right-afd-takes-aim-at-how-germany-remembers-the-holocaust/a-80159376?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169009",
@@ -986,6 +986,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+   "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
    "https://www.theguardian.com/us-news/2026/dec/16/delphica-society-right-wing-club-trump-republican-ties",
    "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
    "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
@@ -1283,9 +1285,7 @@
    "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
    "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
    "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
-   "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
-   "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
-   "https://www.theguardian.com/us-news/2026/dec/11/owl-attacks-humans-massachusetts"
+   "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
@@ -1674,6 +1674,8 @@
    "6280db20-f3cb-11f1-b290-4780ad06ec24"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71822547",
+   "article-71822542",
    "article-71822357",
    "article-71822527",
    "article-71764751",
@@ -1971,9 +1973,7 @@
    "article-71818192",
    "article-71818346",
    "article-71813645",
-   "article-71818197",
-   "article-71817093",
-   "article-71817695"
+   "article-71818197"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/who-was-kamal-kishore-sharma-punjab-congress-leader-shot-dead-in-chandigarh-12472952#publisher=newsstand",
@@ -2580,6 +2580,12 @@
    "https://www.hindustantimes.com/india-news/the-numbers-behind-india-bangladesh-ganga-water-treaty-amid-dispute-101797221269680.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/father-gave-up-business-to-fulfil-sons-cricketing-dream-siddharth-joon-hits-jackpot-with-rs-19-75-crore-ipl-deal/articleshow/136789868.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-utah-rancher-found-a-gate-his-cattle-used-to-reach-water-closed-in-2017-a-colorado-woman-faced-two-felony-and-two-misdemeanour-charges-all-were-dropped-but-she-has-now-lost-her-lawsuit-against-the-county-on-appeal/articleshow/136790295.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/from-late-entry-to-rs-15-crore-bonanza-nahid-rana-becomes-costliest-bangladesh-player-in-ipl-history/articleshow/136790609.cms",
+   "https://timesofindia.indiatimes.com/city/mumbai/west-bengal-teen-poses-as-woman-on-whatsapp-secretly-films-mumbai-man-during-video-call-and-blackmails-him-for-rs-4-63-lakh/articleshow/136785777.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-washington-dairy-farming-family-has-been-paid-to-give-up-future-development-rights-on-88-acres-of-farmland-and-forest-it-can-keep-farming-and-pass-the-land-to-its-children-while-protecting-a-salmon-stream/articleshow/136781676.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-new-york-university-administrator-received-a-kidney-from-her-father-as-a-teenager-37-years-later-when-that-kidney-was-failing-a-chemistry-professor-she-barely-knew-at-work-became-her-second-donor/articleshow/136781394.cms",
    "https://timesofindia.indiatimes.com/business/india-business/ahead-of-fta-signing-eu-lifts-restrictions-on-ferrous-scrap-exports-to-india/articleshow/136789578.cms",
    "https://timesofindia.indiatimes.com/world/pakistan/pakistan-security-forces-kill-11-militants-in-khyber-pakhtunkhwa-province/articleshow/136788421.cms",
    "https://timesofindia.indiatimes.com/sports/international-sports/anthony-joshua-brings-christmas-joy-to-sick-children-at-watford-general-hospital-as-he-gives-back-to-his-community/articleshow/136787268.cms",
@@ -2873,13 +2879,7 @@
    "https://timesofindia.indiatimes.com/world/us/two-ohio-siblings-inherited-their-mothers-home-in-2021-and-later-learned-it-had-been-stripped-of-copper-pipes-and-heating-equipment-appeals-judges-have-upheld-foreclosure-and-rejected-the-familys-claims/articleshow/136752122.cms",
    "https://timesofindia.indiatimes.com/city/noida/noida-elderly-couple-pay-rs-10-92-lakh-upfront-to-paint-their-house-contractor-leaves-ground-floor-unpainted-and-uses-cheaper-paint-consumer-commission-orders-rs-3-9-lakh-refund-with-6-interest/articleshow/136752713.cms",
    "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-deal-why-is-it-still-interim-whats-pending-and-what-next/articleshow/136751656.cms",
-   "https://timesofindia.indiatimes.com/india/sc-grants-interim-protection-to-doctors-providing-gender-affirming-care-sets-2-day-hearing-on-transgender-law/articleshow/136752061.cms",
-   "https://timesofindia.indiatimes.com/defence/international/beyond-amraam-us-air-force-eyes-missile-capable-of-striking-aircraft-1000-nautical-miles-away/articleshow/136753032.cms",
-   "https://timesofindia.indiatimes.com/india/formal-takeover-prashant-kishor-targets-jdu-over-sanjay-jhas-elevation-gives-advice-to-bihar-congress/articleshow/136753123.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/as-new-york-city-mayor-zohran-mamdani-vs-amazon-fight-is-back-heres-when-jeff-bezos-told-new-york-city-mayor-taxes-on-5-star-hotels-are-popular-but-raising-taxes-too-much-is-not/articleshow/136751689.cms",
-   "https://timesofindia.indiatimes.com/world/us/ebay-founder-pierre-omidyar-and-his-wife-have-given-away-122-acres-of-hawaiian-land-valued-at-91-9-million-including-an-ancient-fishpond-and-coastal-sites-in-the-largest-land-gift-ever-received-by-hawaii-land-trust/articleshow/136749828.cms",
-   "https://timesofindia.indiatimes.com/india/so-called-remorse-not-from-heart-sc-unhappy-with-kerala-congress-apology-over-post-targeting-cji/articleshow/136751261.cms",
-   "https://timesofindia.indiatimes.com/science/discovery/an-indian-origin-doctor-lost-a-young-patient-to-a-parasitic-disease-in-india-in-the-late-1980s-decades-later-he-is-leading-a-nearly-2-5-million-research-project-in-the-us-to-track-its-spread/articleshow/136748459.cms"
+   "https://timesofindia.indiatimes.com/india/sc-grants-interim-protection-to-doctors-providing-gender-affirming-care-sets-2-day-hearing-on-transgender-law/articleshow/136752061.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/sports/cricket/who-is-nahid-rana-bangladeshs-152-kmph-pacer-joins-rajasthan-royals-for-rs-15-crore/articleshow/136790528.cms",
@@ -3734,6 +3734,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/taekwondo/articles/crpdwljj0v89o#14",
    "https://www.bbc.co.uk/sport/formula1/articles/cqp9dr4kedd3o#14",
    "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo#14",
    "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o#2",
@@ -4032,10 +4033,10 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/c6z0kzg7n1lno#12",
    "https://www.bbc.co.uk/iplayer/episode/m001mg0t/barry-humphries-at-the-bbc?at_mid=0YPJFFVFb6&at_campaign=Barry_Humphries_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001mg0t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Barry_Humphries_at_the_BBC&at_bbc_team=BBC#13",
    "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#14",
-   "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo#14",
-   "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#14"
+   "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo#14"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71822657",
    "article-71822605",
    "article-71822538",
    "article-71822269",
@@ -4334,8 +4335,7 @@
    "article-71809918",
    "article-71809916",
    "article-71809908",
-   "article-71808132",
-   "article-71808848"
+   "article-71808132"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
@@ -6346,8 +6346,9 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 27,
-  "https://indianexpress.com/feed/": 5,
-  "https://www.france24.com/en/rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 28,
+  "https://indianexpress.com/feed/": 6,
+  "https://www.france24.com/en/rss": 2,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
