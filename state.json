@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797516983",
+   "https://www.aljazeera.com/?t=1797517528",
+   "https://www.aljazeera.com/?t=1797510885",
    "https://www.aljazeera.com/?t=1797508117",
    "https://www.aljazeera.com/?t=1797514986",
    "https://www.aljazeera.com/?t=1797510869",
@@ -297,12 +300,11 @@
    "https://www.aljazeera.com/?t=1797243511",
    "https://www.aljazeera.com/?t=1797245904",
    "https://www.aljazeera.com/?t=1797243113",
-   "https://www.aljazeera.com/?t=1797234850",
-   "https://www.aljazeera.com/?t=1797238423",
-   "https://www.aljazeera.com/?t=1797238718",
-   "https://www.aljazeera.com/?t=1797232022"
+   "https://www.aljazeera.com/?t=1797234850"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo#1",
+   "https://www.bbc.co.uk/news/articles/c61wrrqwve1do#1",
    "https://www.bbc.co.uk/news/articles/c5gm3327y983o#0",
    "https://www.bbc.co.uk/news/articles/cme399v0xq9ro#3",
    "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#0",
@@ -600,11 +602,10 @@
    "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#0",
    "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#0",
    "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#0",
-   "https://www.bbc.co.uk/news/videos/c6x201w832edo#0",
-   "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o#1",
-   "https://www.bbc.co.uk/news/articles/cr8943k4890lo#1"
+   "https://www.bbc.co.uk/news/videos/c6x201w832edo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/record-el-ni\u00f1o-unleashes-floods-drought-and-heat/a-80191976?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-germany/a-80191629?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169018",
@@ -1689,6 +1689,19 @@
    "f1ebf0f6-f4d9-11f1-844c-95523325dfb9"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71827806",
+   "article-71827864",
+   "article-71827358",
+   "article-71827244",
+   "article-71826926",
+   "article-71826903",
+   "article-71827102",
+   "article-71827438",
+   "article-71827465",
+   "article-71827809",
+   "article-71827545",
+   "article-71827766",
+   "article-71827265",
    "article-71826940",
    "article-71827106",
    "article-71827024",
@@ -1975,20 +1988,7 @@
    "article-71823687",
    "article-71818722",
    "article-71822450",
-   "article-71823631",
-   "article-71823382",
-   "article-71823418",
-   "article-71822599",
-   "article-71823536",
-   "article-71823225",
-   "article-71822895",
-   "article-71823593",
-   "article-71823360",
-   "article-71823126",
-   "article-71822089",
-   "article-71823127",
-   "article-71822843",
-   "article-71821593"
+   "article-71823631"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/after-mornings-quota-protest-up-ministers-with-nda-assurance-12478693#publisher=newsstand",
@@ -2595,6 +2595,11 @@
    "https://www.hindustantimes.com/india-news/co-level-at-bengal-mine-shot-at-least-80-times-above-safety-limit-after-explosion-101797316405860.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/nishad-puts-bjp-under-pressure-akhilesh-sees-an-opening-can-nda-pass-alliance-test-ahead-of-up-elections/articleshow/136824325.cms",
+   "https://timesofindia.indiatimes.com/city/bhopal/will-slit-your-throat-cctv-captures-bhopal-shopkeeper-being-attacked-with-knife-after-refusing-to-finance-mobile-phone-for-accuseds-nephew/articleshow/136823893.cms",
+   "https://timesofindia.indiatimes.com/world/australia/an-australian-couple-faced-concrete-blocks-chained-gates-and-piles-of-scrap-along-their-rural-access-road-nine-years-after-the-first-blockade-a-judge-assessed-a70000-in-damages-and-backed-a-wider-entrance/articleshow/136822213.cms",
+   "https://timesofindia.indiatimes.com/world/us/research-finds-that-78-of-nutritional-content-shared-by-influencers-was-misinformation-fearmongering-and-product-promotion-among-common-themes/articleshow/136816832.cms",
+   "https://timesofindia.indiatimes.com/science/discovery/research-finds-that-78-of-nutritional-content-shared-by-influencers-was-misinformation-fearmongering-and-product-promotion-among-common-themes/articleshow/136817032.cms",
    "https://timesofindia.indiatimes.com/india/toxic-gases-720-metres-to-go-fear-of-another-blast-race-against-time-to-rescue-trapped-bengal-miners/articleshow/136824853.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/34-tests-on-the-trot-at-36-mitchell-starc-keeps-delivering-as-australias-ageing-pace-attack-faces-fitness-questions/articleshow/136819325.cms",
    "https://timesofindia.indiatimes.com/city/kochi/flying-into-kochi-for-christmas-costs-a-typical-50-7-more-than-in-early-january-while-flights-out-are-15-9-cheaper-return-fares-after-new-year-are-climbing-too/articleshow/136819965.cms",
@@ -2889,14 +2894,13 @@
    "https://timesofindia.indiatimes.com/world/us/missouri-newlyweds-moving-furniture-ahead-of-their-babys-arrival-make-a-shocking-discovery-when-husband-falls-through-bedroom-floor-and-uncovers-a-23-foot-well-beneath-their-home/articleshow/136739893.cms",
    "https://timesofindia.indiatimes.com/world/us/a-florida-company-shared-its-drink-formula-with-a-potential-buyer-under-a-confidentiality-agreement-a-federal-jury-has-now-awarded-it-95-8-million-after-finding-the-information-was-used-to-develop-a-rival-product/articleshow/136719657.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/ibm-layoffs-company-reportedly-cuts-230-jobs-across-two-business-units-employees-claim-notified-via-9-am-teams-meeting/articleshow/136788100.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/iran-warns-of-possible-preemptive-strikes-on-us-ships-enforcing-maritime-blockade/articleshow/136788972.cms",
-   "https://timesofindia.indiatimes.com/world/uk/human-bones-discovered-beneath-medieval-church-in-greater-manchester-could-be-centuries-old-former-church-warden-believes-some-belonged-to-important-community-members/articleshow/136787075.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-praise-children-only-when-they-win-competitions-or-score-high-marks-may-influence-how-they-respond-to-failure/articleshow/136754832.cms",
-   "https://timesofindia.indiatimes.com/science/archaeology/a-visitor-spots-a-strange-stone-in-a-utah-national-park-but-leaves-it-untouched-archaeologists-identify-it-as-a-13000-year-old-ice-age-hunting-tool-the-first-documented-in-the-park/articleshow/136782781.cms",
-   "https://timesofindia.indiatimes.com/world/uk/uk-police-hand-over-38-investigations-into-crimes-by-us-troops-to-american-military-report/articleshow/136789471.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/sonny-baker-scripts-history-leaves-sam-curran-and-ben-stokes-behind-to-become-ipls-costliest-english-player/articleshow/136787710.cms"
+   "https://timesofindia.indiatimes.com/world/middle-east/iran-warns-of-possible-preemptive-strikes-on-us-ships-enforcing-maritime-blockade/articleshow/136788972.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/delhi-jails-report-345-hiv-cases-most-inmates-iv-drug-users-rti/articleshow/136824194.cms",
+   "https://economictimes.indiatimes.com/news/india/ib-ministry-asks-netflix-to-exercise-caution-over-sukesh-chandrashekhar-documentary/articleshow/136825013.cms",
+   "https://economictimes.indiatimes.com/news/india/west-bengal-coal-mine-blast-death-toll-rises-to-36-after-three-more-bodies-spotted/articleshow/136825110.cms",
+   "https://economictimes.indiatimes.com/news/sports/cricket/going-going-rs-28-crore-ipl-2027-auction-in-numbers-pathiranas-record-joons-rs-19-75-crore-jackpot-how-10-teams-spent-rs-223-25-crore/articleshow/136815285.cms",
    "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-foreign-trade-exports-imports-trade-deficit-us-tariffs-global-trade-budget-2027-rising-imports-widening-trade-gap-put-export-competitiveness-in-focus/articleshow/136823096.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/umaine-bomb-threat-what-happened-at-university-of-maine-as-orono-campus-shuts-down-memorial-union-evacuated-and-final-exams-postponed/articleshow/136824139.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/i-am-going-to-kill-you-chilling-san-francisco-dashcam-video-captures-olivia-kim-quinn-threatening-off-duty-federal-officer-before-fatal-san-francisco-shooting/articleshow/136823443.cms",
@@ -3192,11 +3196,7 @@
    "https://economictimes.indiatimes.com/industry/renewables/aditya-birla-renewables-to-raise-rs-2100-crore-from-grasim-global-infrastructure-partners/articleshow/136757618.cms",
    "https://economictimes.indiatimes.com/wealth/real-estate/delhi-circle-rate-hike-2026-277-jump-in-agricultural-land-prices-construction-costs-to-increase-by-50-in-major-revision-after-12-years/articleshow/136756977.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/stock-exchange-beats-stock-market-how-bses-56-rally-left-every-nifty-heavyweight-behind-in-2026/articleshow/136752234.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/he-missed-a-bengaluru-hyderabad-bus-and-spent-diwali-alone-years-later-he-built-a-company-with-5-lakh-and-sold-it-for-700-crore/articleshow/136753661.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-has-a-plan-to-generate-10-crore-jobs-by-2031-but-says-states-uts-must-get-on-board-with-these-rules-to-make-it-happen/articleshow/136753185.cms",
-   "https://economictimes.indiatimes.com/industry/cons-products/electronics/a-memory-crunch-puts-indias-smartphone-affordability-to-the-test-samsung-apply-vivo/articleshow/136749975.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms"
+   "https://economictimes.indiatimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/india-is-likely-to-import-2-3mt-of-raw-sugar-to-keep-retail-prices-in-check-says-food-dept-secretary-11797511872684.html",
@@ -3518,6 +3518,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567480.html",
    "https://www.cricinfo.com/ci/content/story/1567473.html",
    "https://www.cricinfo.com/ci/content/story/1567457.html",
    "https://www.cricinfo.com/ci/content/story/1567453.html",
@@ -4070,6 +4071,7 @@
    "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71827883",
    "article-71827802",
    "article-71827588",
    "article-71827600",
@@ -4368,8 +4370,7 @@
    "article-71813276",
    "article-71813372",
    "article-71813345",
-   "article-71813312",
-   "article-71813300"
+   "article-71813312"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/video/2026/dec/17/league-cup-quarter-finals-and-newcastles-grand-plans-football-weekly-video",
@@ -4600,6 +4601,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236977628",
    "https://variety.com/?p=1236977859",
    "https://variety.com/?p=1236977790",
    "https://variety.com/?p=1236977246",
@@ -4898,10 +4900,11 @@
    "https://variety.com/?p=1236972633",
    "https://variety.com/?p=1236972621",
    "https://variety.com/?p=1236972575",
-   "https://variety.com/?p=1236971355",
-   "https://variety.com/?p=1236972550"
+   "https://variety.com/?p=1236971355"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237252929",
+   "https://deadline.com/?p=1237253112",
    "https://deadline.com/?p=1237252461",
    "https://deadline.com/?p=1237253078",
    "https://deadline.com/?p=1237252707",
@@ -5199,9 +5202,7 @@
    "https://deadline.com/?p=1236391902",
    "https://deadline.com/?p=1237248122",
    "https://deadline.com/?p=1237247220",
-   "https://deadline.com/?p=1237248102",
-   "https://deadline.com/?p=1237246595",
-   "https://deadline.com/?p=1237248041"
+   "https://deadline.com/?p=1237248102"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236778143",
@@ -6117,6 +6118,10 @@
    "https://indianexpress.com/?post_type=article&p=11008363"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/non-tariff-barriers-may-weigh-on-india-s-basmati-rice-exports-to-the-eu-126121701256_1.html",
+   "https://www.business-standard.com/finance/news/centre-releases-79-353-crore-to-states-under-sasci-in-2026-27-so-far-126121701145_1.html",
+   "https://www.business-standard.com/companies/news/bpcl-s-ambitious-capex-cycle-may-weigh-on-cash-flows-limit-stock-upside-126121701242_1.html",
+   "https://www.business-standard.com/economy/news/govt-urges-cii-to-send-trade-delegations-abroad-to-tap-fta-opportunities-126121701148_1.html",
    "https://www.business-standard.com/world-news/ecb-raises-interest-rates-to-2-75-as-west-asia-conflict-fuels-inflation-126121701228_1.html",
    "https://www.business-standard.com/finance/news/banking-system-liquidity-deficit-hits-near-2-year-high-on-tax-outflows-126121701214_1.html",
    "https://www.business-standard.com/world-news/uk-pm-burnham-plans-to-replace-house-of-lords-with-elected-regional-senate-126121701196_1.html",
@@ -6412,11 +6417,7 @@
    "https://www.business-standard.com/world-news/trump-agrees-to-sit-for-january-deposition-in-10-billion-bbc-lawsuit-126121600130_1.html",
    "https://www.business-standard.com/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html",
    "https://www.business-standard.com/companies/start-ups/mettle-capital-closes-335-million-debut-fund-to-back-ai-startups-126121600129_1.html",
-   "https://www.business-standard.com/external-affairs-defence-security/news/pm-modi-emerges-as-strongest-voice-for-global-south-at-g20-says-misri-126121600099_1.html",
-   "https://www.business-standard.com/world-news/g20-takeaways-russia-s-win-xi-s-warm-welcome-and-little-progress-on-ai-126121600125_1.html",
-   "https://www.business-standard.com/world-news/nvidia-ceo-jensen-huang-acknowledges-more-affairs-with-foreigners-126121600118_1.html",
-   "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
-   "https://www.business-standard.com/india-news/delhi-aqi-crosses-400-greater-noida-hits-505-air-turns-hazardous-126121600111_1.html"
+   "https://www.business-standard.com/external-affairs-defence-security/news/pm-modi-emerges-as-strongest-voice-for-global-south-at-g20-says-misri-126121600099_1.html"
   ]
  },
  "fails": {
@@ -6424,6 +6425,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 14
+  "https://indianexpress.com/feed/": 15,
+  "https://www.france24.com/en/rss": 1
  }
 }
