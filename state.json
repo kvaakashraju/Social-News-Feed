@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797419487",
+   "https://www.aljazeera.com/?t=1797484179",
    "https://www.aljazeera.com/?t=1797495130",
    "https://www.aljazeera.com/?t=1797491711",
    "https://www.aljazeera.com/?t=1797489700",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797207159",
    "https://www.aljazeera.com/?t=1797210905",
    "https://www.aljazeera.com/?t=1797216659",
-   "https://www.aljazeera.com/?t=1797205767",
-   "https://www.aljazeera.com/?t=1797214075",
-   "https://www.aljazeera.com/?t=1797213876"
+   "https://www.aljazeera.com/?t=1797205767"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nine-olympic-sports-fight-for-survival-ahead-of-brisbane/a-80240868?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169018",
@@ -1685,6 +1685,10 @@
    "0908ce4a-f4ac-11f1-abd4-515e85b83965"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71826226",
+   "article-71826394",
+   "article-71826372",
+   "article-71826423",
    "article-71826451",
    "article-71818297",
    "article-71826370",
@@ -1980,11 +1984,7 @@
    "article-71821824",
    "article-71746164",
    "article-71821798",
-   "article-71821569",
-   "article-71821602",
-   "article-71821505",
-   "article-71821498",
-   "article-71821741"
+   "article-71821569"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/stock-market-this-stock-jumps-10-after-blackrock-raymond-buy-stake-do-you-own-12477072#publisher=newsstand",
@@ -2289,6 +2289,10 @@
    "https://www.ndtv.com/world-news/russia-ready-to-work-with-ukraine-us-europe-on-peace-settlement-vladimir-putin-12464303#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/targeting-of-commercial-shipping-must-end-india-condemns-attack-off-djibouti-coast-as-2-nationals-go-missing-mt-lilac-101797498220926.html",
+   "https://www.hindustantimes.com/india-news/bsf-kills-pakistani-intruder-along-international-border-in-punjab-ferozepur-lodges-strong-protest-with-pak-rangers-101797497970743.html",
+   "https://www.hindustantimes.com/india-news/salman-khurshid-invites-sanjay-nishad-to-join-congress-amid-protest-over-sc-status-there-is-room-here-101797495073638.html",
+   "https://www.hindustantimes.com/india-news/kukizo-community-holds-rallies-in-4-hill-districts-of-manipur-seeking-expedited-settlement-separate-ut-101797496787563.html",
    "https://www.hindustantimes.com/india-news/gyanesh-kumar-defends-electoral-roll-integrity-says-revisions-are-decentralised-101797496859591.html",
    "https://www.hindustantimes.com/india-news/up-govt-announces-80-446-cr-supplementary-budget-60-325cr-for-cm-kamal-yojna-101797496739268.html",
    "https://www.hindustantimes.com/india-news/going-solo-in-bihar-weak-base-tough-math-test-congress-over-rjd-divorce-push-101797496498926.html",
@@ -2584,13 +2588,12 @@
    "https://www.hindustantimes.com/india-news/draft-child-protection-bill-shifts-onus-of-registration-from-states-to-care-institutions-101797305354226.html",
    "https://www.hindustantimes.com/india-news/tgana-gives-in-principle-nod-to-godavari-cauvery-link-project-demands-50-per-cent-water-share-101797305072871.html",
    "https://www.hindustantimes.com/india-news/3-of-4-bihar-nda-constituent-rlm-mlas-revolt-against-party-leader-over-bid-to-merge-with-bjp-101797304704552.html",
-   "https://www.hindustantimes.com/india-news/no-word-yet-on-nris-who-use-local-sims-abroad-as-binding-deadline-looms-101797302937200.html",
-   "https://www.hindustantimes.com/india-news/were-trade-negotiators-general-visas-not-part-of-trade-deal-piyush-goyal-in-us-india-news-101797303359293.html",
-   "https://www.hindustantimes.com/india-news/statues-of-town-hall-queen-swami-and-an-elephant-101797303683574.html",
-   "https://www.hindustantimes.com/india-news/mark-carney-thanks-pm-modi-at-g20-summit-after-india-canada-trade-pact-signed-101797299736263.html",
-   "https://www.hindustantimes.com/india-news/us-uk-canada-and-the-mother-of-all-deals-with-eu-indias-trade-strides-in-2026-101797302533193.html"
+   "https://www.hindustantimes.com/india-news/no-word-yet-on-nris-who-use-local-sims-abroad-as-binding-deadline-looms-101797302937200.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/bsf-kills-pakistani-intruder-along-international-border-in-punjab/articleshow/136814751.cms",
+   "https://timesofindia.indiatimes.com/sports/football/top-stories/990-or-991-cristiano-ronaldos-historic-1000-goal-countdown-hit-by-a-statistical-twist/articleshow/136815142.cms",
+   "https://timesofindia.indiatimes.com/india/mohali-congress-chief-murder-kamal-kishore-sharmas-son-claims-police-warned-family-of-threat-ssp-denies-formal-inputs/articleshow/136814649.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/desperate-to-get-it-sunil-gavaskar-explains-why-rohit-sharmas-place-in-team-india-should-never-be-questioned/articleshow/136814291.cms",
    "https://timesofindia.indiatimes.com/india/bridge-built-across-the-ocean-eu-chief-ursula-von-der-leyen-invokes-ramayana-to-hail-fta-with-india-video/articleshow/136814453.cms",
    "https://timesofindia.indiatimes.com/india/bengal-mine-blast-third-accused-produced-before-court-toll-rises-to-33-key-developments/articleshow/136808705.cms",
@@ -2887,10 +2890,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-florida-mother-of-three-worked-for-an-iced-tea-billionaire-for-23-years-and-says-he-promised-her-a-home-now-worth-about-820000-a-judge-has-ordered-her-to-leave-the-property-by-january-3-2027/articleshow/136766377.cms",
    "https://timesofindia.indiatimes.com/world/us/in-1903-pennsylvania-established-a-forestry-academy-that-eventually-became-part-of-penn-state-university-123-years-later-the-university-has-approved-the-sale-of-that-campus-and-two-others-for-just-1-each/articleshow/136756933.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/a-hong-kong-woman-helped-pay-for-a-hk1-749-million-flat-in-2008-only-for-her-sister-and-brother-in-law-to-change-its-lock-in-2021-a-court-has-now-ordered-him-to-transfer-a-41-share-to-her-within-35-days/articleshow/136778971.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-third-grade-teacher-helped-introduce-an-nfl-themed-learning-programme-at-her-school-one-of-her-former-pupils-now-a-pittsburgh-steelers-player-surprised-her-with-two-tickets-to-the-super-bowl/articleshow/136757349.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/could-not-verify-existence-of-father-passport-office-tells-delhi-high-court-flags-discrepancies-in-saurav-das-records/articleshow/136779707.cms",
-   "https://timesofindia.indiatimes.com/india/sc-flags-lacuna-in-rape-law-under-bns-asks-centre-to-examine-exclusion-of-male-victims/articleshow/136779836.cms",
-   "https://timesofindia.indiatimes.com/india/not-asking-for-favours-rahul-gandhi-slams-bjp-over-tribal-rights-row-in-chhattisgarh/articleshow/136779220.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-third-grade-teacher-helped-introduce-an-nfl-themed-learning-programme-at-her-school-one-of-her-former-pupils-now-a-pittsburgh-steelers-player-surprised-her-with-two-tickets-to-the-super-bowl/articleshow/136757349.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/borrow/home-loan-interest-rate-hike-prepayment-refinance-calculator-worried-about-increased-emi-due-to-rise-how-you-can-save-rs-7-2-lakh-on-rs-50-lakh-loan/articleshow/136791252.cms",
@@ -3761,6 +3761,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#2",
+   "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#10",
    "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#0",
    "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#1",
    "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#1",
@@ -4058,11 +4060,10 @@
    "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo#4",
    "https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po#6",
    "https://www.bbc.co.uk/sport/athletics/videos/ck7v2pd36dr5o#3",
-   "https://www.bbc.co.uk/sport/athletics/videos/cm894zyzz5jvo#3",
-   "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o#8",
-   "https://www.bbc.co.uk/sport/american-football/videos/c639gm3mpnkvo#8"
+   "https://www.bbc.co.uk/sport/athletics/videos/cm894zyzz5jvo#3"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71826475",
    "article-71826409",
    "article-71826364",
    "article-71826236",
@@ -4361,8 +4362,7 @@
    "article-71811604",
    "article-71811585",
    "article-71811579",
-   "article-71811557",
-   "article-71811554"
+   "article-71811557"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton",
@@ -4587,6 +4587,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236977734",
    "https://variety.com/?p=1236973989",
    "https://variety.com/?p=1236977698",
    "https://variety.com/?p=1236977683",
@@ -4885,10 +4886,10 @@
    "https://variety.com/?p=1236972496",
    "https://variety.com/?p=1236972447",
    "https://variety.com/?p=1236972424",
-   "https://variety.com/?p=1236971001",
-   "https://variety.com/?p=1236972412"
+   "https://variety.com/?p=1236971001"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237252970",
    "https://deadline.com/?p=1237252964",
    "https://deadline.com/?p=1237251866",
    "https://deadline.com/?p=1237252865",
@@ -5187,8 +5188,7 @@
    "https://deadline.com/?p=1237247925",
    "https://deadline.com/?p=1237247598",
    "https://deadline.com/?p=1237247517",
-   "https://deadline.com/?p=1237247833",
-   "https://deadline.com/?p=1237247593"
+   "https://deadline.com/?p=1237247833"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236778838",
@@ -6086,6 +6086,10 @@
    "https://indianexpress.com/?post_type=article&p=11007456"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/personal-finance/nps-2026-year-ender-80-withdrawal-higher-equity-options-2027-watchlist-126121700594_1.html",
+   "https://www.business-standard.com/companies/news/arkade-makes-commercial-real-estate-debut-with-1-000-crore-office-project-126121700593_1.html",
+   "https://www.business-standard.com/markets/news/zydus-lifesciences-surges-8-on-huge-volumes-here-s-why-126121700577_1.html",
+   "https://www.business-standard.com/markets/news/sebi-issues-warning-to-pnb-s-former-cfo-over-trading-norms-violations-126121700579_1.html",
    "https://www.business-standard.com/immigration/study-abroad-in-2027-visa-curbs-job-worry-test-roi-for-indian-students-126121700557_1.html",
    "https://www.business-standard.com/industry/news/rural-employment-declines-20765-panchayats-six-drought-hit-states-libtech-126121700567_1.html",
    "https://www.business-standard.com/companies/news/delhivery-opens-4-580-centres-across-india-to-offer-walk-in-bookings-126121700509_1.html",
@@ -6381,11 +6385,7 @@
    "https://www.business-standard.com/finance/news/corporate-bond-issuances-set-to-surge-in-q4-as-firms-seek-cheaper-funds-126121501250_1.html",
    "https://www.business-standard.com/economy/uttar-pradesh/uttar-pradesh-earmarks-20k-acres-for-industrial-development-in-bundelkhand-126121501247_1.html",
    "https://www.business-standard.com/companies/news/maruti-suzuki-announces-fifth-car-price-hike-since-may-amid-rising-costs-126121501233_1.html",
-   "https://www.business-standard.com/companies/news/philips-tata-firms-sign-mou-to-explore-local-production-of-imaging-systems-126121501211_1.html",
-   "https://www.business-standard.com/industry/news/wockhardt-launches-zaynich-at-10-400-a-vial-in-talks-with-nha-for-access-126121501206_1.html",
-   "https://www.business-standard.com/finance/news/adb-au-small-finance-bank-sign-200-mn-pact-for-agri-solar-msme-lending-126121501182_1.html",
-   "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html",
-   "https://www.business-standard.com/economy/news/cbdt-mandates-disclosures-for-foreign-firms-seeking-data-centre-tax-relief-126121501133_1.html"
+   "https://www.business-standard.com/companies/news/philips-tata-firms-sign-mou-to-explore-local-production-of-imaging-systems-126121501211_1.html"
   ]
  },
  "fails": {
@@ -6393,6 +6393,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 31
+  "https://indianexpress.com/feed/": 32
  }
 }
