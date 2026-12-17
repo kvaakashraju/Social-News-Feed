@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797525320",
    "https://www.aljazeera.com/?t=1797528800",
    "https://www.aljazeera.com/?t=1797531043",
    "https://www.aljazeera.com/?t=1797529531",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797262776",
    "https://www.aljazeera.com/?t=1797256151",
    "https://www.aljazeera.com/?t=1797260146",
-   "https://www.aljazeera.com/?t=1797245576",
-   "https://www.aljazeera.com/?t=1797251073"
+   "https://www.aljazeera.com/?t=1797245576"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
@@ -995,6 +995,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
    "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
    "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
    "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
@@ -1293,8 +1294,7 @@
    "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
    "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
    "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
-   "https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations",
-   "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel"
+   "https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
@@ -1390,6 +1390,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "0e775d4e-fa4a-11f1-9310-89325c487d2a",
    "910780e0-fa4a-11f1-a8db-6126cafc82fe",
    "ebb6e6a0-fa38-11f1-ad9b-61a942bc2e1f",
    "28f3810a-fa38-11f1-8554-7b125b9162b4",
@@ -1688,8 +1689,7 @@
    "fe28c2d2-f56e-11f1-9f9b-f19a15fa189a",
    "67470916-f567-11f1-b51e-c914b8726944",
    "6ad53a7a-f3c9-11f1-8498-e9d06c1c576a",
-   "13f678f8-f55f-11f1-ac2e-fda387e03de1",
-   "00775cfc-f55f-11f1-8c72-051e23dcfe2d"
+   "13f678f8-f55f-11f1-ac2e-fda387e03de1"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
    "article-71827899",
@@ -4920,6 +4920,7 @@
    "https://variety.com/?p=1236973308"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237253450",
    "https://deadline.com/?p=1237252956",
    "https://deadline.com/?p=1237252806",
    "https://deadline.com/?p=1237253381",
@@ -5218,8 +5219,7 @@
    "https://deadline.com/?p=1237248964",
    "https://deadline.com/?p=1237248926",
    "https://deadline.com/?p=1237248919",
-   "https://deadline.com/?p=1237248907",
-   "https://deadline.com/?p=1237248897"
+   "https://deadline.com/?p=1237248907"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236778824",
@@ -6444,7 +6444,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
-  "https://indianexpress.com/feed/": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
+  "https://indianexpress.com/feed/": 2,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
