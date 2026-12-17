@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797535361",
+   "https://www.aljazeera.com/?t=1797533606",
    "https://www.aljazeera.com/?t=1797534657",
    "https://www.aljazeera.com/?t=1797538048",
    "https://www.aljazeera.com/?t=1797534308",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797271067",
    "https://www.aljazeera.com/?t=1797275444",
    "https://www.aljazeera.com/?t=1797263810",
-   "https://www.aljazeera.com/?t=1797266843",
-   "https://www.aljazeera.com/?t=1797266423",
-   "https://www.aljazeera.com/?t=1797261289"
+   "https://www.aljazeera.com/?t=1797266843"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
@@ -1996,6 +1996,13 @@
    "article-71823099"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/jd-vance-or-marco-rubio-donald-trump-on-2028-white-house-race-12480443#publisher=newsstand",
+   "https://www.ndtv.com/world-news/i-have-nothing-to-hide-trump-after-us-congress-overrides-his-veto-to-epstein-bill-12480367#publisher=newsstand",
+   "https://www.ndtv.com/world-news/israel-pm-gadi-eisenkot-ukraine-president-volodymyr-zelensky-agree-to-meet-soon-12480402#publisher=newsstand",
+   "https://www.ndtv.com/world-news/cyberattacks-could-cut-off-cities-as-canada-urges-citizens-to-prepare-mark-carney-12480332#publisher=newsstand",
+   "https://www.ndtv.com/india-news/mumbai-hospital-dean-dies-by-suicide-in-nagpur-amid-corruption-allegations-12480200#publisher=newsstand",
+   "https://www.ndtv.com/india-news/rs-23-crore-paid-in-66-days-no-bail-for-accused-in-granite-barons-pocso-case-12480284#publisher=newsstand",
+   "https://www.ndtv.com/india-news/punjab-assembly-speaker-disqualifies-two-aap-mlas-jasbir-sandhu-dalbir-tong-12480287#publisher=newsstand",
    "https://www.ndtv.com/world-news/finland-warns-of-russian-phishing-attacks-on-government-messaging-apps-12480273#publisher=newsstand",
    "https://www.ndtv.com/india-news/rape-laws-protect-transgender-women-too-kerala-high-court-denies-bail-to-cop-12480230#publisher=newsstand",
    "https://www.ndtv.com/india-news/mamata-banerjee-denied-asansol-visit-suvendu-adhikari-cites-prohibitory-order-12480261#publisher=newsstand",
@@ -2288,14 +2295,7 @@
    "https://www.ndtv.com/india-news/chinese-executive-involved-in-nvidia-chips-smuggling-row-resigns-12467175#publisher=newsstand",
    "https://www.ndtv.com/world-news/bangladesh-minister-says-expired-ganga-water-treaty-is-valid-till-year-end-12467015#publisher=newsstand",
    "https://www.ndtv.com/india-news/how-will-interim-trade-deal-with-us-help-indian-businesses-10-faqs-answered-12466621#publisher=newsstand",
-   "https://www.ndtv.com/artificial-intelligence/chatgpt-maker-wed-rather-never-build-super-smart-ai-than-lose-control-12466919#publisher=newsstand",
-   "https://www.ndtv.com/business-news/fake-cheques-forged-records-inside-rs-657-crore-haryana-idfc-bank-fraud-12466794#publisher=newsstand",
-   "https://www.ndtv.com/india-news/2-sisters-found-dead-in-delhi-home-uncle-arrested-for-murder-in-bihar-12466115#publisher=newsstand",
-   "https://www.ndtv.com/business-news/apples-ai-listening-feature-for-smartwatches-hits-roadblock-heres-why-12466774#publisher=newsstand",
-   "https://www.ndtv.com/india-news/delhi-police-bust-interstate-cyberfraud-network-3-arrested-from-ayodhya-12465562#publisher=newsstand",
-   "https://www.ndtv.com/india-news/us-trade-pact-opens-30-billion-market-for-india-farm-dairy-safe-sources-12466656#publisher=newsstand",
-   "https://www.ndtv.com/karnataka-news/prostitution-racket-uncovered-at-karnataka-spa-7-women-rescued-5-arrested-12466438#publisher=newsstand",
-   "https://www.ndtv.com/world-news/defence-pact-with-no-obligation-inside-landmark-india-eu-naval-pact-12466359#publisher=newsstand"
+   "https://www.ndtv.com/artificial-intelligence/chatgpt-maker-wed-rather-never-build-super-smart-ai-than-lose-control-12466919#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/ashwini-vaishnaw-reviews-mumbai-ahmedabad-bullet-train-progress-says-2027-launch-target-on-schedule-101797527507673.html",
@@ -4621,6 +4621,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236978117",
    "https://variety.com/?p=1236978089",
    "https://variety.com/?p=1236977893",
    "https://variety.com/?p=1236978305",
@@ -4919,8 +4920,7 @@
    "https://variety.com/?p=1236973337",
    "https://variety.com/?p=1236973381",
    "https://variety.com/?p=1236973375",
-   "https://variety.com/?p=1236965954",
-   "https://variety.com/?p=1236973362"
+   "https://variety.com/?p=1236965954"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237253411",
@@ -6447,7 +6447,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2,
-  "https://www.rbi.org.in/pressreleases_rss.xml": 1
+  "https://indianexpress.com/feed/": 3
  }
 }
