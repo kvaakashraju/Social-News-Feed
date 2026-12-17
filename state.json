@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797546147",
    "https://www.aljazeera.com/?t=1797545642",
    "https://www.aljazeera.com/?t=1797539161",
    "https://www.aljazeera.com/?t=1797526202",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797282459",
    "https://www.aljazeera.com/?t=1797282214",
    "https://www.aljazeera.com/?t=1797280910",
-   "https://www.aljazeera.com/?t=1797267778",
-   "https://www.aljazeera.com/?t=1797271067"
+   "https://www.aljazeera.com/?t=1797267778"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#0",
@@ -1393,6 +1393,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "c37c5ab6-fa6b-11f1-befc-4901948ac773",
    "259fe4f8-fa6a-11f1-8577-55787646bf50",
    "9830ffae-fa68-11f1-8192-a3d6e0a066fe",
    "5b66575a-fa67-11f1-9292-f360d708e32d",
@@ -1691,10 +1692,10 @@
    "1e3dedf0-f56e-11f1-8538-25e089044f9c",
    "2fe35f08-f56f-11f1-ba42-ef57a7e72c4a",
    "a64248d0-f56f-11f1-8c12-75dac6482d2e",
-   "a6d97b22-f571-11f1-9c94-693b87fcd00b",
-   "6566b8f4-f56b-11f1-9a87-efe477ce3736"
+   "a6d97b22-f571-11f1-9c94-693b87fcd00b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71827801",
    "article-71827887",
    "article-71827900",
    "article-71827998",
@@ -1993,8 +1994,7 @@
    "article-71822674",
    "article-71822926",
    "article-71822659",
-   "article-71822358",
-   "article-71823125"
+   "article-71822358"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/jd-vance-or-marco-rubio-donald-trump-on-2028-white-house-race-12480443#publisher=newsstand",
@@ -3780,6 +3780,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo#11",
+   "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#12",
    "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#0",
    "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#4",
    "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o#12",
@@ -4077,9 +4079,7 @@
    "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#10",
    "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo#0",
    "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro#1",
-   "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#4",
-   "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo#10",
-   "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno#2"
+   "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71828513",
@@ -6448,6 +6448,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3
  }
 }
