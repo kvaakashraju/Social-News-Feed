@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-modi-in-canada-as-new-delhi-ottawa-seek-closer-ties/live-80196014?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169019",
@@ -1692,6 +1692,11 @@
    "2b6dde48-f552-11f1-844e-3f0a0e21e44c"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71828419",
+   "article-71828445",
+   "article-71828079",
+   "article-71828276",
+   "article-71827208",
    "article-71827922",
    "article-71827632",
    "article-71827484",
@@ -1986,12 +1991,7 @@
    "article-71824160",
    "article-71823012",
    "article-71824153",
-   "article-71824296",
-   "article-71822297",
-   "article-71823450",
-   "article-71823436",
-   "article-71824048",
-   "article-71824268"
+   "article-71824296"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/sanjay-jhas-real-job-as-jdu-chief-preparing-the-ground-for-nishant-kumar-12479731#publisher=newsstand",
@@ -2296,6 +2296,8 @@
    "https://www.ndtv.com/india-news/supreme-court-to-hear-petition-over-50-lok-sabha-seat-hike-linked-to-womens-quota-12465830#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/harvard-oxford-other-global-universities-to-set-up-offshore-campuses-in-hyderabad-cm-reddy-101797526739337.html",
+   "https://www.hindustantimes.com/india-news/asansol-mine-toll-rises-to-36-expert-says-chances-of-26-miners-survival-extremely-slim-101797522526517.html",
    "https://www.hindustantimes.com/india-news/delhi-man-accused-of-killing-2-nieces-used-phone-for-6-hours-sitting-beside-bodies-101797521397926.html",
    "https://www.hindustantimes.com/india-news/cant-bury-savitribai-phules-legacy-hc-pulls-up-bmc-for-offering-sweeper-post-to-bpharm-graduate-101797522177685.html",
    "https://www.hindustantimes.com/india-news/pm-modi-giorgia-meloni-exchange-salute-and-bow-in-brussels-amid-india-eu-fta-signing-watch-101797520608901.html",
@@ -2593,9 +2595,7 @@
    "https://www.hindustantimes.com/india-news/retired-maharashtra-police-officer-kept-in-digital-arrest-for-four-days-defrauded-of-95-lakh-101797318502144.html",
    "https://www.hindustantimes.com/india-news/cpi-to-fight-first-phase-of-manipur-polls-in-10-seats-vows-to-beat-bjp-and-save-democracy-101797314223467.html",
    "https://www.hindustantimes.com/india-news/india-negotiating-7-8-more-bilateral-free-trade-agreements-commerce-minister-piyush-goyal-101797318927173.html",
-   "https://www.hindustantimes.com/india-news/sc-signals-it-will-erase-madras-hc-remarks-on-christianity-101797318806079.html",
-   "https://www.hindustantimes.com/india-news/pivotal-moment-india-inc-hails-interim-trade-deal-with-us-eyes-investment-101797318506123.html",
-   "https://www.hindustantimes.com/india-news/tripura-bjp-removes-mandal-president-tapan-bhattacharya-after-video-of-him-allegedly-drunk-goes-viral-101797316454726.html"
+   "https://www.hindustantimes.com/india-news/sc-signals-it-will-erase-madras-hc-remarks-on-christianity-101797318806079.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/city/gurgaon/dowry-items-seized-from-home-of-delhi-cop-who-called-off-wedding-over-maruti-suzuki-brezza-demand/articleshow/136826194.cms",
@@ -3202,6 +3202,9 @@
    "https://economictimes.indiatimes.com/world/business/why-us-10-year-treasury-yields-retreat-after-nearing-4-90-as-global-bond-markets-shift-what-it-means-for-americans-mortgage-rates-and-borrowing-costs/articleshow/136758273.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/india-climate-finance-taxonomy-green-investments-niti-aayog-11797526755046.html",
+   "https://www.livemint.com/news/world/us-senate-passes-bill-to-ban-chinese-cars-until-2042-what-it-means-for-global-ev-competition-explained-11797523126652.html",
+   "https://www.livemint.com/news/world/us-changes-perm-filing-rules-for-foreign-degrees-what-it-means-for-indian-green-card-seekers-11797524899303.html",
    "https://www.livemint.com/news/india/planning-a-kashmir-trip-3rd-vande-bharat-train-between-jammu-and-srinagar-flagged-off-check-details-11797525544627.html",
    "https://www.livemint.com/news/doner-showcases-entrepreneurs-who-turned-local-skills-into-businesses-in-northeast-11797523673988.html",
    "https://www.livemint.com/news/atal-pension-yojana-crosses-100-million-enrolments-11797517049276.html",
@@ -3498,10 +3501,7 @@
    "https://www.livemint.com/news/us-news/trump-strips-harvard-yale-law-accreditor-of-federal-recognition-what-happens-next-11796866608175.html",
    "https://www.livemint.com/news/india/delhis-air-quality-slumps-to-poor-category-at-207-days-after-recording-cleanest-december-air-check-full-forecast-11796865370780.html",
    "https://www.livemint.com/news/india/imd-weather-forecast-shallow-fog-to-blanket-delhi-today-rain-likely-over-next-2-days-snowfall-alert-in-himachal-jam-11796864890109.html",
-   "https://www.livemint.com/news/us-news/migrant-caravans-that-sparked-trump-s-ire-fall-apart-in-mexico-11796846446457.html",
-   "https://www.livemint.com/news/us-news/supreme-court-weighs-trump-s-third-country-deportations-11796842187757.html",
-   "https://www.livemint.com/news/world/ukraine-civilian-casualties-rise-to-highest-since-2022-invasion-11796841199932.html",
-   "https://www.livemint.com/news/trends/no-fixed-pocket-money-demands-vaibhav-sooryavanshis-father-reveals-he-manages-15-year-old-cricket-stars-finances-11796837365428.html"
+   "https://www.livemint.com/news/us-news/migrant-caravans-that-sparked-trump-s-ire-fall-apart-in-mexico-11796846446457.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3521,6 +3521,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567491.html",
    "https://www.cricinfo.com/ci/content/story/1567490.html",
    "https://www.cricinfo.com/ci/content/story/1567489.html",
    "https://www.cricinfo.com/ci/content/story/1567480.html",
@@ -3774,6 +3775,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#0",
+   "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o#1",
    "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o#0",
    "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#1",
    "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#2",
@@ -4071,9 +4074,7 @@
    "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro#0",
    "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o#1",
    "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#2",
-   "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo#4",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cr868zg94184o#4"
+   "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71828134",
@@ -4609,6 +4610,10 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236977420",
+   "https://variety.com/?p=1236977438",
+   "https://variety.com/?p=1236976886",
+   "https://variety.com/?p=1236967162",
    "https://variety.com/?p=1236977919",
    "https://variety.com/?p=1236978025",
    "https://variety.com/?p=1236976774",
@@ -4904,13 +4909,11 @@
    "https://variety.com/?p=1236969897",
    "https://variety.com/?p=1236973133",
    "https://variety.com/?p=1236973111",
-   "https://variety.com/?p=1236969933",
-   "https://variety.com/?p=1236966241",
-   "https://variety.com/?p=1236973085",
-   "https://variety.com/?p=1236973083",
-   "https://variety.com/?p=1236973074"
+   "https://variety.com/?p=1236969933"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237253248",
+   "https://deadline.com/?p=1237250827",
    "https://deadline.com/?p=1237253063",
    "https://deadline.com/?p=1237252863",
    "https://deadline.com/?p=1237252748",
@@ -5208,9 +5211,7 @@
    "https://deadline.com/?p=1237248528",
    "https://deadline.com/?p=1237247518",
    "https://deadline.com/?p=1237247111",
-   "https://deadline.com/?p=1237248366",
-   "https://deadline.com/?p=1237248376",
-   "https://deadline.com/?p=1237248222"
+   "https://deadline.com/?p=1237248366"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236779341",
@@ -6127,6 +6128,9 @@
    "https://indianexpress.com/?post_type=article&p=11005734"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/india-eu-fta-china-on-mind-duty-tariff-quota-to-cover-some-eu-carmakers-126121701491_1.html",
+   "https://www.business-standard.com/external-affairs-defence-security/news/defence-ministry-to-enhance-financial-powers-of-authorities-from-dec-21-126121701487_1.html",
+   "https://www.business-standard.com/markets/news/share-sales-via-bulk-block-deals-at-record-6-77-trillion-this-year-126121600874_1.html",
    "https://www.business-standard.com/markets/news/fewer-sovereign-funds-among-registered-fpis-though-assets-resilient-126121701473_1.html",
    "https://www.business-standard.com/economy/news/waging-the-data-centre-battle-in-water-scarce-states-as-costs-mount-126121701464_1.html",
    "https://www.business-standard.com/india-news/railways-to-begin-design-manufacturing-of-indigenous-350-kmph-trainsets-126121701418_1.html",
@@ -6423,16 +6427,15 @@
    "https://www.business-standard.com/world-news/us-house-passes-bill-to-limit-college-player-transfers-cap-coach-buyouts-126121600242_1.html",
    "https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html",
    "https://www.business-standard.com/finance/personal-finance/delhi-hikes-circle-rates-by-20-what-it-means-for-homebuyers-and-sellers-126121600214_1.html",
-   "https://www.business-standard.com/companies/news/rapido-ownly-targets-10-fold-order-growth-in-2027-expands-to-eight-cities-126121600215_1.html",
-   "https://www.business-standard.com/economy/news/centre-imposes-anti-dumping-duty-on-chinese-copper-cables-for-5-yrs-126121600213_1.html",
-   "https://www.business-standard.com/industry/news/infosys-tightens-return-to-office-rules-raises-minimum-office-hours-to-6-126121600210_1.html",
-   "https://www.business-standard.com/markets/news/larsen-toubro-gains-2-stock-nears-record-high-after-20-rally-in-2-months-126121600193_1.html"
+   "https://www.business-standard.com/companies/news/rapido-ownly-targets-10-fold-order-growth-in-2027-expands-to-eight-cities-126121600215_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://indianexpress.com/feed/": 1,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
