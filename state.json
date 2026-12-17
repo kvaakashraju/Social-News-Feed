@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797508117",
    "https://www.aljazeera.com/?t=1797514986",
    "https://www.aljazeera.com/?t=1797510869",
    "https://www.aljazeera.com/?t=1797512796",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1797234850",
    "https://www.aljazeera.com/?t=1797238423",
    "https://www.aljazeera.com/?t=1797238718",
-   "https://www.aljazeera.com/?t=1797232022",
-   "https://www.aljazeera.com/?t=1796909154"
+   "https://www.aljazeera.com/?t=1797232022"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c5gm3327y983o#0",
+   "https://www.bbc.co.uk/news/articles/cme399v0xq9ro#3",
    "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#0",
    "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o#1",
    "https://www.bbc.co.uk/news/articles/cwvg229jekv9o#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#0",
    "https://www.bbc.co.uk/news/videos/c6x201w832edo#0",
    "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o#1",
-   "https://www.bbc.co.uk/news/articles/cr8943k4890lo#1",
-   "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo#1",
-   "https://www.bbc.co.uk/news/articles/cq8e083wdly0o#1"
+   "https://www.bbc.co.uk/news/articles/cr8943k4890lo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
@@ -1689,6 +1689,15 @@
    "f1ebf0f6-f4d9-11f1-844c-95523325dfb9"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71826940",
+   "article-71827106",
+   "article-71827024",
+   "article-71827347",
+   "article-71827587",
+   "article-71827524",
+   "article-71827694",
+   "article-71827393",
+   "article-71827221",
    "article-71827695",
    "article-71827116",
    "article-71827361",
@@ -1979,16 +1988,7 @@
    "article-71822089",
    "article-71823127",
    "article-71822843",
-   "article-71821593",
-   "article-71818857",
-   "article-71823384",
-   "article-71823459",
-   "article-71823435",
-   "article-71823468",
-   "article-71823401",
-   "article-71823026",
-   "article-71823262",
-   "article-71823007"
+   "article-71821593"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/after-mornings-quota-protest-up-ministers-with-nda-assurance-12478693#publisher=newsstand",
@@ -2595,6 +2595,9 @@
    "https://www.hindustantimes.com/india-news/co-level-at-bengal-mine-shot-at-least-80-times-above-safety-limit-after-explosion-101797316405860.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/toxic-gases-720-metres-to-go-fear-of-another-blast-race-against-time-to-rescue-trapped-bengal-miners/articleshow/136824853.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/34-tests-on-the-trot-at-36-mitchell-starc-keeps-delivering-as-australias-ageing-pace-attack-faces-fitness-questions/articleshow/136819325.cms",
+   "https://timesofindia.indiatimes.com/city/kochi/flying-into-kochi-for-christmas-costs-a-typical-50-7-more-than-in-early-january-while-flights-out-are-15-9-cheaper-return-fares-after-new-year-are-climbing-too/articleshow/136819965.cms",
    "https://timesofindia.indiatimes.com/world/us/i-will-veto-again-and-again-trump-defies-congress-over-epstein-files-bill/articleshow/136824517.cms",
    "https://timesofindia.indiatimes.com/city/hyderabad/his-parents-moved-to-hyderabad-to-support-his-cricketing-ambitions-and-now-kodimela-himateja-has-earned-an-ipl-breakthrough-with-rajasthan-royals-after-impressive-performances-in-the-tg20-league-vijay-hazare-trophy-and-syed-mushtaq-ali-trophy/articleshow/136820478.cms",
    "https://timesofindia.indiatimes.com/india/jdu-looks-beyond-bihar-to-contest-up-assembly-elections-as-nda-partner/articleshow/136823756.cms",
@@ -2891,10 +2894,7 @@
    "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-praise-children-only-when-they-win-competitions-or-score-high-marks-may-influence-how-they-respond-to-failure/articleshow/136754832.cms",
    "https://timesofindia.indiatimes.com/science/archaeology/a-visitor-spots-a-strange-stone-in-a-utah-national-park-but-leaves-it-untouched-archaeologists-identify-it-as-a-13000-year-old-ice-age-hunting-tool-the-first-documented-in-the-park/articleshow/136782781.cms",
    "https://timesofindia.indiatimes.com/world/uk/uk-police-hand-over-38-investigations-into-crimes-by-us-troops-to-american-military-report/articleshow/136789471.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/sonny-baker-scripts-history-leaves-sam-curran-and-ben-stokes-behind-to-become-ipls-costliest-english-player/articleshow/136787710.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-ohio-man-sold-his-elderly-mothers-home-for-82874-in-net-proceeds-and-placed-the-money-in-a-medicaid-trust-on-his-lawyers-advice-appeals-judges-upheld-a-22129-judgment-against-him-personally/articleshow/136735688.cms",
-   "https://timesofindia.indiatimes.com/city/lucknow/cctv-captures-car-coming-from-wrong-side-ramming-into-auto-rickshaw-in-jhansi-3-killed-5-injured/articleshow/136785113.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/the-art-of-making-a-deal-meet-one-of-worlds-toughest-trade-negotiators-and-hes-from-india/articleshow/136784526.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/sonny-baker-scripts-history-leaves-sam-curran-and-ben-stokes-behind-to-become-ipls-costliest-english-player/articleshow/136787710.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-foreign-trade-exports-imports-trade-deficit-us-tariffs-global-trade-budget-2027-rising-imports-widening-trade-gap-put-export-competitiveness-in-focus/articleshow/136823096.cms",
@@ -3199,6 +3199,7 @@
    "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/india-is-likely-to-import-2-3mt-of-raw-sugar-to-keep-retail-prices-in-check-says-food-dept-secretary-11797511872684.html",
    "https://www.livemint.com/news/india/adani-explores-entry-into-airline-business-explores-partnership-with-indigo-co-founder-rakesh-gangwal-report-says-11797516354016.html",
    "https://www.livemint.com/news/india/uttarakhand-cabinet-clears-20-000-aid-for-5-23-lakh-shg-women-hikes-pay-for-guest-teachers-cooks-11797515853899.html",
    "https://www.livemint.com/news/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-reuters-11797514202177.html",
@@ -3497,8 +3498,7 @@
    "https://www.livemint.com/news/india/who-is-ashok-khemka-ias-officer-who-cancelled-robert-vadras-dlf-land-deal-gets-centres-nod-for-top-posts-11796833966656.html",
    "https://www.livemint.com/news/india/bengaluru-bike-taxi-crackdown-120-vehicles-seized-5-000-penalty-for-white-board-riders-what-changes-next-11796832994628.html",
    "https://www.livemint.com/news/india/shashi-tharoor-questions-london-sale-of-taj-mahal-marble-panel-taken-by-the-british-in-1816-from-attic-to-auction-11796827222425.html",
-   "https://www.livemint.com/news/cabinet-clears-5-451-crore-railway-project-8-873-crore-sagarmala-2-0-scheme-11796823708432.html",
-   "https://www.livemint.com/news/india/state-govt-employees-to-stage-parliament-march-on-december-12-ops-8th-pay-commission-da-arrears-among-key-demands-11796825888426.html"
+   "https://www.livemint.com/news/cabinet-clears-5-451-crore-railway-project-8-873-crore-sagarmala-2-0-scheme-11796823708432.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -4070,6 +4070,7 @@
    "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71827802",
    "article-71827588",
    "article-71827600",
    "article-71827591",
@@ -4368,8 +4369,7 @@
    "article-71813372",
    "article-71813345",
    "article-71813312",
-   "article-71813300",
-   "article-71813290"
+   "article-71813300"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/video/2026/dec/17/league-cup-quarter-finals-and-newcastles-grand-plans-football-weekly-video",
@@ -4902,6 +4902,7 @@
    "https://variety.com/?p=1236972550"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237252461",
    "https://deadline.com/?p=1237253078",
    "https://deadline.com/?p=1237252707",
    "https://deadline.com/?p=1237253009",
@@ -5200,8 +5201,7 @@
    "https://deadline.com/?p=1237247220",
    "https://deadline.com/?p=1237248102",
    "https://deadline.com/?p=1237246595",
-   "https://deadline.com/?p=1237248041",
-   "https://deadline.com/?p=1237248086"
+   "https://deadline.com/?p=1237248041"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236778143",
@@ -6117,6 +6117,9 @@
    "https://indianexpress.com/?post_type=article&p=11008363"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/ecb-raises-interest-rates-to-2-75-as-west-asia-conflict-fuels-inflation-126121701228_1.html",
+   "https://www.business-standard.com/finance/news/banking-system-liquidity-deficit-hits-near-2-year-high-on-tax-outflows-126121701214_1.html",
+   "https://www.business-standard.com/world-news/uk-pm-burnham-plans-to-replace-house-of-lords-with-elected-regional-senate-126121701196_1.html",
    "https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html",
    "https://www.business-standard.com/industry/agriculture/stubble-burning-remains-widespread-across-punjab-and-haryana-study-126121701183_1.html",
    "https://www.business-standard.com/india-news/eci-open-to-extending-maharashtra-sir-deadline-amid-voter-deletion-fears-126121701180_1.html",
@@ -6413,10 +6416,7 @@
    "https://www.business-standard.com/world-news/g20-takeaways-russia-s-win-xi-s-warm-welcome-and-little-progress-on-ai-126121600125_1.html",
    "https://www.business-standard.com/world-news/nvidia-ceo-jensen-huang-acknowledges-more-affairs-with-foreigners-126121600118_1.html",
    "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
-   "https://www.business-standard.com/india-news/delhi-aqi-crosses-400-greater-noida-hits-505-air-turns-hazardous-126121600111_1.html",
-   "https://www.business-standard.com/markets/news/stocks-to-watch-december-16-maruti-bajaj-healthcare-juniper-hotels-jai-balaji-inds-126121600109_1.html",
-   "https://www.business-standard.com/markets/news/ather-energy-laurus-labs-l-t-top-stock-ideas-by-motilal-oswal-here-s-why-126121600104_1.html",
-   "https://www.business-standard.com/world-news/tesla-gets-eu-approval-for-hands-free-driving-software-across-27-nations-126121600039_1.html"
+   "https://www.business-standard.com/india-news/delhi-aqi-crosses-400-greater-noida-hits-505-air-turns-hazardous-126121600111_1.html"
   ]
  },
  "fails": {
@@ -6424,7 +6424,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 13,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://indianexpress.com/feed/": 14
  }
 }
