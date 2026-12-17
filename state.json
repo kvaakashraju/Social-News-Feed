@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797461494",
    "https://www.aljazeera.com/?t=1797455025",
    "https://www.aljazeera.com/?t=1797466980",
    "https://www.aljazeera.com/?t=1797456922",
@@ -299,10 +300,12 @@
    "https://www.aljazeera.com/?t=1797174592",
    "https://www.aljazeera.com/?t=1797180859",
    "https://www.aljazeera.com/?t=1797173018",
-   "https://www.aljazeera.com/?t=1797179946",
-   "https://www.aljazeera.com/?t=1797162454"
+   "https://www.aljazeera.com/?t=1797179946"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cq98xz602kepo#0",
+   "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o#3",
+   "https://www.bbc.co.uk/news/articles/c6gm304ey2yko#3",
    "https://www.bbc.co.uk/news/articles/ck86824g8351o#3",
    "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o#2",
    "https://www.bbc.co.uk/news/articles/cmg46747990qo#1",
@@ -599,10 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#1",
    "https://www.bbc.co.uk/news/articles/crgj3p5z121eo#1",
    "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o#1",
-   "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po#1",
-   "https://www.bbc.co.uk/news/articles/cr930x87qz7go#1",
-   "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo#1",
-   "https://www.bbc.co.uk/news/videos/c6x294k2jp8do#2"
+   "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
@@ -1685,6 +1685,12 @@
    "fc99bb16-f49b-11f1-9bf4-67f0f1de37fa"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71783727",
+   "article-71822230",
+   "article-71824087",
+   "article-71824495",
+   "article-71823826",
+   "article-71823020",
    "article-71824662",
    "article-71823656",
    "article-71824273",
@@ -1978,13 +1984,7 @@
    "article-71818053",
    "article-71818623",
    "article-71810501",
-   "article-71819903",
-   "article-71818245",
-   "article-71818475",
-   "article-71818355",
-   "article-71818599",
-   "article-71818627",
-   "article-71818658"
+   "article-71819903"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/google-agrees-to-pay-1-billion-will-let-schools-turn-off-ai-search-features-12475517#publisher=newsstand",
@@ -2289,6 +2289,8 @@
    "https://www.ndtv.com/opinion/4-meta-outages-in-a-year-whats-going-on-with-the-tech-giant-12461971#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/belgian-pm-bart-de-wever-keeps-his-chocolate-india-gate-gift-promise-to-modi-as-it-finally-gets-delivered-101797465573791.html",
+   "https://www.hindustantimes.com/india-news/west-bengal-mine-tragedy-toll-hits18-at-least-43-still-trapped-101797469067590.html",
    "https://www.hindustantimes.com/india-news/european-investors-realising-virtue-of-working-out-of-india-piyush-goyal-after-trade-pact-with-eu-101797467608251.html",
    "https://www.hindustantimes.com/india-news/let-him-come-to-lok-sabha-and-debate-giriraj-singh-on-rahul-gandhis-open-debate-challenge-to-pm-modi-101797468360919.html",
    "https://www.hindustantimes.com/india-news/bengal-miner-deaths-expose-lapses-in-safety-compliance-101797450829500.html",
@@ -2586,11 +2588,11 @@
    "https://www.hindustantimes.com/india-news/sc-asks-centre-states-to-set-up-more-exclusive-courts-for-ndps-nia-cases-101797241794273.html",
    "https://www.hindustantimes.com/india-news/rajasthan-uniform-civil-code-bill-passed-by-state-assembly-amid-walkout-by-opposition-101797240761045.html",
    "https://www.hindustantimes.com/india-news/yogi-adityanath-targets-december-25-for-first-10-000-payout-under-cm-kamal-scheme-101797241093359.html",
-   "https://www.hindustantimes.com/india-news/300-flights-51-000-passengers-10-000-refunds-6-hours-the-indigo-crisis-in-numbers-microsoft-azure-outage-ram-mohan-naidu-kinjarapu-101797233497230.html",
-   "https://www.hindustantimes.com/india-news/sc-calls-out-bengaluru-civic-poll-delay-seeks-undertaking-for-polls-by-feb-15-101797240431680.html",
-   "https://www.hindustantimes.com/india-news/evolving-character-of-warfare-necessitate-shift-in-approach-to-modernisation-western-army-commander-101797240353761.html"
+   "https://www.hindustantimes.com/india-news/300-flights-51-000-passengers-10-000-refunds-6-hours-the-indigo-crisis-in-numbers-microsoft-azure-outage-ram-mohan-naidu-kinjarapu-101797233497230.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/first-team-ever-in-international-cricket-india-create-history-with-96-run-win-over-sri-lanka/articleshow/136806374.cms",
+   "https://timesofindia.indiatimes.com/city/chennai/tvs-family-property-dispute-no-interim-relief-for-lakshmi-venu-she-can-be-compensated-later-saysmadras-high-court/articleshow/136798476.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/will-philippine-senate-impeach-vp-sara-duterte-how-verdict-could-derail-her-2028-presidential-bid/articleshow/136806011.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/pcb-denies-permission-for-bbl-as-star-player-reaches-overseas-league-limit/articleshow/136805879.cms",
    "https://timesofindia.indiatimes.com/science/nature/london-uncovered-a-forgotten-stream-buried-beneath-firs-farm-park-and-created-wetlands-around-it-the-restored-landscape-can-now-store-30000-cubic-metres-of-floodwater/articleshow/136783227.cms",
@@ -2888,9 +2890,7 @@
    "https://timesofindia.indiatimes.com/india/cctv-captures-firing-outside-ekta-kapoors-office-bishnoi-gang-linked-account-claims-responsibility/articleshow/136770248.cms",
    "https://timesofindia.indiatimes.com/world/us/a-florida-company-shared-its-drink-formula-with-a-potential-buyer-under-a-confidentiality-agreement-a-federal-jury-has-now-awarded-it-95-8-million-after-finding-the-information-was-used-to-develop-a-rival-product/articleshow/136722451.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/lifetime-ban-no-commentary-or-coaching-roles-bcci-likely-to-act-tough-on-last-minute-ipl-pullouts/articleshow/136769927.cms",
-   "https://timesofindia.indiatimes.com/world/australia/an-australian-mans-will-made-a-womans-10-inheritance-conditional-on-proof-that-she-was-his-biological-daughter-a-judge-has-ordered-dna-testing-funded-by-his-estate-which-includes-a-home-valued-at-a925000/articleshow/136728666.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-seven-year-old-boy-sent-a-birthday-card-to-his-late-father-in-heaven-royal-mails-touching-reply-made-him-believe-his-dad-had-received-it/articleshow/136749238.cms",
-   "https://timesofindia.indiatimes.com/science/discovery/ai-can-now-recreate-the-smell-of-your-beach-honeymoon-or-even-a-sisters-hug-the-experimental-device-mixes-12-base-odours-and-volunteers-identified-its-versions-of-familiar-scents-about-70-of-the-time/articleshow/136752633.cms"
+   "https://timesofindia.indiatimes.com/world/australia/an-australian-mans-will-made-a-womans-10-inheritance-conditional-on-proof-that-she-was-his-biological-daughter-a-judge-has-ordered-dna-testing-funded-by-his-estate-which-includes-a-home-valued-at-a925000/articleshow/136728666.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-shields-dairy-rice-wheat-from-eu-imports-under-trade-pact/articleshow/136796449.cms",
@@ -3195,6 +3195,7 @@
    "https://economictimes.indiatimes.com/industry/services/travel/ixigo-to-buy-controlling-stake-in-yatra-for-about-rs-1000-crore/articleshow/136738352.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-17-check-rates-in-delhi-mumbai-noida-and-other-cities-11797470187813.html",
    "https://www.livemint.com/news/india/cold-day-conditions-dense-fog-likely-to-prevail-in-up-bihar-as-winter-tightens-grip-in-north-india-full-imd-alert-11797469633724.html",
    "https://www.livemint.com/news/rbis-new-bond-route-may-reduce-banks-reliance-on-cds-raise-nbfc-borrowing-costs-11797408384980.html",
    "https://www.livemint.com/news/us-news/us-sentinel-nuclear-missile-program-delayed-by-five-years-11797454642532.html",
@@ -3493,8 +3494,7 @@
    "https://www.livemint.com/news/mutual-fund-industry-s-push-to-cut-fixed-costs-runs-into-depository-resistance-11796722044074.html",
    "https://www.livemint.com/news/us-news/why-did-donald-trump-push-to-bring-back-jensen-huang-that-s-a-104-million-question-the-us-president-needs-to-answer-11796784297389.html",
    "https://www.livemint.com/news/us-news/aoc-chooses-the-senate-over-the-white-house-heres-a-look-at-whos-likely-to-lead-the-progressive-movement-11796783164592.html",
-   "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-9-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11796780469345.html",
-   "https://www.livemint.com/news/us-news/us-indicts-chinese-ceo-over-alleged-role-in-diverting-nvidia-ai-servers-to-china-for-megaspeed-what-we-know-11796779908575.html"
+   "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-9-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11796780469345.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -5184,6 +5184,7 @@
    "https://deadline.com/?p=1237245422"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236778758",
    "https://www.hollywoodreporter.com/?p=1236778944",
    "https://www.hollywoodreporter.com/?p=1236778086",
    "https://www.hollywoodreporter.com/?p=1236778657",
@@ -5482,8 +5483,7 @@
    "https://www.hollywoodreporter.com/?p=1236772378",
    "https://www.hollywoodreporter.com/?p=1236753977",
    "https://www.hollywoodreporter.com/?p=1236773753",
-   "https://www.hollywoodreporter.com/?p=1236773191",
-   "https://www.hollywoodreporter.com/?p=1236773320"
+   "https://www.hollywoodreporter.com/?p=1236773191"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
@@ -6380,6 +6380,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
+  "https://indianexpress.com/feed/": 1
  }
 }
