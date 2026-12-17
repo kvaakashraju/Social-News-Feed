@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797466980",
+   "https://www.aljazeera.com/?t=1797456922",
+   "https://www.aljazeera.com/?t=1797466380",
    "https://www.aljazeera.com/?t=1797465633",
    "https://www.aljazeera.com/?t=1797458887",
    "https://www.aljazeera.com/?t=1797462800",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797173018",
    "https://www.aljazeera.com/?t=1797179946",
    "https://www.aljazeera.com/?t=1797162454",
-   "https://www.aljazeera.com/?t=1797179389",
-   "https://www.aljazeera.com/?t=1797176422",
-   "https://www.aljazeera.com/?t=1797171700",
-   "https://www.aljazeera.com/?t=1797177446"
+   "https://www.aljazeera.com/?t=1797179389"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-disappears-when-us-winters-warm/a-80181495?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169018",
@@ -2289,6 +2289,7 @@
    "https://www.ndtv.com/india-news/26-11-mumbai-attacks-mastermind-hafiz-saeeds-party-to-contest-punjab-polls-in-pakistan-12461577#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/italian-pm-meloni-welcomes-india-eu-trade-deal-says-italy-will-make-partnership-tangible-and-strategic-101797465028929.html",
    "https://www.hindustantimes.com/india-news/pm-modi-and-27-eu-leaders-pose-for-family-photo-after-historic-india-eu-fta-signing-in-brussels-101797466365706.html",
    "https://www.hindustantimes.com/india-news/pm-modi-expresses-grief-over-asansol-mine-blast-announces-rs-2-lakh-ex-gratia-for-kin-of-deceased-101797457219021.html",
    "https://www.hindustantimes.com/india-news/92-of-extreme-weather-events-recorded-in-india-from-jan-to-sep-991797450821237.html",
@@ -2587,10 +2588,12 @@
    "https://www.hindustantimes.com/india-news/evolving-character-of-warfare-necessitate-shift-in-approach-to-modernisation-western-army-commander-101797240353761.html",
    "https://www.hindustantimes.com/india-news/2-minor-girls-found-dead-2-women-injured-in-north-delhi-police-investigate-101797217725997.html",
    "https://www.hindustantimes.com/india-news/keeping-up-with-up-akhilesh-rahul-temple-visits-and-2027-uttar-pradesh-assembly-polls-101797239774875.html",
-   "https://www.hindustantimes.com/india-news/fssai-flags-popular-retail-chain-s-rice-flour-as-unsafe-over-excess-pesticide-residue-101797238553365.html",
-   "https://www.hindustantimes.com/india-news/two-indian-crew-members-missing-after-vessel-attacked-in-strait-of-hormuz-101797238761767.html"
+   "https://www.hindustantimes.com/india-news/fssai-flags-popular-retail-chain-s-rice-flour-as-unsafe-over-excess-pesticide-residue-101797238553365.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/3-deals-in-4-days-tariff-cuts-on-99-5-eu-imports-under-fta/articleshow/136802496.cms",
+   "https://timesofindia.indiatimes.com/world/us/two-hawaii-condo-owners-agreed-in-2013-to-let-their-association-rent-out-their-property-to-recover-unpaid-expenses-appeals-judges-have-now-overturned-a-193857-91-award-of-legal-fees-and-costs-against-one-of-them/articleshow/136754298.cms",
+   "https://timesofindia.indiatimes.com/science/nature/conservationists-used-low-cost-methods-including-imitation-beaver-dams-to-restore-parts-of-the-rio-grande-basin-five-projects-now-replenish-an-estimated-5-billion-gallons-of-water-a-year-and-benefit-90-native-species/articleshow/136785364.cms",
    "https://timesofindia.indiatimes.com/world/us/epstein-files-bill-set-to-become-us-law-without-trumps-signature/articleshow/136805396.cms",
    "https://timesofindia.indiatimes.com/world/europe/nonsense-zelenskyy-reacts-as-trump-says-putin-wants-to-end-war-but-ukraine-doesnt/articleshow/136805696.cms",
    "https://timesofindia.indiatimes.com/business/india-business/deal-deluge-india-leverages-large-market-size-growth-prospects/articleshow/136805684.cms",
@@ -2887,10 +2890,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-missouri-couple-set-up-two-trusts-for-six-relatives-in-2010-one-relative-went-on-to-acquire-the-entire-family-farming-business-which-farmed-more-than-1300-acres-and-three-beneficiaries-have-now-lost-their-appeal/articleshow/136768264.cms",
    "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-keep-reminding-children-that-they-were-once-their-childs-age-may-overlook-how-different-their-childs-social-world-is-today-why-comparing-childhoods-across-generations-can-fail/articleshow/136724000.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/tesla-gets-europes-approval-for-tech-that-bmw-and-mercedes-said-no-to/articleshow/136762979.cms",
-   "https://timesofindia.indiatimes.com/india/a-concrete-action-plan-pm-modi-albanese-and-carney-agree-to-deepen-ai-and-semiconductor-ties-at-miami-summit/articleshow/136768104.cms",
-   "https://timesofindia.indiatimes.com/world/us/warren-buffett-refused-to-bail-his-sister-out-after-she-lost-millions-in-the-1987-crash-but-doris-buffett-went-on-to-build-a-remarkable-philanthropic-legacy-helping-people-in-need/articleshow/136767533.cms",
-   "https://timesofindia.indiatimes.com/city/mumbai/mumbais-winter-pollution-surged-47-1-during-2022-23-la-nia-despite-no-comparable-rise-in-emissions-study-finds-changing-wind-patterns-carried-pollutants-from-north-india/articleshow/136765943.cms",
-   "https://timesofindia.indiatimes.com/world/uk/two-british-brothers-inherited-a-247-acre-farm-their-family-had-owned-since-1888-a-judge-has-ruled-that-a-promise-made-at-their-mothers-funeral-in-1997-binds-one-brother-to-leave-his-share-to-the-others-children/articleshow/136763773.cms"
+   "https://timesofindia.indiatimes.com/india/a-concrete-action-plan-pm-modi-albanese-and-carney-agree-to-deepen-ai-and-semiconductor-ties-at-miami-summit/articleshow/136768104.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/luxe-seats-gain-altitude-in-indian-skies-as-global-airlines-scale-up-premium-cabins-to-woo-wealthier-flyers/articleshow/136801483.cms",
@@ -6378,6 +6378,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
