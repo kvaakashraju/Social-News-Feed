@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797546351",
    "https://www.aljazeera.com/?t=1797546147",
    "https://www.aljazeera.com/?t=1797545642",
    "https://www.aljazeera.com/?t=1797539161",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797283259",
    "https://www.aljazeera.com/?t=1797282459",
    "https://www.aljazeera.com/?t=1797282214",
-   "https://www.aljazeera.com/?t=1797280910",
-   "https://www.aljazeera.com/?t=1797267778"
+   "https://www.aljazeera.com/?t=1797280910"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#0",
@@ -4924,6 +4924,7 @@
    "https://variety.com/?p=1236973548"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237253511",
    "https://deadline.com/?p=1237253574",
    "https://deadline.com/?p=1237253606",
    "https://deadline.com/?p=1237253586",
@@ -5222,10 +5223,10 @@
    "https://deadline.com/?p=1237249026",
    "https://deadline.com/?p=1237249022",
    "https://deadline.com/?p=1237249013",
-   "https://deadline.com/?p=1237249008",
-   "https://deadline.com/?p=1237249004"
+   "https://deadline.com/?p=1237249008"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236779679",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236776395",
    "https://www.hollywoodreporter.com/?p=1236779476",
    "https://www.hollywoodreporter.com/?p=1236779521",
@@ -5524,8 +5525,7 @@
    "https://www.hollywoodreporter.com/?p=1236773363",
    "https://www.hollywoodreporter.com/?p=1236774375",
    "https://www.hollywoodreporter.com/?p=1236773690",
-   "https://www.hollywoodreporter.com/?p=1236774326",
-   "https://www.hollywoodreporter.com/?p=1236774329"
+   "https://www.hollywoodreporter.com/?p=1236774326"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-22-seconds-of-footage-in-shah-rukh-khans-king-gets-censored-religious-reference-violent-scenes-and-obscene-gesture-come-under-cbfc-scanner/",
@@ -6448,6 +6448,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4
  }
 }
