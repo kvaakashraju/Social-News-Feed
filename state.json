@@ -1695,6 +1695,7 @@
    "a6d97b22-f571-11f1-9c94-693b87fcd00b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71827796",
    "article-71827801",
    "article-71827887",
    "article-71827900",
@@ -1993,8 +1994,7 @@
    "article-71822602",
    "article-71822674",
    "article-71822926",
-   "article-71822659",
-   "article-71822358"
+   "article-71822659"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/jd-vance-or-marco-rubio-donald-trump-on-2028-white-house-race-12480443#publisher=newsstand",
@@ -3780,6 +3780,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo#1",
+   "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#2",
    "https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo#11",
    "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#12",
    "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#0",
@@ -4077,9 +4079,7 @@
    "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o#4",
    "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o#6",
    "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#10",
-   "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo#0",
-   "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro#1",
-   "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#4"
+   "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71828513",
@@ -4384,6 +4384,7 @@
    "article-71814065"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
    "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
    "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
    "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
@@ -5226,6 +5227,7 @@
    "https://deadline.com/?p=1237249008"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236779162",
    "https://www.hollywoodreporter.com/?p=1236779679",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236776395",
    "https://www.hollywoodreporter.com/?p=1236779476",
@@ -5524,8 +5526,7 @@
    "https://www.hollywoodreporter.com/?p=1236774452",
    "https://www.hollywoodreporter.com/?p=1236773363",
    "https://www.hollywoodreporter.com/?p=1236774375",
-   "https://www.hollywoodreporter.com/?p=1236773690",
-   "https://www.hollywoodreporter.com/?p=1236774326"
+   "https://www.hollywoodreporter.com/?p=1236773690"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-22-seconds-of-footage-in-shah-rukh-khans-king-gets-censored-religious-reference-violent-scenes-and-obscene-gesture-come-under-cbfc-scanner/",
@@ -6448,6 +6449,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4
+  "https://indianexpress.com/feed/": 5
  }
 }
