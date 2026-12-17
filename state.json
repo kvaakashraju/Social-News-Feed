@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797450522",
+   "https://www.aljazeera.com/?t=1797538167",
+   "https://www.aljazeera.com/?t=1797499822",
    "https://www.aljazeera.com/?t=1797525320",
    "https://www.aljazeera.com/?t=1797528800",
    "https://www.aljazeera.com/?t=1797531043",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797268404",
    "https://www.aljazeera.com/?t=1797266465",
    "https://www.aljazeera.com/?t=1797263946",
-   "https://www.aljazeera.com/?t=1797262776",
-   "https://www.aljazeera.com/?t=1797256151",
-   "https://www.aljazeera.com/?t=1797260146",
-   "https://www.aljazeera.com/?t=1797245576"
+   "https://www.aljazeera.com/?t=1797262776"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
@@ -995,6 +995,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+   "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
    "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
    "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
    "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
@@ -1292,9 +1294,7 @@
    "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
    "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
    "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
-   "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-   "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
-   "https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations"
+   "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
@@ -1390,6 +1390,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "79cfefb6-fa13-11f1-9995-1f1be6103289",
    "0e775d4e-fa4a-11f1-9310-89325c487d2a",
    "910780e0-fa4a-11f1-a8db-6126cafc82fe",
    "ebb6e6a0-fa38-11f1-ad9b-61a942bc2e1f",
@@ -1688,10 +1689,12 @@
    "e3f2fc02-f54b-11f1-9753-27b352ad73d5",
    "fe28c2d2-f56e-11f1-9f9b-f19a15fa189a",
    "67470916-f567-11f1-b51e-c914b8726944",
-   "6ad53a7a-f3c9-11f1-8498-e9d06c1c576a",
-   "13f678f8-f55f-11f1-ac2e-fda387e03de1"
+   "6ad53a7a-f3c9-11f1-8498-e9d06c1c576a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71828212",
+   "article-71828272",
+   "article-71828438",
    "article-71827899",
    "article-71828300",
    "article-71827387",
@@ -1988,10 +1991,7 @@
    "article-71824668",
    "article-71823099",
    "article-71823277",
-   "article-71823319",
-   "article-71823339",
-   "article-71823479",
-   "article-71823480"
+   "article-71823319"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/finland-warns-of-russian-phishing-attacks-on-government-messaging-apps-12480273#publisher=newsstand",
@@ -3777,6 +3777,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#1",
    "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#4",
    "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#6",
    "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#10",
@@ -4075,8 +4076,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#6",
    "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo#12",
    "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#1",
-   "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po#0"
+   "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71828513",
@@ -4381,6 +4381,7 @@
    "article-71814065"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
    "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
    "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
    "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
@@ -4618,6 +4619,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236978305",
    "https://variety.com/?p=1236978216",
    "https://variety.com/?p=1236978276",
    "https://variety.com/?p=1236978251",
@@ -4916,8 +4918,7 @@
    "https://variety.com/?p=1236965954",
    "https://variety.com/?p=1236973362",
    "https://variety.com/?p=1236973317",
-   "https://variety.com/?p=1236973313",
-   "https://variety.com/?p=1236973308"
+   "https://variety.com/?p=1236973313"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237253450",
@@ -5222,6 +5223,7 @@
    "https://deadline.com/?p=1237248907"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236779441",
    "https://www.hollywoodreporter.com/?p=1236778824",
    "https://www.hollywoodreporter.com/?p=1236779398",
    "https://www.hollywoodreporter.com/?p=1236778811",
@@ -5520,8 +5522,7 @@
    "https://www.hollywoodreporter.com/?p=1236774252",
    "https://www.hollywoodreporter.com/?p=1236774198",
    "https://www.hollywoodreporter.com/?p=1236772698",
-   "https://www.hollywoodreporter.com/?p=1236774170",
-   "https://www.hollywoodreporter.com/?p=1236774227"
+   "https://www.hollywoodreporter.com/?p=1236774170"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-22-seconds-of-footage-in-shah-rukh-khans-king-gets-censored-religious-reference-violent-scenes-and-obscene-gesture-come-under-cbfc-scanner/",
@@ -6444,8 +6445,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
-  "https://indianexpress.com/feed/": 2,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 8
  }
 }
