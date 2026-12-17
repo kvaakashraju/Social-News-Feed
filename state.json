@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797519544",
+   "https://www.aljazeera.com/?t=1797513798",
+   "https://www.aljazeera.com/?t=1797519953",
+   "https://www.aljazeera.com/?t=1797525280",
    "https://www.aljazeera.com/?t=1797519579",
    "https://www.aljazeera.com/?t=1797524021",
    "https://www.aljazeera.com/?t=1797506153",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1797250313",
    "https://www.aljazeera.com/?t=1797244222",
    "https://www.aljazeera.com/?t=1797256386",
-   "https://www.aljazeera.com/?t=1797254067",
-   "https://www.aljazeera.com/?t=1797250269",
-   "https://www.aljazeera.com/?t=1797250355",
-   "https://www.aljazeera.com/?t=1797243826",
-   "https://www.aljazeera.com/?t=1797232724"
+   "https://www.aljazeera.com/?t=1797254067"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c699eeg377vgo#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-congress-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169019",
@@ -995,6 +995,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+   "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
    "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
    "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
    "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
@@ -1292,11 +1294,10 @@
    "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
    "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
    "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-   "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
-   "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
-   "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb"
+   "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
    "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
    "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
    "https://www.npr.org/2026/12/17/nx-s1-6081512/u-n-secretary-general-guterres-warns-of-escalating-conflicts-in-farewell-speech",
@@ -1691,6 +1692,9 @@
    "f9c688fe-f547-11f1-bf70-4b86a88df547"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71827632",
+   "article-71827484",
+   "article-71826788",
    "article-71827207",
    "article-71828348",
    "article-71828204",
@@ -1987,12 +1991,20 @@
    "article-71823436",
    "article-71824048",
    "article-71824268",
-   "article-71816838",
-   "article-71824303",
-   "article-71824202",
-   "article-71824327"
+   "article-71816838"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/sanjay-jhas-real-job-as-jdu-chief-preparing-the-ground-for-nishant-kumar-12479731#publisher=newsstand",
+   "https://www.ndtv.com/india-news/high-court-seeks-action-against-7-cops-in-tamil-nadu-child-abuse-cover-up-case-12479859#publisher=newsstand",
+   "https://www.ndtv.com/india-news/second-blast-possible-at-asansol-mine-warn-experts-12479727#publisher=newsstand",
+   "https://www.ndtv.com/world-news/trump-epstein-files-on-releasing-more-epstein-files-us-house-votes-415-5-to-override-trumps-veto-12479662#publisher=newsstand",
+   "https://www.ndtv.com/india-news/son-missing-in-asansol-coal-mine-blast-father-dies-of-shock-chinnakuri-west-bengal-12479749#publisher=newsstand",
+   "https://www.ndtv.com/world-news/video-a-bow-and-a-saulte-as-pm-modi-meets-giorgia-meloni-in-brussels-12479663#publisher=newsstand",
+   "https://www.ndtv.com/india-news/flight-cancellations-impacted-6-57-lakh-in-india-in-2026-rs-9-crore-refunded-12479609#publisher=newsstand",
+   "https://www.ndtv.com/india-news/after-z-plus-cover-lalu-yadav-may-get-vvip-zone-bungalow-in-patna-sources-12479477#publisher=newsstand",
+   "https://www.ndtv.com/india-news/anti-doping-gst-reforms-among-6-bills-listed-for-winter-session-12479323#publisher=newsstand",
+   "https://www.ndtv.com/india-news/man-kills-2-nieces-in-delhis-narela-sits-beside-bodies-watching-reels-for-6-hours-12479382#publisher=newsstand",
+   "https://www.ndtv.com/india-news/salt-oil-chana-yogi-adityanaths-ration-plus-pitch-in-up-ahead-of-polls-12479441#publisher=newsstand",
    "https://www.ndtv.com/india-news/west-bengal-ceo-mamata-banerjee-suvendu-adhikari-kolkata-building-fire-sparks-row-over-burning-of-election-records-12479413#publisher=newsstand",
    "https://www.ndtv.com/india-news/not-thieves-when-allies-sharad-pawars-ncp-returns-swipe-at-rahul-gandhi-12478839#publisher=newsstand",
    "https://www.ndtv.com/world-news/chinese-businesswoman-alice-huang-to-be-charged-soon-in-nvidia-row-says-top-us-official-12479284#publisher=newsstand",
@@ -2281,20 +2293,10 @@
    "https://www.ndtv.com/world-news/us-trade-deal-will-turbocharge-wider-ties-says-india-12465711#publisher=newsstand",
    "https://www.ndtv.com/india-news/pune-bengaluru-flight-carrying-union-minister-murlidhar-mohol-makes-emergency-landing-12465646#publisher=newsstand",
    "https://www.ndtv.com/business-news/provident-fund-withdrawal-to-get-simpler-in-2027-check-top-5-updates-12465854#publisher=newsstand",
-   "https://www.ndtv.com/india-news/supreme-court-to-hear-petition-over-50-lok-sabha-seat-hike-linked-to-womens-quota-12465830#publisher=newsstand",
-   "https://www.ndtv.com/india-news/at-minus-4-5-degrees-celsius-srinagar-records-coldest-night-of-season-12465743#publisher=newsstand",
-   "https://www.ndtv.com/india-news/pm-narendra-modi-has-run-out-of-options-telangana-chief-minister-revanth-reddy-attacks-bjp-over-delimitation-12465745#publisher=newsstand",
-   "https://www.ndtv.com/world-news/list-of-jobs-ai-may-take-and-the-ones-it-cant-desk-work-researchers-craft-workers-12465075#publisher=newsstand",
-   "https://www.ndtv.com/business-news/nifty-in-red-ipo-in-green-indias-stock-market-has-a-new-winner-12465552#publisher=newsstand",
-   "https://www.ndtv.com/world-news/israel-attacks-hezbollahs-weapon-storage-production-site-in-lebanon-12464745#publisher=newsstand",
-   "https://www.ndtv.com/india-news/republic-day-invite-to-sri-lankan-president-anura-kumara-dissanayake-sparks-political-row-in-tamil-nadu-12465529#publisher=newsstand",
-   "https://www.ndtv.com/india-news/delhi-court-clears-karti-chidambaram-in-money-laundering-case-12465457#publisher=newsstand",
-   "https://www.ndtv.com/india-news/cross-border-tunnel-found-jammu-kashmir-samba-almost-ready-for-pakistan-terrorists-to-use-12465493#publisher=newsstand",
-   "https://www.ndtv.com/business-news/india-us-trade-deal-faces-section-301-test-heres-why-it-matters-12465472#publisher=newsstand",
-   "https://www.ndtv.com/business-news/indias-inflation-breaches-6-will-rbi-raise-interest-rates-again-12465438#publisher=newsstand",
-   "https://www.ndtv.com/world-news/no-clawback-india-says-500-billion-us-trade-is-intention-not-obligation-12465311#publisher=newsstand"
+   "https://www.ndtv.com/india-news/supreme-court-to-hear-petition-over-50-lok-sabha-seat-hike-linked-to-womens-quota-12465830#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-man-accused-of-killing-2-nieces-used-phone-for-6-hours-sitting-beside-bodies-101797521397926.html",
    "https://www.hindustantimes.com/india-news/cant-bury-savitribai-phules-legacy-hc-pulls-up-bmc-for-offering-sweeper-post-to-bpharm-graduate-101797522177685.html",
    "https://www.hindustantimes.com/india-news/pm-modi-giorgia-meloni-exchange-salute-and-bow-in-brussels-amid-india-eu-fta-signing-watch-101797520608901.html",
    "https://www.hindustantimes.com/india-news/sanjay-nishad-reiterates-support-to-nda-amid-sc-quota-protest-akhilesh-alleges-crocodile-tears-101797511992087.html",
@@ -2593,10 +2595,13 @@
    "https://www.hindustantimes.com/india-news/india-negotiating-7-8-more-bilateral-free-trade-agreements-commerce-minister-piyush-goyal-101797318927173.html",
    "https://www.hindustantimes.com/india-news/sc-signals-it-will-erase-madras-hc-remarks-on-christianity-101797318806079.html",
    "https://www.hindustantimes.com/india-news/pivotal-moment-india-inc-hails-interim-trade-deal-with-us-eyes-investment-101797318506123.html",
-   "https://www.hindustantimes.com/india-news/tripura-bjp-removes-mandal-president-tapan-bhattacharya-after-video-of-him-allegedly-drunk-goes-viral-101797316454726.html",
-   "https://www.hindustantimes.com/india-news/sc-grants-3-day-custody-parole-to-al-falah-university-chairman-to-take-care-of-his-ailing-wife-101797317207820.html"
+   "https://www.hindustantimes.com/india-news/tripura-bjp-removes-mandal-president-tapan-bhattacharya-after-video-of-him-allegedly-drunk-goes-viral-101797316454726.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/in-stunning-rebuke-us-house-votes-415-5-to-overturn-trumps-epstein-files-veto/articleshow/136828131.cms",
+   "https://timesofindia.indiatimes.com/india/another-melodi-moment-pm-modi-meloni-exchange-salute-and-bow-as-india-eu-seal-landmark-trade-deal/articleshow/136827777.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/sheikh-hasinas-lawyers-approach-un-experts-over-death-sentence/articleshow/136826868.cms",
+   "https://timesofindia.indiatimes.com/world/us/trump-fires-deputy-un-envoy-tammy-bruce-former-fox-news-host-says-shell-tell-her-story-soon/articleshow/136827549.cms",
    "https://timesofindia.indiatimes.com/world/us/an-arizona-family-paid-35000-to-free-their-late-fathers-property-from-a-buyers-recorded-claim-so-they-could-sell-it-to-someone-else-a-court-has-upheld-more-than-55000-in-legal-fees-and-costs-against-them/articleshow/136826324.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/as-datacenter-becomes-a-bad-word-in-the-us-thanks-to-meta-teachers-in-a-louisiana-school-district-get-bonuses-that-are-larger-than-their-annual-salary-bonus-comes-as-states-public-service-commission-is-set-to-vote-on-/articleshow/136823781.cms",
    "https://timesofindia.indiatimes.com/city/lucknow/up-cabinet-clears-tough-anti-chinese-manjha-bill-up-to-10-years-in-jail-rs-25-lakh-fine-online-sellers-event-organisers-face-action/articleshow/136827345.cms",
@@ -2892,13 +2897,10 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/random-musing-saheb-bibi-spy-employee-aur-ai-part-3-jensurrection-and-the-parable-of-judas/articleshow/136753810.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/our-victory-cannot-be-erased-sheikh-hasina-thanks-india-for-1971-support-vows-to-return-by-dec-31/articleshow/136788480.cms",
    "https://timesofindia.indiatimes.com/sports/nba/top-stories/i-would-like-to-kick-robert-downey-jr-s-a-shaquille-oneal-wanted-an-avengers-role-but-marvel-had-one-unexpected-problem-with-the-nba-legend/articleshow/136788416.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/itll-get-worse-before-it-gets-better-patrick-mahomes-hamstring-injury-could-become-a-bigger-problem-as-chiefs-prepare-to-face-the-new-england-patriots/articleshow/136781903.cms",
-   "https://timesofindia.indiatimes.com/city/chandigarh/punjab-congress-leader-shot-dead-alto-car-and-pulsar-bike-followed-kamal-kishors-fortuner-suv-kc-venugopal-flags-police-warning-questions-security-failure-top-developments/articleshow/136789293.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharma-sets-new-world-record-with-37th-odi-ton-surpasses-chris-gayle-as-oldest-to-achieve-feat/articleshow/136788766.cms",
-   "https://timesofindia.indiatimes.com/world/us/california-governor-newsom-mocks-trump-after-journalist-flags-toilet-leaks-at-g20-venue-in-florida/articleshow/136792317.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/miamis-billionaire-bunkers-which-has-mansions-of-jeff-bezos-and-mark-zuckerberg-to-get-high-tech-cameras-to-solve-this-dog-problem/articleshow/136790872.cms"
+   "https://timesofindia.indiatimes.com/sports/nfl/news/itll-get-worse-before-it-gets-better-patrick-mahomes-hamstring-injury-could-become-a-bigger-problem-as-chiefs-prepare-to-face-the-new-england-patriots/articleshow/136781903.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/ai-doomsday-fears-bill-gates-warns-therell-be-something-happening-every-week-as-ai-cyberattacks-rise-and-canada-tells-citizens-to-prepare-for-digital-collapse/articleshow/136827798.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/durables/ac-prices-to-climb-by-up-to-6-from-january-2027-as-copper-costs-bite-just-weeks-after-november-hike/articleshow/136826662.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/anti-doping-gst-and-banking-reform-bills-on-government-agenda-for-winter-session/articleshow/136826575.cms",
    "https://economictimes.indiatimes.com/news/new-updates/presidents-rule-in-tamil-nadu-madras-high-court-judge-raises-possibility-over-alleged-non-compliance-with-court-orders/articleshow/136826624.cms",
@@ -3197,10 +3199,11 @@
    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/will-fresh-engine-troubles-derail-boeings-stock-recovery/slideshow/136747640.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/india-could-meet-20-of-gold-demand-from-domestic-mines-says-wgc/articleshow/136750200.cms",
    "https://economictimes.indiatimes.com/world/business/crypto-fear-greed-index-just-hit-5-out-of-100-what-extreme-readings-have-meant-for-bitcoin-btc-usd-and-why-it-is-not-a-buy-signal/articleshow/136758729.cms",
-   "https://economictimes.indiatimes.com/world/business/why-us-10-year-treasury-yields-retreat-after-nearing-4-90-as-global-bond-markets-shift-what-it-means-for-americans-mortgage-rates-and-borrowing-costs/articleshow/136758273.cms",
-   "https://economictimes.indiatimes.com/industry/energy/oil-gas/andaman-power-project-faces-lng-infrastructure-deadline/articleshow/136720963.cms"
+   "https://economictimes.indiatimes.com/world/business/why-us-10-year-treasury-yields-retreat-after-nearing-4-90-as-global-bond-markets-shift-what-it-means-for-americans-mortgage-rates-and-borrowing-costs/articleshow/136758273.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/planning-a-kashmir-trip-3rd-vande-bharat-train-between-jammu-and-srinagar-flagged-off-check-details-11797525544627.html",
+   "https://www.livemint.com/news/doner-showcases-entrepreneurs-who-turned-local-skills-into-businesses-in-northeast-11797523673988.html",
    "https://www.livemint.com/news/atal-pension-yojana-crosses-100-million-enrolments-11797517049276.html",
    "https://www.livemint.com/news/govt-cuts-windfall-tax-diesel-exports-50-paise-scraps-atf-levy-11797522074093.html",
    "https://www.livemint.com/news/world/indiaeu-fta-what-stalled-talks-for-two-decades-and-how-the-two-sides-sealed-the-mother-of-all-deals-11797521902610.html",
@@ -3498,9 +3501,7 @@
    "https://www.livemint.com/news/us-news/migrant-caravans-that-sparked-trump-s-ire-fall-apart-in-mexico-11796846446457.html",
    "https://www.livemint.com/news/us-news/supreme-court-weighs-trump-s-third-country-deportations-11796842187757.html",
    "https://www.livemint.com/news/world/ukraine-civilian-casualties-rise-to-highest-since-2022-invasion-11796841199932.html",
-   "https://www.livemint.com/news/trends/no-fixed-pocket-money-demands-vaibhav-sooryavanshis-father-reveals-he-manages-15-year-old-cricket-stars-finances-11796837365428.html",
-   "https://www.livemint.com/news/india/who-is-pavan-kapoor-veteran-diplomat-with-stints-in-russia-israel-to-replace-vikram-misri-as-indias-foreign-secretary-11796837575008.html",
-   "https://www.livemint.com/news/world/indiacanada-trade-deal-decoded-why-delhi-seeks-100-bn-investment-commitments-in-exchange-for-greater-market-access-11796836469836.html"
+   "https://www.livemint.com/news/trends/no-fixed-pocket-money-demands-vaibhav-sooryavanshis-father-reveals-he-manages-15-year-old-cricket-stars-finances-11796837365428.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3520,6 +3521,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567489.html",
    "https://www.cricinfo.com/ci/content/story/1567480.html",
    "https://www.cricinfo.com/ci/content/story/1567473.html",
    "https://www.cricinfo.com/ci/content/story/1567457.html",
@@ -4073,6 +4075,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71828409",
    "article-71828329",
    "article-71828376",
    "article-71813276",
@@ -4371,8 +4374,7 @@
    "article-71813942",
    "article-71813943",
    "article-71813852",
-   "article-71813830",
-   "article-71813662"
+   "article-71813830"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology",
@@ -4604,6 +4606,16 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236976774",
+   "https://variety.com/?p=1236977961",
+   "https://variety.com/?p=1236976218",
+   "https://variety.com/?p=1236976239",
+   "https://variety.com/?p=1236977583",
+   "https://variety.com/?p=1236977344",
+   "https://variety.com/?p=1236977751",
+   "https://variety.com/?p=1236977566",
+   "https://variety.com/?p=1236977869",
+   "https://variety.com/?p=1236978009",
    "https://variety.com/?post_type=pmc_list&p=1236974526",
    "https://variety.com/?p=1236977954",
    "https://variety.com/?p=1236977411",
@@ -4893,19 +4905,13 @@
    "https://variety.com/?p=1236973083",
    "https://variety.com/?p=1236973074",
    "https://variety.com/?p=1236973071",
-   "https://variety.com/?p=1236973058",
-   "https://variety.com/?p=1236972993",
-   "https://variety.com/?p=1236972935",
-   "https://variety.com/?p=1236972528",
-   "https://variety.com/?p=1236972911",
-   "https://variety.com/?p=1236972006",
-   "https://variety.com/?p=1236972756",
-   "https://variety.com/?p=1236972839",
-   "https://variety.com/?p=1236972773",
-   "https://variety.com/?p=1236972427",
-   "https://variety.com/?p=1236972750"
+   "https://variety.com/?p=1236973058"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237252863",
+   "https://deadline.com/?p=1237252748",
+   "https://deadline.com/?p=1237252996",
+   "https://deadline.com/?p=1237252986",
    "https://deadline.com/?p=1237253169",
    "https://deadline.com/?p=1237253056",
    "https://deadline.com/?p=1237253115",
@@ -5201,13 +5207,12 @@
    "https://deadline.com/?p=1237248366",
    "https://deadline.com/?p=1237248376",
    "https://deadline.com/?p=1237248222",
-   "https://deadline.com/?p=1237244266",
-   "https://deadline.com/?p=1237247461",
-   "https://deadline.com/?p=1237248219",
-   "https://deadline.com/?p=1237248170",
-   "https://deadline.com/?p=1237248197"
+   "https://deadline.com/?p=1237244266"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236778964",
+   "https://www.hollywoodreporter.com/?p=1236779229",
+   "https://www.hollywoodreporter.com/?p=1236778696",
    "https://www.hollywoodreporter.com/?p=1236779289",
    "https://www.hollywoodreporter.com/?p=1236778803",
    "https://www.hollywoodreporter.com/?p=1236777749",
@@ -5504,10 +5509,7 @@
    "https://www.hollywoodreporter.com/?p=1236773347",
    "https://www.hollywoodreporter.com/?p=1236773408",
    "https://www.hollywoodreporter.com/?p=1236773831",
-   "https://www.hollywoodreporter.com/?p=1236774018",
-   "https://www.hollywoodreporter.com/?p=1236773351",
-   "https://www.hollywoodreporter.com/?p=1236773653",
-   "https://www.hollywoodreporter.com/?p=1236773816"
+   "https://www.hollywoodreporter.com/?p=1236774018"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/laxman-utekar-questions-multiplexes-for-reducing-eetha-shows-for-avengers-doomsday-and-dune-part-three-says-it-is-a-matter-of-shame/",
@@ -6429,6 +6431,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 22
+  "https://indianexpress.com/feed/": 23,
+  "https://www.france24.com/en/rss": 1
  }
 }
