@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797530670",
+   "https://www.aljazeera.com/?t=1797519733",
    "https://www.aljazeera.com/?t=1797528621",
    "https://www.aljazeera.com/?t=1797519544",
    "https://www.aljazeera.com/?t=1797513798",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797251709",
    "https://www.aljazeera.com/?t=1797255280",
    "https://www.aljazeera.com/?t=1797257180",
-   "https://www.aljazeera.com/?t=1797250313",
-   "https://www.aljazeera.com/?t=1797244222",
-   "https://www.aljazeera.com/?t=1797256386"
+   "https://www.aljazeera.com/?t=1797250313"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c699eeg377vgo#1",
@@ -995,6 +995,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/news/audio/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
    "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
    "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
    "https://www.theguardian.com/us-news/2026/dec/17/florida-woman-arrested-50-year-old-murder",
@@ -1293,8 +1294,7 @@
    "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
    "https://www.theguardian.com/australia-news/2026/dec/14/from-dawn-to-dusk-survivors-and-families-find-light-after-darkness-of-bondi-terror-attack-ntwnfb",
    "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
-   "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-   "https://www.theguardian.com/business/2026/dec/14/virgin-media-o2-nexfibre-bid-broadband-firm-netomnia-blocked-cma"
+   "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
@@ -1692,6 +1692,7 @@
    "2b6dde48-f552-11f1-844e-3f0a0e21e44c"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71828122",
    "article-71827394",
    "article-71828003",
    "article-71827846",
@@ -1990,8 +1991,7 @@
    "article-71824116",
    "article-71823594",
    "article-71823447",
-   "article-71823563",
-   "article-71823059"
+   "article-71823563"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/sanjay-jhas-real-job-as-jdu-chief-preparing-the-ground-for-nishant-kumar-12479731#publisher=newsstand",
@@ -3202,6 +3202,8 @@
    "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/india-could-meet-20-of-gold-demand-from-domestic-mines-says-wgc/articleshow/136750200.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/us-news/nvidias-chip-exports-to-china-under-scrutiny-us-senate-lawmakers-want-its-board-chair-and-top-lawyer-to-testify-11797529718238.html",
+   "https://www.livemint.com/news/world/uk-plans-to-abolish-700-year-old-house-of-lords-what-burnham-s-plan-means-for-britain-and-its-democracy-11797530265909.html",
    "https://www.livemint.com/news/india/india-climate-finance-taxonomy-green-investments-niti-aayog-11797526755046.html",
    "https://www.livemint.com/news/world/us-senate-passes-bill-to-ban-chinese-cars-until-2042-what-it-means-for-global-ev-competition-explained-11797523126652.html",
    "https://www.livemint.com/news/world/us-changes-perm-filing-rules-for-foreign-degrees-what-it-means-for-indian-green-card-seekers-11797524899303.html",
@@ -3499,9 +3501,7 @@
    "https://www.livemint.com/news/india/indiaus-trade-deal-to-be-announced-at-g20-marco-rubio-says-i-think-we-are-very-close-but-not-sure-11796870511361.html",
    "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-10-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11796867873179.html",
    "https://www.livemint.com/news/us-news/trump-strips-harvard-yale-law-accreditor-of-federal-recognition-what-happens-next-11796866608175.html",
-   "https://www.livemint.com/news/india/delhis-air-quality-slumps-to-poor-category-at-207-days-after-recording-cleanest-december-air-check-full-forecast-11796865370780.html",
-   "https://www.livemint.com/news/india/imd-weather-forecast-shallow-fog-to-blanket-delhi-today-rain-likely-over-next-2-days-snowfall-alert-in-himachal-jam-11796864890109.html",
-   "https://www.livemint.com/news/us-news/migrant-caravans-that-sparked-trump-s-ire-fall-apart-in-mexico-11796846446457.html"
+   "https://www.livemint.com/news/india/delhis-air-quality-slumps-to-poor-category-at-207-days-after-recording-cleanest-december-air-check-full-forecast-11796865370780.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3777,6 +3777,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo#2",
    "https://www.bbc.co.uk/sport/articles/cmjwjejddxp4o#4",
    "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#2",
    "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#6",
@@ -4075,8 +4076,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cr868zg94184o#6",
    "https://www.bbc.co.uk/sport/articles/c6regr1jw5x2o#10",
    "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo#12",
-   "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o#12",
-   "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#0"
+   "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o#12"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71828513",
@@ -4613,6 +4613,8 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236977522",
+   "https://variety.com/?p=1236978121",
    "https://variety.com/?p=1236978056",
    "https://variety.com/?p=1236977894",
    "https://variety.com/?p=1236977941",
@@ -4910,11 +4912,10 @@
    "https://variety.com/?p=1236973235",
    "https://variety.com/?p=1236973053",
    "https://variety.com/?p=1236973206",
-   "https://variety.com/?p=1236969993",
-   "https://variety.com/?p=1236973187",
-   "https://variety.com/?p=1236972938"
+   "https://variety.com/?p=1236969993"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237253247",
    "https://deadline.com/?p=1237252944",
    "https://deadline.com/?p=1237253306",
    "https://deadline.com/?p=1237253245",
@@ -5213,8 +5214,7 @@
    "https://deadline.com/?p=1237246416",
    "https://deadline.com/?p=1237248754",
    "https://deadline.com/?p=1237248756",
-   "https://deadline.com/?p=1237248739",
-   "https://deadline.com/?p=1237248558"
+   "https://deadline.com/?p=1237248739"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236779330",
@@ -6132,6 +6132,8 @@
    "https://indianexpress.com/?post_type=article&p=11008826"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/job-prospects-visa-rules-shape-indian-students-overseas-choices-126121701538_1.html",
+   "https://www.business-standard.com/industry/news/51-of-online-shoppers-struggle-with-returns-and-refunds-localcircles-126121701112_1.html",
    "https://www.business-standard.com/industry/news/we-don-t-want-data-exclusivity-ipa-secretary-general-sudarshan-jain-126121701530_1.html",
    "https://www.business-standard.com/companies/people/demand-for-digital-advertising-has-gone-through-the-roof-youtube-india-md-126121501069_1.html",
    "https://www.business-standard.com/finance/news/mid-year-statutory-auditor-exits-rose-9-fold-in-11-years-shows-data-126121701528_1.html",
@@ -6429,9 +6431,7 @@
    "https://www.business-standard.com/technology/tech-news/meta-launches-personalised-ai-agent-muse-in-india-available-on-ios-126121600306_1.html",
    "https://www.business-standard.com/economy/news/salary-review-may-stall-efforts-to-narrow-fiscal-deficit-morgan-stanley-126121600295_1.html",
    "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-sold-unsold-players-list-big-buys-live-streaming-126121600285_1.html",
-   "https://www.business-standard.com/markets/news/data-patterns-surges-7-in-weak-market-what-s-driving-the-defence-stock-126121600265_1.html",
-   "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html",
-   "https://www.business-standard.com/companies/news/aditya-birla-renewables-to-get-another-1-500-crore-from-blackrock-126121600267_1.html"
+   "https://www.business-standard.com/markets/news/data-patterns-surges-7-in-weak-market-what-s-driving-the-defence-stock-126121600265_1.html"
   ]
  },
  "fails": {
@@ -6439,7 +6439,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
-  "https://www.france24.com/en/rss": 1
+  "https://indianexpress.com/feed/": 1
  }
 }
