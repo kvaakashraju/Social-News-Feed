@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797479169",
+   "https://www.aljazeera.com/?t=1797477993",
    "https://www.aljazeera.com/?t=1797468777",
    "https://www.aljazeera.com/?t=1797466044",
    "https://www.aljazeera.com/?t=1797461193",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797192776",
    "https://www.aljazeera.com/?t=1797189947",
    "https://www.aljazeera.com/?t=1797182511",
-   "https://www.aljazeera.com/?t=1797178359",
-   "https://www.aljazeera.com/?t=1797006693",
-   "https://www.aljazeera.com/?t=1797185975"
+   "https://www.aljazeera.com/?t=1797178359"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cqe877nn938no#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/what-disappears-when-us-winters-warm/a-80181495?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169018",
@@ -993,6 +993,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
    "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
    "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
    "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
@@ -1291,8 +1292,7 @@
    "https://www.theguardian.com/global/2026/dec/13/the-four-key-items-in-andy-burnhams-bulging-in-tray",
    "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
    "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-   "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
-   "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying"
+   "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
@@ -1685,6 +1685,9 @@
    "4f66442c-f492-11f1-b5f7-b74ef90d7de5"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71821253",
+   "article-71825539",
+   "article-71820747",
    "article-71825524",
    "article-71823590",
    "article-71820733",
@@ -1981,10 +1984,7 @@
    "article-71819774",
    "article-71816994",
    "article-71820808",
-   "article-71820797",
-   "article-71817764",
-   "article-71820759",
-   "article-70621029"
+   "article-71820797"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/what-seemed-impossible-eu-chief-cites-ramayana-after-trade-deal-with-india-12474367#publisher=newsstand",
@@ -2289,6 +2289,10 @@
    "https://www.ndtv.com/business-news/stock-market-this-smallcap-stock-records-rs-1-292-crore-revenue-do-you-own-12462099#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/2-indians-among-4-missing-after-chines-flagged-vessel-mv-lilac-sinks-near-gulf-of-aden-red-sea-west-asia-tensions-101797478437146.html",
+   "https://www.hindustantimes.com/india-news/chhattisgarh-tribal-protest-leader-blames-govt-for-escalation-says-anger-reached-tipping-point-101797478494549.html",
+   "https://www.hindustantimes.com/india-news/over-1-000-firs-filed-8-000-kgs-of-firecrackers-seized-during-diwali-delhi-govt-informs-sc-101797477705108.html",
+   "https://www.hindustantimes.com/india-news/keralam-cooperative-home-departments-decide-joint-probe-into-frauds-in-societies-101797477903793.html",
    "https://www.hindustantimes.com/india-news/not-bothered-says-rjd-state-president-as-congress-weighs-ending-30-year-alliance-in-bihar-101797476194596.html",
    "https://www.hindustantimes.com/india-news/reached-out-to-chhattisgarh-government-got-no-response-say-protest-leaders-101797471529631.html",
    "https://www.hindustantimes.com/india-news/indiaeuropean-union-free-trade-agreement-how-imported-luxury-cars-could-become-cheaper-101797476934691.html",
@@ -2584,11 +2588,7 @@
    "https://www.hindustantimes.com/india-news/modi-trump-xi-together-arrive-for-traditional-family-photo-in-miami-watch-101797264357797.html",
    "https://www.hindustantimes.com/india-news/tech-snags-cause-upheaval-as-indigo-grounds-nearly-300-flights-amid-microsoft-azure-outage-meta-apps-suffer-glitch-101797261074249.html",
    "https://www.hindustantimes.com/india-news/buzz-over-india-us-trade-deal-grows-as-pm-modi-visits-miami-for-g20-summit-101797259082569.html",
-   "https://www.hindustantimes.com/india-news/supreme-court-to-monitor-neet-ug-2027-reforms-nta-says-ready-for-computer-based-test-101797264438203.html",
-   "https://www.hindustantimes.com/india-news/narendra-modi-us-visit-live-updates-pm-modi-donald-trump-meeting-us-india-trade-deal-talks-miami-g20-summit-101797262253868.html",
-   "https://www.hindustantimes.com/india-news/apple-tim-cook-thanks-pm-modi-after-meeting-says-looking-forward-to-all-we-can-accomplish-together-101797254474597.html",
-   "https://www.hindustantimes.com/india-news/air-india-unveils-india-s-first-a350-1000-to-deploy-it-on-delhi-san-francisco-route-101797255614253.html",
-   "https://www.hindustantimes.com/india-news/deeply-worrisome-condemnable-mea-reacts-to-vessel-attack-in-hormuz-as-2-indians-go-missing-101797255553732.html"
+   "https://www.hindustantimes.com/india-news/supreme-court-to-monitor-neet-ug-2027-reforms-nta-says-ready-for-computer-based-test-101797264438203.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/sports/cricket/news/mohsin-naqvi-doesnt-have-any-news-bcb-prez-tamim-iqbal-reacts-to-concerns-over-indias-asia-cup-participation/articleshow/136808059.cms",
@@ -5185,6 +5185,8 @@
    "https://deadline.com/?p=1237247495"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236778990",
+   "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236487645",
    "https://www.hollywoodreporter.com/?p=1236778848",
    "https://www.hollywoodreporter.com/?p=1236778758",
    "https://www.hollywoodreporter.com/?p=1236778944",
@@ -5482,9 +5484,7 @@
    "https://www.hollywoodreporter.com/?p=1236773561",
    "https://www.hollywoodreporter.com/?p=1236773749",
    "https://www.hollywoodreporter.com/?p=1236773700",
-   "https://www.hollywoodreporter.com/?p=1236772378",
-   "https://www.hollywoodreporter.com/?p=1236753977",
-   "https://www.hollywoodreporter.com/?p=1236773753"
+   "https://www.hollywoodreporter.com/?p=1236772378"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
@@ -6075,6 +6075,7 @@
    "https://indianexpress.com/?post_type=article&p=11007456"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/dense-fog-cold-wave-sweep-delhi-ncr-as-winter-intensifies-in-north-india-126121700157_1.html",
    "https://www.business-standard.com/economy/news/india-eu-fta-timeline-how-the-two-sides-sealed-mother-of-all-deals-126121700138_1.html",
    "https://www.business-standard.com/finance/personal-finance/indians-are-buying-homes-later-median-homebuying-age-rises-to-40-from-36-126121601638_1.html",
    "https://www.business-standard.com/world-news/trump-s-media-watchdog-faces-setback-in-feud-with-disney-tv-stations-126121700142_1.html",
@@ -6373,8 +6374,7 @@
    "https://www.business-standard.com/companies/news/sat-dismisses-spicejet-appeal-against-bse-s-suspension-of-share-trading-126121500433_1.html",
    "https://www.business-standard.com/industry/news/india-s-rush-to-avert-edible-oil-shortage-as-vessels-stranded-at-ports-126121500430_1.html",
    "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-what-happens-to-the-two-section-301-probes-126121500359_1.html",
-   "https://www.business-standard.com/technology/tech-news/nvidia-offers-amazon-nearly-a-year-to-pay-for-its-advanced-ai-chip-orders-126121500410_1.html",
-   "https://www.business-standard.com/india-news/sc-to-hear-plea-on-linking-women-s-reservation-with-delimitation-on-jan-6-126121500396_1.html"
+   "https://www.business-standard.com/technology/tech-news/nvidia-offers-amazon-nearly-a-year-to-pay-for-its-advanced-ai-chip-orders-126121500410_1.html"
   ]
  },
  "fails": {
@@ -6382,7 +6382,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 9,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 10,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
