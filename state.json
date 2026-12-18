@@ -1001,6 +1001,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
    "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
    "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
    "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
@@ -1299,8 +1300,7 @@
    "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
    "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
    "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
-   "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year",
-   "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+   "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
@@ -1706,6 +1706,8 @@
    "42539ef4-f589-11f1-9a34-0bd71be4ddae"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71832975",
+   "article-71831307",
    "article-71819018",
    "article-71832757",
    "article-71830863",
@@ -2003,9 +2005,7 @@
    "article-71826406",
    "article-71829706",
    "article-71825419",
-   "article-71829675",
-   "article-71821337",
-   "article-71827321"
+   "article-71829675"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/luigi-mangione-sentenced-to-35-years-in-jail-for-killing-health-insurance-ceo-12485340#publisher=newsstand",
@@ -2612,6 +2612,12 @@
    "https://www.hindustantimes.com/india-news/7-year-old-male-white-tiger-dies-multiple-organ-failure-vandalur-zoo-chennai-tamil-nadu-nilavan-101797397807994.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-goat-and-a-donkey-spent-at-least-10-years-together-in-california-before-rescuers-sent-them-to-separate-sanctuaries-the-goat-refused-food-for-six-days-and-began-eating-again-within-20-minutes-of-their-reunion/articleshow/136846925.cms",
+   "https://timesofindia.indiatimes.com/world/us/meet-isha-manchala-the-14-year-old-indian-origin-tennis-player-from-south-carolina-who-became-the-first-american-to-win-wimbledons-under-14-singles-title-and-has-now-swept-two-under-16-titles-in-florida/articleshow/136827619.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/techie-earning-rs-50-lpa-in-remote-job-regrets-staying-in-india-for-family-i-want-to-leave-india-but-the-market-is-so-bad-due-to-ai-says-he-missed-his-chance-to-settle-abroad/articleshow/136843779.cms",
+   "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-adults-who-feel-uncomfortable-asking-their-parents-for-money-may-place-a-strong-value-on-financial-independence-how-family-expectations-self-reliance-and-changing-parent-child-relationships-influence-adulthood/articleshow/136819480.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/from-350-to-1200-young-people-how-jason-kelces-be-philly-foundation-is-expanding-opportunities-for-philadelphia-children-with-a-500000-grant-goal/articleshow/136849456.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-and-brittany-mahomes-growing-multi-million-dollar-business-portfolio-faces-a-new-question-can-their-investments-thrive-without-nfl-success/articleshow/136850174.cms",
    "https://timesofindia.indiatimes.com/world/us/an-indian-origin-high-school-student-in-california-designed-an-app-that-lets-people-control-smart-home-devices-by-voice-while-limiting-what-ai-can-do-his-invention-has-won-a-us-congressional-district-contest/articleshow/136817509.cms",
    "https://timesofindia.indiatimes.com/real-estate/news/a-quebec-mansion-built-for-nhl-star-simon-gagn-in-2008-was-bought-by-new-owners-in-2013-and-remodelled-with-a-stone-exterior-pool-and-outdoor-kitchen-the-lakeside-home-is-now-listed-for-c9-75-million/articleshow/136821264.cms",
    "https://timesofindia.indiatimes.com/life-style/people/in-ladakhs-drass-valley-himalayan-brown-bears-regularly-enter-villages-in-search-of-food-and-livestock-conservationist-muzammil-hussain-is-working-with-residents-to-install-bear-proof-corrals-use-deterrent-lights-and-train-local-youth-as-wildlife-guides/articleshow/136825682.cms",
@@ -2905,13 +2911,7 @@
    "https://timesofindia.indiatimes.com/world/australia/a-sydney-woman-discovered-that-her-neighbours-carport-post-extended-just-three-centimetres-onto-her-land-and-later-rejected-an-a20000-settlement-offer-a-judge-eventually-dismissed-the-case-and-denied-her-legal-costs/articleshow/136789208.cms",
    "https://timesofindia.indiatimes.com/world/us/in-2008-alaska-removed-invasive-rats-from-one-aleutian-island-and-native-birds-began-recovering-federal-officials-are-now-seeking-public-input-on-a-plan-to-eradicate-rats-from-four-more-islands/articleshow/136815963.cms",
    "https://timesofindia.indiatimes.com/life-style/people/tamil-nadu-woman-quit-her-it-career-in-the-us-to-turn-her-fathers-unsold-fruits-into-a-food-business-now-she-has-25-products-4000-customers-and-450-orders-in-a-month/articleshow/136797206.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/hong-kong-tycoons-hk2-9-billion-estate-remains-locked-in-15-year-inheritance-battle-executors-appeal-ruling-invalidating-will-that-excluded-third-family/articleshow/136815630.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/i-love-your-country-meloni-hands-her-daughters-drawing-to-south-korea-president-at-g20-watch/articleshow/136830209.cms",
-   "https://timesofindia.indiatimes.com/world/us/watch-learjet-plunged-over-50000-feet-per-minute-before-horrifying-florida-crash-that-killed-9/articleshow/136829758.cms",
-   "https://timesofindia.indiatimes.com/city/bareilly/woman-caught-with-lover-paraded-through-up-village-wearing-garlands-of-shoes-slippers-names-8-in-complaint/articleshow/136828541.cms",
-   "https://timesofindia.indiatimes.com/sports/football/top-stories/police-called-to-bayern-munichs-training-ground-after-masked-man-climbs-floodlight/articleshow/136829701.cms",
-   "https://timesofindia.indiatimes.com/world/us/us-military-veteran-and-spacex-employee-faces-over-19000-in-irs-back-taxes-after-an-initial-14000-bill-over-32000-in-alleged-doordash-earnings-from-utah-a-job-she-says-she-never-had/articleshow/136827457.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-washington-salesman-resigned-in-2022-after-making-22-elevator-sales-and-his-employer-withheld-53872-in-commissions-a-court-has-now-ruled-that-nine-orders-qualified-for-protection-under-state-wage-law/articleshow/136826866.cms"
+   "https://timesofindia.indiatimes.com/world/rest-of-world/hong-kong-tycoons-hk2-9-billion-estate-remains-locked-in-15-year-inheritance-battle-executors-appeal-ruling-invalidating-will-that-excluded-third-family/articleshow/136815630.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-says-two-japan-chip-materials-companies-committed-to-investing-in-india-govt-to-call-meta-on-restrictive-policy/articleshow/136862453.cms",
@@ -3806,6 +3806,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo#4",
    "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o#3",
    "https://www.bbc.co.uk/iplayer/episode/p0kn39qw?at_mid=F0OO0IsxeY&at_campaign=The_Rise_of_Luke_Littler&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=p0kn39qw&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Rise_of_Luke_Littler&at_bbc_team=BBC#7",
@@ -4104,8 +4105,7 @@
    "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#1",
    "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo#4",
    "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o#6",
-   "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#12",
-   "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o#0"
+   "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#12"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71832661",
@@ -6522,7 +6522,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 8,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 9,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
