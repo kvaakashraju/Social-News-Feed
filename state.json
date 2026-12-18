@@ -999,6 +999,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
+   "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
    "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
    "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
    "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
@@ -1296,9 +1298,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
    "https://www.theguardian.com/uk-news/2026/dec/15/st-helens-murder-george-gordon-guilty",
    "https://www.theguardian.com/us-news/2026/dec/15/first-thing-european-leaders-rebuke-putin-at-g20-summit-criticised-for-enriching-trump",
-   "https://www.theguardian.com/us-news/2026/dec/15/california-avalanche-nine-deaths-lawsuit",
-   "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
-   "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
+   "https://www.theguardian.com/us-news/2026/dec/15/california-avalanche-nine-deaths-lawsuit"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
@@ -1704,6 +1704,13 @@
    "bae4bb54-f60c-11f1-b5b2-bd6ac1c0e04a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831670",
+   "article-71831547",
+   "article-71832177",
+   "article-71832063",
+   "article-71832678",
+   "article-71831825",
+   "article-71831918",
    "article-71832458",
    "article-71832594",
    "article-71832323",
@@ -1996,14 +2003,7 @@
    "article-71827796",
    "article-71827801",
    "article-71827887",
-   "article-71827900",
-   "article-71827998",
-   "article-71828064",
-   "article-71828085",
-   "article-71828107",
-   "article-71828212",
-   "article-71828272",
-   "article-71828438"
+   "article-71827900"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/couple-living-together-as-husband-wife-sufficient-to-charge-for-dowry-death-top-court-12485060#publisher=newsstand",
@@ -3804,6 +3804,11 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo#0",
+   "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#2",
+   "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o#4",
+   "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o#6",
+   "https://www.bbc.co.uk/iplayer/episode/m0036nkn#10",
    "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go#0",
    "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#2",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o#4",
@@ -4098,12 +4103,7 @@
    "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o#8",
    "https://www.bbc.co.uk/sport/american-football/videos/c639gm3mpnkvo#8",
    "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#2",
-   "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#10",
-   "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#0",
-   "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#1",
-   "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#1",
-   "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo#2",
-   "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro#2"
+   "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#10"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71832661",
@@ -4408,6 +4408,7 @@
    "article-71817907"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
    "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
    "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
    "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
@@ -4662,6 +4663,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236976266",
    "https://variety.com/?p=1236979007",
    "https://variety.com/?p=1236969334",
    "https://variety.com/?p=1236978897",
@@ -4960,10 +4962,10 @@
    "https://variety.com/?p=1236974247",
    "https://variety.com/?p=1236974074",
    "https://variety.com/?p=1236954394",
-   "https://variety.com/?p=1236974028",
-   "https://variety.com/?p=1236974229"
+   "https://variety.com/?p=1236974028"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237254368",
    "https://deadline.com/?p=1237254479",
    "https://deadline.com/?p=1237254281",
    "https://deadline.com/?p=1237254512",
@@ -5262,8 +5264,7 @@
    "https://deadline.com/?p=1237249712",
    "https://deadline.com/?p=1237248996",
    "https://deadline.com/?p=1237249516",
-   "https://deadline.com/?p=1237249671",
-   "https://deadline.com/?p=1237248790"
+   "https://deadline.com/?p=1237249671"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236780189",
@@ -6517,6 +6518,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
