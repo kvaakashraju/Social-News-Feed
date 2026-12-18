@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797574404",
+   "https://www.aljazeera.com/?t=1797495394",
    "https://www.aljazeera.com/?t=1797573770",
    "https://www.aljazeera.com/?t=1797575530",
    "https://www.aljazeera.com/?t=1797572815",
@@ -298,11 +300,17 @@
    "https://www.aljazeera.com/?t=1797232866",
    "https://www.aljazeera.com/?t=1797310383",
    "https://www.aljazeera.com/?t=1797303704",
-   "https://www.aljazeera.com/?t=1797308668",
-   "https://www.aljazeera.com/?t=1797306063",
-   "https://www.aljazeera.com/?t=1797237727"
+   "https://www.aljazeera.com/?t=1797308668"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cqdj11emnmpno#0",
+   "https://www.bbc.co.uk/news/articles/cq8e00j065nro#0",
+   "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo#0",
+   "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po#1",
+   "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o#1",
+   "https://www.bbc.co.uk/news/articles/c5gm3327y983o#1",
+   "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#1",
+   "https://www.bbc.co.uk/news/videos/c6zxvv75501po#2",
    "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go#0",
    "https://www.bbc.co.uk/news/articles/cm879zv1v791o#0",
    "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o#1",
@@ -594,15 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o#1",
    "https://www.bbc.co.uk/news/articles/c6y97r848515o#3",
    "https://www.bbc.co.uk/news/articles/cxvg2mq375leo#0",
-   "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#1",
-   "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o#1",
-   "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#0",
-   "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o#0",
-   "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o#0",
-   "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o#1",
-   "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#1",
-   "https://www.bbc.co.uk/news/articles/cvlyjxkx377go#1",
-   "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#3"
+   "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-all-1573-rdf",
@@ -1696,6 +1696,7 @@
    "1d589d14-f56d-11f1-8818-f7855a1ebd40"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71826728",
    "article-71828657",
    "article-71830138",
    "article-71829987",
@@ -1994,8 +1995,7 @@
    "article-71821369",
    "article-71816765",
    "article-71826142",
-   "article-71826346",
-   "article-71821245"
+   "article-71826346"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/cuba-government-members-sought-americas-help-to-leave-country-us-official-12480650#publisher=newsstand",
@@ -2300,6 +2300,7 @@
    "https://www.ndtv.com/world-news/volodymyr-zelensky-says-he-is-ready-to-step-aside-if-russia-stops-war-12469826#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/collegium-recommends-asg-km-nataraj-for-supreme-court-in-line-to-be-chief-justice-in-2033-101797577279899.html",
    "https://www.hindustantimes.com/india-news/four-arrested-over-tribal-leader-mahipal-singh-maravis-murder-in-madhya-pradeshs-panna-101797576155423.html",
    "https://www.hindustantimes.com/india-news/messi-event-row-sit-probe-progressing-guilty-will-be-punished-says-chennithala-101797576000666.html",
    "https://www.hindustantimes.com/india-news/assam-litterateur-nagen-saikia-dies-at-87-101797575504436.html",
@@ -2598,8 +2599,7 @@
    "https://www.hindustantimes.com/india-news/cctv-footage-shows-bike-borne-attackers-opening-fire-outside-ekta-kapoor-office-in-mumbai-101797356930799.html",
    "https://www.hindustantimes.com/india-news/india-targets-100-gw-nuclear-capacity-by-2047-announces-pm-modi-at-g20-summit-101797356020946.html",
    "https://www.hindustantimes.com/india-news/books-authored-by-mamata-banerjee-removed-from-all-state-run-libraries-in-west-bengal-minister-101797353321921.html",
-   "https://www.hindustantimes.com/india-news/i-will-be-back-very-soon-khan-sir-shifted-from-icu-to-regular-ward-days-after-accident-101797353786728.html",
-   "https://www.hindustantimes.com/india-news/enough-is-enough-tmc-kirti-azad-to-hold-press-conference-amid-rift-with-mahua-moitra-over-delimitation-vote-101797353416690.html"
+   "https://www.hindustantimes.com/india-news/i-will-be-back-very-soon-khan-sir-shifted-from-icu-to-regular-ward-days-after-accident-101797353786728.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/world/us/us-state-department-reports-fresh-cyber-scare-takes-some-systems-offline/articleshow/136842224.cms",
@@ -3784,6 +3784,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#2",
+   "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo#4",
+   "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o#6",
+   "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno#10",
    "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo#1",
    "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno#2",
    "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#4",
@@ -4079,11 +4083,7 @@
    "https://www.bbc.co.uk/sport/cycling/articles/c6y0xeewl2peo#12",
    "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o#0",
    "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#1",
-   "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o#1",
-   "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro#2",
-   "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o#2",
-   "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro#1"
+   "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71830185",
@@ -6458,6 +6458,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://indianexpress.com/feed/": 2,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
