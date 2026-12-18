@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797579126",
    "https://www.aljazeera.com/?t=1797584283",
    "https://www.aljazeera.com/?t=1797576850",
    "https://www.aljazeera.com/?t=1797529427",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797246896",
    "https://www.aljazeera.com/?t=1797320942",
    "https://www.aljazeera.com/?t=1797266531",
-   "https://www.aljazeera.com/?t=1797319620",
-   "https://www.aljazeera.com/?t=1797314026"
+   "https://www.aljazeera.com/?t=1797319620"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po#0",
@@ -1396,6 +1396,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "36624a0a-fac5-11f1-b750-b3d217533615",
+   "0be4ee3a-fa4e-11f1-bed4-3f1e6df4c4ea",
    "f08bd8c6-fab4-11f1-8e00-39982b3be138",
    "1f836f04-fab0-11f1-996d-1fbc96e79548",
    "ecf32cc2-fa83-11f1-baed-6fe51d0e9377",
@@ -1693,11 +1695,12 @@
    "43cde960-f570-11f1-b9fb-c3a205ddaaf4",
    "6fed2ac8-f567-11f1-ab13-a5c0e5486e76",
    "2f3e630e-f579-11f1-ac04-af850a2f0243",
-   "85806582-f579-11f1-8341-dfe28d9d60d2",
-   "20087560-f569-11f1-85f0-536ecf4b9829",
-   "cc4a5dec-f56a-11f1-9051-a72a34424c0f"
+   "85806582-f579-11f1-8341-dfe28d9d60d2"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71830537",
+   "article-71830508",
+   "article-71807265",
    "article-71830507",
    "article-71830471",
    "article-71830483",
@@ -1994,10 +1997,7 @@
    "article-71826770",
    "article-71826799",
    "article-71826611",
-   "article-71826707",
-   "article-71826766",
-   "article-71826783",
-   "article-71826693"
+   "article-71826707"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-reconnaissance-flights-near-cuba-increased-in-2026-cuban-military-12480504#publisher=newsstand",
@@ -2302,6 +2302,7 @@
    "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/jharkhand-minister-deepak-birua-dies-while-undergoing-treatment-at-mumbai-hospital-says-cm-soren-101797584556236.html",
    "https://www.hindustantimes.com/india-news/india-us-sign-memorandum-of-arrangement-for-mutual-submarine-rescue-support-cooperation-101797584542923.html",
    "https://www.hindustantimes.com/india-news/rbi-clarifies-no-rs-10-polymer-banknotes-have-been-issued-cautions-public-against-viral-fake-currency-video-101797582946427.html",
    "https://www.hindustantimes.com/india-news/convene-assembly-address-drought-crop-loss-in-cauvery-delta-stalin-tells-tn-cm-101797583875645.html",
@@ -2600,10 +2601,12 @@
    "https://www.hindustantimes.com/india-news/sjm-softens-stance-on-india-us-trade-deal-seeks-fine-print-101797362373247.html",
    "https://www.hindustantimes.com/india-news/opposition-questions-prime-minister-narendra-modi-over-farm-access-russia-oil-buys-future-tariffs-101797362326540.html",
    "https://www.hindustantimes.com/india-news/pm-modi-asks-states-ut-police-chiefs-to-emulate-ed-s-restitution-policy-101797387698339.html",
-   "https://www.hindustantimes.com/world-news/india-eu-set-to-sign-the-mother-of-all-trade-pacts-101797361293897.html",
-   "https://www.hindustantimes.com/india-news/pm-modi-responds-to-giorgia-meloni-strong-bond-post-hopes-for-stronger-india-italy-friendship-101797386391851.html"
+   "https://www.hindustantimes.com/world-news/india-eu-set-to-sign-the-mother-of-all-trade-pacts-101797361293897.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/spreading-lies-piyush-goyal-gives-point-by-point-rebuttal-to-rahul-gandhis-charges-over-india-us-trade-deal/articleshow/136846808.cms",
+   "https://timesofindia.indiatimes.com/india/what-is-your-opinion-rahul-targets-rss-chief-says-pm-modi-wore-calfskin-shoes-during-us-trip/articleshow/136845656.cms",
+   "https://timesofindia.indiatimes.com/city/bhubaneswar/an-odia-man-repays-his-entire-rs-23-lakh-vehicle-loan-but-dcb-bank-demands-another-rs-1-06-lakh-as-overdue-interest-and-refuses-to-issue-noc-consumer-commission-orders-loan-closure-interest-waiver-and-rs-15000-compensation/articleshow/136846234.cms",
    "https://timesofindia.indiatimes.com/business/india-business/access-to-50-of-global-economy-piyush-goyal-hails-landmark-trade-deals-with-canada-us-and-eu/articleshow/136845667.cms",
    "https://timesofindia.indiatimes.com/city/patna/first-let-me-marry-him-then-we-will-kill-him-woman-lures-husband-to-secluded-spot-10-days-after-wedding-gets-him-killed-to-start-a-new-life-with-minor-lover-in-bihar/articleshow/136843057.cms",
    "https://timesofindia.indiatimes.com/world/us/an-idaho-womans-unpaid-hospital-bill-of-16351-grew-into-a-33260-claim-with-interest-and-fees-the-states-top-court-has-ruled-the-collector-can-pursue-the-original-debt-but-cannot-recover-those-extra-charges/articleshow/136817523.cms",
@@ -2900,12 +2903,10 @@
    "https://timesofindia.indiatimes.com/world/rest-of-world/missiles-flying-weapons-rolling-out-kim-jong-uns-big-military-push/articleshow/136810169.cms",
    "https://timesofindia.indiatimes.com/defence/news/india-gets-its-first-sovereign-military-ai-model-built-from-scratch-for-army-at-rs-50-crore/articleshow/136810305.cms",
    "https://timesofindia.indiatimes.com/world/us/terrible-for-republicans-trump-vetoes-epstein-files-bill-minutes-before-deadline-house-to-challenge-it/articleshow/136809816.cms",
-   "https://timesofindia.indiatimes.com/city/ludhiana/punjab-police-constable-kills-wife-her-male-friend-with-ak-47-at-ludhiana-police-lines-quarters/articleshow/136809761.cms",
-   "https://timesofindia.indiatimes.com/sports/mlb/news/new-york-yankees-star-aaron-judge-and-his-wife-agree-to-pay-143000-in-design-fees-for-two-homes-the-couple-sues-the-interior-designer-alleging-losses-exceeding-750000-from-hidden-charges/articleshow/136716979.cms",
-   "https://timesofindia.indiatimes.com/world/us/terrible-for-republican-trump-vetoes-epstein-files-bill-minutes-before-deadline-house-to-challenge-it/articleshow/136809816.cms",
-   "https://timesofindia.indiatimes.com/defence/news/at-defence-hq-conclave-why-domestic-defence-supply-chains-are-critical-for-india/articleshow/136809799.cms"
+   "https://timesofindia.indiatimes.com/city/ludhiana/punjab-police-constable-kills-wife-her-male-friend-with-ak-47-at-ludhiana-police-lines-quarters/articleshow/136809761.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-250-billion-investment-commitment-over-15-years-50-billion-trade-target-by-2030/articleshow/136846482.cms",
    "https://economictimes.indiatimes.com/industry/auto/cars-uvs/mercedes-benz-cars-becomes-cheaper-by-rs-65-lakh-locally-made-models-to-cost-more-from-january-1-check-new-ex-showroom-prices/articleshow/136845041.cms",
    "https://economictimes.indiatimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-open-to-buying-more-us-lng-if-prices-are-competitive-says-hardeep-singh-puri/articleshow/136845385.cms",
@@ -3204,8 +3205,7 @@
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-was-a-big-tariff-nation-used-to-charge-us-a-lot-says-trump-after-trade-deal/articleshow/136774619.cms",
    "https://economictimes.indiatimes.com/tech/information-tech/infosys-tightens-work-from-office-mandate-raises-minimum-hours/articleshow/136778899.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/fitch-flags-four-geopolitical-risks-to-global-credit-in-2027/articleshow/136778596.cms",
-   "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-date-when-will-the-tournament-start-and-end-check-schedule-opening-match-final-date-and-key-details/articleshow/136778192.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/special-fd-schemes-sbis-777-day-special-fd-to-indian-banks-333-day-scheme-check-which-bank-is-offering-7-35-interest-rate-to-customers/articleshow/136758214.cms"
+   "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-date-when-will-the-tournament-start-and-end-check-schedule-opening-match-final-date-and-key-details/articleshow/136778192.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/christmasnew-year-travel-boost-thiruvananthapuram-airport-adds-extra-flights-to-hyderabad-mumbai-check-schedule-11797584861094.html",
@@ -3788,6 +3788,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko#0",
+   "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#1",
+   "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#4",
+   "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o#6",
    "https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro#4",
    "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#6",
    "https://www.bbc.co.uk/sport/american-football/videos/cwdr18ymmpv6o#8",
@@ -4083,11 +4087,7 @@
    "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o#4",
    "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo#0",
    "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#0",
-   "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#2",
-   "https://www.bbc.co.uk/sport/cricket/videos/c60mdee4nrmzo#3",
-   "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo#4"
+   "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71818577",
@@ -5659,6 +5659,7 @@
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-eethas-first-audience-show-on-december-2-goes-full-30-minutes-after-shraddha-kapoors-announcement/"
   ],
   "https://www.rbi.org.in/pressreleases_rss.xml": [
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
@@ -6161,6 +6162,11 @@
    "https://indianexpress.com/?post_type=article&p=11009571"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/jpsc-jssc-exam-row-detained-students-announce-hunger-strike-unto-death-126121800498_1.html",
+   "https://www.business-standard.com/content/specials/zero-forex-markup-credit-cards-for-international-payments-explained-126120300195_1.html",
+   "https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html",
+   "https://www.business-standard.com/india-news/from-neet-protests-to-bjp-s-bengal-victory-eight-political-shifts-of-2026-126121800546_1.html",
+   "https://www.business-standard.com/economy/news/india-s-interests-fully-protected-in-trade-deal-with-us-piyush-goyal-126121800564_1.html",
    "https://www.business-standard.com/markets/news/unimech-aerospace-hits-52-week-high-gains-4-mofsl-reiterates-buy-rating-126121800553_1.html",
    "https://www.business-standard.com/industry/news/dipam-aims-1-5-trillion-from-divestment-dividend-invits-in-fy27-126121800544_1.html",
    "https://www.business-standard.com/technology/tech-news/ai-made-apps-widgets-agents-changing-smartphone-experience-126121800541_1.html",
@@ -6455,12 +6461,7 @@
    "https://www.business-standard.com/opinion/columns/investors-need-safeguards-when-authorities-freeze-or-transfer-securities-126121601642_1.html",
    "https://www.business-standard.com/markets/news/us-eu-trade-deals-fail-to-lift-market-sentiment-as-investors-await-details-126121601100_1.html",
    "https://www.business-standard.com/finance/personal-finance/annual-insurance-review-plug-gaps-in-your-family-s-term-and-health-cover-126121601639_1.html",
-   "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html",
-   "https://www.business-standard.com/opinion/editorial/doral-g20-summit-reveals-fragmentation-amid-transactional-us-deal-making-126121601623_1.html",
-   "https://www.business-standard.com/economy/news/india-eu-fta-will-strengthen-integration-into-global-value-chain-india-inc-126121601605_1.html",
-   "https://www.business-standard.com/economy/news/von-der-leyen-outlines-three-pronged-approach-to-deepen-india-eu-ties-126121601589_1.html",
-   "https://www.business-standard.com/opinion/editorial/chinakuri-mine-deaths-expose-gaps-in-safety-oversight-and-accountability-126121601566_1.html",
-   "https://www.business-standard.com/economy/news/india-eu-fta-to-ease-market-access-for-generics-boost-medtech-exports-126121601562_1.html"
+   "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html"
   ]
  },
  "fails": {
@@ -6468,7 +6469,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
-  "https://indianexpress.com/feed/": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
+  "https://indianexpress.com/feed/": 3
  }
 }
