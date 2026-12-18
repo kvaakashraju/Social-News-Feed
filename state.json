@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-news-states-weigh-legal-grounds-for-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/significant-surge-in-migration-through-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/immigration-systems-breach-exposes-high-profile-travel-documents/a-80198354?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169024",
@@ -1696,6 +1696,8 @@
    "cc4a5dec-f56a-11f1-9051-a72a34424c0f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71830302",
+   "article-71830307",
    "article-71830278",
    "article-71827913",
    "article-71830259",
@@ -1993,9 +1995,7 @@
    "article-71821798",
    "article-71826361",
    "article-71826456",
-   "article-71826226",
-   "article-71826394",
-   "article-71826372"
+   "article-71826226"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/surya-ast-punjab-cm-mast-anurag-thakurs-alcohol-jibe-at-bhagwant-mann-12481942#publisher=newsstand",
@@ -2300,6 +2300,7 @@
    "https://www.ndtv.com/world-news/trump-says-had-to-back-nvidia-ceo-jensen-huang-to-avoid-financial-crisis-12469966#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/india-to-become-global-supplier-for-sustainable-aviation-fuel-market-hardeep-singh-puri-101797580339259.html",
    "https://www.hindustantimes.com/india-news/gauri-lankesh-murder-case-11-accused-allowed-to-return-home-as-bengaluru-court-relaxes-bail-terms-101797580641102.html",
    "https://www.hindustantimes.com/india-news/india-all-out-to-nab-every-fugitive-amit-shah-after-deportation-of-jahnvi-malik-kunal-mahajan-in-rohtak-dhaba-shootout-101797580187112.html",
    "https://www.hindustantimes.com/india-news/403-their-403-ours-akhilesh-yadav-shares-update-on-samajwadi-party-congress-seat-sharing-in-up-elections-101797579573932.html",
@@ -2598,10 +2599,10 @@
    "https://www.hindustantimes.com/india-news/ncpsp-likely-to-take-a-decision-on-joining-nda-in-2-3-months-101797361350057.html",
    "https://www.hindustantimes.com/india-news/india-us-chart-new-trade-paradigm-101797381930374.html",
    "https://www.hindustantimes.com/india-news/doral-declaration-reflects-indias-priorities-on-energy-food-security-terrorism-mea-101797381759215.html",
-   "https://www.hindustantimes.com/india-news/modi-wraps-up-us-visit-heads-to-brussels-for-last-leg-of-international-tour-101797377026209.html",
-   "https://www.hindustantimes.com/india-news/cjp-founder-abhijeet-dipke-to-appear-before-mumbai-police-today-over-shivaji-park-protest-101797377248480.html"
+   "https://www.hindustantimes.com/india-news/modi-wraps-up-us-visit-heads-to-brussels-for-last-leg-of-international-tour-101797377026209.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/legal/news/airtel-took-rs-2500-for-a-fiber-connection-but-never-installed-it-himachal-consumer-court-orders-refund-with-9-interest-rs-25000-compensation-rs-10000-litigation-costs-and-cancellation-of-disputed-account/articleshow/136844023.cms",
    "https://timesofindia.indiatimes.com/india/bangladesh-pm-tarique-rahman-likely-to-visit-india-in-2027-dhaka-sends-proposals-to-modi/articleshow/136843114.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-buyout-offer-to-60000-employees-as-the-voluntary-exit-offer-deadline-ended-company-told-employees-that-you-dont-/articleshow/136843397.cms",
    "https://timesofindia.indiatimes.com/world/canada/canadian-researchers-say-israeli-spyware-firm-candiru-built-a-zero-click-tool-that-could-hack-android-phones-through-chinas-wechat-app-putting-more-than-a-billion-users-at-potential-risk-before-the-flaws-were-fixed/articleshow/136842296.cms",
@@ -2900,10 +2901,13 @@
    "https://timesofindia.indiatimes.com/world/australia/an-australian-couple-built-a-property-and-business-portfolio-worth-more-than-a30-million-a-family-dispute-has-now-led-a-judge-to-order-the-return-of-two-properties-and-a4-79-million-in-debt-rights-to-the-father/articleshow/136778390.cms",
    "https://timesofindia.indiatimes.com/science/archaeology/scientists-discover-a-new-dinosaur-species-closely-related-to-modern-birds-with-unusually-short-arms-analysis-of-247-dinosaurs-reveals-evolution-took-a-far-more-complicated-path-than-previously-thought/articleshow/136781982.cms",
    "https://timesofindia.indiatimes.com/life-style/people/inspired-by-a-japanese-book-she-set-out-to-save-traditional-rice-she-helped-30000-farmers-revive-indias-forgotten-varieties/articleshow/136787606.cms",
-   "https://timesofindia.indiatimes.com/india/bengal-mine-blast-8-teams-part-of-rescue-ops-on-day-5-44-workers-still-trapped-key-developments/articleshow/136808705.cms",
-   "https://timesofindia.indiatimes.com/legal/news/customer-bought-a-new-rs-25000-lg-refrigerator-from-vijay-sales-found-a-dent-on-unpacking-and-waited-years-for-a-solution-after-lg-offered-to-replace-only-the-door-delhi-consumer-forum-ordered-a-full-refund-and-rs-15000-compensation-from-the-company-and-retailer/articleshow/136809156.cms"
+   "https://timesofindia.indiatimes.com/india/bengal-mine-blast-8-teams-part-of-rescue-ops-on-day-5-44-workers-still-trapped-key-developments/articleshow/136808705.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/politics-and-nation/winter-session-of-parliament-starts-december-21-behind-the-6-bills-proposed-on-banking-reforms-gst-and-anti-doping/articleshow/136843352.cms",
+   "https://economictimes.indiatimes.com/news/india/i-am-dying-to-come-back-lalit-modi-says-his-heart-belongs-to-india-hopes-to-visit-every-month-from-2027/articleshow/136843693.cms",
+   "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-chinese-refiners-seek-to-loosen-terms-in-gulf-oil-contracts/articleshow/136843824.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-indias-maiden-flight-takes-off-on-fuel-made-from-used-cooking-oil-saf-green-fuel-flights-ioc-shares/articleshow/136843745.cms",
    "https://economictimes.indiatimes.com/news/new-updates/psl-karachi-kings-owner-salman-iqbal-faces-rape-sexual-assault-allegations-in-las-vegas-woman-allege-pakistan-media-tycoon-grabbed-and-bite-her-chest/articleshow/136843227.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/bridge-longer-than-bengaluru-mysuru-distance-worlds-longest-bridge-is-164-8-km-long-stretches-across-rivers-and-took-just-four-years-to-build/articleshow/136843353.cms",
    "https://economictimes.indiatimes.com/news/defence/india-plans-drone-manufacturing-hub-to-reduce-china-reliance/articleshow/136843398.cms",
@@ -3199,11 +3203,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/us-china-strike-surprise-semiconductor-cooperation-deal-in-trump-xi-talks/articleshow/136778215.cms",
    "https://economictimes.indiatimes.com/industry/media/entertainment/ed-conducts-searches-at-17-premises-linked-to-essel-group-subhash-chandra-delhi-mumbai/articleshow/136777935.cms",
    "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/rs-45-lakh-homes-the-price-bracket-that-exposes-indian-realtys-changing-reality-real-estate-homebuyers-housing-prices-property-market/articleshow/136777358.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-imposes-86/km-anti-dumping-duty-on-chinese-copper-data-cables-for-five-years/articleshow/136769628.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/smart-sips-allow-you-to-buy-more-automatically-when-markets-fall-is-it-always-rewarding-and-should-you-go-for-it/articleshow/136777718.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/el-nino-imd-provides-latest-update-predicts-warmer-winters-and-long-summer-heatwaves-but-normal-monsoon/articleshow/136777507.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/sanjay-malhotra-the-rbi-governor-rewriting-indias-monetary-and-regulatory-playbook/articleshow/136769664.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/creditaccess-grameen-shares-drop-4-after-interim-q3-business-update-what-went-wrong-in-its-maharashtra-market/articleshow/136777575.cms"
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-imposes-86/km-anti-dumping-duty-on-chinese-copper-data-cables-for-five-years/articleshow/136769628.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/lakshmi-venu-venu-srinivasan-tvs-family-dispute-11797570694661.html",
@@ -3785,6 +3785,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o#0",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo#12",
    "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#2",
    "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo#2",
    "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o#4",
@@ -4082,9 +4084,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo#10",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cr3eglljlvkdo#12",
    "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo#6",
-   "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo#12",
-   "https://www.bbc.co.uk/sport/motorsport/articles/cq9vwxgyvgrwo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o#12"
+   "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo#12"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71830261",
@@ -4389,6 +4389,8 @@
    "article-71814506"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
+   "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
    "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
    "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
    "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
@@ -6153,6 +6155,8 @@
    "https://indianexpress.com/?post_type=article&p=11009365"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html",
+   "https://www.business-standard.com/industry/auto/mercedes-benz-india-cuts-imported-models-prices-by-up-to-65-lakh-126121800398_1.html",
    "https://www.business-standard.com/markets/news/gold-loan-margin-call-use-savings-or-borrow-elsewhere-126121800425_1.html",
    "https://www.business-standard.com/industry/aviation/air-india-launches-int-l-flight-powered-with-indigenous-sustainable-atf-126121800400_1.html",
    "https://www.business-standard.com/india-news/sc-agrees-to-hear-plea-challenging-ugc-panel-s-terms-on-equity-regulations-126121800368_1.html",
@@ -6450,9 +6454,7 @@
    "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601485_1.html",
    "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html",
    "https://www.business-standard.com/industry/agriculture/dap-sales-rise-13-in-november-2026-as-overall-fertiliser-sales-fall-10-126121601393_1.html",
-   "https://www.business-standard.com/finance/news/nexus-select-trust-secures-1-080-cr-loan-from-domestic-bank-for-15-years-126121601384_1.html",
-   "https://www.business-standard.com/economy/news/fm-calls-for-global-expansion-of-indian-audit-firms-flags-consolidation-126121601376_1.html",
-   "https://www.business-standard.com/economy/news/india-secures-higher-steel-export-quota-under-eu-fta-opens-talks-on-cbam-126121601375_1.html"
+   "https://www.business-standard.com/finance/news/nexus-select-trust-secures-1-080-cr-loan-from-domestic-bank-for-15-years-126121601384_1.html"
   ]
  },
  "fails": {
@@ -6460,6 +6462,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 5
+  "https://indianexpress.com/feed/": 6,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
