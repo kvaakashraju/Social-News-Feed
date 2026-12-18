@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797599783",
+   "https://www.aljazeera.com/?t=1797604011",
+   "https://www.aljazeera.com/?t=1797604259",
+   "https://www.aljazeera.com/?t=1797576730",
    "https://www.aljazeera.com/?t=1797603038",
    "https://www.aljazeera.com/?t=1797603441",
    "https://www.aljazeera.com/?t=1797601983",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1797343063",
    "https://www.aljazeera.com/?t=1797341645",
    "https://www.aljazeera.com/?t=1797330524",
-   "https://www.aljazeera.com/?t=1797335706",
-   "https://www.aljazeera.com/?t=1797323901",
-   "https://www.aljazeera.com/?t=1797330278",
-   "https://www.aljazeera.com/?t=1797328964",
-   "https://www.aljazeera.com/?t=1797332288"
+   "https://www.aljazeera.com/?t=1797335706"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#0",
@@ -997,6 +997,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
    "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
    "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
    "https://www.theguardian.com/media/2026/dec/18/union-accuses-ministers-of-going-back-on-plan-to-give-bbc-staff-place-on-the-board",
@@ -1295,8 +1296,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
    "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
    "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
-   "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-   "https://www.theguardian.com/society/2026/dec/15/letting-children-taste-alcohol-greater-risk-unsupervised-drinking-later-study"
+   "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
@@ -1399,6 +1399,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "1b35b28e-faee-11f1-bb67-9fe698a6ad11",
+   "23163512-fad7-11f1-877c-67a16a7f442b",
    "da205816-f882-11f1-8598-836f2dad0c7d",
    "77b34372-f883-11f1-a7b7-07c1a82d51a3",
    "7f80d2ca-faec-11f1-8ad0-39ecd55f96ae",
@@ -1696,11 +1698,20 @@
    "bfff30b6-f5f2-11f1-929f-3b3bf8a70904",
    "c7586624-f5d0-11f1-9610-af5255ef42a8",
    "ccdf15d6-f5ab-11f1-8c48-bb713129fac3",
-   "1ca76252-f5a8-11f1-8dad-9f304d07ce16",
-   "5fc4c934-f59f-11f1-acc1-7baa8051bc79",
-   "17ae099a-f594-11f1-82e5-b100344de5af"
+   "1ca76252-f5a8-11f1-8dad-9f304d07ce16"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831906",
+   "article-71831861",
+   "article-71831904",
+   "article-71831759",
+   "article-71831757",
+   "article-71831965",
+   "article-71831246",
+   "article-71831933",
+   "article-71831693",
+   "article-71830943",
+   "article-71831594",
    "article-71831840",
    "article-71831642",
    "article-71831589",
@@ -1989,20 +2000,14 @@
    "article-71827341",
    "article-71827680",
    "article-71827853",
-   "article-71827593",
-   "article-71827689",
-   "article-71827516",
-   "article-71828001",
-   "article-71827466",
-   "article-71827929",
-   "article-71827659",
-   "article-71827383",
-   "article-71827835",
-   "article-71827824",
-   "article-71827538",
-   "article-71827860"
+   "article-71827593"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/the-treasury-was-empty-when-we-came-to-power-punjab-s-finance-minister-on-state-s-debt-levels-12483575#publisher=newsstand",
+   "https://www.ndtv.com/india-news/additional-solicitor-general-km-nataraj-recommended-as-supreme-court-judge-12484068#publisher=newsstand",
+   "https://www.ndtv.com/world-news/israels-gadi-eisenkot-calls-pm-narendra-modi-vows-to-deepen-ties-push-trade-deal-12483933#publisher=newsstand",
+   "https://www.ndtv.com/india-news/person-responsible-for-this-must-resign-actor-ramya-protests-over-elephants-death-12483969#publisher=newsstand",
+   "https://www.ndtv.com/india-news/aaps-biggest-threat-in-punjab-is-its-own-overconfidence-says-political-strategist-naresh-arora-12483282#publisher=newsstand",
    "https://www.ndtv.com/india-news/im-not-captain-but-a-common-man-ravneet-bittu-rules-out-congress-return-12483896#publisher=newsstand",
    "https://www.ndtv.com/india-news/bombay-high-court-bars-ai-tools-from-cloning-singer-shreya-ghoshals-voice-its-her-livelihood-12483750#publisher=newsstand",
    "https://www.ndtv.com/india-news/row-over-alleged-human-egg-procurement-racket-intensifies-in-telangana-oocyte-k-chandrashekar-rao-ktr-brs-12483744#publisher=newsstand",
@@ -2297,14 +2302,12 @@
    "https://www.ndtv.com/india-news/swiggy-adds-1-billion-in-a-week-but-can-it-turn-its-fortunes-around-12471291#publisher=newsstand",
    "https://www.ndtv.com/world-news/frustrated-with-trump-canada-and-mexico-turn-to-each-other-12471312#publisher=newsstand",
    "https://www.ndtv.com/india-news/jammu-and-kashmir-woman-called-for-job-interview-at-5-star-delhi-hotel-then-raped-12471214#publisher=newsstand",
-   "https://www.ndtv.com/delhi-news/delhi-records-coldest-morning-of-season-at-5-2-degrees-celsius-12470747#publisher=newsstand",
-   "https://www.ndtv.com/india-news/voting-for-12-up-legislative-council-seats-to-be-held-on-january-7-12470854#publisher=newsstand",
-   "https://www.ndtv.com/bangalore-news/techie-attacked-with-stone-rod-for-asking-driver-to-clear-road-in-bengaluru-12471091#publisher=newsstand",
-   "https://www.ndtv.com/world-news/world-leaders-look-past-donald-trump-at-g20-summit-that-put-him-at-centre-12471043#publisher=newsstand",
-   "https://www.ndtv.com/business-news/india-eu-deal-from-german-cars-italian-pasta-swiss-chocolates-what-gets-cheaper-12470813#publisher=newsstand",
-   "https://www.ndtv.com/world-news/pm-modi-belgium-visit-geopolitical-shifts-bring-india-eu-closer-trade-pact-marks-new-strategic-chapter-in-brussels-12470988#publisher=newsstand"
+   "https://www.ndtv.com/delhi-news/delhi-records-coldest-morning-of-season-at-5-2-degrees-celsius-12470747#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/sc-says-full-toll-cannot-be-charged-on-incomplete-poorly-maintained-national-highways-101797606750670.html",
+   "https://www.hindustantimes.com/india-news/two-detained-over-video-calling-kullus-jiya-village-mini-pakistan-and-threatening-residents-101797601769962.html",
+   "https://www.hindustantimes.com/india-news/ahmedabad-air-india-crash-sc-to-hear-pleas-seeking-court-monitored-probe-on-january-28-101797600601724.html",
    "https://www.hindustantimes.com/india-news/piyush-goyal-allays-concerns-over-17-per-cent-us-tariffs-assures-rate-to-go-only-downward-in-future-101797598234190.html",
    "https://www.hindustantimes.com/india-news/supreme-court-allows-state-cricket-body-members-to-continue-beyond-tenure-under-lodha-reforms-101797602314573.html",
    "https://www.hindustantimes.com/india-news/congress-to-raise-chhattisgarh-tribal-unrest-electoral-process-and-inflation-in-winter-session-101797601286228.html",
@@ -2601,12 +2604,12 @@
    "https://www.hindustantimes.com/india-news/aap-alleges-irregularities-in-procurement-of-vacuum-cleaners-in-delhi-bjp-responds-101797396707449.html",
    "https://www.hindustantimes.com/india-news/india-us-trade-pact-sector-protection-competitive-edge-over-rivals-were-key-to-negotiations-101797396045382.html",
    "https://www.hindustantimes.com/india-news/file-criminal-defamation-fir-against-rahul-gandhi-chandrashekhar-azad-to-court-101797396399860.html",
-   "https://www.hindustantimes.com/india-news/delhi-govt-moves-to-clear-pending-property-registrations-after-rejigging-of-sub-registrar-offices-101797394764204.html",
-   "https://www.hindustantimes.com/india-news/gases-terribly-toxic-silkyara-fame-australian-rescuer-arnold-dix-warns-of-more-explosions-in-bengal-mine-101797392520173.html",
-   "https://www.hindustantimes.com/india-news/centre-plans-roadmap-to-strengthen-specialised-care-for-sickle-cell-disease-101797395800015.html",
-   "https://www.hindustantimes.com/india-news/modi-trump-bonhomie-replaces-india-us-friction-trade-deal-pact-g20-summit-2026-miami-101797395043118.html"
+   "https://www.hindustantimes.com/india-news/delhi-govt-moves-to-clear-pending-property-registrations-after-rejigging-of-sub-registrar-offices-101797394764204.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/have-at-least-three-children-rss-chief-mohan-bhagwat-flags-risks-of-declining-fertility-cites-israel-china-as-examples/articleshow/136855795.cms",
+   "https://timesofindia.indiatimes.com/city/agra/woman-strangles-2-year-old-nephew-dumps-body-in-pond-in-ups-aligarh-cctv-footage-leads-to-arrest/articleshow/136853144.cms",
+   "https://timesofindia.indiatimes.com/science/its-beginning-to-look-a-lot-like-christmas-in-space-nasa-releases-winter-themed-images-showing-cosmic-icicles-snow-angels/articleshow/136852049.cms",
    "https://timesofindia.indiatimes.com/defence/news/25-tejas-jets-ready-iaf-agrees-to-induct-mark-1a-fighters-with-concessions/articleshow/136855273.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/accenture-ceo-julie-sweet-on-cyber-security-deals-some-of-the-stuff-that-is-happening-right-now-is-just-urgent-we-have-got-to-help-as-we-have-/articleshow/136852996.cms",
    "https://timesofindia.indiatimes.com/india/lying-in-pool-of-blood-brother-of-ex-telangana-minister-basavaraj-saraiah-found-murdered-in-warangal/articleshow/136854486.cms",
@@ -2903,10 +2906,7 @@
    "https://timesofindia.indiatimes.com/india/a-dalit-retort-to-jinnah-row-grandmother-indiras-advice-more-top-quotes-from-rahuls-up-rally/articleshow/136819530.cms",
    "https://timesofindia.indiatimes.com/city/kolkata/differently-abled-employee-dies-6rescued-in-kolkata-building-fire-blaze-affects-2-floors-housing-west-bengal-ceos-office/articleshow/136818857.cms",
    "https://timesofindia.indiatimes.com/india/burnt-to-remove-all-data-mamata-seeks-court-intervention-in-kolkata-poll-office-fire/articleshow/136819327.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-moved-to-california-in-1986-and-helped-start-a-magazine-for-immigrants-a-year-later-vandana-kumar-has-now-won-a-journalism-honour-for-her-work-spanning-nearly-four-decades/articleshow/136817664.cms",
-   "https://timesofindia.indiatimes.com/world/us/michelle-yeung-29-quit-her-250000-software-engineering-job-in-new-york-invested-200000-in-a-matcha-cafe-and-took-an-87-pay-cut-now-she-earns-33000-but-says-she-is-much-happier/articleshow/136816330.cms",
-   "https://timesofindia.indiatimes.com/world/uk/prince-harry-and-meghan-markles-archewell-charity-raised-just-over-2-million-but-spent-more-than-6-6-million-in-2025-records-2-55-million-deficit-as-donations-plunge-from-13-million/articleshow/136818560.cms",
-   "https://timesofindia.indiatimes.com/city/jaipur/rajasthan-local-body-elections-congress-wins-340-panchayat-samiti-seats-and-42-zila-parishad-seats-as-counting-continues-in-4-districts/articleshow/136817431.cms"
+   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-moved-to-california-in-1986-and-helped-start-a-magazine-for-immigrants-a-year-later-vandana-kumar-has-now-won-a-journalism-honour-for-her-work-spanning-nearly-four-decades/articleshow/136817664.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/indicators/rbi-mpc-minutes-2026-flags-wider-price-pressures-as-transport-restaurants-pass-on-input-costs-el-nio-adds-to-food-inflation-risks/articleshow/136850903.cms",
@@ -3530,6 +3530,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567596.html",
    "https://www.cricinfo.com/ci/content/story/1567583.html",
    "https://www.cricinfo.com/ci/content/story/1567579.html",
    "https://www.cricinfo.com/ci/content/story/1567575.html",
@@ -3797,6 +3798,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo#4",
+   "https://www.bbc.co.uk/sport/boxing/articles/ckx288degnqzo#12",
    "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o#0",
    "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o#1",
    "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#4",
@@ -4094,11 +4097,12 @@
    "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo#10",
    "https://www.bbc.co.uk/sport/football/articles/cwkgmjg2mlk5o#12",
    "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo#1",
-   "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po#2",
-   "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#6"
+   "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71832099",
+   "article-71832055",
+   "article-71831839",
    "article-71831776",
    "article-71831688",
    "article-71831758",
@@ -4395,12 +4399,10 @@
    "article-71817504",
    "article-71817462",
    "article-71817493",
-   "article-71817322",
-   "article-71817188",
-   "article-71738201",
-   "article-71817125"
+   "article-71817322"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
    "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached",
    "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
    "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
@@ -4647,6 +4649,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236978766",
    "https://variety.com/?p=1236977821",
    "https://variety.com/?p=1236978473",
    "https://variety.com/?p=1236978572",
@@ -4945,10 +4948,10 @@
    "https://variety.com/?p=1236973825",
    "https://variety.com/?p=1236973848",
    "https://variety.com/?p=1236973801",
-   "https://variety.com/?p=1236973809",
-   "https://variety.com/?p=1236973121"
+   "https://variety.com/?p=1236973809"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237253387",
    "https://deadline.com/?p=1237254200",
    "https://deadline.com/?p=1237254190",
    "https://deadline.com/?p=1237253797",
@@ -5247,10 +5250,10 @@
    "https://deadline.com/?p=1237249397",
    "https://deadline.com/?p=1237249390",
    "https://deadline.com/?p=1237226545",
-   "https://deadline.com/?p=1237249334",
-   "https://deadline.com/?p=1237249324"
+   "https://deadline.com/?p=1237249334"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236780029",
    "https://www.hollywoodreporter.com/?p=1236779621",
    "https://www.hollywoodreporter.com/?p=1236777569",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236777429",
@@ -5549,8 +5552,7 @@
    "https://www.hollywoodreporter.com/?p=1236774728",
    "https://www.hollywoodreporter.com/?p=1236774692",
    "https://www.hollywoodreporter.com/?p=1236774718",
-   "https://www.hollywoodreporter.com/?p=1236774664",
-   "https://www.hollywoodreporter.com/?p=1236774602"
+   "https://www.hollywoodreporter.com/?p=1236774664"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
@@ -6195,6 +6197,9 @@
    "https://indianexpress.com/?post_type=article&p=11010079"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/teradyne-robotics-opens-bengaluru-r-d-centre-as-india-s-robot-demand-rises-126121801251_1.html",
+   "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html",
+   "https://www.business-standard.com/finance/news/rbi-to-conduct-1-trillion-28-day-vrr-auction-on-monday-amid-liquidity-gap-126121801239_1.html",
    "https://www.business-standard.com/cricket/ipl/aditya-birla-led-consortium-completes-16-660-cr-acquisition-of-rcb-126121801232_1.html",
    "https://www.business-standard.com/finance/news/mpc-minutes-resilient-growth-broadening-price-pressures-drove-50-bps-hike-126121801226_1.html",
    "https://www.business-standard.com/economy/news/india-eyes-40-of-global-chip-design-workforce-200-startups-under-ism-2-0-126121801202_1.html",
@@ -6491,10 +6496,7 @@
    "https://www.business-standard.com/world-news/trump-vetoes-bill-to-compel-us-justice-dept-to-release-more-epstein-files-126121700256_1.html",
    "https://www.business-standard.com/markets/news/kwality-wall-s-share-price-jumps-4-5-as-icemaker-acquires-go-zero-at-600-cr-valuation-126121700248_1.html",
    "https://www.business-standard.com/politics/bsp-releases-second-list-of-25-candidates-for-2027-up-assembly-polls-126121700224_1.html",
-   "https://www.business-standard.com/immigration/australia-s-skilled-visas-age-qualifications-and-partner-rules-to-change-126121700235_1.html",
-   "https://www.business-standard.com/markets/news/honasa-consumer-soars-8-on-block-deal-buzz-hits-new-high-up-100-ytd-126121700219_1.html",
-   "https://www.business-standard.com/companies/news/reliance-enters-venezuela-oil-production-with-ongc-repsol-in-new-pact-126121700232_1.html",
-   "https://www.business-standard.com/markets/news/lalbaba-engineering-shares-list-at-a-strong-26-premium-over-ipo-price-126121700210_1.html"
+   "https://www.business-standard.com/immigration/australia-s-skilled-visas-age-qualifications-and-partner-rules-to-change-126121700235_1.html"
   ]
  },
  "fails": {
@@ -6502,6 +6504,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 5
+  "https://indianexpress.com/feed/": 6
  }
 }
