@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797615743",
    "https://www.aljazeera.com/?t=1797609386",
    "https://www.aljazeera.com/?t=1797619473",
    "https://www.aljazeera.com/?t=1797614368",
@@ -299,10 +300,10 @@
    "https://www.aljazeera.com/?t=1797345897",
    "https://www.aljazeera.com/?t=1797337088",
    "https://www.aljazeera.com/?t=1797350010",
-   "https://www.aljazeera.com/?t=1797350277",
-   "https://www.aljazeera.com/?t=1797343862"
+   "https://www.aljazeera.com/?t=1797350277"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#0",
    "https://www.bbc.co.uk/news/articles/c64gnge034p7o#0",
    "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo#1",
    "https://www.bbc.co.uk/news/articles/cx053352qemdo#1",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cme87k3j64w9o#1",
    "https://www.bbc.co.uk/news/articles/cw2030nv7e46o#3",
    "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#0",
-   "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#1",
-   "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go#1"
+   "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
@@ -1704,6 +1704,8 @@
    "bae4bb54-f60c-11f1-b5b2-bd6ac1c0e04a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71828085",
+   "article-71832716",
    "article-71831670",
    "article-71831547",
    "article-71832177",
@@ -2001,11 +2003,11 @@
    "article-71827615",
    "article-71827731",
    "article-71827796",
-   "article-71827801",
-   "article-71827887",
-   "article-71827900"
+   "article-71827801"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/telangana-congress-leaders-brother-basavaraju-kumaraswamy-brutally-murdered-in-warangal-12485152#publisher=newsstand",
+   "https://www.ndtv.com/world-news/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-12485119#publisher=newsstand",
    "https://www.ndtv.com/india-news/couple-living-together-as-husband-wife-sufficient-to-charge-for-dowry-death-top-court-12485060#publisher=newsstand",
    "https://www.ndtv.com/india-news/asansol-mine-west-bengal-mine-chinakuri-mine-asansol-mine-horror-exposes-human-cost-of-coal-rush-in-west-bengal-12485013#publisher=newsstand",
    "https://www.ndtv.com/world-news/uk-pm-andy-burnham-denies-rift-with-king-charles-over-house-of-lords-abolition-12485050#publisher=newsstand",
@@ -2303,9 +2305,7 @@
    "https://www.ndtv.com/india-news/where-were-you-all-these-years-j-ks-nominated-mla-girja-tikoo-slams-omar-abdullah-12472607#publisher=newsstand",
    "https://www.ndtv.com/business-news/pnb-recruitment-alert-your-dream-job-offer-could-hide-a-costly-scam-12472472#publisher=newsstand",
    "https://www.ndtv.com/business-news/personal-finance-gen-z-is-investing-earlier-but-are-young-indians-taking-too-much-risk-12472534#publisher=newsstand",
-   "https://www.ndtv.com/india-news/assam-mla-badruddin-ajmal-threatens-protest-in-delhi-over-eviction-drives-12472446#publisher=newsstand",
-   "https://www.ndtv.com/opinion/why-pak-turkeys-anti-india-agenda-at-oic-must-be-called-out-12472427#publisher=newsstand",
-   "https://www.ndtv.com/world-news/how-us-trade-deal-compares-with-canadian-pact-what-is-india-getting-12472436#publisher=newsstand"
+   "https://www.ndtv.com/india-news/assam-mla-badruddin-ajmal-threatens-protest-in-delhi-over-eviction-drives-12472446#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/nagaland-expects-centre-s-response-on-riin-by-mid-january-minister-kenye-101797620006731.html",
@@ -2912,6 +2912,7 @@
    "https://timesofindia.indiatimes.com/world/us/nvidia-chip-smuggling-row-us-expects-alleged-chinese-spy-alice-huang-to-be-indicted/articleshow/136826164.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-says-two-japan-chip-materials-companies-committed-to-investing-in-india-govt-to-call-meta-on-restrictive-policy/articleshow/136862453.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/amit-shah-meets-sharad-pawar-as-congree-ncpsp-ties-hit-new-low/articleshow/136862082.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/us-navy-security-specialists-arrested-in-1-million-cash-for-clearance-scheme-that-helped-1000-people-obtain-classified-government-jobs/articleshow/136862236.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/review-welfare-denial-to-sir-deleted-voters-supreme-court-tells-west-bengal-government/articleshow/136862073.cms",
@@ -3210,8 +3211,7 @@
    "https://economictimes.indiatimes.com/industry/auto/auto-news/wheels-of-fortune-how-bajaj-auto-turned-disruption-into-a-growth-engine/articleshow/136769175.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/virat-kohli-rises-to-no-2-in-icc-odi-rankings-after-century-against-sri-lanka-shubman-gill-retains-top-spot/articleshow/136789006.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/school-closings-today-december-16-idaho-falls-bonneville-district-93-7-other-schools-shut-wednesday-as-black-ice-hits-roads-west-michigan-snow-raises-closure-concerns/articleshow/136788658.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-vows-to-reclaim-bangladesh-on-victory-day-says-1971-victory-cannot-be-erased-amid-return-plans/articleshow/136789013.cms",
-   "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-auction-delhi-capitals-buy-sonny-baker-for-rs-24-crore-make-england-pacer-second-highest-buy-of-the-day/articleshow/136787152.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-vows-to-reclaim-bangladesh-on-victory-day-says-1971-victory-cannot-be-erased-amid-return-plans/articleshow/136789013.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels-11797621935607.html",
@@ -4965,6 +4965,9 @@
    "https://variety.com/?p=1236974028"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237254240",
+   "https://deadline.com/?p=1237254542",
+   "https://deadline.com/?p=1237248641",
    "https://deadline.com/?p=1237254368",
    "https://deadline.com/?p=1237254479",
    "https://deadline.com/?p=1237254281",
@@ -5261,12 +5264,11 @@
    "https://deadline.com/?p=1237248779",
    "https://deadline.com/?p=1237241789",
    "https://deadline.com/?p=1237248891",
-   "https://deadline.com/?p=1237249712",
-   "https://deadline.com/?p=1237248996",
-   "https://deadline.com/?p=1237249516",
-   "https://deadline.com/?p=1237249671"
+   "https://deadline.com/?p=1237249712"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236778885",
+   "https://www.hollywoodreporter.com/?p=1236773130",
    "https://www.hollywoodreporter.com/?p=1236780189",
    "https://www.hollywoodreporter.com/?p=1236553994",
    "https://www.hollywoodreporter.com/?p=1236780200",
@@ -5564,9 +5566,7 @@
    "https://www.hollywoodreporter.com/?p=1236769984",
    "https://www.hollywoodreporter.com/?p=1236773257",
    "https://www.hollywoodreporter.com/?p=1236772312",
-   "https://www.hollywoodreporter.com/?p=1236774938",
-   "https://www.hollywoodreporter.com/?p=1236774868",
-   "https://www.hollywoodreporter.com/?p=1236774887"
+   "https://www.hollywoodreporter.com/?p=1236774938"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
@@ -6519,6 +6519,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://indianexpress.com/feed/": 2
  }
 }
