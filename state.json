@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797629997",
    "https://www.aljazeera.com/?t=1797607394",
    "https://www.aljazeera.com/?t=1797629359",
    "https://www.aljazeera.com/?t=1797623466",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797359134",
    "https://www.aljazeera.com/?t=1797337155",
    "https://www.aljazeera.com/?t=1797347506",
-   "https://www.aljazeera.com/?t=1797354402",
-   "https://www.aljazeera.com/?t=1797354015"
+   "https://www.aljazeera.com/?t=1797354402"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo#0",
@@ -1001,6 +1001,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
    "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
    "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
    "https://www.theguardian.com/us-news/2026/dec/18/sea-lion-backyard-california",
@@ -1299,8 +1300,7 @@
    "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year",
    "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
    "https://www.theguardian.com/us-news/2026/dec/15/secretive-terrorism-court-deport-iraqi-man",
-   "https://www.theguardian.com/us-news/2026/dec/15/christa-pike-execution-drugs-independent-testing",
-   "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows"
+   "https://www.theguardian.com/us-news/2026/dec/15/christa-pike-execution-drugs-independent-testing"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
@@ -1706,6 +1706,7 @@
    "42539ef4-f589-11f1-9a34-0bd71be4ddae"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831490",
    "article-71831803",
    "article-71831867",
    "article-71832181",
@@ -2004,8 +2005,7 @@
    "article-71829643",
    "article-71828316",
    "article-71828210",
-   "article-71827067",
-   "article-71827433"
+   "article-71827067"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/uncle-nephew-among-three-shot-dead-in-bihar-gang-rivalry-suspected-12485218#publisher=newsstand",
@@ -3806,6 +3806,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o#1",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo#2",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo#2",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo#12",
    "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o#0",
    "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo#1",
    "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#1",
@@ -4101,11 +4105,7 @@
    "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#4",
    "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro#4",
    "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo#6",
-   "https://www.bbc.co.uk/iplayer/episode/p0kn39qw?at_mid=F0OO0IsxeY&at_campaign=The_Rise_of_Luke_Littler&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=p0kn39qw&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Rise_of_Luke_Littler&at_bbc_team=BBC#7",
-   "https://www.bbc.co.uk/sport/athletics/videos/cm894zyzz5jvo#8",
-   "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo#3",
-   "https://www.bbc.co.uk/sport/cricket/articles/cqgm3pggye71o#4",
-   "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo#6"
+   "https://www.bbc.co.uk/iplayer/episode/p0kn39qw?at_mid=F0OO0IsxeY&at_campaign=The_Rise_of_Luke_Littler&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=p0kn39qw&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Rise_of_Luke_Littler&at_bbc_team=BBC#7"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71832661",
@@ -4666,6 +4666,8 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236963939",
+   "https://variety.com/?p=1236976889",
    "https://variety.com/?p=1236977075",
    "https://variety.com/?p=1236979340",
    "https://variety.com/?p=1236978788",
@@ -4963,11 +4965,10 @@
    "https://variety.com/?p=1236974571",
    "https://variety.com/?p=1236974404",
    "https://variety.com/?p=1236974449",
-   "https://variety.com/?p=1236974423",
-   "https://variety.com/?p=1236974352",
-   "https://variety.com/?p=1236973829"
+   "https://variety.com/?p=1236974423"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237254723",
    "https://deadline.com/?p=1237253862",
    "https://deadline.com/?p=1237254272",
    "https://deadline.com/?p=1237254628",
@@ -5266,10 +5267,10 @@
    "https://deadline.com/?p=1237249818",
    "https://deadline.com/?p=1237249737",
    "https://deadline.com/?p=1237249763",
-   "https://deadline.com/?p=1237249754",
-   "https://deadline.com/?p=1237249703"
+   "https://deadline.com/?p=1237249754"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236780261",
    "https://www.hollywoodreporter.com/?p=1236780401",
    "https://www.hollywoodreporter.com/?p=1236780388",
    "https://www.hollywoodreporter.com/?p=1236780337",
@@ -5568,8 +5569,7 @@
    "https://www.hollywoodreporter.com/?p=1236774699",
    "https://www.hollywoodreporter.com/?p=1236774927",
    "https://www.hollywoodreporter.com/?p=1236775018",
-   "https://www.hollywoodreporter.com/?p=1236774980",
-   "https://www.hollywoodreporter.com/?p=1236774997"
+   "https://www.hollywoodreporter.com/?p=1236774980"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
@@ -6522,6 +6522,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://indianexpress.com/feed/": 2,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
