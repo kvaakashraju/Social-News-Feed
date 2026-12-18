@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797560464",
+   "https://www.aljazeera.com/?t=1797557825",
    "https://www.aljazeera.com/?t=1797511157",
    "https://www.aljazeera.com/?t=1797547524",
    "https://www.aljazeera.com/?t=1797560840",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797295642",
    "https://www.aljazeera.com/?t=1797291681",
    "https://www.aljazeera.com/?t=1797294516",
-   "https://www.aljazeera.com/?t=1797289658",
-   "https://www.aljazeera.com/?t=1797287420",
-   "https://www.aljazeera.com/?t=1797282926"
+   "https://www.aljazeera.com/?t=1797289658"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169024",
@@ -2300,6 +2300,10 @@
    "https://www.ndtv.com/world-news/woman-91-evicted-from-home-sold-to-israeli-man-she-lived-there-for-48-years-12467264#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/amritsar-building-collapses-after-suspected-blast-on-tarn-taran-road-2-injured-101797566463062.html",
+   "https://www.hindustantimes.com/india-news/ht-interview-we-aim-to-resolve-issues-through-dialogue-constitutional-processes-chhattisgarh-tribal-development-minister-ram-vichar-netam-101797562629731.html",
+   "https://www.hindustantimes.com/india-news/kseb-gets-rs-43-62-crore-central-aid-to-set-up-236-ev-charging-stations-in-keralam-101797565684096.html",
+   "https://www.hindustantimes.com/india-news/hc-upholds-cop-s-penalty-for-failing-to-report-ambulance-movement-during-karnataka-cm-s-movement-101797565636561.html",
    "https://www.hindustantimes.com/india-news/rohtak-shooting-suspect-jahnvi-malik-brought-back-to-india-after-being-held-in-baku-101797565041580.html",
    "https://www.hindustantimes.com/india-news/congress-behind-chhattisgarh-assembly-violence-says-cm-vishnu-deo-sai-opposition-hits-back-101797563965673.html",
    "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-live-updates-death-toll-rescue-operation-west-bengal-cm-suvendu-adhikari-chinakuri-news-today-101797561110531.html",
@@ -2595,13 +2599,12 @@
    "https://www.hindustantimes.com/india-news/telangana-consents-to-centre-s-godavari-cauvery-link-project-101797334349584.html",
    "https://www.hindustantimes.com/india-news/20-increase-in-a-g-colonies-10-in-h-category-under-revised-delhi-circle-rates-full-list-101797332595234.html",
    "https://www.hindustantimes.com/india-news/el-ni-o-may-persist-till-may-normal-to-above-normal-monsoon-likely-in-2027-imd-101797332669466.html",
-   "https://www.hindustantimes.com/india-news/delhis-sex-ratio-at-birth-rises-to-929-in-2025-remains-below-2020-level-report-101797330722481.html",
-   "https://www.hindustantimes.com/india-news/promised-crackdown-on-gangsters-got-sidhu-moose-wala-killed-rahul-gandhi-slams-punjabs-aap-govt-101797330618508.html",
-   "https://www.hindustantimes.com/india-news/imd-warns-of-dense-fog-over-punjab-other-parts-of-north-india-likely-to-persist-till-saturday-101797330541433.html",
-   "https://www.hindustantimes.com/india-news/delhi-circle-rates-explained-how-they-work-why-they-are-being-revised-after-12-years-101797329907934.html",
-   "https://www.hindustantimes.com/india-news/bent-tracks-wrecked-machinery-toxic-gases-rescuers-describe-destruction-inside-bengal-mine-101797329668818.html"
+   "https://www.hindustantimes.com/india-news/delhis-sex-ratio-at-birth-rises-to-929-in-2025-remains-below-2020-level-report-101797330722481.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/ed-raids-residences-of-several-aap-leaders-in-punjab-party-claims-political-vendetta-ahead-of-2027-polls/articleshow/136838891.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/kieron-pollard-officially-ends-playing-career-with-heartfelt-note-i-could-never-have-imagined/articleshow/136838697.cms",
+   "https://timesofindia.indiatimes.com/legal/news/69-year-old-passenger-denied-senior-citizen-concession-by-bus-conductor-charged-rs-70-extra-consumer-court-orders-state-bus-service-to-refund-money-pay-rs-10000-compensation-and-rs-5000-legal-costs-within-45-days/articleshow/136838779.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/watch-suspected-houthi-attack-sets-tanker-ablaze-off-djibouti-2-indians-missing/articleshow/136838715.cms",
    "https://timesofindia.indiatimes.com/world/us/a-washington-couple-moved-to-a-rural-valley-in-1981-to-start-a-ranch-with-just-seven-cows-and-two-calves-45-years-later-their-son-has-fulfilled-a-promise-to-his-parents-by-permanently-protecting-406-acres/articleshow/136816030.cms",
    "https://timesofindia.indiatimes.com/life-style/people/meet-zainab-bilal-the-visually-impaired-srinagar-girl-who-scored-475-out-of-500-in-cbse-class-10-she-wrote-her-examination-using-a-laptop-without-a-scribe-and-scored-100-in-computer-science/articleshow/136816852.cms",
@@ -2898,10 +2901,7 @@
    "https://timesofindia.indiatimes.com/world/us/epstein-files-bill-set-to-become-us-law-without-trumps-signature/articleshow/136805396.cms",
    "https://timesofindia.indiatimes.com/world/europe/nonsense-zelenskyy-reacts-as-trump-says-putin-wants-to-end-war-but-ukraine-doesnt/articleshow/136805696.cms",
    "https://timesofindia.indiatimes.com/business/india-business/deal-deluge-india-leverages-large-market-size-growth-prospects/articleshow/136805684.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/meta-eyes-creator-sales-push-for-wa-payments/articleshow/136805645.cms",
-   "https://timesofindia.indiatimes.com/india/will-need-to-curb-misuse-of-security-cover-by-netas-sc/articleshow/136805589.cms",
-   "https://timesofindia.indiatimes.com/india/sc-refuses-to-stay-azams-conviction-in-fake-docus-case/articleshow/136805515.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-connecticut-neighbour-raised-concerns-about-flooding-and-a-new-waterfront-home-on-four-narrow-plots-appeals-judges-ruled-he-could-not-use-a-challenge-to-the-building-permit-to-overturn-an-earlier-planning-approval/articleshow/136755118.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/meta-eyes-creator-sales-push-for-wa-payments/articleshow/136805645.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/tech/technology/gccs-cut-around-10000-jobs-in-a-year-even-as-hiring-continues/articleshow/136826657.cms",
@@ -4085,6 +4085,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71829784",
    "article-71829752",
    "article-71829736",
    "article-71829717",
@@ -4383,8 +4384,7 @@
    "article-71814922",
    "article-71815080",
    "article-71815128",
-   "article-71815007",
-   "article-71815003"
+   "article-71815007"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
@@ -6147,6 +6147,8 @@
    "https://indianexpress.com/?post_type=article&p=11009156"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/anjali-labtech-ipo-opens-today-why-brokerages-recommend-subscribing-126121800126_1.html",
+   "https://www.business-standard.com/companies/news/black-box-additional-140-million-order-us-hyperscaler-texas-data-centre-126121800125_1.html",
    "https://www.business-standard.com/india-news/delhi-aqi-remains-poor-at-296-imd-warns-of-dense-fog-across-ncr-126121800119_1.html",
    "https://www.business-standard.com/india-news/pm-modi-holds-meeting-on-bengal-mine-tragedy-as-death-toll-rises-to-36-126121800094_1.html",
    "https://www.business-standard.com/world-news/alice-huang-could-face-federal-indictment-in-nvidia-scandal-us-comm-secy-126121800104_1.html",
@@ -6444,9 +6446,7 @@
    "https://www.business-standard.com/finance/personal-finance/india-has-world-s-largest-ai-talent-pool-with-729-100-professionals-cbre-126121600808_1.html",
    "https://www.business-standard.com/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html",
    "https://www.business-standard.com/health/ayush-ministry-proposes-qr-codes-on-herbal-medicine-packs-to-track-quality-126121600730_1.html",
-   "https://www.business-standard.com/technology/artificial-intelligence/india-tops-ai-talent-pool-rankings-among-15-nations-beats-us-china-cbre-126121600733_1.html",
-   "https://www.business-standard.com/markets/cryptocurrency/india-should-not-legalise-crypto-yet-says-parliamentary-panel-chief-126121600725_1.html",
-   "https://www.business-standard.com/companies/news/inoxap-expands-sail-partnership-with-new-gas-supply-deal-for-bhilai-plant-126121600754_1.html"
+   "https://www.business-standard.com/technology/artificial-intelligence/india-tops-ai-talent-pool-rankings-among-15-nations-beats-us-china-cbre-126121600733_1.html"
   ]
  },
  "fails": {
@@ -6454,6 +6454,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
