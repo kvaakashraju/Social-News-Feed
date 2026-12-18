@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797606455",
+   "https://www.aljazeera.com/?t=1797602733",
    "https://www.aljazeera.com/?t=1797599783",
    "https://www.aljazeera.com/?t=1797604011",
    "https://www.aljazeera.com/?t=1797604259",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797335823",
    "https://www.aljazeera.com/?t=1797337547",
    "https://www.aljazeera.com/?t=1797343063",
-   "https://www.aljazeera.com/?t=1797341645",
-   "https://www.aljazeera.com/?t=1797330524",
-   "https://www.aljazeera.com/?t=1797335706"
+   "https://www.aljazeera.com/?t=1797341645"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno#1",
@@ -1400,6 +1400,12 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "91ce4bb2-faf4-11f1-ab68-1f8ff025a938",
+   "3a759b84-faf6-11f1-ad1d-295a7d1d1c95",
+   "cdfd2836-faf6-11f1-a7e1-0738043cceb3",
+   "89841b00-faf7-11f1-b594-953aa5bd146a",
+   "83f311be-faf7-11f1-b6e9-57369316d16d",
+   "2572dfc4-fae9-11f1-9d48-85a3e9063c8c",
    "1b35b28e-faee-11f1-bb67-9fe698a6ad11",
    "23163512-fad7-11f1-877c-67a16a7f442b",
    "da205816-f882-11f1-8598-836f2dad0c7d",
@@ -1693,15 +1699,14 @@
    "06ec6368-f60c-11f1-88a7-61e1499d3ff9",
    "315f5ee4-f60b-11f1-9dd5-b3952bc82f1a",
    "80c20fe0-f60b-11f1-bb29-f998894ab10d",
-   "038722ba-f609-11f1-904f-8b6a8c31549a",
-   "5be1beb0-f605-11f1-a4ab-23451030c872",
-   "fbc9c058-f5fb-11f1-a866-49eba57a5c87",
-   "bfff30b6-f5f2-11f1-929f-3b3bf8a70904",
-   "c7586624-f5d0-11f1-9610-af5255ef42a8",
-   "ccdf15d6-f5ab-11f1-8c48-bb713129fac3",
-   "1ca76252-f5a8-11f1-8dad-9f304d07ce16"
+   "038722ba-f609-11f1-904f-8b6a8c31549a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831852",
+   "article-71832228",
+   "article-71832153",
+   "article-71832051",
+   "article-71831804",
    "article-71830905",
    "article-71831781",
    "article-71832145",
@@ -1996,12 +2001,7 @@
    "article-71828207",
    "article-71828014",
    "article-71826555",
-   "article-71827844",
-   "article-71828185",
-   "article-71827142",
-   "article-71827868",
-   "article-71827234",
-   "article-71828184"
+   "article-71827844"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/the-treasury-was-empty-when-we-came-to-power-punjab-s-finance-minister-on-state-s-debt-levels-12483575#publisher=newsstand",
@@ -2306,6 +2306,8 @@
    "https://www.ndtv.com/delhi-news/delhi-records-coldest-morning-of-season-at-5-2-degrees-celsius-12470747#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/priyadarshini-mattoo-murder-delhi-hc-seeks-centre-s-stand-on-convict-santosh-singh-s-early-release-101797608428102.html",
+   "https://www.hindustantimes.com/india-news/air-india-revises-international-flight-check-in-counter-closure-time-at-mumbai-airport-from-december-21-101797607616601.html",
    "https://www.hindustantimes.com/india-news/eight-girls-including-six-minors-go-missing-from-solan-home-while-families-were-at-local-fair-101797602905214.html",
    "https://www.hindustantimes.com/india-news/sc-says-full-toll-cannot-be-charged-on-incomplete-poorly-maintained-national-highways-101797606750670.html",
    "https://www.hindustantimes.com/india-news/two-detained-over-video-calling-kullus-jiya-village-mini-pakistan-and-threatening-residents-101797601769962.html",
@@ -2603,9 +2605,7 @@
    "https://www.hindustantimes.com/india-news/tvk-functionary-son-arrested-in-tamil-nadu-after-viral-video-shows-youth-forced-to-lick-shoes-101797397789725.html",
    "https://www.hindustantimes.com/india-news/besaharapuri-up-ministers-cryptic-warning-to-sp-akhilesh-yadav-ahead-of-congress-rally-rahul-gandhi-101797397724815.html",
    "https://www.hindustantimes.com/india-news/tcs-techie-assaulted-with-iron-rod-in-bengaluru-road-rage-3-arrested-minor-detained-police-101797397250978.html",
-   "https://www.hindustantimes.com/india-news/aap-alleges-irregularities-in-procurement-of-vacuum-cleaners-in-delhi-bjp-responds-101797396707449.html",
-   "https://www.hindustantimes.com/india-news/india-us-trade-pact-sector-protection-competitive-edge-over-rivals-were-key-to-negotiations-101797396045382.html",
-   "https://www.hindustantimes.com/india-news/file-criminal-defamation-fir-against-rahul-gandhi-chandrashekhar-azad-to-court-101797396399860.html"
+   "https://www.hindustantimes.com/india-news/aap-alleges-irregularities-in-procurement-of-vacuum-cleaners-in-delhi-bjp-responds-101797396707449.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/sports/more-sports/others/india-script-history-with-maiden-bronze-medal-at-world-squash-team-championships/articleshow/136856415.cms",
@@ -3212,6 +3212,7 @@
    "https://economictimes.indiatimes.com/news/politics-and-nation/historic-opportunity-prashant-kishor-backs-congress-move-to-end-rjd-alliance-amid-delimitation-bill-row/articleshow/136783482.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/who-is-km-nataraj-sc-collegium-recommends-additional-solicitor-general-for-elevation-as-apex-court-judge-11797606115313.html",
    "https://www.livemint.com/news/dipam-sees-rs-1-5-trillion-mobilisation-target-within-reach-despite-oil-sector-headwinds-11797592928596.html",
    "https://www.livemint.com/news/india-children-social-media-use-consultation-ncpcr-11797598743568.html",
    "https://www.livemint.com/news/trends/bengaluru-techie-exits-microsoft-via-veo-to-read-an-unreasonable-number-of-books-has-no-job-lined-up-11797599611220.html",
@@ -3510,8 +3511,7 @@
    "https://www.livemint.com/news/rbi-asks-banks-to-put-boards-in-charge-of-ai-adoption-tighten-cyber-safeguards-11796901245037.html",
    "https://www.livemint.com/news/venu-srinivasan-son-reject-mediation-tvs-family-asset-dispute-11796908152642.html",
    "https://www.livemint.com/news/india/from-farm-credit-to-legal-aid-centre-plans-to-broaden-role-of-pacs-11796900181403.html",
-   "https://www.livemint.com/news/world/why-is-the-bank-of-england-refusing-to-return-4-billion-in-venezuelan-gold-despite-the-countrys-latest-request-11796901140060.html",
-   "https://www.livemint.com/news/india/why-are-bengaluru-women-choosing-lab-grown-diamonds-for-everyday-wear-over-expensive-natural-diamond-jewellery-11796898016370.html"
+   "https://www.livemint.com/news/world/why-is-the-bank-of-england-refusing-to-return-4-billion-in-venezuelan-gold-despite-the-countrys-latest-request-11796901140060.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3800,6 +3800,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#0",
+   "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#12",
    "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o#4",
    "https://www.bbc.co.uk/iplayer/episode/m0034f4k/antonelli-origins?at_mid=GXn5Etshzw&at_campaign=Antonelli_origins_sport_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002st4f&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Antonelli_origins_sport_rail&at_bbc_team=BBC&at_creation=Antonelli_origins_sport_rail#7",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o#0",
@@ -4097,11 +4099,10 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy4dyw15zwo#6",
    "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo#1",
    "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#1",
-   "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo#2",
-   "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro#4",
-   "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o#6"
+   "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71832255",
    "article-71832191",
    "article-71832099",
    "article-71832055",
@@ -4400,8 +4401,7 @@
    "article-71817447",
    "article-71817607",
    "article-71817504",
-   "article-71817462",
-   "article-71817493"
+   "article-71817462"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
@@ -4651,6 +4651,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236978222",
    "https://variety.com/?p=1236978611",
    "https://variety.com/?p=1236978573",
    "https://variety.com/?p=1236978779",
@@ -4949,10 +4950,11 @@
    "https://variety.com/?p=1236973940",
    "https://variety.com/?p=1236972880",
    "https://variety.com/?p=1236973827",
-   "https://variety.com/?p=1236971455",
-   "https://variety.com/?p=1236973825"
+   "https://variety.com/?p=1236971455"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237254151",
+   "https://deadline.com/?p=1236391902",
    "https://deadline.com/?p=1237253387",
    "https://deadline.com/?p=1237254200",
    "https://deadline.com/?p=1237254190",
@@ -5250,9 +5252,7 @@
    "https://deadline.com/?p=1237249265",
    "https://deadline.com/?p=1237249305",
    "https://deadline.com/?p=1237249397",
-   "https://deadline.com/?p=1237249390",
-   "https://deadline.com/?p=1237226545",
-   "https://deadline.com/?p=1237249334"
+   "https://deadline.com/?p=1237249390"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236776579",
@@ -6199,6 +6199,7 @@
    "https://indianexpress.com/?post_type=article&p=11010214"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-2-31-times-as-qibs-lead-investor-demand-126121801321_1.html",
    "https://www.business-standard.com/technology/tech-news/anthropic-expands-claude-s-voice-support-to-five-more-indian-languages-126121801300_1.html",
    "https://www.business-standard.com/india-news/chinakuri-mine-rescue-resumes-after-ventilation-repairs-toll-rises-to-42-126121801298_1.html",
    "https://www.business-standard.com/markets/news/weak-discretionary-spending-points-to-a-gradual-recovery-for-indian-it-126121801295_1.html",
@@ -6497,8 +6498,7 @@
    "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
    "https://www.business-standard.com/markets/news/carlsberg-india-ipo-vs-listed-alco-bev-stocks-which-is-a-better-play-126121700284_1.html",
    "https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html",
-   "https://www.business-standard.com/content/specials/how-to-use-a-sip-calculator-to-align-monthly-investments-with-your-savings-capacity-126121100873_1.html",
-   "https://www.business-standard.com/technology/tech-news/google-releases-gemini-titanium-model-to-take-on-gpt-astra-claude-mythos-126121700286_1.html"
+   "https://www.business-standard.com/content/specials/how-to-use-a-sip-calculator-to-align-monthly-investments-with-your-savings-capacity-126121100873_1.html"
   ]
  },
  "fails": {
@@ -6506,7 +6506,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2,
-  "https://indianexpress.com/feed/": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
+  "https://indianexpress.com/feed/": 2
  }
 }
