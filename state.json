@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797592768",
+   "https://www.aljazeera.com/?t=1797600354",
    "https://www.aljazeera.com/?t=1797595221",
    "https://www.aljazeera.com/?t=1797587208",
    "https://www.aljazeera.com/?t=1797592024",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797335794",
    "https://www.aljazeera.com/?t=1796763427",
    "https://www.aljazeera.com/?t=1797322006",
-   "https://www.aljazeera.com/?t=1797330401",
-   "https://www.aljazeera.com/?t=1797327052",
-   "https://www.aljazeera.com/?t=1797333669"
+   "https://www.aljazeera.com/?t=1797330401"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ck053336011zo#1",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/sara-duterte-s-ouster-what-it-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/fda-clears-cancer-blood-test-but-survival-proof-is-missing/a-80255380?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/milwaukee-mosque-shooting-leaves-2-dead-including-suspect/a-80205992?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/milwaukee-shooting-multiple-victims-at-islamic-center/a-80205992?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169024",
@@ -1701,6 +1701,9 @@
    "24b054e4-f57c-11f1-a5da-6b989cb6cd2f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831460",
+   "article-71830415",
+   "article-71830967",
    "article-71830669",
    "article-71830828",
    "article-71831042",
@@ -1997,10 +2000,7 @@
    "article-71827482",
    "article-71827455",
    "article-71827471",
-   "article-71827095",
-   "article-71827357",
-   "article-71827075",
-   "article-71827247"
+   "article-71827095"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/man-sells-kidney-to-settle-live-in-partners-debt-in-andhra-probe-launched-12483232#publisher=newsstand",
@@ -2607,6 +2607,10 @@
    "https://www.hindustantimes.com/india-news/delhi-high-court-asks-airtel-to-preserve-call-records-of-sunjay-kapur-and-wife-priya-sachdev-101797393226326.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/rest-of-world/powerful-earthquake-of-magnitude-7-2-strikes-japan-tsunami-warning-issued/articleshow/136853549.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-detroit-womans-mother-bought-a-house-in-1968-and-the-daughter-inherited-it-in-2006-the-property-was-foreclosed-over-unpaid-taxes-in-2015-and-judges-have-now-backed-the-firm-that-bought-it-for-45000/articleshow/136852846.cms",
+   "https://timesofindia.indiatimes.com/world/us/trumps-top-aide-sets-up-europe-units-to-deny-already-approved-us-visas-report/articleshow/136853403.cms",
+   "https://timesofindia.indiatimes.com/business/international-business/irans-5-8-billion-gold-trade-how-tehran-worked-around-us-sanctions/articleshow/136847583.cms",
    "https://timesofindia.indiatimes.com/india/pm-modi-gets-phone-call-from-new-israel-pm-eisenkot-leaders-vow-to-deepen-defence-trade-ties/articleshow/136853119.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/a-period-to-assess-mohammed-siraj-in-world-cup-plans-ishan-kishan-gets-no-4-backing-as-india-continue-odi-experiments/articleshow/136852129.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/meta-engineers-who-chased-token-legend-status-will-get-a-monthly-ai-budget-from-january-cto-andrew-bosworth-had-told-them-token-usage-alone-is-not-a-measure-of-/articleshow/136846065.cms",
@@ -2902,11 +2906,7 @@
    "https://timesofindia.indiatimes.com/defence/international/us-nuclear-modernisation-hits-a-costly-hurdle-sentinel-missile-programme-swells-to-185-billion/articleshow/136814547.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/amazon-ceo-andy-jassy-confirms-that-the-company-will-exit-new-york-if-delivery-act-passed-says-we-dont-know-how-to-operate-it-is-surely-going-to-end-up-/articleshow/136815363.cms",
    "https://timesofindia.indiatimes.com/india/deeply-worrisome-mea-condemns-attack-on-shipping-vessel-after-2-indians-go-missing/articleshow/136816118.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/after-scotch-whisky-duty-cut-from-150-to-75-european-wines-to-now-get-cheaper-in-india-as-india-eu-fta-cuts-import-duties-from-150-to-20-for-wines-priced-above-10-euros-while-cheaper-wines-remain-protected-and-indian-wine-exporters-gain-duty-free-access-to-europe/articleshow/136813857.cms",
-   "https://timesofindia.indiatimes.com/india/we-get-to-know-everything-rahul-claims-congress-has-spies-inside-pms-house-cbi-ed/articleshow/136816191.cms",
-   "https://timesofindia.indiatimes.com/world/us/indian-origin-father-killed-wife-daughter-before-suicide-in-california-family-was-under-debt-3-5m-home-faced-foreclosure/articleshow/136816305.cms",
-   "https://timesofindia.indiatimes.com/science/nature/an-old-oil-and-gas-platform-site-off-louisiana-has-become-part-of-an-underwater-habitat-project-crews-have-placed-180-concrete-fish-houses-on-the-seabed-to-expand-a-reef-and-create-shelter-for-marine-life/articleshow/136787608.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-new-york-hotel-needed-space-to-expand-its-facilities-but-its-owner-chose-to-save-a-197-year-old-limestone-mansion-the-1-2-million-pound-building-was-moved-150-feet-across-a-street-and-gifted-back-to-a-church/articleshow/136788186.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/after-scotch-whisky-duty-cut-from-150-to-75-european-wines-to-now-get-cheaper-in-india-as-india-eu-fta-cuts-import-duties-from-150-to-20-for-wines-priced-above-10-euros-while-cheaper-wines-remain-protected-and-indian-wine-exporters-gain-duty-free-access-to-europe/articleshow/136813857.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/nri/latest-updates/air-india-to-deploy-a350-1000-on-delhi-london-heathrow-route-check-date-time-business-class-features/articleshow/136852947.cms",
@@ -4098,6 +4098,7 @@
    "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71831563",
    "article-71831361",
    "article-71831390",
    "article-71831385",
@@ -4396,8 +4397,7 @@
    "article-71816639",
    "article-71816896",
    "article-71816855",
-   "article-71816852",
-   "article-71816781"
+   "article-71816852"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
@@ -4947,6 +4947,7 @@
    "https://variety.com/?p=1236973655"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237254199",
    "https://deadline.com/?p=1237252994",
    "https://deadline.com/?p=1237254184",
    "https://deadline.com/?p=1237254180",
@@ -5245,8 +5246,7 @@
    "https://deadline.com/?p=1237249324",
    "https://deadline.com/?p=1237249316",
    "https://deadline.com/?p=1237249297",
-   "https://deadline.com/?p=1237249288",
-   "https://deadline.com/?p=1237249264"
+   "https://deadline.com/?p=1237249288"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236779646",
@@ -5671,6 +5671,7 @@
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-eethas-first-audience-show-on-december-2-goes-full-30-minutes-after-shraddha-kapoors-announcement/"
   ],
   "https://www.rbi.org.in/pressreleases_rss.xml": [
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
@@ -6181,6 +6182,9 @@
    "https://indianexpress.com/?post_type=article&p=11009824"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/cashfree-denies-acquisition-talks-says-it-is-focused-on-raising-capital-126121801071_1.html",
+   "https://www.business-standard.com/finance/insurance/insurance-awareness-ownership-gap-health-term-home-insurance-policybazaar-report-126121801065_1.html",
+   "https://www.business-standard.com/companies/quarterly-results/cred-narrows-fy26-operating-loss-to-159-cr-revenue-rises-to-2-846-cr-126121801056_1.html",
    "https://www.business-standard.com/companies/news/govt-to-take-up-corporate-laws-amendment-bill-during-the-winter-session-126121801046_1.html",
    "https://www.business-standard.com/industry/aviation/govt-proposes-airport-slot-shake-up-to-help-new-airlines-as-adani-plans-bid-126121801041_1.html",
    "https://www.business-standard.com/companies/news/lupin-to-sell-brazilian-subsidiary-medquimica-to-biolab-after-11-years-126121801039_1.html",
@@ -6477,10 +6481,7 @@
    "https://www.business-standard.com/world-news/us-sentinel-nuclear-missile-programme-delayed-by-5-years-cost-tops-185-bn-126121700135_1.html",
    "https://www.business-standard.com/india-news/third-accused-held-in-chinakuri-mine-blast-44-workers-feared-trapped-126121700114_1.html",
    "https://www.business-standard.com/immigration/new-zealand-fta-no-indian-visa-applications-yet-despite-new-work-pathways-126121500728_1.html",
-   "https://www.business-standard.com/markets/news/indian-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test-126121700120_1.html",
-   "https://www.business-standard.com/world-news/us-senate-passes-bill-to-ban-chinese-cars-for-15-yrs-over-security-concerns-126121700119_1.html",
-   "https://www.business-standard.com/world-news/legacy-system-was-impacted-in-cybersecurity-incident-us-justice-dept-126121700121_1.html",
-   "https://www.business-standard.com/finance/personal-finance/10-yr-returns-mid-caps-averaged-16-4-small-caps-13-7-large-caps-12-6-126121601580_1.html"
+   "https://www.business-standard.com/markets/news/indian-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test-126121700120_1.html"
   ]
  },
  "fails": {
@@ -6488,7 +6489,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 8,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
+  "https://indianexpress.com/feed/": 9,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
+  "https://www.france24.com/en/rss": 1
  }
 }
