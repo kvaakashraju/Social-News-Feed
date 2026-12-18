@@ -303,6 +303,7 @@
    "https://www.aljazeera.com/?t=1797333669"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/ck053336011zo#1",
    "https://www.bbc.co.uk/news/articles/cm7022219kl4o#0",
    "https://www.bbc.co.uk/news/articles/cq8e00j065nro#1",
    "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#0",
@@ -601,10 +602,13 @@
    "https://www.bbc.co.uk/news/articles/cmqj51yddq10o#1",
    "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo#2",
    "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo#3",
-   "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o#2",
-   "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#0"
+   "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/why-your-parking-spot-could-soon-cost-more-in-germany/a-80242520?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/is-green-flying-a-myth-or-a-real-possibility/a-79876959?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-states-vote-on-afd-ban-review/live-80260581?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf",
@@ -900,11 +904,7 @@
    "https://www.dw.com/en/ukrainian-general-among-those-killed-in-car-blast-in-kyiv/a-80200258?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-delays-budget-showdown-what-does-it-mean-for-europe-and-ukraine/a-80202489?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169024",
@@ -1701,6 +1701,8 @@
    "24b054e4-f57c-11f1-a5da-6b989cb6cd2f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831084",
+   "article-71502694",
    "article-71831033",
    "article-70198094",
    "article-71830407",
@@ -1998,9 +2000,7 @@
    "article-71827232",
    "article-71827118",
    "article-71827171",
-   "article-71827284",
-   "article-71827342",
-   "article-71827026"
+   "article-71827284"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/man-sells-kidney-to-settle-live-in-partners-debt-in-andhra-probe-launched-12483232#publisher=newsstand",
@@ -2607,6 +2607,7 @@
    "https://www.hindustantimes.com/india-news/goa-ujjwala-yojana-aid-disbursed-to-2-lakh-of-2-5-lakh-applicants-says-govt-101797393527593.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/defence/news/integrated-theatre-commands-need-joint-planning-not-more-layers-of-bureaucracy/articleshow/136852565.cms",
    "https://timesofindia.indiatimes.com/world/us/veto-corleone-the-don-loses-control-of-gop/articleshow/136851632.cms",
    "https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-conclave-2026-strategic-autonomy-must-be-backed-by-a-strong-domestic-defence-industry-says-ranjan-mathai/articleshow/136851572.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/bhavika-ahire-ira-jadhav-star-as-india-crush-bangladesh-to-reach-womens-u19-asia-cup-final/articleshow/136851789.cms",
@@ -2905,10 +2906,13 @@
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/desperate-to-get-it-sunil-gavaskar-explains-why-rohit-sharmas-place-in-team-india-should-never-be-questioned/articleshow/136814291.cms",
    "https://timesofindia.indiatimes.com/india/bridge-built-across-the-ocean-eu-chief-ursula-von-der-leyen-invokes-ramayana-to-hail-fta-with-india-video/articleshow/136814453.cms",
    "https://timesofindia.indiatimes.com/india/bengal-mine-blast-third-accused-produced-before-court-toll-rises-to-33-key-developments/articleshow/136808705.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/canada-shares-checklist-for-its-citizens-to-prepare-for-ai-doomsday-with-a-72-hour-warning/articleshow/136811613.cms",
-   "https://timesofindia.indiatimes.com/women/life-love-self/at-68-roshni-devi-sangwan-was-diagnosed-with-knee-arthritis-and-back-injuries-and-advised-to-avoid-stairs-at-70-she-can-leg-press-120-kg-and-deadlift-100-kg/articleshow/136788014.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/canada-shares-checklist-for-its-citizens-to-prepare-for-ai-doomsday-with-a-72-hour-warning/articleshow/136811613.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/india-weighs-3-6-billion-plan-to-get-airlines-buy-locally-made-smaller-jets/articleshow/136844691.cms",
+   "https://economictimes.indiatimes.com/industry/renewables/government-pauses-fresh-applications-under-pm-surya-ghar-scheme-as-1-crore-target-reached/articleshow/136851802.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/roadways/gujarats-new-expressway-will-have-2-railway-overbridges-3-flyovers-6-underpasses-in-ahmedabad-district-cms-update-on-deesa-pipavav-corridor/articleshow/136851426.cms",
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/idbi-bank-sale-rbi-conducts-due-diligence-on-fairfax-subsidiary-rs-52878-crore-deal-awaits-clearances/articleshow/136851421.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/dunkin-donuts-free-tote-bag-giveaway-how-and-when-to-get-a-free-holiday-tote-what-designs-are-available-qualifying-purchase-requirements-locations-and-more/articleshow/136850784.cms",
    "https://economictimes.indiatimes.com/news/economy/finance/india-forex-reserves-rise-3-45-billion-to-702-billion-december-11/articleshow/136850878.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/from-san-francisco-flute-player-to-31-8-billion-net-worth-anthropics-daniela-amodei-becomes-americas-richest-self-made-woman-amid-ai-doomsday-fears/articleshow/136850354.cms",
@@ -3204,11 +3208,7 @@
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/bsp-releases-first-list-of-25-candidates-constituency-in-charges-for-up-polls-2027/articleshow/136781478.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/mumbai-indians-squad-ipl-auction-2027-matheesha-pathirana-joins-mi-for-record-28-crore/articleshow/136778677.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-government-response-criticism-farmers-tariffs-data-privacy/articleshow/136776654.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/he-earned-rs-1200-as-labourer-rs-4500-as-guard-now-this-assam-man-runs-a-rs-50-lakh-per-month-food-business/articleshow/136779787.cms",
-   "https://economictimes.indiatimes.com/news/india/sc-refuses-to-urgently-list-plea-for-stay-of-release-of-netflix-documentary-on-sukesh-chandrashekhar/articleshow/136780709.cms",
-   "https://economictimes.indiatimes.com/news/sports/cricket/srh-squad-ipl-auction-2027-shai-hope-shimron-hetmyer-join-sunrisers-hyderabad/articleshow/136777894.cms",
-   "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-auction-unsold-players-list-full-list-of-unsold-players-team-wise/articleshow/136777690.cms",
-   "https://economictimes.indiatimes.com/news/sports/cricket/chennai-super-kings-full-list-of-players-bought-at-auction-ahead-of-ipl-2027/articleshow/136779487.cms"
+   "https://economictimes.indiatimes.com/news/new-updates/he-earned-rs-1200-as-labourer-rs-4500-as-guard-now-this-assam-man-runs-a-rs-50-lakh-per-month-food-business/articleshow/136779787.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/trends/kolkata-mans-unique-fruit-sandwich-business-17-years-of-selling-snacks-from-a-peti-dukaan-11797591296573.html",
@@ -3796,6 +3796,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film#13",
    "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo#1",
    "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o#4",
    "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o#12",
@@ -4094,10 +4095,12 @@
    "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c6p3eg0vp870o#1",
    "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo#2",
-   "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko#4",
-   "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo#4"
+   "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71831256",
+   "article-71831306",
+   "article-71831290",
    "article-71831248",
    "article-71831083",
    "article-71831201",
@@ -4394,10 +4397,7 @@
    "article-71816752",
    "article-71816727",
    "article-71816719",
-   "article-71816634",
-   "article-71816609",
-   "article-71816588",
-   "article-71816577"
+   "article-71816634"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
@@ -4946,6 +4946,7 @@
    "https://variety.com/?p=1236973655"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237252994",
    "https://deadline.com/?p=1237254184",
    "https://deadline.com/?p=1237254180",
    "https://deadline.com/?p=1237254147",
@@ -5244,10 +5245,10 @@
    "https://deadline.com/?p=1237249316",
    "https://deadline.com/?p=1237249297",
    "https://deadline.com/?p=1237249288",
-   "https://deadline.com/?p=1237249264",
-   "https://deadline.com/?p=1237249252"
+   "https://deadline.com/?p=1237249264"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236779646",
    "https://www.hollywoodreporter.com/?p=1236779910",
    "https://www.hollywoodreporter.com/?p=1236779972",
    "https://www.hollywoodreporter.com/?p=1236779993",
@@ -5546,8 +5547,7 @@
    "https://www.hollywoodreporter.com/?p=1236774122",
    "https://www.hollywoodreporter.com/?p=1236774632",
    "https://www.hollywoodreporter.com/?p=1236774618",
-   "https://www.hollywoodreporter.com/?p=1236774589",
-   "https://www.hollywoodreporter.com/?p=1236774517"
+   "https://www.hollywoodreporter.com/?p=1236774589"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
@@ -6179,6 +6179,8 @@
    "https://indianexpress.com/?post_type=article&p=11009824"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/banking/sa-dhan-seeks-statutory-definition-microfinance-rbi-regulation-unregulated-lenders-126121800986_1.html",
+   "https://www.business-standard.com/finance/news/rate-cut-off-the-table-for-now-monetary-policy-has-no-preset-path-rbi-126121800972_1.html",
    "https://www.business-standard.com/economy/news/mca-plans-ai-powered-mca-4-u-portal-to-ease-filings-detect-non-compliance-126121800953_1.html",
    "https://www.business-standard.com/finance/news/gen-z-outperforms-millennials-on-repayments-but-small-loans-show-stress-126121800946_1.html",
    "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html",
@@ -6476,9 +6478,7 @@
    "https://www.business-standard.com/world-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-126121700108_1.html",
    "https://www.business-standard.com/markets/news/stocks-to-watch-december-17-kwality-walls-patanjali-dodla-dairy-hg-infra-more-126121700103_1.html",
    "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-tanker-attacks-in-west-asia-revive-supply-concerns-126121700090_1.html",
-   "https://www.business-standard.com/world-news/us-issues-security-alert-for-citizens-in-west-asia-after-houthi-attack-126121700083_1.html",
-   "https://www.business-standard.com/industry/news/reliance-joins-repsol-ongc-for-7-5-bn-heavy-oil-project-in-venezuela-126121700045_1.html",
-   "https://www.business-standard.com/india-news/delhi-s-pollution-spike-aqi-climbs-to-308-ncr-cities-also-battle-bad-air-126121700102_1.html"
+   "https://www.business-standard.com/world-news/us-issues-security-alert-for-citizens-in-west-asia-after-houthi-attack-126121700083_1.html"
   ]
  },
  "fails": {
@@ -6486,7 +6486,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 5,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://indianexpress.com/feed/": 6,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
