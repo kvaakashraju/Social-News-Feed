@@ -1701,6 +1701,8 @@
    "17ae099a-f594-11f1-82e5-b100344de5af"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831840",
+   "article-71831642",
    "article-71831589",
    "article-71831056",
    "article-71831282",
@@ -1998,9 +2000,7 @@
    "article-71827835",
    "article-71827824",
    "article-71827538",
-   "article-71827860",
-   "article-71827629",
-   "article-71827918"
+   "article-71827860"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/im-not-captain-but-a-common-man-ravneet-bittu-rules-out-congress-return-12483896#publisher=newsstand",
@@ -4949,6 +4949,7 @@
    "https://variety.com/?p=1236973121"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237254200",
    "https://deadline.com/?p=1237254190",
    "https://deadline.com/?p=1237253797",
    "https://deadline.com/?p=1237254199",
@@ -5247,10 +5248,10 @@
    "https://deadline.com/?p=1237249390",
    "https://deadline.com/?p=1237226545",
    "https://deadline.com/?p=1237249334",
-   "https://deadline.com/?p=1237249324",
-   "https://deadline.com/?p=1237249316"
+   "https://deadline.com/?p=1237249324"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236779621",
    "https://www.hollywoodreporter.com/?p=1236777569",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236777429",
    "https://www.hollywoodreporter.com/?p=1236779283",
@@ -5549,8 +5550,7 @@
    "https://www.hollywoodreporter.com/?p=1236774692",
    "https://www.hollywoodreporter.com/?p=1236774718",
    "https://www.hollywoodreporter.com/?p=1236774664",
-   "https://www.hollywoodreporter.com/?p=1236774602",
-   "https://www.hollywoodreporter.com/?p=1236773636"
+   "https://www.hollywoodreporter.com/?p=1236774602"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
@@ -6502,6 +6502,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4
+  "https://indianexpress.com/feed/": 5
  }
 }
