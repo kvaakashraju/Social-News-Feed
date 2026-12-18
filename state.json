@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797585687",
+   "https://www.aljazeera.com/?t=1794835333",
    "https://www.aljazeera.com/?t=1797579126",
    "https://www.aljazeera.com/?t=1797584283",
    "https://www.aljazeera.com/?t=1797576850",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797316587",
    "https://www.aljazeera.com/?t=1797322353",
    "https://www.aljazeera.com/?t=1797246896",
-   "https://www.aljazeera.com/?t=1797320942",
-   "https://www.aljazeera.com/?t=1797266531",
-   "https://www.aljazeera.com/?t=1797319620"
+   "https://www.aljazeera.com/?t=1797320942"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po#0",
@@ -1698,6 +1698,12 @@
    "85806582-f579-11f1-8341-dfe28d9d60d2"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71829864",
+   "article-71830544",
+   "article-71830571",
+   "article-71830581",
+   "article-71830530",
+   "article-71830572",
    "article-71830537",
    "article-71830508",
    "article-71807265",
@@ -1991,13 +1997,7 @@
    "article-71826835",
    "article-71495055",
    "article-71826832",
-   "article-71825823",
-   "article-71826416",
-   "article-71826795",
-   "article-71826770",
-   "article-71826799",
-   "article-71826611",
-   "article-71826707"
+   "article-71825823"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-reconnaissance-flights-near-cuba-increased-in-2026-cuban-military-12480504#publisher=newsstand",
@@ -2302,6 +2302,9 @@
    "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/singapore-flagged-tanker-with-15-indian-seafarers-attacked-in-strait-of-hormuz-all-crew-safe-sonowal-101797585639407.html",
+   "https://www.hindustantimes.com/india-news/india-canada-will-soon-work-on-linking-upi-with-canadian-payment-system-piyush-goyal-101797586273333.html",
+   "https://www.hindustantimes.com/india-news/sc-asks-bengal-govt-to-revisit-orders-denying-welfare-benefits-to-voters-excluded-from-sir-rolls-101797586163631.html",
    "https://www.hindustantimes.com/india-news/jharkhand-minister-deepak-birua-dies-while-undergoing-treatment-at-mumbai-hospital-says-cm-soren-101797584556236.html",
    "https://www.hindustantimes.com/india-news/india-us-sign-memorandum-of-arrangement-for-mutual-submarine-rescue-support-cooperation-101797584542923.html",
    "https://www.hindustantimes.com/india-news/rbi-clarifies-no-rs-10-polymer-banknotes-have-been-issued-cautions-public-against-viral-fake-currency-video-101797582946427.html",
@@ -2598,12 +2601,15 @@
    "https://www.hindustantimes.com/india-news/chhattisgarh-govt-orders-major-police-administrative-rejig-after-assembly-siege-by-tribal-protesters-101797382090623.html",
    "https://www.hindustantimes.com/india-news/sc-no-algorithm-or-software-can-override-a-person-s-legal-rights-101797364054157.html",
    "https://www.hindustantimes.com/india-news/the-dc-insiders-who-championed-the-india-deal-101797362493982.html",
-   "https://www.hindustantimes.com/india-news/sjm-softens-stance-on-india-us-trade-deal-seeks-fine-print-101797362373247.html",
-   "https://www.hindustantimes.com/india-news/opposition-questions-prime-minister-narendra-modi-over-farm-access-russia-oil-buys-future-tariffs-101797362326540.html",
-   "https://www.hindustantimes.com/india-news/pm-modi-asks-states-ut-police-chiefs-to-emulate-ed-s-restitution-policy-101797387698339.html",
-   "https://www.hindustantimes.com/world-news/india-eu-set-to-sign-the-mother-of-all-trade-pacts-101797361293897.html"
+   "https://www.hindustantimes.com/india-news/sjm-softens-stance-on-india-us-trade-deal-seeks-fine-print-101797362373247.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-slams-japans-military-modernisation-warns-of-growing-regional-threat/articleshow/136846784.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-utah-man-challenged-his-biological-grandmothers-2020-will-but-a-court-found-his-fathers-adoption-as-a-baby-meant-he-had-no-right-to-contest-it-indiana-appeals-judges-have-refused-to-reopen-the-inheritance-case/articleshow/136846900.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/a-ship-sank-off-california-in-1953-carrying-457000-gallons-of-oil-its-wreck-was-sealed-in-2002-but-73-years-later-hundreds-of-seabirds-are-washing-ashore-covered-in-oil-again/articleshow/136845651.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/as-a-six-year-old-he-watched-his-mother-carry-water-to-thirsty-animals-in-the-shivalik-hills-fifteen-years-later-harpal-singh-pali-maintains-25-forest-waterholes-and-drives-his-own-tanker-to-refill-them/articleshow/136814554.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/burmese-python-harriet-is-being-tracked-by-conservancy-of-southwest-florida-since-january-2019-how-she-changed-scientists-idea-of-what-pythons-cannot-do-year-after-year-and-has-now-everyone-worried/articleshow/136844918.cms",
+   "https://timesofindia.indiatimes.com/education/news/others-refused-the-job-and-his-boss-warned-he-would-likely-fail-but-kerala-born-nit-surathkal-graduate-thomas-zacharia-took-it-and-went-on-to-lead-us-based-oak-ridge-national-laboratory-home-to-four-no-1-ranked-supercomputers/articleshow/136840532.cms",
    "https://timesofindia.indiatimes.com/india/spreading-lies-piyush-goyal-gives-point-by-point-rebuttal-to-rahul-gandhis-charges-over-india-us-trade-deal/articleshow/136846808.cms",
    "https://timesofindia.indiatimes.com/india/what-is-your-opinion-rahul-targets-rss-chief-says-pm-modi-wore-calfskin-shoes-during-us-trip/articleshow/136845656.cms",
    "https://timesofindia.indiatimes.com/city/bhubaneswar/an-odia-man-repays-his-entire-rs-23-lakh-vehicle-loan-but-dcb-bank-demands-another-rs-1-06-lakh-as-overdue-interest-and-refuses-to-issue-noc-consumer-commission-orders-loan-closure-interest-waiver-and-rs-15000-compensation/articleshow/136846234.cms",
@@ -2897,13 +2903,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/he-did-not-show-he-was-sad-ishan-kishan-reveals-what-impressed-him-about-siraj-during-his-absence-from-playing-xi/articleshow/136810703.cms",
    "https://timesofindia.indiatimes.com/sports/chess/caught-hiding-a-mobile-phone-new-world-chess-champion-javokhir-sindarovs-second-kirill-shevchenko-issues-public-apology/articleshow/136809596.cms",
    "https://timesofindia.indiatimes.com/india/bengal-mine-blast-rahul-gandhi-seeks-probe-toll-rises-to-33/articleshow/136808705.cms",
-   "https://timesofindia.indiatimes.com/india/chinese-bulk-carrier-sinks-in-gulf-of-aden-two-indians-among-four-missing/articleshow/136810615.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/cm-vijay-distributes-123-mahindra-scorpios-to-tamil-nadu-mlas-dmk-and-left-parties-opt-out/articleshow/136809657.cms",
-   "https://timesofindia.indiatimes.com/india/bjp-led-alliance-in-up-under-strain-nishad-party-stages-protest-over-quota-demand/articleshow/136810467.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/missiles-flying-weapons-rolling-out-kim-jong-uns-big-military-push/articleshow/136810169.cms",
-   "https://timesofindia.indiatimes.com/defence/news/india-gets-its-first-sovereign-military-ai-model-built-from-scratch-for-army-at-rs-50-crore/articleshow/136810305.cms",
-   "https://timesofindia.indiatimes.com/world/us/terrible-for-republicans-trump-vetoes-epstein-files-bill-minutes-before-deadline-house-to-challenge-it/articleshow/136809816.cms",
-   "https://timesofindia.indiatimes.com/city/ludhiana/punjab-police-constable-kills-wife-her-male-friend-with-ak-47-at-ludhiana-police-lines-quarters/articleshow/136809761.cms"
+   "https://timesofindia.indiatimes.com/india/chinese-bulk-carrier-sinks-in-gulf-of-aden-two-indians-among-four-missing/articleshow/136810615.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-250-billion-investment-commitment-over-15-years-50-billion-trade-target-by-2030/articleshow/136846482.cms",
@@ -3788,6 +3788,10 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/boxing/articles/c6n9007zy2gjo#2",
+   "https://www.bbc.co.uk/sport/cricket/videos/c60mdee4nrmzo#3",
+   "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#4",
+   "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#6",
    "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko#0",
    "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#1",
    "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#4",
@@ -4083,13 +4087,10 @@
    "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo#1",
    "https://www.bbc.co.uk/sport/darts/articles/ckgdp8722pjo#4",
    "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo#12",
-   "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#2",
-   "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o#4",
-   "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#0"
+   "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71830551",
    "article-71818577",
    "article-71830475",
    "article-71830410",
@@ -4388,8 +4389,7 @@
    "article-71815385",
    "article-71815341",
    "article-71815281",
-   "article-71815301",
-   "article-71815194"
+   "article-71815301"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
@@ -5240,6 +5240,7 @@
    "https://deadline.com/?p=1237249177"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236779993",
    "https://www.hollywoodreporter.com/?p=1236779967",
    "https://www.hollywoodreporter.com/?p=1236779736",
    "https://www.hollywoodreporter.com/?p=1236776583",
@@ -5538,8 +5539,7 @@
    "https://www.hollywoodreporter.com/?p=1236774589",
    "https://www.hollywoodreporter.com/?p=1236774517",
    "https://www.hollywoodreporter.com/?p=1236774567",
-   "https://www.hollywoodreporter.com/?p=1236774575",
-   "https://www.hollywoodreporter.com/?p=1236766115"
+   "https://www.hollywoodreporter.com/?p=1236774575"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/goldy-dhillon-claims-responsibility-for-firing-outside-guru-randhawas-punjab-residence-in-viral-instagram-story-threatens-singer-and-prem-dhillon/",
@@ -6162,6 +6162,7 @@
    "https://indianexpress.com/?post_type=article&p=11009571"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/immigration/finland-student-visas-new-language-and-family-reunion-rules-explained-126121800602_1.html",
    "https://www.business-standard.com/india-news/jpsc-jssc-exam-row-detained-students-announce-hunger-strike-unto-death-126121800498_1.html",
    "https://www.business-standard.com/content/specials/zero-forex-markup-credit-cards-for-international-payments-explained-126120300195_1.html",
    "https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html",
@@ -6460,8 +6461,7 @@
    "https://www.business-standard.com/markets/news/sebi-updates-gold-receipt-norms-svatantra-microfin-ipo-subscribed-37-126121601650_1.html",
    "https://www.business-standard.com/opinion/columns/investors-need-safeguards-when-authorities-freeze-or-transfer-securities-126121601642_1.html",
    "https://www.business-standard.com/markets/news/us-eu-trade-deals-fail-to-lift-market-sentiment-as-investors-await-details-126121601100_1.html",
-   "https://www.business-standard.com/finance/personal-finance/annual-insurance-review-plug-gaps-in-your-family-s-term-and-health-cover-126121601639_1.html",
-   "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html"
+   "https://www.business-standard.com/finance/personal-finance/annual-insurance-review-plug-gaps-in-your-family-s-term-and-health-cover-126121601639_1.html"
   ]
  },
  "fails": {
@@ -6469,7 +6469,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
-  "https://indianexpress.com/feed/": 3
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 8,
+  "https://indianexpress.com/feed/": 4
  }
 }
