@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797511157",
    "https://www.aljazeera.com/?t=1797547524",
    "https://www.aljazeera.com/?t=1797560840",
    "https://www.aljazeera.com/?t=1797549512",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797294516",
    "https://www.aljazeera.com/?t=1797289658",
    "https://www.aljazeera.com/?t=1797287420",
-   "https://www.aljazeera.com/?t=1797282926",
-   "https://www.aljazeera.com/?t=1797261403"
+   "https://www.aljazeera.com/?t=1797282926"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go#0",
@@ -1696,6 +1696,7 @@
    "a64248d0-f56f-11f1-8c12-75dac6482d2e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71826406",
    "article-71829706",
    "article-71825419",
    "article-71829675",
@@ -1994,8 +1995,7 @@
    "article-71820747",
    "article-71825524",
    "article-71823590",
-   "article-71820733",
-   "article-71825466"
+   "article-71820733"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/over-800-meghalaya-schools-without-electricity-despite-94-literacy-rate-12480716#publisher=newsstand",
@@ -2602,6 +2602,10 @@
    "https://www.hindustantimes.com/india-news/bhu-professor-arrested-over-allegations-of-sexual-assault-by-student-police-101797329308126.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/kanpur/85-year-old-kanpur-woman-asks-icu-attendant-for-water-in-private-hospital-gets-slapped-and-thrown-onto-bed-cctv-footage-captures-assault/articleshow/136838178.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/mark-zuckerberg-becomes-worlds-third-richest-person-replaces-larry-page-here-are-two-things-troubling-google-investors-and-hurting-companys-stock/articleshow/136838311.cms",
+   "https://timesofindia.indiatimes.com/city/bengaluru/in-bengaluru-authorities-claimed-five-star-lalit-ashok-hotel-charged-rs-354-for-750ml-mineral-water-bottle-with-rs-200-mrp-3-years-later-karnataka-hc-quashes-proceedings-says-hotels-can-charge-above-printed-mrp/articleshow/136837788.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/engineers-researchers-and-professors-of-americas-top-universities-and-companies-send-open-letter-to-us-lawmakers-say-reject-the-bill-that-makes-kyc-compulsory-on-github-and-hugging-face-to-download-/articleshow/136838220.cms",
    "https://timesofindia.indiatimes.com/india/bengal-mine-disaster-unlisted-miners-secondary-blast-fears-delays-in-dna-testing-top-developments/articleshow/136837775.cms",
    "https://timesofindia.indiatimes.com/india/will-take-countrys-economy-to-new-heights-pm-modi-hails-trade-deals-with-eu-canada-us/articleshow/136837605.cms",
    "https://timesofindia.indiatimes.com/india/pm-modi-returns-to-delhi-after-4-nation-tour-inking-of-historic-us-eu-trade-deals-grand-welcome-cancelled-over-bengal-mine-tragedy/articleshow/136837396.cms",
@@ -2897,11 +2901,7 @@
    "https://timesofindia.indiatimes.com/india/us-court-issues-summonses-to-modi-shah-in-sfj-backed-civil-suit/articleshow/136805091.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-jersey-couple-started-a-small-christmas-display-outside-their-home-in-2018-and-eventually-won-50000-on-a-television-show-they-have-now-expanded-into-their-backyard-with-around-75-animated-figures-across-the-property/articleshow/136782146.cms",
    "https://timesofindia.indiatimes.com/science/nature/coal-mining-left-a-stretch-of-land-in-iowa-with-dangerous-slopes-and-poor-quality-ponds-a-nearly-4-million-reclamation-project-has-reshaped-the-terrain-restored-wetlands-and-reopened-the-277-acre-wildlife-area/articleshow/136788527.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/children-will-never-forgive-their-parents-shilpa-shetty-says-parents-should-not-make-relationship-decisions-for-their-children-explains-when-they-should-step-in/articleshow/136781716.cms",
-   "https://timesofindia.indiatimes.com/india/rahul-resistance-is-taking-off-and-we-will-encourage-this/articleshow/136804534.cms",
-   "https://timesofindia.indiatimes.com/world/canada/a-canadian-father-entrusted-his-finances-to-his-son-after-a-road-accident-within-months-a-bank-account-holding-more-than-ca270000-was-down-to-84-cents-and-a-court-ordered-the-son-to-repay-ca281431/articleshow/136777970.cms",
-   "https://timesofindia.indiatimes.com/science/wildlife/a-colorado-scientist-collected-a-tiny-animal-in-the-mountains-in-2012-and-noticed-its-unusual-skull-14-years-later-her-team-has-identified-the-first-new-us-land-mammal-found-from-newly-collected-specimens-since-1938/articleshow/136781206.cms",
-   "https://timesofindia.indiatimes.com/science/wildlife/killing-a-snake-in-your-garden-may-not-make-you-safe-scientists-warn-because-its-nerves-can-keep-firing-after-death-and-a-cut-off-snake-head-has-been-known-to-bite-and-inject-venom-long-after-it-was-severed/articleshow/136794223.cms"
+   "https://timesofindia.indiatimes.com/life-style/parenting/moments/children-will-never-forgive-their-parents-shilpa-shetty-says-parents-should-not-make-relationship-decisions-for-their-children-explains-when-they-should-step-in/articleshow/136781716.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms",
@@ -4085,6 +4085,8 @@
    "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71829736",
+   "article-71829717",
    "article-71829701",
    "article-71829698",
    "article-71829687",
@@ -4382,9 +4384,7 @@
    "article-71815128",
    "article-71815007",
    "article-71815003",
-   "article-71814589",
-   "article-71814708",
-   "article-71814362"
+   "article-71814589"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
@@ -4627,6 +4627,8 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?post_type=pmc_list&p=1236389738",
+   "https://variety.com/?p=1236976074",
    "https://variety.com/?p=1236978217",
    "https://variety.com/?p=1236978610",
    "https://variety.com/?post_type=pmc_list&p=1236976063",
@@ -4924,11 +4926,10 @@
    "https://variety.com/?p=1236973698",
    "https://variety.com/?p=1236973614",
    "https://variety.com/?p=1236973675",
-   "https://variety.com/?p=1236973732",
-   "https://variety.com/?p=1236973672",
-   "https://variety.com/?p=1236973659"
+   "https://variety.com/?p=1236973732"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237253957",
    "https://deadline.com/?p=1237253935",
    "https://deadline.com/?p=1237253898",
    "https://deadline.com/?p=1237252656",
@@ -5227,8 +5228,7 @@
    "https://deadline.com/?p=1237249142",
    "https://deadline.com/?p=1237249170",
    "https://deadline.com/?p=1237249137",
-   "https://deadline.com/?p=1237249119",
-   "https://deadline.com/?p=1237249099"
+   "https://deadline.com/?p=1237249119"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236779736",
@@ -5648,6 +5648,7 @@
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-eethas-first-audience-show-on-december-2-goes-full-30-minutes-after-shraddha-kapoors-announcement/"
   ],
   "https://www.rbi.org.in/pressreleases_rss.xml": [
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
@@ -6146,6 +6147,8 @@
    "https://indianexpress.com/?post_type=article&p=11009156"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/trade-deals-with-us-eu-canada-will-propel-economy-to-new-heights-pm-modi-126121800071_1.html",
+   "https://www.business-standard.com/markets/news/eight-ipos-vie-for-investor-money-analysts-pick-carlsberg-as-top-choice-126121800093_1.html",
    "https://www.business-standard.com/world-news/trump-downplays-prospects-of-us-china-adopting-joint-ai-guardrails-126121800092_1.html",
    "https://www.business-standard.com/companies/news/adani-group-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-126121800082_1.html",
    "https://www.business-standard.com/world-news/nvidia-faces-big-fines-if-vetting-fell-short-says-us-commerce-secy-126121800087_1.html",
@@ -6443,15 +6446,14 @@
    "https://www.business-standard.com/education/news/centre-skill-task-forces-guide-new-courses-iits-iims-126121600752_1.html",
    "https://www.business-standard.com/cricket/ipl/ipl-2027-siddharth-joon-most-expensive-uncapped-player-lsg-rs-19-75-crore-126121600748_1.html",
    "https://www.business-standard.com/industry/news/emergent-ai-platform-report-six-in-ten-builders-aim-to-monetise-projects-126121600737_1.html",
-   "https://www.business-standard.com/companies/news/tata-motors-pv-plans-rs-4000-crore-sanand-investment-capacity-expansion-126121600731_1.html",
-   "https://www.business-standard.com/external-affairs-defence-security/news/india-eu-fta-explained-key-gains-tariff-cuts-and-sectors-in-focus-126121600611_1.html",
-   "https://www.business-standard.com/markets/news/jai-balaji-inds-jumps-21-on-10k-cr-mou-with-maha-govt-for-steel-plant-126121600688_1.html"
+   "https://www.business-standard.com/companies/news/tata-motors-pv-plans-rs-4000-crore-sanand-investment-capacity-expansion-126121600731_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
