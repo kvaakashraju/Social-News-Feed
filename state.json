@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1796811055",
+   "https://www.aljazeera.com/?t=1797444349",
    "https://www.aljazeera.com/?t=1797565678",
    "https://www.aljazeera.com/?t=1797560464",
    "https://www.aljazeera.com/?t=1797557825",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797289370",
    "https://www.aljazeera.com/?t=1797297944",
    "https://www.aljazeera.com/?t=1797283511",
-   "https://www.aljazeera.com/?t=1797295642",
-   "https://www.aljazeera.com/?t=1797291681",
-   "https://www.aljazeera.com/?t=1797294516"
+   "https://www.aljazeera.com/?t=1797295642"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go#0",
@@ -997,6 +997,11 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+   "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+   "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+   "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+   "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
    "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
    "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
    "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
@@ -1291,12 +1296,7 @@
    "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak",
    "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
    "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-   "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-   "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
-   "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-   "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
-   "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
-   "https://www.theguardian.com/us-news/2026/dec/14/ivanka-trump-united-nations"
+   "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
@@ -1696,6 +1696,8 @@
    "2fe35f08-f56f-11f1-ba42-ef57a7e72c4a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71829860",
+   "article-71829870",
    "article-71829846",
    "article-71829807",
    "article-71818436",
@@ -1993,9 +1995,7 @@
    "article-71825729",
    "article-71825726",
    "article-71825606",
-   "article-71825648",
-   "article-71825660",
-   "article-71822794"
+   "article-71825648"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/daniela-amodei-anthropic-richest-women-ai-boom-new-billionaire-queen-12481142#publisher=newsstand",
@@ -2300,6 +2300,8 @@
    "https://www.ndtv.com/india-news/bullets-fired-outside-producer-ekta-kapoors-balaji-telefilms-office-in-mumbai-lawrence-bishnoi-gang-takes-responsibility-12468721#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/shots-fired-at-singer-guru-randhawa-house-in-punjab-s-gurdaspur-101797568863035.html",
+   "https://www.hindustantimes.com/india-news/congress-ncpsp-sharad-pawar-rahul-gandhi-delimitation-maharashtra-news-101797568623498.html",
    "https://www.hindustantimes.com/india-news/rift-between-congress-ncp-sp-over-delimitation-vote-stance-puts-mva-future-in-doubt-101797567397266.html",
    "https://www.hindustantimes.com/india-news/woman-deploys-bouncers-to-prevent-husband-from-meeting-daughter-bombay-hc-issues-contempt-notice-101797567677220.html",
    "https://www.hindustantimes.com/india-news/amritsar-building-collapses-after-suspected-blast-on-tarn-taran-road-2-injured-101797566463062.html",
@@ -2597,11 +2599,10 @@
    "https://www.hindustantimes.com/india-news/delhi-zoo-s-63-animal-escape-incidents-in-15-years-from-tigress-to-crocodiles-101797334047445.html",
    "https://www.hindustantimes.com/india-news/maharashtra-govt-announces-57-757-crore-drought-relief-package-for-farmers-101797337169312.html",
    "https://www.hindustantimes.com/india-news/cannot-shall-not-will-not-be-tolerated-sc-pulls-up-tamil-nadu-on-deepathoon-order-101797335129114.html",
-   "https://www.hindustantimes.com/india-news/chhattisgarh-assembly-premises-vandalised-amid-massive-protests-by-tribal-groups-in-raipur-101797333585333.html",
-   "https://www.hindustantimes.com/india-news/telangana-consents-to-centre-s-godavari-cauvery-link-project-101797334349584.html",
-   "https://www.hindustantimes.com/india-news/20-increase-in-a-g-colonies-10-in-h-category-under-revised-delhi-circle-rates-full-list-101797332595234.html"
+   "https://www.hindustantimes.com/india-news/chhattisgarh-assembly-premises-vandalised-amid-massive-protests-by-tribal-groups-in-raipur-101797333585333.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/khisiyani-billi-kirti-azads-fresh-remark-amid-war-of-words-with-mahua-moitra/articleshow/136839283.cms",
    "https://timesofindia.indiatimes.com/city/amritsar/shots-fired-at-singer-guru-randhawas-home-in-punjab/articleshow/136839465.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/pheku-super-league-rajasthan-royals-brutal-psl-jibe-sets-social-media-buzzing/articleshow/136838963.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/new-york-passes-bill-that-amazon-said-will-make-it-exit-the-city-and-cut-thousands-of-jobs/articleshow/136839083.cms",
@@ -2900,10 +2901,14 @@
    "https://timesofindia.indiatimes.com/world/us/in-1976-gary-price-bought-272-acres-of-texas-farmland-and-later-expanded-his-ranch-by-acquiring-18-surrounding-properties-five-decades-later-his-family-has-permanently-protected-1450-acres-from-development/articleshow/136795669.cms",
    "https://timesofindia.indiatimes.com/life-style/people/meet-bikram-gouda-a-postgraduate-from-odishas-ganjam-who-took-the-forbidden-rice-all-the-way-to-chicago-after-spotting-its-potential-as-a-high-value-crop-exporting-7-tonnes-of-the-superfood/articleshow/136783410.cms",
    "https://timesofindia.indiatimes.com/world/us/a-former-dla-piper-lawyer-said-she-was-fired-less-than-a-week-after-requesting-maternity-leave-while-six-months-pregnant-a-federal-jury-has-ruled-in-the-law-firms-favour-after-a-trial/articleshow/136782443.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/first-team-ever-in-international-cricket-india-create-history-with-96-run-win-over-sri-lanka/articleshow/136806374.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/tvs-family-property-dispute-no-interim-relief-for-lakshmi-venu-she-can-be-compensated-later-saysmadras-high-court/articleshow/136798476.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/first-team-ever-in-international-cricket-india-create-history-with-96-run-win-over-sri-lanka/articleshow/136806374.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/west-bengal-mine-blast-toll-rises-to-42-as-six-more-bodies-recovered/articleshow/136839824.cms",
+   "https://economictimes.indiatimes.com/news/india/amritsar-blast-massive-explosion-rocks-tarn-taran-road-two-injured-shops-and-nearby-buildings-damaged/articleshow/136839643.cms",
+   "https://economictimes.indiatimes.com/wealth/borrow/home-loan-insurance-should-you-buy-your-banks-policy-or-a-separate-term-plan/articleshow/136839680.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/mh370-mystery-solved-researchers-claim-to-have-found-satellite-images-pointing-to-exact-crash-location-explain-why-malaysian-plane-hasnt-been-found-yet/articleshow/136838285.cms",
+   "https://economictimes.indiatimes.com/nri/latest-updates/meet-indian-origin-gaurav-srivastava-the-alleged-conman-who-inserted-himself-into-us-iran-talks/articleshow/136839380.cms",
    "https://economictimes.indiatimes.com/news/defence/us-military-plans-for-potential-operation-in-cuba-report/articleshow/136839183.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/249-kmph-is-just-warm-up-indias-real-bullet-train-plan-is-built-for-350-kmph-as-ashwini-vaishnaw-orders-engineers-to-start-designing-b35-before-first-train-hits-tracks-next-year/articleshow/136838914.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/bse-shares-rally-6-after-raising-option-transaction-charges-in-line-with-nse-motilal-elara-raise-target-price/articleshow/136838937.cms",
@@ -3198,12 +3203,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/weather-today-december-16-cold-wave-alert-in-rajasthan-dense-fog-in-delhi-ncr-rain-and-snowfall-likely-in-himachal-pradesh-check-state-wise-imd-forecast/articleshow/136775136.cms",
    "https://economictimes.indiatimes.com/news/india/pm-modi-calls-for-g20-push-on-energy-security-grid-equipment-critical-minerals-and-ai-regulation/articleshow/136767769.cms",
    "https://economictimes.indiatimes.com/news/india/asansol-coal-mine-blast-seven-bodies-recovered-rescue-operations-continue-at-the-site/articleshow/136774515.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/pakistan-balochistan-security-lapses-exposed-as-10-civilians-soldier-killed-in-pasni-violence/articleshow/136774843.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/trump-floats-oil-for-refining-deal-with-beijing-says-us-could-send-crude-to-chinese-refineries/articleshow/136770600.cms",
-   "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-bta-its-a-well-rounded-trade-deal-with-the-oval-office/articleshow/136770291.cms",
-   "https://economictimes.indiatimes.com/mf/analysis/gold-silver-etfs-opportunity-or-risk-after-price-correction/articleshow/136773510.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-the-war/articleshow/136771097.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/pakistan-balochistan-security-lapses-exposed-as-10-civilians-soldier-killed-in-pasni-violence/articleshow/136774843.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/blume-closes-2-400-crore-fund-bets-big-on-deeptech-and-ipo-exits-11797518167092.html",
@@ -5649,6 +5649,7 @@
    "https://www.bollywoodhungama.com/news/bollywood/exclusive-eethas-first-audience-show-on-december-2-goes-full-30-minutes-after-shraddha-kapoors-announcement/"
   ],
   "https://www.rbi.org.in/pressreleases_rss.xml": [
+   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213",
@@ -6148,6 +6149,7 @@
    "https://indianexpress.com/?post_type=article&p=11009156"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/pm-reviews-bengal-chinakuri-mine-rescue-five-bodies-brought-to-surface-126121800199_1.html",
    "https://www.business-standard.com/india-news/budget-2027-28-finance-ministry-seeks-detailed-financial-data-on-cpses-126121800178_1.html",
    "https://www.business-standard.com/markets/news/stellar-listing-atomberg-technologies-shares-debut-at-31-premium-126121800174_1.html",
    "https://www.business-standard.com/markets/news/options-repricing-boost-bse-shares-zoom-6-mofsl-ups-target-price-nse-hits-new-high-126121800163_1.html",
@@ -6446,8 +6448,7 @@
    "https://www.business-standard.com/india-news/online-trademark-infringement-when-can-brands-sue-to-protect-their-rights-126121600964_1.html",
    "https://www.business-standard.com/industry/news/hope-ai-investments-will-improve-profits-going-forward-l-t-cmd-126121600869_1.html",
    "https://www.business-standard.com/companies/news/indusind-bank-targets-65-retail-assets-share-by-fy30-to-boost-margins-126121600897_1.html",
-   "https://www.business-standard.com/finance/personal-finance/median-ctc-for-festive-workers-rises-12-to-22-913-e-commerce-pays-most-126121600907_1.html",
-   "https://www.business-standard.com/technology/tech-news/openai-delays-unveiling-of-its-first-ai-hardware-device-until-2027-report-126121600918_1.html"
+   "https://www.business-standard.com/finance/personal-finance/median-ctc-for-festive-workers-rises-12-to-22-913-e-commerce-pays-most-126121600907_1.html"
   ]
  },
  "fails": {
@@ -6455,7 +6456,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 7,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://indianexpress.com/feed/": 8,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
