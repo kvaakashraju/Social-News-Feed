@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797633830",
    "https://www.aljazeera.com/?t=1797623375",
    "https://www.aljazeera.com/?t=1796396021",
    "https://www.aljazeera.com/?t=1797628742",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1797362998",
    "https://www.aljazeera.com/?t=1797352804",
    "https://www.aljazeera.com/?t=1797323752",
-   "https://www.aljazeera.com/?t=1797351704",
-   "https://www.aljazeera.com/?t=1797359134"
+   "https://www.aljazeera.com/?t=1797351704"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
+   "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#1",
    "https://www.bbc.co.uk/news/articles/crkgvv488pj9o#3",
    "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#0",
    "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#3",
    "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo#2",
    "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1",
-   "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo#2",
-   "https://www.bbc.co.uk/news/videos/c61k9yw283veo#2",
-   "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o#0"
+   "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
@@ -1706,6 +1706,9 @@
    "42539ef4-f589-11f1-9a34-0bd71be4ddae"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71819018",
+   "article-71832757",
+   "article-71830863",
    "article-71829643",
    "article-71831349",
    "article-71831612",
@@ -2002,10 +2005,7 @@
    "article-71825419",
    "article-71829675",
    "article-71821337",
-   "article-71827321",
-   "article-71829658",
-   "article-71828643",
-   "article-71826881"
+   "article-71827321"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/luigi-mangione-sentenced-to-35-years-in-jail-for-killing-health-insurance-ceo-12485340#publisher=newsstand",
@@ -5270,6 +5270,8 @@
    "https://deadline.com/?p=1237249737"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236780348",
+   "https://www.hollywoodreporter.com/?p=1236780490",
    "https://www.hollywoodreporter.com/?p=1236779836",
    "https://www.hollywoodreporter.com/?p=1236779619",
    "https://www.hollywoodreporter.com/?p=1236780493",
@@ -5567,9 +5569,7 @@
    "https://www.hollywoodreporter.com/?p=1236775191",
    "https://www.hollywoodreporter.com/?p=1236775179",
    "https://www.hollywoodreporter.com/?p=1236774313",
-   "https://www.hollywoodreporter.com/?p=1236775157",
-   "https://www.hollywoodreporter.com/?p=1236775024",
-   "https://www.hollywoodreporter.com/?p=1236775130"
+   "https://www.hollywoodreporter.com/?p=1236775157"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
@@ -6522,6 +6522,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 7
+  "https://indianexpress.com/feed/": 8,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
