@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797611546",
+   "https://www.aljazeera.com/?t=1797588519",
    "https://www.aljazeera.com/?t=1797610367",
    "https://www.aljazeera.com/?t=1797606455",
    "https://www.aljazeera.com/?t=1797602733",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797345632",
    "https://www.aljazeera.com/?t=1797344128",
    "https://www.aljazeera.com/?t=1797343615",
-   "https://www.aljazeera.com/?t=1797335823",
-   "https://www.aljazeera.com/?t=1797337547",
-   "https://www.aljazeera.com/?t=1797343063"
+   "https://www.aljazeera.com/?t=1797335823"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cx053352qemdo#1",
@@ -997,6 +997,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
    "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
    "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
    "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
@@ -1295,8 +1296,7 @@
    "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
    "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
    "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
-   "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
-   "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest"
+   "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
@@ -1702,6 +1702,8 @@
    "06ec6368-f60c-11f1-88a7-61e1499d3ff9"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71832545",
+   "article-71832433",
    "article-71832023",
    "article-71832454",
    "article-71831540",
@@ -1999,9 +2001,7 @@
    "article-71827632",
    "article-71827484",
    "article-71826788",
-   "article-71827207",
-   "article-71828348",
-   "article-71828204"
+   "article-71827207"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/i-see-a-sinister-design-punjab-congress-leader-partap-bajwa-on-law-and-order-under-aap-12484506#publisher=newsstand",
@@ -2306,6 +2306,8 @@
    "https://www.ndtv.com/tamil-nadu-news/tvk-mla-gets-conditional-bail-in-woman-officer-harassment-case-12471397#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/canada-to-invest-250-billion-in-india-over-15-years-under-trade-pact-says-piyush-goyal-101797611308724.html",
+   "https://www.hindustantimes.com/india-news/maharashtra-hospital-deans-suicide-note-alleges-harassment-by-tender-lobby-calls-his-death-administrative-murder-101797606734760.html",
    "https://www.hindustantimes.com/india-news/murder-accused-who-escaped-from-hyderabad-hospital-found-hiding-in-water-tank-telangana-police-101797609624721.html",
    "https://www.hindustantimes.com/india-news/dalit-man-assaulted-for-using-public-pathway-in-up-village-4-booked-101797607692058.html",
    "https://www.hindustantimes.com/india-news/let-me-get-married-first-woman-along-with-minor-lover-kills-husband-days-after-marriage-101797603557655.html",
@@ -2603,11 +2605,14 @@
    "https://www.hindustantimes.com/india-news/lapse-of-farakka-pact-should-lead-to-full-access-of-ganga-water-to-bihar-deputy-cm-101797400660562.html",
    "https://www.hindustantimes.com/india-news/fresh-trouble-for-cjps-saurav-das-over-passport-as-chennai-office-files-affidavit-in-delhi-high-court-101797399755192.html",
    "https://www.hindustantimes.com/india-news/hc-junks-nitish-katara-murder-case-convict-vikas-yadav-parole-plea-on-health-grounds-101797399577353.html",
-   "https://www.hindustantimes.com/india-news/cjp-founder-abhijeet-dipke-appears-before-mumbai-police-summon-shivaji-park-wearing-save-farmers-tshirt-101797398911696.html",
-   "https://www.hindustantimes.com/india-news/ed-carries-out-searches-at-subhash-chandra-led-essel-group-premises-in-pmla-case-101797398800894.html",
-   "https://www.hindustantimes.com/india-news/tvk-functionary-son-arrested-in-tamil-nadu-after-viral-video-shows-youth-forced-to-lick-shoes-101797397789725.html"
+   "https://www.hindustantimes.com/india-news/cjp-founder-abhijeet-dipke-appears-before-mumbai-police-summon-shivaji-park-wearing-save-farmers-tshirt-101797398911696.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/stay-grounded-ignore-the-noise-what-lsg-bosses-told-rs-19-75-crore-ipl-recruit-siddharth-joon/articleshow/136855703.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-kansas-mother-found-the-family-car-at-an-airport-in-2023-when-she-thought-her-son-was-on-a-day-trip-she-says-it-took-proceedings-in-three-uae-courts-to-bring-him-home-nearly-four-years-later/articleshow/136857538.cms",
+   "https://timesofindia.indiatimes.com/real-estate/news/princes-sisters-say-more-than-1-million-was-improperly-diverted-from-his-estate-10-years-after-he-died-without-a-will-and-they-want-a-judge-to-remove-its-2-managers-and-order-the-money-returned/articleshow/136858342.cms",
+   "https://timesofindia.indiatimes.com/world/uk/queen-elizabeth-ii-dined-on-its-food-charlie-chaplin-was-among-its-famous-guests-now-uks-oldest-indian-restaurant-veeraswamy-faces-eviction-after-100-years-as-king-charles-crown-estate-wins-court-battle/articleshow/136857140.cms",
+   "https://timesofindia.indiatimes.com/world/uk/dont-send-me-to-prison-31-year-old-woman-with-schizophrenia-begs-uk-court-for-mercy-after-accidentally-cancelling-tv-licence-direct-debit-fined-16-plus-6-victim-surcharge/articleshow/136858208.cms",
    "https://timesofindia.indiatimes.com/business/india-business/what-india-sold-what-india-bought-decoding-the-countrys-global-trade-in-2026/articleshow/136855597.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bombay-high-court-shields-shreya-ghoshal-from-ai-voice-cloning-says-voice-is-as-personal-to-a-singer-as-her-face-and-body-and-bars-platforms-from-misusing-her-name-and-likeness/articleshow/136854813.cms",
    "https://timesofindia.indiatimes.com/sports/toisa/exclusive-you-will-not-work-anymore-how-nishad-kumars-first-world-medal-changed-his-familys-life/articleshow/136857443.cms",
@@ -2902,12 +2907,7 @@
    "https://timesofindia.indiatimes.com/sports/more-sports/others/ttfi-president-meghna-ahlawat-signed-cheques-worth-rs-20-62-lakh-despite-delhi-hc-order-formation-of-ad-hoc-panel/articleshow/136821713.cms",
    "https://timesofindia.indiatimes.com/world/uk/uk-pm-andy-burnham-moves-to-scrap-700-year-old-house-of-lords-replace-it-with-elected-senate/articleshow/136821994.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-man-left-all-his-real-estate-to-his-fiance-in-a-homemade-will-in-1990-36-years-later-a-judge-ruled-that-their-wedding-had-not-cancelled-the-document-despite-a-challenge-from-his-two-children/articleshow/136780892.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-iowa-truck-driver-earning-over-100000-a-year-agreed-to-pay-his-former-wife-2000-a-month-a-heart-attack-and-loss-of-work-forced-him-to-sell-his-truck-and-a-court-has-upheld-the-end-of-the-payments/articleshow/136821381.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-texas-man-named-his-stepson-as-his-child-in-a-1980-will-but-a-jury-found-he-had-not-been-legally-adopted-through-an-agreement-appeals-judges-upheld-an-order-for-the-estate-to-cover-406133-in-his-legal-fees/articleshow/136820567.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-still-receive-calls-from-their-children-even-after-they-become-adults-and-move-out-did-these-6-seemingly-unimportant-things-when-they-were-little/articleshow/136815673.cms",
-   "https://timesofindia.indiatimes.com/technology/aiq/how-to-use-chatgpt-skydive-for-beginners-a-step-by-step-guide/articleshow/136815073.cms",
-   "https://timesofindia.indiatimes.com/city/gurgaon/a-rs-10-paper-carry-bag-charge-has-cost-reliance-retails-trends-outlet-rs-26000-with-a-gurgaon-consumer-commission-ruling-that-charging-customers-for-carry-bags-amounts-to-an-unfair-trade-practice/articleshow/136818480.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/how-russell-wilson-and-ciaras-450-million-business-success-began-with-nike-rejecting-the-idea-and-a-clash-over-logo-ownership/articleshow/136806914.cms"
+   "https://timesofindia.indiatimes.com/world/us/an-iowa-truck-driver-earning-over-100000-a-year-agreed-to-pay-his-former-wife-2000-a-month-a-heart-attack-and-loss-of-work-forced-him-to-sell-his-truck-and-a-court-has-upheld-the-end-of-the-payments/articleshow/136821381.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-gets-rbi-nod-to-acquire-9-99-stake-in-indusind-bank/articleshow/136856206.cms",
@@ -3212,6 +3212,7 @@
    "https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-is-openais-skydive-and-how-does-it-let-chatgpt-run-your-computer/articleshow/136778532.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/trends/class-10-pass-runs-frozen-food-business-generating-rs-50-lakh-revenue-previously-worked-as-security-guard-in-bangalore-11797611585989.html",
    "https://www.livemint.com/news/india/who-is-km-nataraj-sc-collegium-recommends-additional-solicitor-general-for-elevation-as-apex-court-judge-11797606115313.html",
    "https://www.livemint.com/news/dipam-sees-rs-1-5-trillion-mobilisation-target-within-reach-despite-oil-sector-headwinds-11797592928596.html",
    "https://www.livemint.com/news/india-children-social-media-use-consultation-ncpcr-11797598743568.html",
@@ -3510,8 +3511,7 @@
    "https://www.livemint.com/news/lng-supplies-from-qatar-trickle-in-3-cargoes-expected-in-december-says-bpcl-official-11796908844981.html",
    "https://www.livemint.com/news/rbi-asks-banks-to-put-boards-in-charge-of-ai-adoption-tighten-cyber-safeguards-11796901245037.html",
    "https://www.livemint.com/news/venu-srinivasan-son-reject-mediation-tvs-family-asset-dispute-11796908152642.html",
-   "https://www.livemint.com/news/india/from-farm-credit-to-legal-aid-centre-plans-to-broaden-role-of-pacs-11796900181403.html",
-   "https://www.livemint.com/news/world/why-is-the-bank-of-england-refusing-to-return-4-billion-in-venezuelan-gold-despite-the-countrys-latest-request-11796901140060.html"
+   "https://www.livemint.com/news/india/from-farm-credit-to-legal-aid-centre-plans-to-broaden-role-of-pacs-11796900181403.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3800,6 +3800,16 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#0",
+   "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo#1",
+   "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o#2",
+   "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o#2",
+   "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#4",
+   "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo#4",
+   "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo#6",
+   "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#6",
+   "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#6",
+   "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo#12",
    "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo#0",
    "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko#1",
    "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo#1",
@@ -4089,19 +4099,10 @@
    "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o#6",
    "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno#1",
    "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo#1",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo#2",
-   "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o#2",
-   "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po#12",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c90k60m5165zo#12",
-   "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o#4",
-   "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po#6",
-   "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#0",
-   "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo#6",
-   "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo#10",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo#1"
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71832557",
    "article-71832422",
    "article-71832446",
    "article-71832439",
@@ -4400,8 +4401,7 @@
    "article-71817920",
    "article-71817836",
    "article-71817840",
-   "article-71817808",
-   "article-71817755"
+   "article-71817808"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
@@ -4654,6 +4654,9 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236978310",
+   "https://variety.com/?p=1236978822",
+   "https://variety.com/?p=1236978671",
    "https://variety.com/?p=1236978622",
    "https://variety.com/?p=1236978830",
    "https://variety.com/?p=1236978808",
@@ -4950,12 +4953,10 @@
    "https://variety.com/?p=1236949766",
    "https://variety.com/?p=1236973930",
    "https://variety.com/?p=1236974022",
-   "https://variety.com/?p=1236972751",
-   "https://variety.com/?p=1236973999",
-   "https://variety.com/?p=1236735912",
-   "https://variety.com/?p=1236973940"
+   "https://variety.com/?p=1236972751"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237253665",
    "https://deadline.com/?p=1237254202",
    "https://deadline.com/?p=1237253857",
    "https://deadline.com/?p=1237254171",
@@ -5254,10 +5255,11 @@
    "https://deadline.com/?p=1237249488",
    "https://deadline.com/?p=1237249445",
    "https://deadline.com/?p=1237248599",
-   "https://deadline.com/?p=1237249385",
-   "https://deadline.com/?p=1237249265"
+   "https://deadline.com/?p=1237249385"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236779437",
+   "https://www.hollywoodreporter.com/?p=1236780097",
    "https://www.hollywoodreporter.com/?p=1236780096",
    "https://www.hollywoodreporter.com/?p=1236751298",
    "https://www.hollywoodreporter.com/?p=1236780067",
@@ -5555,9 +5557,7 @@
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236773501",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236774447",
    "https://www.hollywoodreporter.com/?p=1236774659",
-   "https://www.hollywoodreporter.com/?p=1236774742",
-   "https://www.hollywoodreporter.com/?p=1236774776",
-   "https://www.hollywoodreporter.com/?p=1236771898"
+   "https://www.hollywoodreporter.com/?p=1236774742"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
@@ -6203,6 +6203,11 @@
    "https://indianexpress.com/?post_type=article&p=11010105"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/peacekeeper-deaths-nepal-foreign-minister-to-visit-syria-israel-126121800376_1.html",
+   "https://www.business-standard.com/world-news/bank-of-japan-raises-interest-rates-to-31-year-high-signals-more-hikes-126121801409_1.html",
+   "https://www.business-standard.com/world-news/zelenskyy-calls-us-key-strategic-partner-vows-to-seek-more-defence-aid-126121801406_1.html",
+   "https://www.business-standard.com/world-news/republican-rebukes-expose-limits-of-trump-s-grip-over-the-party-in-congress-126121801402_1.html",
+   "https://www.business-standard.com/world-news/the-king-the-lords-and-a-royal-reckoning-over-britain-s-political-future-126121801396_1.html",
    "https://www.business-standard.com/industry/agriculture/central-agencies-seize-182-tonnes-of-urea-diverted-for-non-farm-purposes-126121801384_1.html",
    "https://www.business-standard.com/companies/news/rbi-allows-kotak-mahindra-bank-to-buy-up-to-9-99-stake-in-indusind-bank-126121801377_1.html",
    "https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-2-31-times-as-qibs-lead-investor-demand-126121801321_1.html",
@@ -6497,12 +6502,7 @@
    "https://www.business-standard.com/markets/news/inox-india-soars-12-stock-hits-new-high-on-healthy-business-outlook-126121700342_1.html",
    "https://www.business-standard.com/markets/news/patanjali-shares-tumble-9-to-52-week-low-despite-965-crore-buyback-plan-126121700341_1.html",
    "https://www.business-standard.com/india-news/sc-clears-5-000-crore-more-for-sahara-depositors-extends-refund-deadline-126121700337_1.html",
-   "https://www.business-standard.com/companies/news/citi-kaustubh-kulkarni-asia-south-head-banking-leadership-rejig-126121700321_1.html",
-   "https://www.business-standard.com/india-news/major-fire-at-building-housing-bengal-ceo-office-several-feared-trapped-126121700245_1.html",
-   "https://www.business-standard.com/companies/news/vikas-bansal-resigns-as-amazon-pay-ceo-to-pursue-opportunity-outside-126121700318_1.html",
-   "https://www.business-standard.com/finance/news/bankruptcy-indebtedness-suicides-highest-share-54-years-2024-126121700309_1.html",
-   "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
-   "https://www.business-standard.com/markets/news/carlsberg-india-ipo-vs-listed-alco-bev-stocks-which-is-a-better-play-126121700284_1.html"
+   "https://www.business-standard.com/companies/news/citi-kaustubh-kulkarni-asia-south-head-banking-leadership-rejig-126121700321_1.html"
   ]
  },
  "fails": {
@@ -6510,7 +6510,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
-  "https://indianexpress.com/feed/": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
+  "https://indianexpress.com/feed/": 3
  }
 }
