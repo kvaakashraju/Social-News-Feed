@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797629754",
    "https://www.aljazeera.com/?t=1797513841",
    "https://www.aljazeera.com/?t=1797602058",
    "https://www.aljazeera.com/?t=1797631210",
@@ -299,10 +300,10 @@
    "https://www.aljazeera.com/?t=1797367781",
    "https://www.aljazeera.com/?t=1797357694",
    "https://www.aljazeera.com/?t=1797364605",
-   "https://www.aljazeera.com/?t=1797350261",
-   "https://www.aljazeera.com/?t=1797362998"
+   "https://www.aljazeera.com/?t=1797350261"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cme36n37y96yo#3",
    "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
    "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#1",
    "https://www.bbc.co.uk/news/articles/crkgvv488pj9o#3",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cm894225d17zo#3",
    "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#3",
    "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo#2",
-   "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1",
-   "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo#2"
+   "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
@@ -1001,6 +1001,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
    "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
    "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
    "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
@@ -1299,8 +1300,7 @@
    "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
    "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
    "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-   "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
-   "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year"
+   "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
@@ -1707,6 +1707,7 @@
    "42539ef4-f589-11f1-9a34-0bd71be4ddae"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831654",
    "article-71831300",
    "article-71832975",
    "article-71831307",
@@ -2005,8 +2006,7 @@
    "article-71828501",
    "article-71829738",
    "article-71826406",
-   "article-71829706",
-   "article-71825419"
+   "article-71829706"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/luigi-mangione-sentenced-to-35-years-in-jail-for-killing-health-insurance-ceo-12485340#publisher=newsstand",
@@ -5271,6 +5271,7 @@
    "https://deadline.com/?p=1237249821"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236780553",
    "https://www.hollywoodreporter.com/?p=1236780348",
    "https://www.hollywoodreporter.com/?p=1236780490",
    "https://www.hollywoodreporter.com/?p=1236779836",
@@ -5569,8 +5570,7 @@
    "https://www.hollywoodreporter.com/?p=1236775097",
    "https://www.hollywoodreporter.com/?p=1236775191",
    "https://www.hollywoodreporter.com/?p=1236775179",
-   "https://www.hollywoodreporter.com/?p=1236774313",
-   "https://www.hollywoodreporter.com/?p=1236775157"
+   "https://www.hollywoodreporter.com/?p=1236774313"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
@@ -6523,8 +6523,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 11,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
-  "https://www.france24.com/en/rss": 1
+  "https://indianexpress.com/feed/": 12
  }
 }
