@@ -1004,6 +1004,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+   "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
    "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
    "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
    "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
@@ -1300,10 +1303,7 @@
    "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
    "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
    "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-   "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
-   "https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation",
-   "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-   "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+   "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -3825,6 +3825,12 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o#12",
+   "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo#14",
+   "https://www.bbc.co.uk/sport/american-football/articles/cm0ev1d54n52o#14",
+   "https://www.bbc.co.uk/sport/taekwondo/articles/crpdwljj0v89o#14",
+   "https://www.bbc.co.uk/sport/formula1/articles/cqp9dr4kedd3o#14",
+   "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo#14",
    "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro#0",
    "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o#1",
    "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko#4",
@@ -4118,13 +4124,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#2",
    "https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo#11",
    "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#12",
-   "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#0",
-   "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#4",
-   "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o#12",
-   "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#14",
-   "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno#6",
-   "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o#10",
-   "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo#14"
+   "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71836271",
@@ -6560,7 +6560,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
