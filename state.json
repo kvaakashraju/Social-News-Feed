@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797513841",
+   "https://www.aljazeera.com/?t=1797602058",
    "https://www.aljazeera.com/?t=1797631210",
    "https://www.aljazeera.com/?t=1797633830",
    "https://www.aljazeera.com/?t=1797623375",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797357694",
    "https://www.aljazeera.com/?t=1797364605",
    "https://www.aljazeera.com/?t=1797350261",
-   "https://www.aljazeera.com/?t=1797362998",
-   "https://www.aljazeera.com/?t=1797352804",
-   "https://www.aljazeera.com/?t=1797323752"
+   "https://www.aljazeera.com/?t=1797362998"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169032",
@@ -1707,6 +1707,7 @@
    "42539ef4-f589-11f1-9a34-0bd71be4ddae"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831300",
    "article-71832975",
    "article-71831307",
    "article-71819018",
@@ -2005,8 +2006,7 @@
    "article-71829738",
    "article-71826406",
    "article-71829706",
-   "article-71825419",
-   "article-71829675"
+   "article-71825419"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/luigi-mangione-sentenced-to-35-years-in-jail-for-killing-health-insurance-ceo-12485340#publisher=newsstand",
@@ -4969,6 +4969,7 @@
    "https://variety.com/?p=1236974571"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237254774",
    "https://deadline.com/?p=1237254755",
    "https://deadline.com/?p=1237254744",
    "https://deadline.com/?p=1237254739",
@@ -5267,8 +5268,7 @@
    "https://deadline.com/?p=1237249885",
    "https://deadline.com/?p=1237249507",
    "https://deadline.com/?p=1237242798",
-   "https://deadline.com/?p=1237249821",
-   "https://deadline.com/?p=1237249818"
+   "https://deadline.com/?p=1237249821"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236780348",
@@ -6523,7 +6523,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 10,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://indianexpress.com/feed/": 11,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
+  "https://www.france24.com/en/rss": 1
  }
 }
