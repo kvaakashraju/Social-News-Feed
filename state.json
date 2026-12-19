@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169032",
@@ -1707,6 +1707,7 @@
    "643ac24a-f62e-11f1-ac5c-276cf35ed83e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71834290",
    "article-71834192",
    "article-71834321",
    "article-71834285",
@@ -2005,10 +2006,13 @@
    "article-71830254",
    "article-71827141",
    "article-71821245",
-   "article-71826728",
-   "article-71828657"
+   "article-71826728"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/opinion/the-making-of-thalapathy-the-rahul-gandhi-factor-behind-vijays-big-break-12486322#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-president-donald-trumps-harvard-university-foreign-student-ban-remains-blocked-as-court-dismisses-appeal-12486293#publisher=newsstand",
+   "https://www.ndtv.com/business-news/global-investors-bet-on-new-india-in-search-of-growth-beyond-ai-12486246#publisher=newsstand",
+   "https://www.ndtv.com/india-news/manipur-police-constable-shot-dead-by-colleague-after-argument-in-imphal-12486204#publisher=newsstand",
    "https://www.ndtv.com/india-news/kamal-kishore-sharma-murder-case-3-including-minor-shooter-caught-for-killing-punjab-congress-leader-12486034#publisher=newsstand",
    "https://www.ndtv.com/business-news/us-company-launches-firing-service-ceos-party-emoji-sparks-backlash-12486133#publisher=newsstand",
    "https://www.ndtv.com/india-news/terror-module-busted-near-loc-in-jammu-and-kashmir-rajouri-1-arrested-pistol-2-grenades-seized-12486113#publisher=newsstand",
@@ -2304,11 +2308,7 @@
    "https://www.ndtv.com/world-news/china-sought-nvidia-chips-for-300-projects-including-nuke-research-report-12474920#publisher=newsstand",
    "https://www.ndtv.com/india-news/woman-dumps-newborn-daughter-in-toilet-in-maharashtra-she-dies-12474856#publisher=newsstand",
    "https://www.ndtv.com/india-news/manipur-cm-inspects-myanmar-border-fencing-in-churachandpur-amid-kuki-zo-protest-12474851#publisher=newsstand",
-   "https://www.ndtv.com/india-news/rogue-elephant-kills-2-more-in-arunachal-death-count-reaches-3-12474854#publisher=newsstand",
-   "https://www.ndtv.com/opinion/beyond-representation-the-unfinished-quest-for-justice-in-kashmir-12474780#publisher=newsstand",
-   "https://www.ndtv.com/india-news/3-hours-before-murder-a-call-from-police-mohali-congress-chief-kamal-kishore-sharmas-son-shares-alto-threat-details-12474714#publisher=newsstand",
-   "https://www.ndtv.com/india-news/defending-the-mandate-opposition-unites-as-nominated-mlas-narrow-majority-in-j-k-12474671#publisher=newsstand",
-   "https://www.ndtv.com/business-news/india-eu-trade-deal-europe-spends-8-euros-on-china-1-on-india-can-trade-deal-rewrite-the-maths-12474546#publisher=newsstand"
+   "https://www.ndtv.com/india-news/rogue-elephant-kills-2-more-in-arunachal-death-count-reaches-3-12474854#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/minor-among-two-shooters-held-for-punjab-congress-leader-kamal-kishore-sharma-murder-chandigarh-101797659805230.html",
@@ -2613,6 +2613,7 @@
    "https://www.hindustantimes.com/india-news/tmc-moves-disqualification-petitions-against-20-rebels-for-ncpi-switch-kirti-azad-for-delimitation-cross-voting-101797414787718.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/cops-lay-down-rules-for-stirs-at-delhis-ramlila-maidan/articleshow/136867182.cms",
    "https://timesofindia.indiatimes.com/india/kharge-rahul-write-to-pm-modi-seek-debate-on-tribal-rights-sir-in-parliament-winter-session/articleshow/136870724.cms",
    "https://timesofindia.indiatimes.com/business/india-business/woman-earns-rs-2-4-lakh-in-house-rent-and-rs-2-28-lakh-from-home-tuition-but-all-in-cash-income-tax-department-treats-money-as-unexplained-under-section-69a-because-she-lacks-receipts-itat-ranchi-finds-both-incomes-were-already-declared-in-itr-and-deletes-addition-to-prevent-double-taxation/articleshow/136869891.cms",
    "https://timesofindia.indiatimes.com/india/hearing-resumes-in-national-herald-case-delhi-court-summons-swamy-for-cross-examination-on-jan-13/articleshow/136870556.cms",
@@ -2911,10 +2912,14 @@
    "https://timesofindia.indiatimes.com/city/kanpur/85-year-old-kanpur-woman-asks-icu-attendant-for-water-in-private-hospital-gets-slapped-and-thrown-onto-bed-cctv-footage-captures-assault/articleshow/136838178.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/mark-zuckerberg-becomes-worlds-third-richest-person-replaces-larry-page-here-are-two-things-troubling-google-investors-and-hurting-companys-stock/articleshow/136838311.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/in-bengaluru-authorities-claimed-five-star-lalit-ashok-hotel-charged-rs-354-for-750ml-mineral-water-bottle-with-rs-200-mrp-3-years-later-karnataka-hc-quashes-proceedings-says-hotels-can-charge-above-printed-mrp/articleshow/136837788.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/engineers-researchers-and-professors-of-americas-top-universities-and-companies-send-open-letter-to-us-lawmakers-say-reject-the-bill-that-makes-kyc-compulsory-on-github-and-hugging-face-to-download-/articleshow/136838220.cms",
-   "https://timesofindia.indiatimes.com/india/bengal-mine-disaster-unlisted-miners-secondary-blast-fears-delays-in-dna-testing-top-developments/articleshow/136837775.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/engineers-researchers-and-professors-of-americas-top-universities-and-companies-send-open-letter-to-us-lawmakers-say-reject-the-bill-that-makes-kyc-compulsory-on-github-and-hugging-face-to-download-/articleshow/136838220.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/foreign-investors-ditch-old-favourites-of-dalal-street-stock-market-for-a-very-different-new-india-bet/articleshow/136866485.cms",
+   "https://economictimes.indiatimes.com/industry/telecom/stl-looks-beyond-china-for-critical-raw-materials-as-fibre-supply-delays-exceed-a-year/articleshow/136862011.cms",
+   "https://economictimes.indiatimes.com/wealth/legal/will/tenant-sublets-property-to-another-person-landlord-files-eviction-case-jk-hc-upholds-eviction-for-this-reason/articleshow/136870333.cms",
+   "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-launches-design-pillar-under-semicon-2-0-to-boost-indigenous-chip-design/articleshow/136870416.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/sbi-account-holder-gets-rs-53000-credit-alert-on-google-pay-stranger-calls-crying-offers-her-rs-28000-to-return-the-rest-one-bank-check-exposes-shocking-scam/articleshow/136870401.cms",
    "https://economictimes.indiatimes.com/news/india/french-president-emmanuel-macron-likely-to-visit-india-in-february-defence-technology-cooperation-on-agenda/articleshow/136870326.cms",
    "https://economictimes.indiatimes.com/news/india/chinakuri-mine-blast-ecl-races-to-restore-power-pumps-as-water-hampers-rescue/articleshow/136870035.cms",
    "https://economictimes.indiatimes.com/industry/transportation/roadways/delhi-operationalises-barrier-free-tolling-at-jhinjholi-e-notices-decline-at-ghazipur/articleshow/136870507.cms",
@@ -3209,12 +3214,7 @@
    "https://economictimes.indiatimes.com/tech/information-tech/after-y2k-indias-it-sector-faces-another-big-opportunity-with-y2q/articleshow/136798056.cms",
    "https://economictimes.indiatimes.com/tech/startups/digital-lenders-see-profits-outpace-revenue-as-scale-lower-costs-lift-margins/articleshow/136798748.cms",
    "https://economictimes.indiatimes.com/wealth/tax/wife-files-no-itr-gets-an-income-tax-notice-for-rs-62-27-lakh-unexplained-joint-property-investment-she-wins-case-in-itat-jaipur-and-pays-no-tax-know-how/articleshow/136790067.cms",
-   "https://economictimes.indiatimes.com/tech/startups/pollution-linked-illnesses-push-up-health-insurance-claims-could-add-to-premium-pressure/articleshow/136798191.cms",
-   "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/digital-lenders-profits-surge-pollution-related-insurance-claims-rise/articleshow/136806512.cms",
-   "https://economictimes.indiatimes.com/news/india/india-belgium-elevate-relations-to-strategic-partnership-ink-pacts-on-counter-terrorism-mobility/articleshow/136806309.cms",
-   "https://economictimes.indiatimes.com/news/international/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say/articleshow/136806021.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/mega-trade-deal-500-million-climate-package-and-more-6-key-outcomes-of-pm-modis-brussels-visit/articleshow/136806151.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-shields-dairy-rice-wheat-from-eu-imports-under-trade-pact/articleshow/136796449.cms"
+   "https://economictimes.indiatimes.com/tech/startups/pollution-linked-illnesses-push-up-health-insurance-claims-could-add-to-premium-pressure/articleshow/136798191.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/trends/who-was-king-porus-why-pakistan-is-honouring-him-with-statue-in-jhelum-the-story-of-indian-ruler-who-fought-alexander-11797661596748.html",
@@ -3809,6 +3809,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko#0",
+   "https://www.bbc.co.uk/sport/athletics/videos/ck7v2pd36dr5o#8",
    "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo#1",
    "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#1",
    "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o#1",
@@ -4106,11 +4108,10 @@
    "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o#0",
    "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo#1",
    "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#2",
-   "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#4",
-   "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo#4",
-   "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o#3"
+   "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71834335",
    "article-71834190",
    "article-71834059",
    "article-71798520",
@@ -4409,8 +4410,7 @@
    "article-71818504",
    "article-71818265",
    "article-71818365",
-   "article-71818325",
-   "article-71818230"
+   "article-71818325"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
@@ -6528,6 +6528,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 6
+  "https://indianexpress.com/feed/": 7
  }
 }
