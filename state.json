@@ -1001,6 +1001,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
    "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
    "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
    "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
@@ -1299,8 +1300,7 @@
    "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
    "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
    "https://www.theguardian.com/politics/2026/dec/15/boris-johnson-emerges-irrelevance-biggest-fear-spout-rubbish-ukraine",
-   "https://www.theguardian.com/us-news/2026/dec/15/callum-oakes-us-ice-detention-deported-christmas",
-   "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
+   "https://www.theguardian.com/us-news/2026/dec/15/callum-oakes-us-ice-detention-deported-christmas"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -1708,6 +1708,7 @@
    "431a2352-f571-11f1-8ef2-49c6e50f7f25"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71835793",
    "article-71835637",
    "article-71835784",
    "article-71835077",
@@ -2006,10 +2007,14 @@
    "article-71831916",
    "article-71831697",
    "article-71831962",
-   "article-71831992",
-   "article-71832003"
+   "article-71831992"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/bjp-slams-vijay-as-lanka-mp-accused-of-bombing-link-attends-tvk-allys-event-12488222#publisher=newsstand",
+   "https://www.ndtv.com/india-news/6-arrested-in-asansol-mine-blast-case-hunt-on-for-4-more-accused-suvendu-adhikari-12488103#publisher=newsstand",
+   "https://www.ndtv.com/india-news/rape-a-male-problem-not-a-womans-fault-rahul-slams-goa-cm-over-remarks-on-sexual-violence-12488040#publisher=newsstand",
+   "https://www.ndtv.com/india-news/white-tigress-gives-birth-to-two-cubs-at-vandalur-zoo-12487569#publisher=newsstand",
+   "https://www.ndtv.com/india-news/2-indian-seafarers-safe-after-panama-flagged-tanker-targeted-in-black-sea-12488064#publisher=newsstand",
    "https://www.ndtv.com/india-news/bus-stand-vs-ambedkar-statue-row-in-telangana-over-land-for-development-works-12487946#publisher=newsstand",
    "https://www.ndtv.com/business-news/the-hidden-link-between-indias-naval-strength-and-your-monthly-expenses-12487968#publisher=newsstand",
    "https://www.ndtv.com/india-news/what-fir-against-sonia-gandhi-says-serial-number-388-on-a-1980-voter-roll-and-a-forgery-charge-12487921#publisher=newsstand",
@@ -2304,12 +2309,7 @@
    "https://www.ndtv.com/india-news/vijay-to-give-123-mahindra-scorpios-to-mlas-dmk-calls-it-needless-financial-burden-12476297#publisher=newsstand",
    "https://www.ndtv.com/india-news/bengal-asansol-coal-mine-blast-deaths-rise-to-33-after-15-more-bodies-found-in-chinakuri-29-workers-still-feared-trapped-12476305#publisher=newsstand",
    "https://www.ndtv.com/india-news/tobacco-paan-masala-alcohol-ads-to-face-nationwide-ban-parliament-panel-12472580#publisher=newsstand",
-   "https://www.ndtv.com/india-news/days-after-indigo-fiasco-aviation-ministry-discusses-it-preparedness-with-airlines-12476221#publisher=newsstand",
-   "https://www.ndtv.com/world-news/belgian-pm-de-wever-gifts-sculpture-of-india-gate-made-with-chocolate-to-pm-modi-12475124#publisher=newsstand",
-   "https://www.ndtv.com/business-news/warren-buffett-to-am-naik-5-business-legends-who-died-in-2026-12476192#publisher=newsstand",
-   "https://www.ndtv.com/world-news/debt-ridden-indian-origin-man-kills-wife-daughter-then-shoots-self-in-us-12476142#publisher=newsstand",
-   "https://www.ndtv.com/business-news/ibm-9-am-meeting-takes-an-unexpected-turn-230-employees-told-of-layoffs-12476086#publisher=newsstand",
-   "https://www.ndtv.com/tamil-nadu-news/tamil-nadu-chief-minister-vijay-to-give-mahindra-scorpios-to-123-mlas-today-amid-opposition-uproar-12474044#publisher=newsstand"
+   "https://www.ndtv.com/india-news/days-after-indigo-fiasco-aviation-ministry-discusses-it-preparedness-with-airlines-12476221#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
@@ -2614,6 +2614,9 @@
    "https://www.hindustantimes.com/india-news/preferential-market-access-boost-for-indian-students-what-india-gains-from-eu-deal-101797437516085.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/273-run-record-stand-shubman-gill-and-virat-kohli-rewrite-indias-odi-chase-history-with-stunning-partnership/articleshow/136881061.cms",
+   "https://timesofindia.indiatimes.com/defence/international/space-jackpot-for-putin-moscow-may-have-reverse-engineered-36-seized-british-satellites-to-rival-starlink/articleshow/136880595.cms",
+   "https://timesofindia.indiatimes.com/city/chennai/before-his-death-white-tiger-nilavan-had-given-two-bundles-of-joy-to-chennais-vandalur-zoo/articleshow/136875922.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-on-edge-5-killed-in-clashes-during-awami-league-lockdown-as-border-security-tightens/articleshow/136880472.cms",
    "https://timesofindia.indiatimes.com/india/mehul-choksi-declared-feo-court-flags-refusal-to-return-despite-air-ambulance-offer/articleshow/136880315.cms",
    "https://timesofindia.indiatimes.com/india/from-trust-to-social-justice-bjp-adopts-10-point-resolution-outlines-roadmap-for-viksit-bharat-2047/articleshow/136880478.cms",
@@ -2910,10 +2913,7 @@
    "https://timesofindia.indiatimes.com/sports/international-sports/andre-agassi-and-steffi-graf-turn-their-pandemic-pickleball-hobby-into-a-winning-run-as-tennis-legend-joins-lidl-owned-crivit-as-global-brand-partner/articleshow/136835592.cms",
    "https://timesofindia.indiatimes.com/defence/news/toi-defence-hq-conclave-2026-india-must-build-national-resilience-instead-of-waiting-for-global-powers-to-shape-its-security-says-pankaj-saran/articleshow/136850353.cms",
    "https://timesofindia.indiatimes.com/business/india-business/centre-mulls-reserving-up-to-5-of-airport-slots-for-new-airlines-report/articleshow/136849841.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/from-fascism-perfume-ad-to-gaza-soccer-field-who-is-israels-new-defence-ministry-chief-ayelet-shaked/articleshow/136848083.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/they-had-an-amazing-auction-r-ashwin-names-his-pick-for-best-ipl-2027-auction/articleshow/136847778.cms",
-   "https://timesofindia.indiatimes.com/legal/news/wedding-photographer-fails-to-deliver-brides-wedding-photos-and-videos-allegedly-damages-hard-drive-while-trying-to-recover-them-haryana-consumer-commission-orders-rs-2-19-lakh-refund-rs-1-lakh-compensation-and-rs-33000-costs/articleshow/136849192.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/while-the-us-government-officials-say-that-american-banks-are-uniquely-equipped-to-defend-themselves-pnc-financial-services-group-ceo-bill-demchak-admitted-at-recent-goldman-sachs-us-financial-services-conference-i-am-scared-to-death-of-/articleshow/136844479.cms"
+   "https://timesofindia.indiatimes.com/world/middle-east/from-fascism-perfume-ad-to-gaza-soccer-field-who-is-israels-new-defence-ministry-chief-ayelet-shaked/articleshow/136848083.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/jamey-johnson-concerts-canceled-country-star-suddenly-calls-off-five-shows-across-california-nevada-and-arizona-as-fans-flood-social-media-with-prayers/articleshow/136879996.cms",
@@ -3537,6 +3537,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567719.html",
    "https://www.cricinfo.com/ci/content/story/1567717.html",
    "https://www.cricinfo.com/ci/content/story/1567702.html",
    "https://www.cricinfo.com/ci/content/story/1567693.html",
@@ -5294,6 +5295,7 @@
    "https://deadline.com/?p=1237249673"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236780686",
    "https://www.hollywoodreporter.com/?p=1236780385",
    "https://www.hollywoodreporter.com/?p=1236780141",
    "https://www.hollywoodreporter.com/?p=1236780590",
@@ -5592,8 +5594,7 @@
    "https://www.hollywoodreporter.com/?p=1236775170",
    "https://www.hollywoodreporter.com/?p=1236775248",
    "https://www.hollywoodreporter.com/?p=1236775363",
-   "https://www.hollywoodreporter.com/?p=1236775313",
-   "https://www.hollywoodreporter.com/?p=1236775315"
+   "https://www.hollywoodreporter.com/?p=1236775313"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/guru-randhawa-breaks-silence-after-firing-at-his-ancestral-home-in-punjab-you-can-fire-shots-outside-my-walls-but-you-cannot-shake-the-love-i-carry/",
@@ -6549,7 +6550,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 9,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
+  "https://indianexpress.com/feed/": 10,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
  }
 }
