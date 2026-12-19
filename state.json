@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797685522",
+   "https://www.aljazeera.com/?t=1797115358",
    "https://www.aljazeera.com/?t=1797689162",
    "https://www.aljazeera.com/?t=1797687434",
    "https://www.aljazeera.com/?t=1797671308",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797337925",
    "https://www.aljazeera.com/?t=1797393988",
    "https://www.aljazeera.com/?t=1797410474",
-   "https://www.aljazeera.com/?t=1797400014",
-   "https://www.aljazeera.com/?t=1797407630",
-   "https://www.aljazeera.com/?t=1797404544"
+   "https://www.aljazeera.com/?t=1797400014"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#0",
@@ -1708,6 +1708,14 @@
    "431a2352-f571-11f1-8ef2-49c6e50f7f25"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71835500",
+   "article-71835445",
+   "article-71835570",
+   "article-71834715",
+   "article-71835070",
+   "article-71835440",
+   "article-71835575",
+   "article-71835292",
    "article-71835289",
    "article-71835195",
    "article-71835390",
@@ -1999,15 +2007,7 @@
    "article-71830962",
    "article-71831412",
    "article-71830849",
-   "article-71823095",
-   "article-71830662",
-   "article-71830939",
-   "article-71830878",
-   "article-71831481",
-   "article-71831498",
-   "article-71831380",
-   "article-71831275",
-   "article-71830705"
+   "article-71823095"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/azam-khans-candle-analogy-to-flag-akhilesh-yadavs-shortcoming-his-reply-12487748#publisher=newsstand",
@@ -2312,6 +2312,9 @@
    "https://www.ndtv.com/world-news/bangladesh-army-chief-general-waqar-uz-zaman-on-singapore-visit-amid-sheikh-hasinas-return-buzz-12475948#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-court-defers-swamy-s-cross-examination-in-national-herald-case-fixes-jan-13-date-101797690766961.html",
+   "https://www.hindustantimes.com/india-news/panamaflagged-tanker-carrying-2-indians-targeted-in-black-sea-govt-says-monitoring-situation-closely-101797689949212.html",
+   "https://www.hindustantimes.com/india-news/bank-of-maharashtra-reports-cybersecurity-incident-says-details-assessment-underway-101797690085610.html",
    "https://www.hindustantimes.com/india-news/regulation-not-ban-needed-to-safeguard-children-on-social-media-says-ncpcr-101797687221139.html",
    "https://www.hindustantimes.com/india-news/property-dealer-killed-after-being-attacked-by-group-over-financial-dispute-in-gurugram-101797686008214.html",
    "https://www.hindustantimes.com/india-news/gujarat-ats-finds-chats-on-temple-railway-attacks-in-phones-of-3-jem-linked-suspects-101797686446435.html",
@@ -2608,12 +2611,12 @@
    "https://www.hindustantimes.com/india-news/preferential-market-access-boost-for-indian-students-what-india-gains-from-eu-deal-101797437516085.html",
    "https://www.hindustantimes.com/india-news/its-a-hat-trick-piyush-goyal-lauds-eu-fta-signing-says-india-sealed-3-deals-in-4-days-101797437184676.html",
    "https://www.hindustantimes.com/india-news/19-years-and-multiple-rounds-later-india-eu-sign-mother-of-all-deals-a-timeline-fta-101797427744897.html",
-   "https://www.hindustantimes.com/india-news/from-boxing-ring-to-bishnoi-gang-how-ritik-boxer-surfaced-in-balaji-telefilm-firing-101797436488207.html",
-   "https://www.hindustantimes.com/india-news/pm-modi-hails-india-eu-fta-as-new-blueprint-for-shared-prosperity-says-agreement-will-generate-millions-of-jobs-101797435500421.html",
-   "https://www.hindustantimes.com/india-news/eu-chief-gives-ramayana-analogy-before-pm-modi-as-india-fta-signed-the-impossible-made-possible-101797435585017.html",
-   "https://www.hindustantimes.com/india-news/making-history-in-real-time-eu-chief-ursula-von-der-hails-signing-of-fta-with-india-pm-modi-belgium-101797434376117.html"
+   "https://www.hindustantimes.com/india-news/from-boxing-ring-to-bishnoi-gang-how-ritik-boxer-surfaced-in-balaji-telefilm-firing-101797436488207.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-woman-paid-65000-down-on-a-house-three-years-before-marrying-after-their-divorce-and-its-400000-sale-judges-gave-her-258-90-of-the-money-and-her-ex-husband-236931-to-balance-retirement-savings/articleshow/136877505.cms",
+   "https://timesofindia.indiatimes.com/world/uk/harry-kanes-lookalike-meet-danny-bullen-the-bradford-dad-of-three-and-die-hard-arsenal-fan-who-has-been-stopped-400-times-in-two-months-thanks-to-his-uncanny-resemblance-to-the-england-captain/articleshow/136877708.cms",
+   "https://timesofindia.indiatimes.com/science/earth/ai-could-push-cumulative-global-carbon-emissions-11-above-baseline-by-2040-or-help-bring-them-1-4-below-it-a-new-study-shows-how-the-technologys-growth-energy-demand-and-climate-policies-could-determine-which-future-unfolds/articleshow/136873184.cms",
    "https://timesofindia.indiatimes.com/city/delhi/same-day-flight-fares-out-of-delhi-surge-118-6-since-november-14-while-fares-into-the-city-fall-5-2-delhi-mumbai-tickets-now-cost-over-three-times-the-return-fare/articleshow/136876106.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/another-day-another-record-virat-kohli-surpasses-viv-richards-joins-elite-17000-run-club-in-list-a-cricket/articleshow/136878573.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/42nd-test-hundred-joe-root-overtakes-ricky-ponting-to-claim-sole-no-3-spot-in-elite-list/articleshow/136877485.cms",
@@ -2910,12 +2913,13 @@
    "https://timesofindia.indiatimes.com/world/us/a-utah-man-challenged-his-biological-grandmothers-2020-will-but-a-court-found-his-fathers-adoption-as-a-baby-meant-he-had-no-right-to-contest-it-indiana-appeals-judges-have-refused-to-reopen-the-inheritance-case/articleshow/136846900.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/a-ship-sank-off-california-in-1953-carrying-457000-gallons-of-oil-its-wreck-was-sealed-in-2002-but-73-years-later-hundreds-of-seabirds-are-washing-ashore-covered-in-oil-again/articleshow/136845651.cms",
    "https://timesofindia.indiatimes.com/life-style/people/as-a-six-year-old-he-watched-his-mother-carry-water-to-thirsty-animals-in-the-shivalik-hills-fifteen-years-later-harpal-singh-pali-maintains-25-forest-waterholes-and-drives-his-own-tanker-to-refill-them/articleshow/136814554.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/burmese-python-harriet-is-being-tracked-by-conservancy-of-southwest-florida-since-january-2019-how-she-changed-scientists-idea-of-what-pythons-cannot-do-year-after-year-and-has-now-everyone-worried/articleshow/136844918.cms",
-   "https://timesofindia.indiatimes.com/education/news/others-refused-the-job-and-his-boss-warned-he-would-likely-fail-but-kerala-born-nit-surathkal-graduate-thomas-zacharia-took-it-and-went-on-to-lead-us-based-oak-ridge-national-laboratory-home-to-four-no-1-ranked-supercomputers/articleshow/136840532.cms",
-   "https://timesofindia.indiatimes.com/india/spreading-lies-piyush-goyal-gives-point-by-point-rebuttal-to-rahul-gandhis-charges-over-india-us-trade-deal/articleshow/136846808.cms",
-   "https://timesofindia.indiatimes.com/india/what-is-your-opinion-rahul-targets-rss-chief-says-pm-modi-wore-calfskin-shoes-during-us-trip/articleshow/136845656.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/burmese-python-harriet-is-being-tracked-by-conservancy-of-southwest-florida-since-january-2019-how-she-changed-scientists-idea-of-what-pythons-cannot-do-year-after-year-and-has-now-everyone-worried/articleshow/136844918.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/canada-digital-disruption-warning-what-happens-if-banks-phones-internet-and-essential-services-suddenly-go-offline-heres-what-you-need-to-know/articleshow/136878912.cms",
+   "https://economictimes.indiatimes.com/news/india/bengal-mine-blast-six-arrested-including-private-firm-md-search-on-for-four-more-accused-says-cm-suvendu-adhikari/articleshow/136878696.cms",
+   "https://economictimes.indiatimes.com/news/politics-and-nation/everything-in-goa-is-for-sale-rahul-gandhi-says-bjps-greed-turning-state-into-drug-and-crime-infested-playground-at-chhatron-ki-goonj/articleshow/136878355.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/worlds-longest-non-stop-flight-takes-19-hours-from-singapore-to-new-york-passenger-reveals-seat-comfort-food-champagne-legroom-and-double-sunset-experience/articleshow/136878687.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/automatic-military-draft-registration-2026-us-government-to-automatically-register-men-for-selective-service-as-new-law-takes-effect-who-is-eligible-and-exempt/articleshow/136878173.cms",
    "https://economictimes.indiatimes.com/news/new-updates/bengaluru-woman-who-started-driving-an-auto-at-18-after-giving-up-her-ias-dream-now-trains-100-women-for-free-and-wants-to-help-them-own-vehicles/articleshow/136877946.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/there-is-a-demand-not-to-have-any-ties-uddhav-thackeray-signals-ncp-sp-exit-from-mva-asks-congress-to-decide-on-alliance/articleshow/136877928.cms",
@@ -3211,13 +3215,10 @@
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-electronics-exports-set-to-cross-50-billion-in-first-nine-months-led-by-smartphones/articleshow/136801276.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-ongc-repsol-ink-pact-for-venezuelan-crude-oil/articleshow/136807477.cms",
    "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/indias-big-pharma-cash-in-on-the-global-weight-loss-drug-boom-laurus-labs-shares-divis-labs-neuland-granules-india-shaily-engineering-glp-1-drugs-zepbound-wegovy-ozempic-novo-nordisk/articleshow/136812948.cms",
-   "https://economictimes.indiatimes.com/markets/ipos/fpos/beer-major-carlsberg-india-ipo-opens-today-should-you-apply-check-price-band-business-overview-and-brokerage-reviews/articleshow/136806883.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/shirt-wholesaler-deposits-rs-73-19-lakh-cash-in-bank-account-gets-income-tax-notice-for-rs-1-38-crore-unexplained-cash-wins-case-in-itat-ranchi-due-to-this-reason/articleshow/136811629.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/three-ahmedabad-school-students-win-gold-catch-anand-mahindras-attention-as-future-recruits-their-self-driving-car-built-for-world-robot-olympiad-can-navigate-and-park-on-its-own/articleshow/136811849.cms",
-   "https://economictimes.indiatimes.com/wealth/borrow/loan-repaid-but-still-showing-active-on-your-credit-report-how-to-get-it-corrected/articleshow/136812157.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/marco-jansens-plan-to-choose-psl-over-ipl-suffers-setback-as-south-africa-denies-noc-says-report/articleshow/136812090.cms"
+   "https://economictimes.indiatimes.com/markets/ipos/fpos/beer-major-carlsberg-india-ipo-opens-today-should-you-apply-check-price-band-business-overview-and-brokerage-reviews/articleshow/136806883.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/trends/two-vit-ap-university-students-flag-critical-flaw-in-nasa-system-earn-letter-of-recognition-11797688903377.html",
    "https://www.livemint.com/news/india/rbi-warns-against-fake-10-plastic-note-video-has-india-really-issued-new-polymer-currency-11797689531741.html",
    "https://www.livemint.com/news/bitcoin-loses-half-its-value-in-2026-400-billion-in-paper-losses-whats-driving-the-selloff-11797687177995.html",
    "https://www.livemint.com/news/india/loan-recovery-harassment-may-cost-lenders-15-lakh-and-10-years-in-jail-under-maharashtras-new-law-11797688183774.html",
@@ -3516,8 +3517,7 @@
    "https://www.livemint.com/news/india/50-bengaluru-auto-drivers-allegedly-lured-to-bike-taxi-union-office-later-find-rides-cancelled-what-happened-11796983585596.html",
    "https://www.livemint.com/news/india/regulator-pushes-online-portals-to-flag-spurious-substandard-drugs-11796981489534.html",
    "https://www.livemint.com/news/india/who-is-sumita-misra-haryana-s-senior-most-ias-officer-exempted-from-pre-retirement-curbs-ahead-of-jan-2027-exit-11796983958580.html",
-   "https://www.livemint.com/news/world/nobel-peace-prize-2026-meet-navanethem-navi-pillay-south-african-jurist-with-tamil-roots-what-was-the-award-for-11796975953827.html",
-   "https://www.livemint.com/news/india/ibbi-ibc-insolvency-professionals-bankruptcy-explainer-11796971292468.html"
+   "https://www.livemint.com/news/world/nobel-peace-prize-2026-meet-navanethem-navi-pillay-south-african-jurist-with-tamil-roots-what-was-the-award-for-11796975953827.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3817,6 +3817,15 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#1",
+   "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do#2",
+   "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo#2",
+   "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#4",
+   "https://www.bbc.co.ukundefined/#4",
+   "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#4",
+   "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#6",
+   "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#6",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo#6",
    "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko#1",
    "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#2",
    "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o#10",
@@ -4107,18 +4116,11 @@
    "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o#1",
    "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno#2",
    "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no#10",
-   "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#1",
-   "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o#6",
-   "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o#2",
-   "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o#4",
-   "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no#6",
-   "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo#8",
-   "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo#2",
-   "https://www.bbc.co.uk/sport/articles/cmjwjejddxp4o#4"
+   "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no#10"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71835533",
+   "article-71835614",
    "article-71835484",
    "article-71835399",
    "article-71835384",
@@ -4416,11 +4418,10 @@
    "article-71819742",
    "article-71819744",
    "article-71819696",
-   "article-71819642",
-   "article-71819641",
-   "article-71819582"
+   "article-71819642"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
    "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
    "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
    "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
@@ -6236,6 +6237,7 @@
    "https://indianexpress.com/?post_type=article&p=10990146"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/news/rbi-governor-flags-need-to-reach-people-outside-formal-financial-system-126121900775_1.html",
    "https://www.business-standard.com/india-news/centre-to-consider-stakeholders-concerns-over-proposed-siang-mega-dam-126121900761_1.html",
    "https://www.business-standard.com/industry/aviation/air-india-files-fir-over-alleged-theft-of-aircraft-parts-worth-2-5-crore-126121900721_1.html",
    "https://www.business-standard.com/india-news/sonia-gandhi-booked-over-alleged-illegal-inclusion-in-1980-electoral-roll-126121900692_1.html",
@@ -6534,8 +6536,7 @@
    "https://www.business-standard.com/industry/news/dpiit-secy-backs-aggressive-push-to-tap-global-manufacturing-opportunities-126121701045_1.html",
    "https://www.business-standard.com/markets/news/us-equities-offer-indian-investors-sector-diversification-putnam-s-wadera-126121701044_1.html",
    "https://www.business-standard.com/industry/news/india-may-import-2-3-mt-sugar-in-2026-27-retail-prices-may-ease-food-secy-126121700891_1.html",
-   "https://www.business-standard.com/finance/personal-finance/bima-sugam-lower-insurance-premiums-but-are-you-getting-the-right-cover-126121700757_1.html",
-   "https://www.business-standard.com/finance/news/gen-z-makes-up-a-fourth-of-credit-active-indians-small-loan-risks-higher-126121701018_1.html"
+   "https://www.business-standard.com/finance/personal-finance/bima-sugam-lower-insurance-premiums-but-are-you-getting-the-right-cover-126121700757_1.html"
   ]
  },
  "fails": {
@@ -6543,7 +6544,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 1
+  "https://indianexpress.com/feed/": 3
  }
 }
