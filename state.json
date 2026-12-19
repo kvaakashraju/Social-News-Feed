@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797647384",
+   "https://www.aljazeera.com/?t=1797650412",
    "https://www.aljazeera.com/?t=1797652893",
    "https://www.aljazeera.com/?t=1797645488",
    "https://www.aljazeera.com/?t=1797647894",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797372139",
    "https://www.aljazeera.com/?t=1797377569",
    "https://www.aljazeera.com/?t=1797369706",
-   "https://www.aljazeera.com/?t=1797363782",
-   "https://www.aljazeera.com/?t=1797372158",
-   "https://www.aljazeera.com/?t=1797362703"
+   "https://www.aljazeera.com/?t=1797363782"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169032",
@@ -1707,6 +1707,8 @@
    "df6cb678-f5e6-11f1-a79b-edc812a37a3a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831437",
+   "article-71834136",
    "article-71834114",
    "article-71834104",
    "article-71833950",
@@ -2004,9 +2006,7 @@
    "article-71830063",
    "article-71830045",
    "article-71829947",
-   "article-71830007",
-   "article-71827959",
-   "article-71825865"
+   "article-71830007"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/gujarat-mlas-have-rs-3-024-crore-in-assets-7th-highest-in-india-report-12485937#publisher=newsstand",
@@ -2311,6 +2311,8 @@
    "https://www.ndtv.com/world-news/2-indians-arrested-over-200-million-stolen-nvidia-chips-in-us-12474177#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/army-man-needs-peaceful-married-life-supreme-court-grants-divorce-under-article-142-101797657820803.html",
+   "https://www.hindustantimes.com/india-news/meta-will-pay-a-price-with-us-rahul-gandhi-accuses-tech-giant-of-helping-govt-suppress-free-speech-101797654537580.html",
    "https://www.hindustantimes.com/india-news/bengal-mine-blast-rescue-teams-inches-closer-to-pockets-where-remaining-miners-could-be-trapped-101797656315334.html",
    "https://www.hindustantimes.com/india-news/delhi-water-supply-to-be-hit-for-3-days-from-today-mayur-vihar-palam-among-affected-areas-101797653596498.html",
    "https://www.hindustantimes.com/india-news/anbumani-urges-tn-to-scrap-digital-survey-opt-for-physical-inspection-of-delta-crop-loss-101797655653761.html",
@@ -2608,11 +2610,11 @@
    "https://www.hindustantimes.com/india-news/supreme-court-says-it-will-hear-bail-pleas-of-sharjeel-imam-umar-khalid-on-january-8-delhi-riots-2020-101797413274218.html",
    "https://www.hindustantimes.com/india-news/sc-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired-101797414492276.html",
    "https://www.hindustantimes.com/india-news/rjd-workers-supporters-feel-betrayed-need-explanation-over-delimitation-bill-vote-rohini-acharya-101797414404916.html",
-   "https://www.hindustantimes.com/india-news/firing-outside-ekta-kapoor-s-office-triggers-uproar-in-maharashtra-assembly-101797414224388.html",
-   "https://www.hindustantimes.com/india-news/prashant-kishor-welcomes-congress-rjd-split-as-party-mulls-to-end-bihar-alliance-historic-opportunity-101797410547070.html",
-   "https://www.hindustantimes.com/india-news/12-uttar-pradesh-legislative-council-seats-to-go-to-polls-on-january-7-101797412005945.html"
+   "https://www.hindustantimes.com/india-news/firing-outside-ekta-kapoor-s-office-triggers-uproar-in-maharashtra-assembly-101797414224388.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/he-had-pm-ambitions-congress-on-why-sharad-pawar-quit-the-party-in-1999/articleshow/136869060.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms",
    "https://timesofindia.indiatimes.com/india/indias-space-sector-eyes-commercial-leap-in-2027-as-private-firms-gear-up-for-bigger-role/articleshow/136868871.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/stranger-smashes-9-year-old-girls-head-on-road-in-gurgaon-kills-her-accused-suffering-from-mental-health-issues-say-police/articleshow/136861283.cms",
@@ -2910,9 +2912,7 @@
    "https://timesofindia.indiatimes.com/world/us/who-could-beat-that-trump-backs-vance-rubio-ticket-for-2028-us-presidential-race/articleshow/136837165.cms",
    "https://timesofindia.indiatimes.com/city/guwahati/india-tops-global-unrest-index-manipur-most-restless-per-capita-acled/articleshow/136826506.cms",
    "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/shoaib-akhtar-makes-humble-plea-to-india-virat-kohli-as-a-pakistani-im-saying-this/articleshow/136836744.cms",
-   "https://timesofindia.indiatimes.com/world/us/insurmountable-debt-then-suicide-family-sues-elon-musk-spacex-over-groks-advice-to-father-of-two/articleshow/136837099.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-texas-couple-bought-a-57-7-acre-ranch-in-1988-and-stopped-raising-cattle-in-2020-they-have-now-donated-development-rights-to-protect-the-land-and-nearly-1500-feet-of-creek-for-future-generations/articleshow/136830609.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/shoaib-akhtar-makes-humble-plea-to-india-virat-kohli-as-a-pakistani-im-saying-this/articleshow/136836744.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/diljit-dosanjh-kolkata-concert-security-tightened-after-bomb-threats-traffic-curbs-announced/articleshow/136869149.cms",
@@ -5577,6 +5577,7 @@
    "https://www.hollywoodreporter.com/?p=1236775179"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
+   "https://www.bollywoodhungama.com/news/bollywood/eetha-box-office-day-15-shraddha-kapoor-film-defies-avengers-doomsday-tsunami-collections-grow-14-on-friday-to-rs-3-36-crores/",
    "https://www.bollywoodhungama.com/news/bollywood/varun-dhawan-partners-with-mokksh-sani-to-launch-vice-targets-rs-150-crore-revenue-by-fy2027-28/",
    "https://www.bollywoodhungama.com/news/bollywood/guru-randhawas-family-gets-police-protection-after-firing-outside-his-ancestral-home-in-punjab-fir-registered/",
    "https://www.bollywoodhungama.com/news/bollywood/hungamas-brandloreiq-brings-a-new-micro-drama-led-storytelling-approach-to-brand-communication-turning-briefs-into-stories-in-24-hours-takes-it-to-screens-and-brings-virality-via-share-too/",
@@ -5918,6 +5919,15 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11012424",
+   "https://indianexpress.com/?post_type=article&p=11012437",
+   "https://indianexpress.com/?post_type=article&p=11012246",
+   "https://indianexpress.com/?post_type=article&p=11012434",
+   "https://indianexpress.com/?post_type=article&p=11012423",
+   "https://indianexpress.com/?post_type=article&p=11012354",
+   "https://indianexpress.com/?post_type=article&p=11012427",
+   "https://indianexpress.com/?post_type=article&p=11012386",
+   "https://indianexpress.com/?post_type=article&p=11012411-11012411/",
    "https://indianexpress.com/?post_type=article&p=11012412",
    "https://indianexpress.com/?post_type=article&p=11012385",
    "https://indianexpress.com/?post_type=article&p=11012382",
@@ -6208,16 +6218,7 @@
    "https://indianexpress.com/?post_type=article&p=11009808",
    "https://indianexpress.com/?post_type=article&p=11008451",
    "https://indianexpress.com/?post_type=article&p=11010492",
-   "https://indianexpress.com/?post_type=article&p=11010750",
-   "https://indianexpress.com/?post_type=article&p=11010734",
-   "https://indianexpress.com/?post_type=article&p=11010546",
-   "https://indianexpress.com/?post_type=article&p=11010744",
-   "https://indianexpress.com/?post_type=article&p=11010735",
-   "https://indianexpress.com/?post_type=article&p=11010737",
-   "https://indianexpress.com/?post_type=article&p=11010634",
-   "https://indianexpress.com/?post_type=article&p=11010327",
-   "https://indianexpress.com/?post_type=article&p=11010583",
-   "https://indianexpress.com/?post_type=article&p=11010559"
+   "https://indianexpress.com/?post_type=article&p=11010750"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
    "https://www.business-standard.com/india-news/delhi-weather-today-temperature-6-2-degrees-aqi-fog-imd-126121900162_1.html",
@@ -6527,7 +6528,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5,
-  "https://indianexpress.com/feed/": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
  }
 }
