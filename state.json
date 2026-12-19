@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797315848",
    "https://www.aljazeera.com/?t=1797658898",
    "https://www.aljazeera.com/?t=1797663158",
    "https://www.aljazeera.com/?t=1797659457",
@@ -299,10 +300,15 @@
    "https://www.aljazeera.com/?t=1797390186",
    "https://www.aljazeera.com/?t=1797384570",
    "https://www.aljazeera.com/?t=1797389469",
-   "https://www.aljazeera.com/?t=1797388500",
-   "https://www.aljazeera.com/?t=1797386755"
+   "https://www.aljazeera.com/?t=1797388500"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
+   "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#0",
+   "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#0",
+   "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#1",
+   "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#1",
+   "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo#1",
    "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1",
    "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#0",
    "https://www.bbc.co.uk/news/articles/c804w4evprzko#1",
@@ -596,13 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#0",
    "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko#2",
    "https://www.bbc.co.uk/news/articles/cm782y0v445do#0",
-   "https://www.bbc.co.uk/news/articles/cm894225d17zo#0",
-   "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#0",
-   "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo#1",
-   "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po#3",
-   "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#2",
-   "https://www.bbc.co.uk/news/articles/cm62p1xjx365o#0",
-   "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0"
+   "https://www.bbc.co.uk/news/articles/cm894225d17zo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
@@ -1707,6 +1707,8 @@
    "565f4810-f635-11f1-94cf-95ec039de40e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71832364",
+   "article-71832390",
    "article-71834340",
    "article-71834378",
    "article-71834356",
@@ -2004,9 +2006,7 @@
    "article-71830278",
    "article-71827913",
    "article-71830259",
-   "article-71827408",
-   "article-71798295",
-   "article-71825726"
+   "article-71827408"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/hyderabad-man-takes-investment-help-from-chatgpt-then-loses-rs-15-lakh-to-scammers-12486509#publisher=newsstand",
@@ -3536,6 +3536,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567650.html",
    "https://www.cricinfo.com/ci/content/story/1567632.html",
    "https://www.cricinfo.com/ci/content/story/1567624.html",
    "https://www.cricinfo.com/ci/content/story/1567607.html",
@@ -6530,6 +6531,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
