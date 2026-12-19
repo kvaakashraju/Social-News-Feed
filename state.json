@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797701668",
+   "https://www.aljazeera.com/?t=1797710161",
+   "https://www.aljazeera.com/?t=1797708406",
+   "https://www.aljazeera.com/?t=1797709300",
    "https://www.aljazeera.com/?t=1797698869",
    "https://www.aljazeera.com/?t=1797708443",
    "https://www.aljazeera.com/?t=1797698508",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1797423687",
    "https://www.aljazeera.com/?t=1797430162",
    "https://www.aljazeera.com/?t=1797419018",
-   "https://www.aljazeera.com/?t=1797419044",
-   "https://www.aljazeera.com/?t=1797421271",
-   "https://www.aljazeera.com/?t=1797421448",
-   "https://www.aljazeera.com/?t=1797415803",
-   "https://www.aljazeera.com/?t=1797416631"
+   "https://www.aljazeera.com/?t=1797419044"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#0",
@@ -1004,6 +1004,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
    "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
    "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
    "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
@@ -1302,8 +1303,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
    "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
    "https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california",
-   "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
-   "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+   "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -3827,6 +3827,16 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo#0",
+   "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o#2",
+   "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo#3",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o#3",
+   "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o#4",
+   "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo#7",
+   "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o#9",
+   "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o#11",
+   "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo#11",
+   "https://www.bbc.co.uk/sport/articles/cwzr5r2ryn8yo#13",
    "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no#0",
    "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o#0",
    "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o#0",
@@ -4116,17 +4126,7 @@
    "https://www.bbc.co.uk/iplayer/episode/m0034f4k/antonelli-origins?at_mid=GXn5Etshzw&at_campaign=Antonelli_origins_sport_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002st4f&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Antonelli_origins_sport_rail&at_bbc_team=BBC&at_creation=Antonelli_origins_sport_rail#7",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o#0",
    "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o#1",
-   "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo#4",
-   "https://www.bbc.co.uk/sport/boxing/articles/ckx288degnqzo#12",
-   "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o#0",
-   "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o#1",
-   "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o#4",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o#1",
-   "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o#6",
-   "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo#10",
-   "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo#4",
-   "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno#6",
-   "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo#0"
+   "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71836271",
@@ -4431,6 +4431,7 @@
    "article-71820943"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
    "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
@@ -6563,6 +6564,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3
  }
 }
