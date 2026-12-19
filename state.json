@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797673941",
    "https://www.aljazeera.com/?t=1797656720",
    "https://www.aljazeera.com/?t=1797657658",
    "https://www.aljazeera.com/?t=1797669525",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797396757",
    "https://www.aljazeera.com/?t=1797385406",
    "https://www.aljazeera.com/?t=1797387307",
-   "https://www.aljazeera.com/?t=1797380659",
-   "https://www.aljazeera.com/?t=1797379825"
+   "https://www.aljazeera.com/?t=1797380659"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
@@ -1405,6 +1405,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "78400b44-fb95-11f1-92a6-2d3cc00d2883",
+   "37be11be-fb91-11f1-bb63-a334c49587cc",
    "a9d620f8-fb90-11f1-ac25-ebf199790a00",
    "00932314-fb91-11f1-b385-c18379b3384e",
    "bb947bc6-fb4c-11f1-8021-03181b061a84",
@@ -1702,11 +1704,11 @@
    "14d278a4-f671-11f1-898a-8facf4e8c249",
    "9471972c-f66a-11f1-8772-fd5cc9149a6b",
    "a4e9d63e-f64f-11f1-8b31-d74c878a1535",
-   "2b424f14-f654-11f1-9a02-a31b8369c11d",
-   "20ac2ece-f651-11f1-bd6c-c1a791fddef4",
-   "e953e54e-f640-11f1-852e-99664ba6d059"
+   "2b424f14-f654-11f1-9a02-a31b8369c11d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71834437",
+   "article-71834679",
    "article-71834208",
    "article-71834608",
    "article-71834236",
@@ -2004,9 +2006,7 @@
    "article-71830399",
    "article-71830423",
    "article-71830421",
-   "article-71821798",
-   "article-71830377",
-   "article-71828105"
+   "article-71821798"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/woman-having-affair-with-married-man-cant-claim-maintenance-as-wife-top-court-12486806#publisher=newsstand",
@@ -2311,6 +2311,7 @@
    "https://www.ndtv.com/world-news/us-justice-department-targeted-in-ai-powered-cyberattacks-reports-12475329#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/sabarimala-rush-exceeds-capacity-parking-facilities-stretched-adgp-vijayan-101797674563018.html",
    "https://www.hindustantimes.com/india-news/sc-clears-pune-housing-colony-redevelopment-directs-lone-resident-to-vacate-by-jan-15-101797673783802.html",
    "https://www.hindustantimes.com/india-news/2400-litres-of-foreign-liquor-seized-from-underground-storage-in-bihars-revelganj-101797671679616.html",
    "https://www.hindustantimes.com/india-news/blatant-attempt-to-manufacture-criminal-case-congress-slams-modi-govt-after-fir-order-against-sonia-gandhi-101797672572589.html",
@@ -2609,10 +2610,14 @@
    "https://www.hindustantimes.com/india-news/punjab-cops-warned-leader-about-pulsar-alto-tailing-him-before-he-was-shot-congress-101797428102787.html",
    "https://www.hindustantimes.com/india-news/telangana-police-seek-further-custody-of-accused-in-illegal-oocyte-extraction-racket-101797425685278.html",
    "https://www.hindustantimes.com/india-news/congress-leaders-slam-bhagwant-mann-led-punjab-government-over-law-and-order-after-kamal-kishore-killing-101797422958395.html",
-   "https://www.hindustantimes.com/india-news/missing-lamp-records-ignored-gas-warnings-workers-allege-safety-lapses-at-chinakuri-3-mine-101797424665866.html",
-   "https://www.hindustantimes.com/india-news/punjab-congress-leader-kamal-kishore-sharma-shot-dead-live-updates-chandigarh-assembly-elections-2027-kharar-bjp-aap-sad-101797421091117.html"
+   "https://www.hindustantimes.com/india-news/missing-lamp-records-ignored-gas-warnings-workers-allege-safety-lapses-at-chinakuri-3-mine-101797424665866.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/we-have-not-formed-government-with-akhilesh-on-stage-azam-khan-gives-reality-check-to-sp-workers/articleshow/136873699.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/play-till-38-instead-of-retiring-at-36-cummins-backs-marshs-shock-psl-move-sees-career-boost/articleshow/136873856.cms",
+   "https://timesofindia.indiatimes.com/india/sever-all-ties-uddhav-flags-sena-cadres-anger-with-ncp-sp-asks-congress-to-discuss-mvas-future/articleshow/136873701.cms",
+   "https://timesofindia.indiatimes.com/defence/news/germany-orders-mobile-patriot-systems-india-already-has-similar-capability-in-qr-sam/articleshow/136873792.cms",
+   "https://timesofindia.indiatimes.com/world/us/few-people-really-bother-him-tim-walz-hits-out-at-trump-in-final-address-as-minnesota-governor/articleshow/136873653.cms",
    "https://timesofindia.indiatimes.com/india/im-a-proud-punjabi-and-indian-guru-randhawa-breaks-silence-after-firing-outside-ancestral-home/articleshow/136873276.cms",
    "https://timesofindia.indiatimes.com/india/2020-delhi-riots-court-grants-4-days-interim-bail-to-umar-khalid-to-attend-to-ailing-mother/articleshow/136873214.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-once-admitted-he-never-returned-the-book-warren-buffett-lent-him-in-1991-weeks-after-buffetts-death-microsoft-co-founder-says-he-wasnt-just-/articleshow/136872600.cms",
@@ -2907,12 +2912,7 @@
    "https://timesofindia.indiatimes.com/world/us/james-patterson-studied-english-at-manhattan-university-and-graduated-in-1969-57-years-later-the-bestselling-author-has-pledged-the-largest-gift-in-its-history-50-million-to-expand-scholarships-and-education/articleshow/136797823.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-30-year-old-british-man-paid-just-4-50-for-a-second-hand-painting-that-turned-out-to-be-the-work-of-celebrated-mining-artist-norman-cornish-it-fetched-12000-at-auction-enough-to-help-him-clear-his-debts/articleshow/136797944.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/whatsapp-starts-warning-users-countdown-has-started-you-will-lose-access-to-your-whatsapp-account-permanently-in-2027-if-you-/articleshow/136840546.cms",
-   "https://timesofindia.indiatimes.com/legal/news/flipkart-charged-extra-fees-on-customers-rs-112-flower-pots-purchase-odisha-consumer-commission-calls-it-unfair-trade-practice-orders-rs-7-refund-rs-20000-compensation-and-rs-10000-litigation-costs-asks-company-to-disclose-charges-clearly/articleshow/136840373.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/a-delhi-woman-married-bank-of-america-md-in-2011-lived-with-him-for-8-months-before-separation-hc-raises-maintenance-to-rs-2-lakh-says-singapores-high-living-costs-dont-absolve-him-of-duty-to-maintain-wife-in-india/articleshow/136839662.cms",
-   "https://timesofindia.indiatimes.com/india/small-surprise-bishnoi-gang-claims-firing-at-singer-guru-randhawas-punjab-home-threatens-next-target/articleshow/136840165.cms",
-   "https://timesofindia.indiatimes.com/world/europe/onion-ring-100kg-cocaine-found-hidden-in-fake-vegetables-in-spain/articleshow/136839998.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/we-believe-in-your-ability-ipl-auctions-biggest-heartbreak-satyanarayana-raju-gets-words-of-encouragement/articleshow/136839895.cms",
-   "https://timesofindia.indiatimes.com/india/khisiyani-billi-kirti-azads-fresh-remark-amid-war-of-words-with-mahua-moitra/articleshow/136839283.cms"
+   "https://timesofindia.indiatimes.com/legal/news/flipkart-charged-extra-fees-on-customers-rs-112-flower-pots-purchase-odisha-consumer-commission-calls-it-unfair-trade-practice-orders-rs-7-refund-rs-20000-compensation-and-rs-10000-litigation-costs-asks-company-to-disclose-charges-clearly/articleshow/136840373.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/india-eu-fta-export-ambitions-meet-europes-carbon-and-compliance-realities/articleshow/136841468.cms",
@@ -3217,6 +3217,7 @@
    "https://economictimes.indiatimes.com/industry/transportation/railways/5-new-vande-bharat-sleeper-trains-coming-in-next-few-months-even-as-paying-95-more-is-not-stopping-passengers-from-filling-trains-to-112-occupancy/articleshow/136809201.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/film-producer-ravindhar-chandrasekaran-held-in-8-84-crore-puducherry-college-cyber-fraud-2-500-accounts-frozen-11797674377954.html",
    "https://www.livemint.com/news/india/sc-forms-nine-member-panel-to-examine-vantara-s-animal-acquisitions-all-you-need-to-know-about-the-alleged-violations-11797665310345.html",
    "https://www.livemint.com/news/trends/who-was-king-porus-why-pakistan-is-honouring-him-with-statue-in-jhelum-the-story-of-indian-ruler-who-fought-alexander-11797661596748.html",
    "https://www.livemint.com/news/chinakuri-mine-explosion-eastern-coalfields-coal-ministry-west-bengal-underground-mine-blast-mining-safety-11797605568482.html",
@@ -3515,8 +3516,7 @@
    "https://www.livemint.com/news/traiaiguidelinesjioairtelvodafoneideacoaipushbackmeityframework-11796891112599.html",
    "https://www.livemint.com/news/us-news/china-widens-scope-of-weapons-to-hit-us-satellites-nominee-says-11796937932316.html",
    "https://www.livemint.com/news/venezuelans-in-chile-queue-up-for-passports-after-years-in-limbo-11796936193529.html",
-   "https://www.livemint.com/news/us-news/us-unemployment-insurance-sites-hit-by-cybersecurity-incidents-11796931683617.html",
-   "https://www.livemint.com/news/world/indiauk-trade-ties-what-is-driving-indian-firms-550-million-investment-push-in-britain-amid-scotch-whisky-dispute-11796926913758.html"
+   "https://www.livemint.com/news/us-news/us-unemployment-insurance-sites-hit-by-cybersecurity-incidents-11796931683617.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3810,6 +3810,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko#0",
+   "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o#12",
    "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#1",
    "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#1",
    "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo#4",
@@ -4107,9 +4109,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o#6",
    "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o#10",
    "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#2",
-   "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#4",
-   "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#6",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cqy7rrpkdrr8o#12"
+   "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71834757",
@@ -6533,6 +6533,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://indianexpress.com/feed/": 2
  }
 }
