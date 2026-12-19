@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797639463",
    "https://www.aljazeera.com/?t=1797629754",
    "https://www.aljazeera.com/?t=1797513841",
    "https://www.aljazeera.com/?t=1797602058",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1797352111",
    "https://www.aljazeera.com/?t=1797367781",
    "https://www.aljazeera.com/?t=1797357694",
-   "https://www.aljazeera.com/?t=1797364605",
-   "https://www.aljazeera.com/?t=1797350261"
+   "https://www.aljazeera.com/?t=1797364605"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#2",
+   "https://www.bbc.co.uk/news/articles/cmde11wk203jo#3",
    "https://www.bbc.co.uk/news/articles/cme36n37y96yo#3",
    "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
    "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o#1",
    "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o#3",
    "https://www.bbc.co.uk/news/articles/cm894225d17zo#3",
-   "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#3",
-   "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo#2",
-   "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo#1"
+   "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
@@ -2009,6 +2009,9 @@
    "article-71829706"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/us-soldier-gannon-ken-van-dyke-convicted-of-polymarket-bets-on-maduros-capture-12485447#publisher=newsstand",
+   "https://www.ndtv.com/world-news/nvidia-board-consulted-us-security-officials-before-jensen-huangs-return-12485439#publisher=newsstand",
+   "https://www.ndtv.com/world-news/donald-trump-says-hell-meet-next-year-with-kim-jong-un-12485431#publisher=newsstand",
    "https://www.ndtv.com/world-news/luigi-mangione-sentenced-to-35-years-in-jail-for-killing-health-insurance-ceo-12485340#publisher=newsstand",
    "https://www.ndtv.com/india-news/uncle-nephew-among-three-shot-dead-in-bihar-gang-rivalry-suspected-12485218#publisher=newsstand",
    "https://www.ndtv.com/india-news/india-us-sign-agreement-on-mutual-submarine-rescue-support-12485210#publisher=newsstand",
@@ -2305,10 +2308,7 @@
    "https://www.ndtv.com/india-news/in-chandigarhs-high-profile-area-second-murder-by-gangsters-in-six-months-within-a-kilometre-span-12472932#publisher=newsstand",
    "https://www.ndtv.com/world-news/ex-jpmorgan-banker-chirayu-rana-claimed-boss-mocked-his-fish-head-wife-now-admits-he-was-never-married-12472734#publisher=newsstand",
    "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
-   "https://www.ndtv.com/india-news/congress-leader-kamal-kishore-sharma-murder-updates-chandigarh-police-mohali-punjab-congress-office-punjab-elections-12472727#publisher=newsstand",
-   "https://www.ndtv.com/india-news/ravi-kishan-calls-himanta-sarma-tiger-predicts-bigger-bjp-win-in-2027-12472750#publisher=newsstand",
-   "https://www.ndtv.com/artificial-intelligence/claude-maker-now-has-eight-ai-workers-for-every-human-employee-12472688#publisher=newsstand",
-   "https://www.ndtv.com/india-news/man-killed-after-elephant-goes-rogue-in-arunachal-pradeshs-namsai-district-12472653#publisher=newsstand"
+   "https://www.ndtv.com/india-news/congress-leader-kamal-kishore-sharma-murder-updates-chandigarh-police-mohali-punjab-congress-office-punjab-elections-12472727#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/36hour-india-mauritius-joint-operation-on-the-indian-ocean-ends-with-1-050-crore-drug-bust-101797621601871.html",
@@ -2613,6 +2613,10 @@
    "https://www.hindustantimes.com/india-news/7-year-old-male-white-tiger-dies-multiple-organ-failure-vandalur-zoo-chennai-tamil-nadu-nilavan-101797397807994.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-michigan-woman-lost-her-property-over-17801-in-unpaid-taxes-and-related-charges-in-2014-the-sale-left-91448-after-the-debt-was-covered-but-a-court-has-now-overturned-an-order-to-return-the-money-to-her/articleshow/136821183.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/meet-h-kaviya-the-visually-impaired-girl-from-kancheepuram-who-scored-565-marks-in-class-12-she-learnt-braille-in-class-1-spent-nearly-a-decade-in-a-chennai-hostel-and-now-hopes-to-study-literature/articleshow/136844193.cms",
+   "https://timesofindia.indiatimes.com/science/discovery/harvard-scientists-say-americans-already-eat-more-protein-than-they-need-with-men-averaging-90-to-100-g-a-day-while-only-6-get-enough-fibre-and-the-idea-that-plant-protein-is-incomplete-is-largely-a-myth/articleshow/136840342.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-keep-putting-off-a-five-minute-phone-call-may-be-dealing-with-more-than-procrastination-the-reason-could-lie-in-how-they-anticipate-conversations/articleshow/136819084.cms",
    "https://timesofindia.indiatimes.com/world/us/a-goat-and-a-donkey-spent-at-least-10-years-together-in-california-before-rescuers-sent-them-to-separate-sanctuaries-the-goat-refused-food-for-six-days-and-began-eating-again-within-20-minutes-of-their-reunion/articleshow/136846925.cms",
    "https://timesofindia.indiatimes.com/world/us/meet-isha-manchala-the-14-year-old-indian-origin-tennis-player-from-south-carolina-who-became-the-first-american-to-win-wimbledons-under-14-singles-title-and-has-now-swept-two-under-16-titles-in-florida/articleshow/136827619.cms",
    "https://timesofindia.indiatimes.com/life-style/people/techie-earning-rs-50-lpa-in-remote-job-regrets-staying-in-india-for-family-i-want-to-leave-india-but-the-market-is-so-bad-due-to-ai-says-he-missed-his-chance-to-settle-abroad/articleshow/136843779.cms",
@@ -2908,11 +2912,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-utah-couple-whose-five-year-old-grandson-is-receiving-care-for-a-rare-heart-and-lung-condition-have-given-10-million-to-support-specialist-care-and-research-choosing-to-name-the-new-post-after-him/articleshow/136816458.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-shop-with-a-list-and-those-who-buy-things-spontaneously-may-approach-money-differently-why-some-carefully-compare-prices-and-plan-purchases-while-others-rely-on-impulse-and-immediate-preferences/articleshow/136812205.cms",
    "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms",
-   "https://timesofindia.indiatimes.com/world/australia/a-sydney-woman-discovered-that-her-neighbours-carport-post-extended-just-three-centimetres-onto-her-land-and-later-rejected-an-a20000-settlement-offer-a-judge-eventually-dismissed-the-case-and-denied-her-legal-costs/articleshow/136789208.cms",
-   "https://timesofindia.indiatimes.com/world/us/in-2008-alaska-removed-invasive-rats-from-one-aleutian-island-and-native-birds-began-recovering-federal-officials-are-now-seeking-public-input-on-a-plan-to-eradicate-rats-from-four-more-islands/articleshow/136815963.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/tamil-nadu-woman-quit-her-it-career-in-the-us-to-turn-her-fathers-unsold-fruits-into-a-food-business-now-she-has-25-products-4000-customers-and-450-orders-in-a-month/articleshow/136797206.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/hong-kong-tycoons-hk2-9-billion-estate-remains-locked-in-15-year-inheritance-battle-executors-appeal-ruling-invalidating-will-that-excluded-third-family/articleshow/136815630.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-says-two-japan-chip-materials-companies-committed-to-investing-in-india-govt-to-call-meta-on-restrictive-policy/articleshow/136862453.cms",
@@ -4667,6 +4667,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236979339",
    "https://variety.com/?p=1236979425",
    "https://variety.com/?p=1236979394",
    "https://variety.com/?p=1236978925",
@@ -4965,8 +4966,7 @@
    "https://variety.com/?p=1236974690",
    "https://variety.com/?p=1236974750",
    "https://variety.com/?post_type=pmc-gallery&p=1236974497",
-   "https://variety.com/?p=1236974598",
-   "https://variety.com/?p=1236974571"
+   "https://variety.com/?p=1236974598"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237254774",
@@ -6523,6 +6523,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 12
+  "https://indianexpress.com/feed/": 13,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
