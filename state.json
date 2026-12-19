@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797700712",
    "https://www.aljazeera.com/?t=1797700578",
    "https://www.aljazeera.com/?t=1797700512",
    "https://www.aljazeera.com/?t=1797698477",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797402823",
    "https://www.aljazeera.com/?t=1797420719",
    "https://www.aljazeera.com/?t=1797422672",
-   "https://www.aljazeera.com/?t=1797418373",
-   "https://www.aljazeera.com/?t=1797411858"
+   "https://www.aljazeera.com/?t=1797418373"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#0",
@@ -1711,6 +1711,12 @@
    "97c6935a-f6f1-11f1-bc8c-1f751e129189"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71835143",
+   "article-71835380",
+   "article-71836001",
+   "article-71836146",
+   "article-71835834",
+   "article-71835273",
    "article-71836055",
    "article-71835976",
    "article-71835673",
@@ -2004,13 +2010,7 @@
    "article-71831808",
    "article-71831852",
    "article-71832228",
-   "article-71832153",
-   "article-71832051",
-   "article-71831804",
-   "article-71830905",
-   "article-71831781",
-   "article-71832145",
-   "article-71832065"
+   "article-71832153"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/60-vs-85-its-between-rahul-gandhi-akhilesh-yadav-as-up-seat-talks-crawl-focus-now-on-2024-samajwadi-congress-lok-sabha-formula-12488341#publisher=newsstand",
@@ -2315,6 +2315,7 @@
    "https://www.ndtv.com/india-news/vijay-to-give-123-mahindra-scorpios-to-mlas-dmk-calls-it-needless-financial-burden-12476297#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/air-india-aircraft-parts-worth-rs-2-crore-stolen-delhi-police-registers-fir-101797695689153.html",
    "https://www.hindustantimes.com/india-news/days-after-karthigai-deepam-row-crpf-issues-guidelines-for-temple-dargah-visitors-in-thiruparankundram-101797698253767.html",
    "https://www.hindustantimes.com/india-news/nitish-barred-sanjay-jha-from-home-during-2015-polls-over-fears-he-would-leak-info-to-bjp-prashant-kishor-101797699902932.html",
    "https://www.hindustantimes.com/india-news/vajpayee-started-politics-of-governance-pm-modi-made-bjp-a-party-of-governance-nitin-nabin-101797689770537.html",
@@ -2613,8 +2614,7 @@
    "https://www.hindustantimes.com/india-news/iaf-airlifts-indigenous-zorawar-light-tank-from-chandigarh-to-leh-in-c-17-aircraft-101797432323381.html",
    "https://www.hindustantimes.com/india-news/0-on-indian-textiles-leather-big-tariffs-cuts-for-india-under-trade-deal-with-eu-101797440514385.html",
    "https://www.hindustantimes.com/india-news/110-to-10-european-luxury-cars-could-become-cheaper-in-india-with-lower-import-duties-eu-trade-deal-fta-101797441810781.html",
-   "https://www.hindustantimes.com/india-news/from-zero-duty-exports-to-protected-farmers-key-questions-on-india-eu-free-trade-agreement-answered-101797440759216.html",
-   "https://www.hindustantimes.com/india-news/powerful-statement-industry-leaders-hail-india-eu-fta-bmw-mercedes-benz-expected-to-benefit-101797439554615.html"
+   "https://www.hindustantimes.com/india-news/from-zero-duty-exports-to-protected-farmers-key-questions-on-india-eu-free-trade-agreement-answered-101797440759216.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/world/south-asia/making-men-uncomfortable-bangladesh-leader-urges-women-to-skip-weekly-market/articleshow/136880155.cms",
@@ -2919,6 +2919,9 @@
    "https://timesofindia.indiatimes.com/city/mumbai/ncp-sp-calls-rahul-gandhis-remarks-against-sharad-pawar-an-insult-to-maharashtra-seeks-unconditional-public-apology/articleshow/136847901.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/asansol-coal-mine-incident-death-toll-reaches-42-3-accused-surrender-total-arrests-rise-to-six/articleshow/136882258.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/how-much-does-it-cost-to-live-in-bengaluru-couple-reveals-rs-1-63-lakh-november-budget-spends-rs-59000-on-insurance-and-road-tax/articleshow/136881843.cms",
+   "https://economictimes.indiatimes.com/news/india/delhi-police-caps-ramlila-maidan-protests-to-one-day-sets-10-am-5-pm-time-limit-under-new-sops/articleshow/136881604.cms",
    "https://economictimes.indiatimes.com/world/business/your-401k-may-be-safe-but-a-cyberattack-could-temporarily-block-access-to-your-money-here-are-ways-to-protect-your-retirement-savings/articleshow/136878704.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/ilhan-omar-to-be-deported-marco-rubios-latest-move-puts-4400-somalis-at-risk-as-us-clears-way-for-removal/articleshow/136881013.cms",
    "https://economictimes.indiatimes.com/world/us/modern-nostradamus-shocking-predictions-for-2027-athos-salom-says-72-hour-power-cut-cyberattack-new-disease-and-water-shortage-may-happen-next-year/articleshow/136877724.cms",
@@ -3215,10 +3218,7 @@
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modis-trade-hat-trick-india-advances-major-trade-deals-with-the-us-eu-and-canada/articleshow/136814565.cms",
    "https://economictimes.indiatimes.com/news/new-updates/ahmedabad-wants-to-turn-12-lakes-into-holiday-hotspots-5-to-get-boating-7-to-get-food-courts-and-kids-play-zones-as-amc-plans-mega-makeover/articleshow/136814778.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-europe-trade-deal-benefits-for-indian-business-from-bhadohi-to-berlin-small-town-india-is-ready-for-a-global-ride-indi-eu-fta-us-canada-trade-deals/articleshow/136814553.cms",
-   "https://economictimes.indiatimes.com/industry/auto/auto-news/european-luxury-cars-gear-up-for-wider-india-play/articleshow/136801240.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-begins-commercial-operations-of-indias-first-airbus-a350-1000-with-delhi-mumbai-flight-today-bengaluru/articleshow/136814527.cms",
-   "https://economictimes.indiatimes.com/news/economy/indicators/budget-2027-india-gdp-growth-rate-economic-growth-forecast-nirmala-sitharaman-budget-expectations/articleshow/136814402.cms",
-   "https://economictimes.indiatimes.com/wealth/borrow/home-loan-interest-rate-hike-prepayment-refinance-calculator-worried-about-increased-emi-due-to-rise-how-you-can-save-rs-7-2-lakh-on-rs-50-lakh-loan/articleshow/136791252.cms"
+   "https://economictimes.indiatimes.com/industry/auto/auto-news/european-luxury-cars-gear-up-for-wider-india-play/articleshow/136801240.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/who-is-justice-bv-nagarathna-set-to-become-indias-first-woman-chief-justice-in-2027-11797693099969.html",
@@ -3540,6 +3540,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567723.html",
    "https://www.cricinfo.com/ci/content/story/1567721.html",
    "https://www.cricinfo.com/ci/content/story/1567719.html",
    "https://www.cricinfo.com/ci/content/story/1567717.html",
@@ -3823,6 +3824,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo#1",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o#2",
    "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o#2",
    "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o#2",
@@ -4120,11 +4123,14 @@
    "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo#0",
    "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#1",
    "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o#2",
-   "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#4",
-   "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o#6",
-   "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o#1"
+   "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71836244",
+   "article-71836223",
+   "article-71836241",
+   "article-71836228",
+   "article-71836217",
    "article-71836183",
    "article-71836181",
    "article-71836136",
@@ -4419,14 +4425,10 @@
    "article-71819526",
    "article-71819622",
    "article-71820943",
-   "article-71820936",
-   "article-71820832",
-   "article-71820919",
-   "article-71820864",
-   "article-71820882",
-   "article-71820872"
+   "article-71820936"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
    "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
@@ -6250,6 +6252,7 @@
    "https://indianexpress.com/?post_type=article&p=11011427"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/external-affairs-defence-security/news/bsf-rejects-pakistan-s-border-firing-claim-says-intruder-opened-fire-first-126121900979_1.html",
    "https://www.business-standard.com/india-news/rescuers-battle-to-recover-bodies-as-chinakuri-mine-turns-into-watery-grave-126121900968_1.html",
    "https://www.business-standard.com/world-news/black-sea-drone-attack-targets-oil-tanker-carrying-two-indian-seafarers-126121900831_1.html",
    "https://www.business-standard.com/companies/news/delhivery-adds-2-35-lakh-sq-ft-nagpur-facility-to-expand-logistics-network-126121900870_1.html",
@@ -6548,14 +6551,15 @@
    "https://www.business-standard.com/cricket/ipl/england-s-livingstone-announces-retirement-from-ipl-with-immediate-effect-126121701113_1.html",
    "https://www.business-standard.com/india-news/congress-raises-concerns-over-india-eu-fta-flags-higher-compliance-costs-126121701108_1.html",
    "https://www.business-standard.com/india-news/mnre-to-roll-out-1-200-crore-scheme-to-boost-green-hydrogen-production-126121701106_1.html",
-   "https://www.business-standard.com/industry/news/listed-firms-emissions-rise-7-1-in-fy26-intensity-declines-13-5-study-126121701094_1.html",
-   "https://www.business-standard.com/companies/news/renew-to-invest-13-000-crore-in-2-gw-renewable-energy-projects-in-gujarat-126121701086_1.html"
+   "https://www.business-standard.com/industry/news/listed-firms-emissions-rise-7-1-in-fy26-intensity-declines-13-5-study-126121701094_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
