@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797689162",
    "https://www.aljazeera.com/?t=1797687434",
    "https://www.aljazeera.com/?t=1797671308",
    "https://www.aljazeera.com/?t=1797676275",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797410474",
    "https://www.aljazeera.com/?t=1797400014",
    "https://www.aljazeera.com/?t=1797407630",
-   "https://www.aljazeera.com/?t=1797404544",
-   "https://www.aljazeera.com/?t=1797408890"
+   "https://www.aljazeera.com/?t=1797404544"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#0",
@@ -1406,6 +1406,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "7baad216-fba2-11f1-baa2-17fe83286003",
+   "671ec550-fbb1-11f1-8139-477526a6e029",
+   "99b17b0c-fbac-11f1-b7c7-5134b480ca62",
    "f80cebfe-fbb2-11f1-99c7-735e02c1237c",
    "75c934a0-fbb1-11f1-a275-571a94d02e4f",
    "d621b34a-fbb1-11f1-acf3-fb60a418162e",
@@ -1702,12 +1705,14 @@
    "97c6935a-f6f1-11f1-bc8c-1f751e129189",
    "59ee19f2-f6f3-11f1-89ec-c5c74607293a",
    "111c75f4-f6f1-11f1-a0a3-4bf16f20b266",
-   "431a2352-f571-11f1-8ef2-49c6e50f7f25",
-   "0bcdd458-f6d8-11f1-a7e6-45a3fcd7618f",
-   "0630b6cc-f6d9-11f1-a7f9-c939e79808b7",
-   "3e81dd82-f6dc-11f1-bfbe-df2b857ba11d"
+   "431a2352-f571-11f1-8ef2-49c6e50f7f25"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71835289",
+   "article-71835195",
+   "article-71835390",
+   "article-71835322",
+   "article-71830828",
    "article-71835253",
    "article-71834970",
    "article-71835300",
@@ -2002,12 +2007,7 @@
    "article-71831498",
    "article-71831380",
    "article-71831275",
-   "article-71830705",
-   "article-71828483",
-   "article-71827247",
-   "article-71831460",
-   "article-71830415",
-   "article-71830967"
+   "article-71830705"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/azam-khans-candle-analogy-to-flag-akhilesh-yadavs-shortcoming-his-reply-12487748#publisher=newsstand",
@@ -2614,6 +2614,7 @@
    "https://www.hindustantimes.com/india-news/making-history-in-real-time-eu-chief-ursula-von-der-hails-signing-of-fta-with-india-pm-modi-belgium-101797434376117.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/same-day-flight-fares-out-of-delhi-surge-118-6-since-november-14-while-fares-into-the-city-fall-5-2-delhi-mumbai-tickets-now-cost-over-three-times-the-return-fare/articleshow/136876106.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/another-day-another-record-virat-kohli-surpasses-viv-richards-joins-elite-17000-run-club-in-list-a-cricket/articleshow/136878573.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/42nd-test-hundred-joe-root-overtakes-ricky-ponting-to-claim-sole-no-3-spot-in-elite-list/articleshow/136877485.cms",
    "https://timesofindia.indiatimes.com/india/bengal-mine-blast-7-days-on-whats-causing-delays-in-asansol-rescue-operations/articleshow/136876932.cms",
@@ -2912,8 +2913,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/burmese-python-harriet-is-being-tracked-by-conservancy-of-southwest-florida-since-january-2019-how-she-changed-scientists-idea-of-what-pythons-cannot-do-year-after-year-and-has-now-everyone-worried/articleshow/136844918.cms",
    "https://timesofindia.indiatimes.com/education/news/others-refused-the-job-and-his-boss-warned-he-would-likely-fail-but-kerala-born-nit-surathkal-graduate-thomas-zacharia-took-it-and-went-on-to-lead-us-based-oak-ridge-national-laboratory-home-to-four-no-1-ranked-supercomputers/articleshow/136840532.cms",
    "https://timesofindia.indiatimes.com/india/spreading-lies-piyush-goyal-gives-point-by-point-rebuttal-to-rahul-gandhis-charges-over-india-us-trade-deal/articleshow/136846808.cms",
-   "https://timesofindia.indiatimes.com/india/what-is-your-opinion-rahul-targets-rss-chief-says-pm-modi-wore-calfskin-shoes-during-us-trip/articleshow/136845656.cms",
-   "https://timesofindia.indiatimes.com/city/bhubaneswar/an-odia-man-repays-his-entire-rs-23-lakh-vehicle-loan-but-dcb-bank-demands-another-rs-1-06-lakh-as-overdue-interest-and-refuses-to-issue-noc-consumer-commission-orders-loan-closure-interest-waiver-and-rs-15000-compensation/articleshow/136846234.cms"
+   "https://timesofindia.indiatimes.com/india/what-is-your-opinion-rahul-targets-rss-chief-says-pm-modi-wore-calfskin-shoes-during-us-trip/articleshow/136845656.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/automatic-military-draft-registration-2026-us-government-to-automatically-register-men-for-selective-service-as-new-law-takes-effect-who-is-eligible-and-exempt/articleshow/136878173.cms",
@@ -3218,6 +3218,8 @@
    "https://economictimes.indiatimes.com/news/new-updates/marco-jansens-plan-to-choose-psl-over-ipl-suffers-setback-as-south-africa-denies-noc-says-report/articleshow/136812090.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/rbi-warns-against-fake-10-plastic-note-video-has-india-really-issued-new-polymer-currency-11797689531741.html",
+   "https://www.livemint.com/news/bitcoin-loses-half-its-value-in-2026-400-billion-in-paper-losses-whats-driving-the-selloff-11797687177995.html",
    "https://www.livemint.com/news/india/loan-recovery-harassment-may-cost-lenders-15-lakh-and-10-years-in-jail-under-maharashtras-new-law-11797688183774.html",
    "https://www.livemint.com/news/india/air-india-changes-mumbai-international-flight-check-in-deadline-to-75-minutes-before-departure-from-december-21-11797684626315.html",
    "https://www.livemint.com/news/india/diljit-dosanjh-kolkata-concert-today-extra-late-night-metro-trains-traffic-curbs-tight-security-after-bomb-threa-11797681586977.html",
@@ -3515,9 +3517,7 @@
    "https://www.livemint.com/news/india/regulator-pushes-online-portals-to-flag-spurious-substandard-drugs-11796981489534.html",
    "https://www.livemint.com/news/india/who-is-sumita-misra-haryana-s-senior-most-ias-officer-exempted-from-pre-retirement-curbs-ahead-of-jan-2027-exit-11796983958580.html",
    "https://www.livemint.com/news/world/nobel-peace-prize-2026-meet-navanethem-navi-pillay-south-african-jurist-with-tamil-roots-what-was-the-award-for-11796975953827.html",
-   "https://www.livemint.com/news/india/ibbi-ibc-insolvency-professionals-bankruptcy-explainer-11796971292468.html",
-   "https://www.livemint.com/news/india/like-lambs-to-the-slaughter-rahul-gandhi-cautions-india-inc-over-forced-listing-of-tata-sons-11796976121713.html",
-   "https://www.livemint.com/news/india/taj-mahal-marble-slab-collected-by-east-india-company-officer-in-1816-resurfaces-in-uk-auction-how-much-it-fetched-11796971507700.html"
+   "https://www.livemint.com/news/india/ibbi-ibc-insolvency-professionals-bankruptcy-explainer-11796971292468.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -6543,6 +6543,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://indianexpress.com/feed/": 2,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
