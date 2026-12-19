@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797678286",
    "https://www.aljazeera.com/?t=1797671733",
    "https://www.aljazeera.com/?t=1797678772",
    "https://www.aljazeera.com/?t=1797667523",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797338199",
    "https://www.aljazeera.com/?t=1797403578",
    "https://www.aljazeera.com/?t=1797400942",
-   "https://www.aljazeera.com/?t=1797400098",
-   "https://www.aljazeera.com/?t=1797249774"
+   "https://www.aljazeera.com/?t=1797400098"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
@@ -1001,6 +1001,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/culture/2026/dec/19/julie-walters-criticises-samaritans-decision-to-close-100-branches",
    "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
    "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
    "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
@@ -1299,10 +1300,10 @@
    "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
    "https://www.theguardian.com/us-news/2026/dec/15/california-supreme-court-death-sentence-commutations",
    "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
-   "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca",
-   "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato"
+   "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
    "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
    "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
    "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
@@ -1405,6 +1406,15 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "e8d72b0c-fba0-11f1-9141-f71f68c724c1",
+   "1ecf73a4-fba1-11f1-a97e-fd8ccf1a45e3",
+   "4801a2a2-fb91-11f1-81d5-75ba0da4f748",
+   "6aaafe80-fb95-11f1-8ba0-933e2034e957",
+   "6b4a881a-fb95-11f1-abc9-77d58d83f9d6",
+   "87ec0c84-fb93-11f1-b9b4-e3cd7f356d98",
+   "af9c95a6-fb92-11f1-b68e-35dbca7521a7",
+   "5bf6911a-fb95-11f1-a1dc-3d4834ebd769",
+   "5281b718-fb95-11f1-b308-211bd177864d",
    "78400b44-fb95-11f1-92a6-2d3cc00d2883",
    "37be11be-fb91-11f1-bb63-a334c49587cc",
    "a9d620f8-fb90-11f1-ac25-ebf199790a00",
@@ -1695,18 +1705,12 @@
    "c40a60b6-f6a3-11f1-b67a-6943e5dfa695",
    "eccbdade-f694-11f1-9c49-1b468c96721f",
    "c3d5477a-f6c4-11f1-b501-537cfcafe248",
-   "8ef24940-f6bf-11f1-8d30-63ea56731e7a",
-   "3facb0be-f6bf-11f1-a59e-7713559c164d",
-   "e4883cd4-f6ba-11f1-9304-afde75786502",
-   "79880b30-f66f-11f1-8081-6b71710e83ce",
-   "097145ec-f696-11f1-a76d-ad34126c18aa",
-   "ec56152c-f673-11f1-baeb-9f51376dcc6d",
-   "14d278a4-f671-11f1-898a-8facf4e8c249",
-   "9471972c-f66a-11f1-8772-fd5cc9149a6b",
-   "a4e9d63e-f64f-11f1-8b31-d74c878a1535",
-   "2b424f14-f654-11f1-9a02-a31b8369c11d"
+   "8ef24940-f6bf-11f1-8d30-63ea56731e7a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71834719",
+   "article-71834239",
+   "article-71834569",
    "article-71834903",
    "article-71834889",
    "article-71834909",
@@ -2003,10 +2007,7 @@
    "article-71830600",
    "article-71830587",
    "article-71830477",
-   "article-71829864",
-   "article-71830544",
-   "article-71830571",
-   "article-71830581"
+   "article-71829864"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/pm-narendra-modis-avengers-themed-post-on-instagram-endgame-for-12487258#publisher=newsstand",
@@ -2613,6 +2614,10 @@
    "https://www.hindustantimes.com/india-news/tvk-ministers-reject-dmk-charge-of-irregularities-in-noc-for-cm-vijays-property-101797417454128.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/we-will-hunt-you-4-jem-associates-arrested-in-pulwama-arms-grenades-recovered/articleshow/136875897.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/left-us-in-the-lurch-pbks-coach-ricky-ponting-on-marco-jansens-last-minute-ipl-withdrawal/articleshow/136874647.cms",
+   "https://timesofindia.indiatimes.com/city/noida/fog-at-delhi-airport-can-cause-delays-at-mumbai-lucknow-and-amritsar-by-evening-heres-why-flights-cant-land-or-take-off-in-low-visibility-and-what-you-can-do-before-leaving-for-the-airport/articleshow/136873914.cms",
+   "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-woman-denied-matured-fd-money-over-lack-of-fresh-court-order-consumer-commission-directs-icici-bank-to-pay-rs-4-15-lakh-with-12-interest-for-delay/articleshow/136874865.cms",
    "https://timesofindia.indiatimes.com/world/us/a-massachusetts-woman-had-spent-years-rebuilding-her-credit-and-arranged-financing-for-a-bmw-through-her-credit-union-in-2022-one-credit-check-by-the-dealership-led-to-a-600000-jury-verdict/articleshow/136843405.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-york-couple-bought-a-vacant-summer-camp-in-1986-and-turned-it-into-a-sports-camp-a-wedding-request-years-later-inspired-their-two-daughters-to-transform-the-500-acre-property-into-a-hospitality-retreat/articleshow/136846793.cms",
    "https://timesofindia.indiatimes.com/life-style/people/i-couldnt-find-one-so-i-built-one-how-a-us-couple-turned-a-workplace-christmas-party-game-into-a-rs-16-6-crore-online-business-after-spotting-an-opportunity-during-covid-19/articleshow/136847227.cms",
@@ -2908,11 +2913,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/from-february-1-2027-chatgpt-claude-and-other-ai-apps-connected-to-your-gmail-and-google-drive-will-have-a-30-day-expiry-and-theres-one-more-thing-google-wont-let-them-do/articleshow/136818652.cms",
    "https://timesofindia.indiatimes.com/india/jahanvi-malik-deported-to-india-taken-into-nia-custody/articleshow/136842230.cms",
    "https://timesofindia.indiatimes.com/world/uk/raped-by-over-100-pakistani-men-grooming-gang-survivor-recounts-abuse-at-uk-inquiry/articleshow/136842274.cms",
-   "https://timesofindia.indiatimes.com/defence/news/china-pakistan-axis-military-veterans-experts-discuss-indias-response-to-evolving-security-challenges/articleshow/136841867.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/a-day-after-cm-vijay-distributes-suvs-congress-mlas-car-meets-with-accident-near-kedilam-flyover/articleshow/136841652.cms",
-   "https://timesofindia.indiatimes.com/india/sambhal-mosque-row-sc-rejects-plea-to-stop-survey-says-trial-court-must-decide-merits/articleshow/136841883.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/gukesh-makes-first-social-media-post-since-losing-world-chess-championship-crown-its-not-the-journey-or-destination/articleshow/136841146.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-arizona-woman-bought-a-condo-in-1997-and-transferred-it-to-her-sister-a-month-later-she-moved-in-with-their-mother-in-2018-but-after-being-evicted-in-2023-she-has-lost-her-latest-bid-to-reclaim-the-home/articleshow/136812932.cms"
+   "https://timesofindia.indiatimes.com/defence/news/china-pakistan-axis-military-veterans-experts-discuss-indias-response-to-evolving-security-challenges/articleshow/136841867.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/weather-tomorrow-december-20-dense-fog-winter-chill-in-delhi-himachal-bihar-rajasthan-and-tamil-nadu-check-state-wise-forecast/articleshow/136875240.cms",
@@ -3536,6 +3537,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567682.html",
    "https://www.cricinfo.com/ci/content/story/1567670.html",
    "https://www.cricinfo.com/ci/content/story/1567665.html",
    "https://www.cricinfo.com/ci/content/story/1567664.html",
@@ -3813,6 +3815,9 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#2",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o#2",
+   "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo#6",
    "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo#6",
    "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#0",
    "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#4",
@@ -4109,12 +4114,10 @@
    "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo#6",
    "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#0",
    "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o#2",
-   "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po#6",
-   "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#4",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro#4"
+   "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po#6"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71834799",
    "article-71834845",
    "article-71834558",
    "article-71834757",
@@ -4413,8 +4416,7 @@
    "article-71819143",
    "article-71819016",
    "article-71818911",
-   "article-71818914",
-   "article-71818731"
+   "article-71818914"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
@@ -6231,6 +6233,8 @@
    "https://indianexpress.com/article//mehul-choksi-fugitive-economic-offender-mumbai-news-punjab-national-bank-pnb-rs-13000-crore-fraud-case/"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/china-s-wang-yi-seeks-global-safeguards-against-unchecked-ai-development-126121900615_1.html",
+   "https://www.business-standard.com/india-news/sjm-welcomes-three-trade-pacts-urges-govt-not-to-yield-to-us-pressure-126121900558_1.html",
    "https://www.business-standard.com/india-news/bengal-coal-mine-blast-3-more-accused-surrender-total-arrests-rise-to-six-126121900548_1.html",
    "https://www.business-standard.com/india-news/bengal-limits-cataract-surgeries-under-ayushman-bharat-to-govt-hospitals-126121900507_1.html",
    "https://www.business-standard.com/india-news/priyanka-calls-case-over-sonia-s-voter-list-entry-completely-political-126121900529_1.html",
@@ -6528,9 +6532,7 @@
    "https://www.business-standard.com/markets/news/competitive-pressures-may-limit-margin-gains-for-voltas-despite-price-hikes-126121700969_1.html",
    "https://www.business-standard.com/world-news/eu-hits-tiktok-with-record-1-9-billion-fine-for-breaching-digital-rules-126121700872_1.html",
    "https://www.business-standard.com/content/specials/zero-amc-vs-zero-brokerage-demat-account-cost-2026-126121700400_1.html",
-   "https://www.business-standard.com/content/specials/tata-aig-car-insurance-for-toyota-innova-crysta-comparing-third-party-comprehensive-and-own-damage-cover-126121600679_1.html",
-   "https://www.business-standard.com/companies/news/fortis-healthcare-to-add-400-beds-in-mohali-eyes-expansion-across-punjab-126121700936_1.html",
-   "https://www.business-standard.com/world-news/trump-s-ally-howard-lutnick-faces-senate-grilling-over-nvidia-chips-scandal-126121700935_1.html"
+   "https://www.business-standard.com/content/specials/tata-aig-car-insurance-for-toyota-innova-crysta-comparing-third-party-comprehensive-and-own-damage-cover-126121600679_1.html"
   ]
  },
  "fails": {
@@ -6538,6 +6540,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://indianexpress.com/feed/": 2,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
