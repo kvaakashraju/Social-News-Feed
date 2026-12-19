@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797712826",
+   "https://www.aljazeera.com/?t=1797697412",
    "https://www.aljazeera.com/?t=1797701668",
    "https://www.aljazeera.com/?t=1797710161",
    "https://www.aljazeera.com/?t=1797708406",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797421221",
    "https://www.aljazeera.com/?t=1797423857",
    "https://www.aljazeera.com/?t=1797423687",
-   "https://www.aljazeera.com/?t=1797430162",
-   "https://www.aljazeera.com/?t=1797419018",
-   "https://www.aljazeera.com/?t=1797419044"
+   "https://www.aljazeera.com/?t=1797430162"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-modi-arrives-in-miamiam-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169022",
@@ -3827,6 +3827,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o#2",
+   "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o#7",
    "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o#1",
    "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo#4",
    "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#7",
@@ -4124,9 +4126,7 @@
    "https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro#6",
    "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo#12",
    "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo#0",
-   "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#2",
-   "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#0",
-   "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#12"
+   "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71836271",
@@ -6563,7 +6563,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
