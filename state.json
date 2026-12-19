@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1797420719"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cm8686eyen6vo#0",
+   "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#1",
    "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#0",
    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#0",
    "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o#0",
    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#0",
    "https://www.bbc.co.uk/news/articles/c6z745dg4q7go#1",
-   "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#0",
-   "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#0",
-   "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#1"
+   "https://www.bbc.co.uk/news/articles/c6y80m73jd1go#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
@@ -1004,6 +1004,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
    "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
    "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
    "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
@@ -1302,8 +1303,7 @@
    "https://www.theguardian.com/us-news/2026/dec/15/bodies-remains-truck-california",
    "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
    "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
-   "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-   "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn"
+   "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -1711,6 +1711,7 @@
    "579fe11e-f6f1-11f1-8a7d-93988001c35d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71835469",
    "article-71832273",
    "article-71836276",
    "article-71835712",
@@ -2009,10 +2010,24 @@
    "article-71832516",
    "article-71832500",
    "article-71831794",
-   "article-71832545",
-   "article-71832433"
+   "article-71832545"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/waterlogging-hampers-asansol-mine-rescue-army-divers-deployed-12487914#publisher=newsstand",
+   "https://www.ndtv.com/india-news/cops-recover-missing-womans-body-buried-behind-her-house-in-assam-12488612#publisher=newsstand",
+   "https://www.ndtv.com/world-news/cambridge-investigates-chancellor-over-alleged-inappropriate-conduct-12488619#publisher=newsstand",
+   "https://www.ndtv.com/india-news/bengal-fresh-bomb-threat-email-received-hours-before-diljit-dosanjh-concert-12488323#publisher=newsstand",
+   "https://www.ndtv.com/india-news/man-kills-live-in-partner-in-delhi-over-suspicion-of-affair-money-dispute-12488333#publisher=newsstand",
+   "https://www.ndtv.com/india-news/tamil-nadu-shocker-4-including-minor-sexually-assault-woman-in-tirunelveli-12488571#publisher=newsstand",
+   "https://www.ndtv.com/world-news/blatant-disregard-hamas-accuses-israeli-pm-of-ceasefire-violations-in-gaza-12488608#publisher=newsstand",
+   "https://www.ndtv.com/india-news/indian-origin-care-homes-provider-receives-honour-from-king-charles-iii-12487099#publisher=newsstand",
+   "https://www.ndtv.com/india-news/reservation-should-be-implemented-even-if-bjp-doesnt-provide-election-tickets-sanjay-nishad-ians-exclusive-12487144#publisher=newsstand",
+   "https://www.ndtv.com/india-news/pangolin-rescued-suspected-wildlife-trafficker-intercepted-in-assams-kamrup-12488587#publisher=newsstand",
+   "https://www.ndtv.com/india-news/man-kills-wife-in-bengaluru-chokes-her-with-veil-before-slitting-her-throat-12488470#publisher=newsstand",
+   "https://www.ndtv.com/india-news/merely-registering-an-fir-does-not-declare-something-a-crime-up-minister-sanjay-nishad-on-sonia-gandhi-row-12487685#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-senate-to-probe-how-donald-trump-got-into-war-with-iran-report-12488581#publisher=newsstand",
+   "https://www.ndtv.com/india-news/rajasthan-mp-hanuman-beniwal-faces-fir-as-he-abuses-his-security-officer-12488583#publisher=newsstand",
+   "https://www.ndtv.com/india-news/dmk-slams-tvk-over-clash-between-tamil-nadu-ministers-supporters-and-journalists-12488570#publisher=newsstand",
    "https://www.ndtv.com/india-news/government-funds-cricket-boards-bank-account-hit-in-rs-92-crore-cyber-fraud-12488537#publisher=newsstand",
    "https://www.ndtv.com/india-news/false-and-baseless-india-border-force-rebuffs-paks-civilian-killed-claim-12488444#publisher=newsstand",
    "https://www.ndtv.com/india-news/nitin-nabin-presents-4d-formula-for-bjp-urges-workers-to-engage-with-youth-12488376#publisher=newsstand",
@@ -2297,24 +2312,10 @@
    "https://www.ndtv.com/artificial-intelligence/couldnt-tell-my-parents-i-was-proud-ex-anthropic-safety-lead-speaks-12477071#publisher=newsstand",
    "https://www.ndtv.com/india-news/telangana-cracks-down-on-drug-traffickers-nigerian-man-handed-over-to-up-cops-12477053#publisher=newsstand",
    "https://www.ndtv.com/india-news/assam-plans-rs-40-local-liquor-in-tea-gardens-to-stop-toxic-alcohol-deaths-12476981#publisher=newsstand",
-   "https://www.ndtv.com/india-news/anti-terror-mock-drill-held-at-jammu-railway-station-raghunath-temple-12476978#publisher=newsstand",
-   "https://www.ndtv.com/world-news/ai-anxiety-moves-from-layoff-worries-to-existential-fears-12477014#publisher=newsstand",
-   "https://www.ndtv.com/india-news/isro-conducts-key-parachute-tests-for-gaganyaan-mission-1st-flight-likely-in-2027-12476826#publisher=newsstand",
-   "https://www.ndtv.com/world-news/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-12475940#publisher=newsstand",
-   "https://www.ndtv.com/world-news/in-an-experiment-an-ai-model-produced-52-citations-only-2-were-real-12475976#publisher=newsstand",
-   "https://www.ndtv.com/india-news/shooter-arrested-in-jaipur-for-firing-outside-ekta-kapoors-balaji-telefilms-12476640#publisher=newsstand",
-   "https://www.ndtv.com/world-news/trump-vetoes-new-bill-requiring-release-of-epstein-files-12476669#publisher=newsstand",
-   "https://www.ndtv.com/business-news/john-ternus-almost-said-no-to-apples-top-job-then-his-wife-stepped-in-12476644#publisher=newsstand",
-   "https://www.ndtv.com/kolkata-news/fire-at-building-housing-bengal-poll-body-chiefs-office-in-kolkata-many-feared-trapped-12476633#publisher=newsstand",
-   "https://www.ndtv.com/world-news/facebook-instagram-roll-out-features-to-limit-teen-usage-12476596#publisher=newsstand",
-   "https://www.ndtv.com/business-news/airport-metro-and-senior-living-how-north-india-property-map-changed-in-2026-12476583#publisher=newsstand",
-   "https://www.ndtv.com/ludhiana-news/punjab-cop-comes-home-after-duty-finds-wife-with-friend-shoots-both-12476042#publisher=newsstand",
-   "https://www.ndtv.com/india-news/mayawatis-bsp-releases-2nd-list-of-25-candidates-for-up-assembly-polls-12476100#publisher=newsstand",
-   "https://www.ndtv.com/india-news/2-indians-among-4-missing-after-chinese-bulk-carrier-sinks-in-gulf-of-aden-12476216#publisher=newsstand",
-   "https://www.ndtv.com/world-news/argentina-is-officially-in-recession-government-data-12476522#publisher=newsstand",
-   "https://www.ndtv.com/world-news/microsoft-amazon-to-join-trumps-voluntary-ai-safety-pact-12476483#publisher=newsstand"
+   "https://www.ndtv.com/india-news/anti-terror-mock-drill-held-at-jammu-railway-station-raghunath-temple-12476978#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/bjp-chief-lays-out-blueprint-to-expand-party-reach-win-polls-101797704449021.html",
    "https://www.hindustantimes.com/india-news/factually-incorrect-devoid-of-truth-bsf-rejects-pakistan-s-civilian-claim-over-intruder-killed-in-punjab-101797701619622.html",
    "https://www.hindustantimes.com/india-news/bengal-asansol-mine-blast-chinakuri-3-rescue-operation-victims-dead-injured-had-to-join-duty-father-in-law-101797700251021.html",
    "https://www.hindustantimes.com/india-news/bjp-national-executive-vows-to-further-empower-women-youth-nabin-says-party-will-give-them-leadership-opportunities-101797700719276.html",
@@ -2613,8 +2614,7 @@
    "https://www.hindustantimes.com/india-news/pm-modi-and-27-eu-leaders-pose-for-family-photo-after-historic-india-eu-fta-signing-in-brussels-101797466365706.html",
    "https://www.hindustantimes.com/india-news/pm-modi-expresses-grief-over-asansol-mine-blast-announces-rs-2-lakh-ex-gratia-for-kin-of-deceased-101797457219021.html",
    "https://www.hindustantimes.com/india-news/92-of-extreme-weather-events-recorded-in-india-from-jan-to-sep-991797450821237.html",
-   "https://www.hindustantimes.com/india-news/respect-sanctity-of-un-premises-mea-after-israel-s-accidental-shelling-kills-3-nepali-peacekeepers-in-syria-101797445469976.html",
-   "https://www.hindustantimes.com/india-news/iaf-airlifts-indigenous-zorawar-light-tank-from-chandigarh-to-leh-in-c-17-aircraft-101797432323381.html"
+   "https://www.hindustantimes.com/india-news/respect-sanctity-of-un-premises-mea-after-israel-s-accidental-shelling-kills-3-nepali-peacekeepers-in-syria-101797445469976.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/india/4-jem-ogws-held-in-pulwama-terror-module-busted-in-rajouri-1-arrested/articleshow/136883516.cms",
@@ -3826,6 +3826,9 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo#1",
+   "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#4",
+   "https://www.bbc.co.uk/iplayer/episode/m00361v1#12",
    "https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo#11",
    "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo#3",
    "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo#3",
@@ -4122,10 +4125,7 @@
    "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno#1",
    "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#6",
-   "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#10",
-   "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#2",
-   "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#4"
+   "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#6"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71836271",
@@ -6561,7 +6561,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 7,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
+  "https://indianexpress.com/feed/": 8,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
  }
 }
