@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797663158",
+   "https://www.aljazeera.com/?t=1797659457",
+   "https://www.aljazeera.com/?t=1797663829",
+   "https://www.aljazeera.com/?t=1797663822",
    "https://www.aljazeera.com/?t=1797594345",
    "https://www.aljazeera.com/?t=1797659429",
    "https://www.aljazeera.com/?t=1797332419",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1797389469",
    "https://www.aljazeera.com/?t=1797388500",
    "https://www.aljazeera.com/?t=1797386755",
-   "https://www.aljazeera.com/?t=1797374106",
-   "https://www.aljazeera.com/?t=1797375757",
-   "https://www.aljazeera.com/?t=1797384878",
-   "https://www.aljazeera.com/?t=1797266231",
-   "https://www.aljazeera.com/?t=1797370383"
+   "https://www.aljazeera.com/?t=1797374106"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169032",
@@ -1405,6 +1405,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "fa2b90be-fb7d-11f1-aa46-854b94110893",
    "3cb6913e-fb71-11f1-b752-ef60225a9a62",
    "d6ab0fbc-fb36-11f1-bd2c-5dd2ee6edd05",
    "4c8a3e72-fb02-11f1-a8f7-e34a4ca30c1f",
@@ -1703,10 +1704,12 @@
    "861bf75a-f640-11f1-a404-99664ba6d059",
    "516a4fe6-f638-11f1-96d6-cddab3be780b",
    "d02790d2-f638-11f1-bd8d-3fd57615b8e0",
-   "565f4810-f635-11f1-94cf-95ec039de40e",
-   "643ac24a-f62e-11f1-ac5c-276cf35ed83e"
+   "565f4810-f635-11f1-94cf-95ec039de40e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71834378",
+   "article-71834356",
+   "article-71834315",
    "article-71834290",
    "article-71834192",
    "article-71834321",
@@ -2003,10 +2006,7 @@
    "article-71827408",
    "article-71798295",
    "article-71825726",
-   "article-71830254",
-   "article-71827141",
-   "article-71821245",
-   "article-71826728"
+   "article-71830254"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/opinion/the-making-of-thalapathy-the-rahul-gandhi-factor-behind-vijays-big-break-12486322#publisher=newsstand",
@@ -2311,6 +2311,8 @@
    "https://www.ndtv.com/india-news/rogue-elephant-kills-2-more-in-arunachal-death-count-reaches-3-12474854#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/massive-disenfranchisement-rahul-gandhi-kharge-write-to-pm-modi-seek-sir-debate-in-winter-session-101797662871315.html",
+   "https://www.hindustantimes.com/india-news/goa-govt-will-ensure-secure-employment-for-every-youth-by-next-liberation-day-cm-sawant-101797663713319.html",
    "https://www.hindustantimes.com/india-news/minor-among-two-shooters-held-for-punjab-congress-leader-kamal-kishore-sharma-murder-chandigarh-101797659805230.html",
    "https://www.hindustantimes.com/india-news/microsoft-offers-rs-74-2-lakh-as-highest-package-at-iim-mumbai-average-stands-at-rs-33-lakh-101797658801546.html",
    "https://www.hindustantimes.com/india-news/uidai-deactivates-over-3-crore-aadhar-numbers-linked-to-deceased-individuals-to-curb-identity-fraud-101797654669759.html",
@@ -2608,11 +2610,12 @@
    "https://www.hindustantimes.com/india-news/eci-releases-post-sir-electoral-roll-in-andhra-pradesh-with-37-80-million-electors-101797417399743.html",
    "https://www.hindustantimes.com/india-news/water-cannons-defied-gates-scaled-windows-smashed-how-tribal-protesters-breached-chhattisgarh-assembly-news-101797416457326.html",
    "https://www.hindustantimes.com/india-news/chhattisgarh-cm-targets-dimaagi-naxals-after-assembly-breach-baghel-hits-back-101797416209462.html",
-   "https://www.hindustantimes.com/india-news/balaji-telefilms-firing-shooters-identified-pillion-rider-live-streamed-attack-to-bishnoi-aide-101797416508434.html",
-   "https://www.hindustantimes.com/india-news/no-record-of-cjp-saurav-das-birth-in-puducherry-parents-details-inconsistent-what-delhi-hc-was-told-101797413710040.html",
-   "https://www.hindustantimes.com/india-news/tmc-moves-disqualification-petitions-against-20-rebels-for-ncpi-switch-kirti-azad-for-delimitation-cross-voting-101797414787718.html"
+   "https://www.hindustantimes.com/india-news/balaji-telefilms-firing-shooters-identified-pillion-rider-live-streamed-attack-to-bishnoi-aide-101797416508434.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/fashion-week-in-goa-kanhaiya-kumars-jibe-at-smriti-irani-sparks-row-bjp-hits-back-at-congress/articleshow/136871160.cms",
+   "https://timesofindia.indiatimes.com/world/us/we-arent-defending-anything-were-killing-kids-us-airmans-suicide-raises-question-over-iran-war-toll-report/articleshow/136871079.cms",
+   "https://timesofindia.indiatimes.com/defence/news/india-races-to-build-jet-engines-drdo-orders-11-machines-to-test-materials/articleshow/136871081.cms",
    "https://timesofindia.indiatimes.com/city/delhi/cops-lay-down-rules-for-stirs-at-delhis-ramlila-maidan/articleshow/136867182.cms",
    "https://timesofindia.indiatimes.com/india/kharge-rahul-write-to-pm-modi-seek-debate-on-tribal-rights-sir-in-parliament-winter-session/articleshow/136870724.cms",
    "https://timesofindia.indiatimes.com/business/india-business/woman-earns-rs-2-4-lakh-in-house-rent-and-rs-2-28-lakh-from-home-tuition-but-all-in-cash-income-tax-department-treats-money-as-unexplained-under-section-69a-because-she-lacks-receipts-itat-ranchi-finds-both-incomes-were-already-declared-in-itr-and-deletes-addition-to-prevent-double-taxation/articleshow/136869891.cms",
@@ -2909,12 +2912,11 @@
    "https://timesofindia.indiatimes.com/world/us/an-arizona-man-and-his-family-looked-after-his-ill-aunts-home-yard-and-pets-from-2015-he-says-she-promised-them-the-house-but-appeals-judges-have-now-upheld-an-order-requiring-them-to-leave/articleshow/136813411.cms",
    "https://timesofindia.indiatimes.com/world/us/victims-entitled-to-truth-tulsi-gabbard-turns-on-former-boss-trump-over-release-of-epstein-files/articleshow/136838551.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/let-me-bowl-bodyline-shoaib-akhtar-wants-t20-cricket-to-give-fast-bowlers-a-fair-chance/articleshow/136836814.cms",
-   "https://timesofindia.indiatimes.com/city/kanpur/85-year-old-kanpur-woman-asks-icu-attendant-for-water-in-private-hospital-gets-slapped-and-thrown-onto-bed-cctv-footage-captures-assault/articleshow/136838178.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/mark-zuckerberg-becomes-worlds-third-richest-person-replaces-larry-page-here-are-two-things-troubling-google-investors-and-hurting-companys-stock/articleshow/136838311.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/in-bengaluru-authorities-claimed-five-star-lalit-ashok-hotel-charged-rs-354-for-750ml-mineral-water-bottle-with-rs-200-mrp-3-years-later-karnataka-hc-quashes-proceedings-says-hotels-can-charge-above-printed-mrp/articleshow/136837788.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/engineers-researchers-and-professors-of-americas-top-universities-and-companies-send-open-letter-to-us-lawmakers-say-reject-the-bill-that-makes-kyc-compulsory-on-github-and-hugging-face-to-download-/articleshow/136838220.cms"
+   "https://timesofindia.indiatimes.com/city/kanpur/85-year-old-kanpur-woman-asks-icu-attendant-for-water-in-private-hospital-gets-slapped-and-thrown-onto-bed-cctv-footage-captures-assault/articleshow/136838178.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/politics-and-nation/kharge-rahul-write-to-modi-seek-debate-on-adivasi-rights-and-sir-voter-deletions/articleshow/136871126.cms",
+   "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-to-gather-gen-z-wish-list-for-budget-across-100-locations/articleshow/136862041.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/foreign-investors-ditch-old-favourites-of-dalal-street-stock-market-for-a-very-different-new-india-bet/articleshow/136866485.cms",
    "https://economictimes.indiatimes.com/industry/telecom/stl-looks-beyond-china-for-critical-raw-materials-as-fibre-supply-delays-exceed-a-year/articleshow/136862011.cms",
    "https://economictimes.indiatimes.com/wealth/legal/will/tenant-sublets-property-to-another-person-landlord-files-eviction-case-jk-hc-upholds-eviction-for-this-reason/articleshow/136870333.cms",
@@ -3212,9 +3214,7 @@
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-to-benefit-nearly-2-billion-people-represents-25-of-global-gdp-italian-pm/articleshow/136806472.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/am-naik-death-lt-chairman-profile-career-legacy-junior-engineer-to-top-post-market-cap/articleshow/136795101.cms",
    "https://economictimes.indiatimes.com/tech/information-tech/after-y2k-indias-it-sector-faces-another-big-opportunity-with-y2q/articleshow/136798056.cms",
-   "https://economictimes.indiatimes.com/tech/startups/digital-lenders-see-profits-outpace-revenue-as-scale-lower-costs-lift-margins/articleshow/136798748.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/wife-files-no-itr-gets-an-income-tax-notice-for-rs-62-27-lakh-unexplained-joint-property-investment-she-wins-case-in-itat-jaipur-and-pays-no-tax-know-how/articleshow/136790067.cms",
-   "https://economictimes.indiatimes.com/tech/startups/pollution-linked-illnesses-push-up-health-insurance-claims-could-add-to-premium-pressure/articleshow/136798191.cms"
+   "https://economictimes.indiatimes.com/tech/startups/digital-lenders-see-profits-outpace-revenue-as-scale-lower-costs-lift-margins/articleshow/136798748.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/trends/who-was-king-porus-why-pakistan-is-honouring-him-with-statue-in-jhelum-the-story-of-indian-ruler-who-fought-alexander-11797661596748.html",
@@ -3809,6 +3809,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o#3",
    "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko#0",
    "https://www.bbc.co.uk/sport/athletics/videos/ck7v2pd36dr5o#8",
    "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo#1",
@@ -4107,10 +4108,10 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo#6",
    "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o#0",
    "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#2",
-   "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no#4"
+   "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71834214",
    "article-71834335",
    "article-71834190",
    "article-71834059",
@@ -4409,8 +4410,7 @@
    "article-71818452",
    "article-71818504",
    "article-71818265",
-   "article-71818365",
-   "article-71818325"
+   "article-71818365"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
@@ -6528,6 +6528,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 7
+  "https://indianexpress.com/feed/": 8,
+  "https://www.rbi.org.in/pressreleases_rss.xml": 1
  }
 }
