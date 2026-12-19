@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/when-will-germany-ban-new-year-s-eve-fireworks/a-80262401?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-modi-arrives-in-miamiam-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169022",
@@ -1409,6 +1409,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "0788eb22-fbdc-11f1-a9d8-afc5c2e394f5",
    "a9f5256e-fbd8-11f1-a11c-e3bc9de10e80",
    "52f96a36-fbc9-11f1-97a1-7f515205955b",
    "0bb1b744-fbcb-11f1-8eb8-dbe4a27b6ee4",
@@ -1707,10 +1708,12 @@
    "ff8b3894-f6f9-11f1-8e9c-abba87cdaa1e",
    "86d5ea6a-f6fa-11f1-b26b-2be30fa15bb6",
    "6cb2ed1c-f6f1-11f1-a98b-7b4f918a753c",
-   "579fe11e-f6f1-11f1-8a7d-93988001c35d",
-   "52c2348a-f6f1-11f1-9359-4bf16f20b266"
+   "579fe11e-f6f1-11f1-8a7d-93988001c35d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71832273",
+   "article-71836276",
+   "article-71835712",
    "article-71835330",
    "article-71836222",
    "article-71835325",
@@ -2007,10 +2010,7 @@
    "article-71832500",
    "article-71831794",
    "article-71832545",
-   "article-71832433",
-   "article-71832023",
-   "article-71832454",
-   "article-71831540"
+   "article-71832433"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/government-funds-cricket-boards-bank-account-hit-in-rs-92-crore-cyber-fraud-12488537#publisher=newsstand",
@@ -2617,6 +2617,9 @@
    "https://www.hindustantimes.com/india-news/iaf-airlifts-indigenous-zorawar-light-tank-from-chandigarh-to-leh-in-c-17-aircraft-101797432323381.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/4-jem-ogws-held-in-pulwama-terror-module-busted-in-rajouri-1-arrested/articleshow/136883516.cms",
+   "https://timesofindia.indiatimes.com/city/bengaluru/drones-kumki-elephants-and-vets-tracked-a-rogue-tusker-through-the-night-in-karnataka-after-21-hours-the-elephant-that-killed-four-workers-in-kodagu-was-tranquilised-and-secured-the-harder-question-is-how-to-protect-workers-now/articleshow/136882272.cms",
+   "https://timesofindia.indiatimes.com/city/kolkata/a-sudden-snowstorm-trapped-thousands-in-east-sikkim-the-army-rescued-about-3500-tourists-and-helped-585-vehicles-at-13000-feet-in-sub-zero-cold-jn-road-is-shut-and-permits-are-suspended-so-check-conditions-before-planning-a-year-end-trip/articleshow/136881383.cms",
    "https://timesofindia.indiatimes.com/india/deficient-monsoon-inadequate-soil-moisture-depleted-water-reserves-hit-rabi-sowing-wheat-acreage-down-11/articleshow/136883876.cms",
    "https://timesofindia.indiatimes.com/india/5-held-in-leh-for-himalayan-ibex-poaching/articleshow/136883515.cms",
    "https://timesofindia.indiatimes.com/world/us/a-south-carolina-homeowners-association-replaced-a-99-year-dock-access-lease-with-a-permanent-agreement-in-2012-judges-have-upheld-the-new-access-terms-but-sent-a-separate-dispute-over-a-demolished-deck-back-to-court/articleshow/136848581.cms",
@@ -2913,12 +2916,11 @@
    "https://timesofindia.indiatimes.com/world/rest-of-world/new-zealands-rare-bats-were-declining-by-5-every-year-decades-of-predator-control-have-now-reversed-the-trend-with-populations-growing-by-4-annually/articleshow/136727103.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/powerful-earthquake-of-magnitude-7-2-strikes-japan-tsunami-warning-issued/articleshow/136853549.cms",
    "https://timesofindia.indiatimes.com/world/us/a-detroit-womans-mother-bought-a-house-in-1968-and-the-daughter-inherited-it-in-2006-the-property-was-foreclosed-over-unpaid-taxes-in-2015-and-judges-have-now-backed-the-firm-that-bought-it-for-45000/articleshow/136852846.cms",
-   "https://timesofindia.indiatimes.com/world/us/trumps-top-aide-sets-up-europe-units-to-deny-already-approved-us-visas-report/articleshow/136853403.cms",
-   "https://timesofindia.indiatimes.com/business/international-business/irans-5-8-billion-gold-trade-how-tehran-worked-around-us-sanctions/articleshow/136847583.cms",
-   "https://timesofindia.indiatimes.com/india/pm-modi-gets-phone-call-from-new-israel-pm-eisenkot-leaders-vow-to-deepen-defence-trade-ties/articleshow/136853119.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/a-period-to-assess-mohammed-siraj-in-world-cup-plans-ishan-kishan-gets-no-4-backing-as-india-continue-odi-experiments/articleshow/136852129.cms"
+   "https://timesofindia.indiatimes.com/world/us/trumps-top-aide-sets-up-europe-units-to-deny-already-approved-us-visas-report/articleshow/136853403.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/essar-ports-wins-bid-for-rs-8000-crore-largest-ever-logistics-hub-in-greater-noida/articleshow/136876662.cms",
+   "https://economictimes.indiatimes.com/opinion/et-commentary/nitpicking-about-going-picnicking-today-us-trade-representative-section-301-investigation-rabindranath-tagore/articleshow/136881942.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/tech-startups-sports-bjp-eyes-wider-youth-connect/articleshow/136882989.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-mallikarjun-kharge-write-to-pm-seek-debate-on-tribals/articleshow/136882793.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/lgs-nomination-of-5-mlas-triggers-storm-in-jk/articleshow/136882718.cms",
@@ -3216,11 +3218,10 @@
    "https://economictimes.indiatimes.com/news/new-updates/rs-34317-worth-of-dhaniya-222-page-printout-at-424-am-rs-72053-in-tips-instamart-reveals-indias-most-unbelievable-shopping-orders-of-2026/articleshow/136817525.cms",
    "https://economictimes.indiatimes.com/news/new-updates/three-ahmedabad-school-students-win-gold-anand-mahindra-says-he-might-hire-them-in-future-their-self-driving-car-built-for-world-robot-olympiad-can-navigate-and-park-on-its-own/articleshow/136811849.cms",
    "https://economictimes.indiatimes.com/nri/latest-updates/12-indians-missing-after-chinese-flagged-vessel-sinks-in-gulf-of-aden-19-crew-rescued-sonowal/articleshow/136809308.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-electronics-records-over-1-87-lakh-hires-in-tamil-nadu-since-starting-hosur-operations/articleshow/136817896.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/kwality-wall-shares-jump-4-as-it-acquires-majority-stake-in-go-zero-for-rs-430-crore/articleshow/136811577.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/regular-retirement-income-5-must-have-investment-options-that-offer-good-returns-and-safety/articleshow/136816292.cms"
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-electronics-records-over-1-87-lakh-hires-in-tamil-nadu-since-starting-hosur-operations/articleshow/136817896.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/sonia-gandhi-voter-list-case-fir-over-alleged-electoral-registration-in-1980-before-acquiring-indian-citizenship-11797705238785.html",
    "https://www.livemint.com/news/trends/indian-couples-europe-holiday-costs-9-5-lakh-accommodation-food-and-travel-expenses-revealed-11797704128184.html",
    "https://www.livemint.com/news/trends/they-quoted-500-us-visa-applicant-flags-locker-scam-outside-chennai-us-consulate-warns-others-11797701309096.html",
    "https://www.livemint.com/news/trends/packed-11-years-into-4-suitcases-founder-shares-college-friend-s-h-1b-exit-after-5-minute-us-layoff-call-11797701761959.html",
@@ -3519,8 +3520,7 @@
    "https://www.livemint.com/news/us-news/us-raises-minimum-salary-benchmarks-for-h-1b-workers-check-how-much-indians-may-need-to-earn-per-month-in-rupees-11796996349226.html",
    "https://www.livemint.com/news/trends/muzaffarpur-touch-the-car-challenge-day-7-10-left-for-16-lakh-suv-as-glass-on-head-spoon-rules-kick-in-11796996538644.html",
    "https://www.livemint.com/news/india/nipah-virus-telangana-govt-rejects-outbreak-reached-hyderabad-as-5-die-bidar-issues-high-alert-top-10-updates-11796991150398.html",
-   "https://www.livemint.com/news/india/which-international-destination-tops-indians-travel-list-pool-villas-and-more-as-travellers-spend-3-61-lakh-average-11796993217333.html",
-   "https://www.livemint.com/news/india/delhi-pink-saheli-card-over-21-lakh-women-get-free-dtc-bus-pass-how-to-get-yours-full-list-of-38-centres-11796991759224.html"
+   "https://www.livemint.com/news/india/which-international-destination-tops-indians-travel-list-pool-villas-and-more-as-travellers-spend-3-61-lakh-average-11796993217333.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3826,6 +3826,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/ce8e6y90g2jo#11",
    "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo#3",
    "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo#3",
    "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o#8",
@@ -4124,8 +4125,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#6",
    "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#10",
    "https://www.bbc.co.uk/news/articles/cm78224qvzq5o#2",
-   "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#0"
+   "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71836271",
@@ -4702,6 +4702,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236979910",
    "https://variety.com/?p=1236975917",
    "https://variety.com/?p=1236979899",
    "https://variety.com/?p=1236976868",
@@ -5000,8 +5001,7 @@
    "https://variety.com/?p=1236975008",
    "https://variety.com/?p=1236974992",
    "https://variety.com/?p=1236974963",
-   "https://variety.com/?p=1236974956",
-   "https://variety.com/?p=1236973725"
+   "https://variety.com/?p=1236974956"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237254971",
@@ -5306,6 +5306,7 @@
    "https://deadline.com/?p=1237249920"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236777388",
    "https://www.hollywoodreporter.com/?p=1236777610",
    "https://www.hollywoodreporter.com/?p=1236780645",
    "https://www.hollywoodreporter.com/?p=1236778274",
@@ -5604,8 +5605,7 @@
    "https://www.hollywoodreporter.com/?p=1236775405",
    "https://www.hollywoodreporter.com/?p=1236769981",
    "https://www.hollywoodreporter.com/?p=1236775371",
-   "https://www.hollywoodreporter.com/?p=1236775388",
-   "https://www.hollywoodreporter.com/?p=1236775170"
+   "https://www.hollywoodreporter.com/?p=1236775388"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/guru-randhawa-breaks-silence-after-firing-at-his-ancestral-home-in-punjab-you-can-fire-shots-outside-my-walls-but-you-cannot-shake-the-love-i-carry/",
@@ -6561,7 +6561,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 6,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://indianexpress.com/feed/": 7,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
