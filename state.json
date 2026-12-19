@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797712937",
    "https://www.aljazeera.com/?t=1797707617",
    "https://www.aljazeera.com/?t=1797712826",
    "https://www.aljazeera.com/?t=1797697412",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797432375",
    "https://www.aljazeera.com/?t=1797429192",
    "https://www.aljazeera.com/?t=1797421221",
-   "https://www.aljazeera.com/?t=1797423857",
-   "https://www.aljazeera.com/?t=1797423687"
+   "https://www.aljazeera.com/?t=1797423857"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-news-modi-arrives-in-miamiam-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169022",
@@ -2617,6 +2617,10 @@
    "https://www.hindustantimes.com/india-news/respect-sanctity-of-un-premises-mea-after-israel-s-accidental-shelling-kills-3-nepali-peacekeepers-in-syria-101797445469976.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-texas-truck-driver-was-unable-to-return-to-work-following-a-2024-crash-involving-an-oilfield-companys-truck-a-jury-has-awarded-him-and-his-wife-more-than-34-5-million-following-a-two-week-trial/articleshow/136843795.cms",
+   "https://timesofindia.indiatimes.com/defence/news/time-to-prepare-a-different-kind-of-military-cds-gen-ns-raja-subramani/articleshow/136884731.cms",
+   "https://timesofindia.indiatimes.com/india/at-key-meet-ahead-of-polls-bjp-slams-congress-for-blaming-ec-for-its-defeats/articleshow/136884729.cms",
+   "https://timesofindia.indiatimes.com/india/cross-examination-of-subramanian-swamy-in-national-herald-case-set-for-january-13/articleshow/136884730.cms",
    "https://timesofindia.indiatimes.com/india/25-years-on-equal-relief-to-2-women-claiming-to-be-dead-mans-wife/articleshow/136884725.cms",
    "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter/articleshow/136884726.cms",
    "https://timesofindia.indiatimes.com/india/those-seriously-hurt-in-road-crashes-to-get-rs-1-lakh-interim-aid/articleshow/136884724.cms",
@@ -2912,11 +2916,7 @@
    "https://timesofindia.indiatimes.com/world/uk/random-musing-why-the-uk-government-is-asking-british-taxpayers-to-pay-hafta-for-bbc/articleshow/136843276.cms",
    "https://timesofindia.indiatimes.com/etimes/trending/why-do-nris-who-plan-to-return-to-india-after-making-money-often-change-their-minds-indian-woman-living-in-the-us-explains/articleshow/136790818.cms",
    "https://timesofindia.indiatimes.com/world/us/slain-unitedhealthcare-ceos-mother-reveals-freaky-christmas-surprise-from-son-ahead-of-luigi-mangione-sentencing/articleshow/136856798.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/delhi-capitals-rs-24-crore-signing-sonny-baker-floors-temba-bavuma-rattles-wtc-champions-south-africa-watch/articleshow/136855230.cms",
-   "https://timesofindia.indiatimes.com/india/have-at-least-three-children-rss-chief-mohan-bhagwat-flags-risks-of-declining-fertility-cites-israel-china-as-examples/articleshow/136855795.cms",
-   "https://timesofindia.indiatimes.com/city/agra/woman-strangles-2-year-old-nephew-dumps-body-in-pond-in-ups-aligarh-cctv-footage-leads-to-arrest/articleshow/136853144.cms",
-   "https://timesofindia.indiatimes.com/science/its-beginning-to-look-a-lot-like-christmas-in-space-nasa-releases-winter-themed-images-showing-cosmic-icicles-snow-angels/articleshow/136852049.cms",
-   "https://timesofindia.indiatimes.com/defence/news/25-tejas-jets-ready-iaf-agrees-to-induct-mark-1a-fighters-with-concessions/articleshow/136855273.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/delhi-capitals-rs-24-crore-signing-sonny-baker-floors-temba-bavuma-rattles-wtc-champions-south-africa-watch/articleshow/136855230.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/dutch-woman-gets-emotional-as-bihar-villagers-give-her-heartfelt-farewell-during-india-trip-video-goes-viral/articleshow/136884105.cms",
@@ -6564,6 +6564,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3
  }
 }
