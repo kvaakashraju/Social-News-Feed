@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797643784",
    "https://www.aljazeera.com/?t=1797634858",
    "https://www.aljazeera.com/?t=1797641422",
    "https://www.aljazeera.com/?t=1797635397",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797364266",
    "https://www.aljazeera.com/?t=1797371851",
    "https://www.aljazeera.com/?t=1797369508",
-   "https://www.aljazeera.com/?t=1797367738",
-   "https://www.aljazeera.com/?t=1797352111"
+   "https://www.aljazeera.com/?t=1797367738"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#2",
@@ -1707,6 +1707,12 @@
    "df6cb678-f5e6-11f1-a79b-edc812a37a3a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71833928",
+   "article-71832676",
+   "article-71831998",
+   "article-71831789",
+   "article-71831775",
+   "article-71830182",
    "article-71828643",
    "article-71821337",
    "article-71833921",
@@ -2000,15 +2006,10 @@
    "article-71829928",
    "article-71818317",
    "article-71821379",
-   "article-71829860",
-   "article-71829870",
-   "article-71829846",
-   "article-71829807",
-   "article-71818436",
-   "article-71829772",
-   "article-71828501"
+   "article-71829860"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/2-doctors-killed-1-injured-in-road-accident-in-west-bengal-college-fest-cancelled-12485476#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-soldier-gannon-ken-van-dyke-convicted-of-polymarket-bets-on-maduros-capture-12485447#publisher=newsstand",
    "https://www.ndtv.com/world-news/nvidia-board-consulted-us-security-officials-before-jensen-huangs-return-12485439#publisher=newsstand",
    "https://www.ndtv.com/world-news/donald-trump-says-hell-meet-next-year-with-kim-jong-un-12485431#publisher=newsstand",
@@ -2307,8 +2308,7 @@
    "https://www.ndtv.com/india-news/punjab-congress-kamal-kishore-sharma-day-before-murder-congress-leader-was-informed-about-alto-bike-tailing-him-12472818#publisher=newsstand",
    "https://www.ndtv.com/india-news/in-chandigarhs-high-profile-area-second-murder-by-gangsters-in-six-months-within-a-kilometre-span-12472932#publisher=newsstand",
    "https://www.ndtv.com/world-news/ex-jpmorgan-banker-chirayu-rana-claimed-boss-mocked-his-fish-head-wife-now-admits-he-was-never-married-12472734#publisher=newsstand",
-   "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand",
-   "https://www.ndtv.com/india-news/congress-leader-kamal-kishore-sharma-murder-updates-chandigarh-police-mohali-punjab-congress-office-punjab-elections-12472727#publisher=newsstand"
+   "https://www.ndtv.com/india-news/mohali-district-congress-chief-kamal-kishore-shot-dead-in-chandigarh-12472498#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/centre-proposes-increase-in-slots-for-new-airlines-at-busy-airports-101797642940238.html",
@@ -2613,6 +2613,10 @@
    "https://www.hindustantimes.com/india-news/delhi-hc-issues-notice-to-cjps-ratna-singh-over-severing-the-master-post-against-saket-court-judge-101797402419371.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/trump-faces-legal-challenge-over-ice-use-of-passenger-data-to-make-airport-arrests/articleshow/136866567.cms",
+   "https://timesofindia.indiatimes.com/india/indian-mauritius-seize-360kg-of-drugs-worth-rs-500cr-at-sea-9-pak-iranian-nationals-caught-pm-ramgoolam-calls-op-historic-haul/articleshow/136860372.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/infosys-employees-will-have-to-spend-at-least-6-hours-a-day-working-from-office-from-january-1-2027-up-from-the-earlier-3-5-hour-minimum-as-indias-second-largest-it-services-firm-tightens-its-hybrid-work-rules-while-retaining-the-10-day-monthly-office-target-excluding-holidays-and-leave-days/articleshow/136811993.cms",
+   "https://timesofindia.indiatimes.com/life-style/parenting/parentology/psychology-says-parents-who-find-it-difficult-to-say-no-to-their-children-may-be-confusing-love-with-constant-accommodation-how-guilt-emotional-attachment-and-fear-of-disappointing-children-influence-parenting-decisions/articleshow/136863330.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ipo-gives-america-its-new-richest-self-made-woman-the-39-year-old-who-has-pledged-to-donate-80-of-her-wealth/articleshow/136829709.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/found-himself-in-the-middle-cricket-australia-ceo-backs-mitchell-marsh-amid-ipl-psl-power-struggle/articleshow/136858907.cms",
    "https://timesofindia.indiatimes.com/world/us/a-michigan-woman-lost-her-property-over-17801-in-unpaid-taxes-and-related-charges-in-2014-the-sale-left-91448-after-the-debt-was-covered-but-a-court-has-now-overturned-an-order-to-return-the-money-to-her/articleshow/136821183.cms",
@@ -2908,13 +2912,12 @@
    "https://timesofindia.indiatimes.com/india/supreme-court-lets-off-10-for-murder-of-2-who-reaped-their-crop/articleshow/136833043.cms",
    "https://timesofindia.indiatimes.com/world/us/an-ohio-couple-hired-a-builder-in-2021-and-won-67913-in-damages-and-legal-fees-over-construction-delays-the-builder-challenged-the-award-but-appeals-judges-upheld-it-and-further-legal-fees/articleshow/136798399.cms",
    "https://timesofindia.indiatimes.com/world/us/a-minnesota-woman-spotted-a-dog-online-that-was-just-48-hours-away-from-being-put-down-and-offered-to-take-her-in-16-years-later-the-rescue-organisation-she-founded-has-helped-save-around-35000-animals/articleshow/136816034.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/my-last-working-day-of-2026-singapore-based-indian-origin-founder-says-ai-agents-will-run-her-business-as-she-steps-away-for-a-year-end-break-sparking-conversations-about-the-future-of-work-and-ai-powered-businesses/articleshow/136813619.cms",
-   "https://timesofindia.indiatimes.com/world/canada/a-13-year-old-canadian-boy-sold-hot-dogs-to-raise-money-for-make-a-wish-his-21000-fundraiser-will-help-children-waiting-for-their-wishes-to-come-true/articleshow/136821452.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-british-grandmother-left-her-remaining-estate-to-her-two-sons-in-1994-but-one-died-before-her-a-judge-has-ruled-that-his-daughter-inherits-his-share-and-removed-her-uncle-as-executor-of-the-estate/articleshow/136788866.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-utah-couple-whose-five-year-old-grandson-is-receiving-care-for-a-rare-heart-and-lung-condition-have-given-10-million-to-support-specialist-care-and-research-choosing-to-name-the-new-post-after-him/articleshow/136816458.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-shop-with-a-list-and-those-who-buy-things-spontaneously-may-approach-money-differently-why-some-carefully-compare-prices-and-plan-purchases-while-others-rely-on-impulse-and-immediate-preferences/articleshow/136812205.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/my-last-working-day-of-2026-singapore-based-indian-origin-founder-says-ai-agents-will-run-her-business-as-she-steps-away-for-a-year-end-break-sparking-conversations-about-the-future-of-work-and-ai-powered-businesses/articleshow/136813619.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/energy/oil-gas/strait-of-hormuz-crisis-india-crude-oil-imports-russia-middle-east-energy-security-global-oil-prices-import-bill-supply-diversification-us-iran-conflict/articleshow/136858284.cms",
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/gautam-adani-indigo-airline-talksinterglobe-aviation-breaks-silence-on-rakesh-gangwal-exploring-new-aviation-firm/articleshow/136855120.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/japan-commits-rs-6624-crore-for-delhi-metro-phase-5a-3-new-corridors-to-boost-delhi-airport-central-vista-connectivity-rk-ashram-india-gate-aerocity-route/articleshow/136857367.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-says-two-japan-chip-materials-companies-committed-to-investing-in-india-govt-to-call-meta-on-restrictive-policy/articleshow/136862453.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/amit-shah-meets-sharad-pawar-as-congree-ncpsp-ties-hit-new-low/articleshow/136862082.cms",
@@ -3211,12 +3214,12 @@
    "https://economictimes.indiatimes.com/news/sports/cricket/doors-to-ipl-and-bcci-assignments-are-closed-forever-bcci-secretary-saikia-warns-players-over-contract-breach/articleshow/136790403.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-what-the-trade-deal-means-for-exporters-businesses-and-professionals-tariff-on-indian-goods-textiles-jewellery-cars-steel-tax-agriculture-export-import-trade/articleshow/136783957.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/marco-jansen-mitchell-marsh-pullouts-suggest-ipls-attraction-may-be-waning/articleshow/136790109.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/wife-gets-rs-15-lakh-cash-alimony-but-pays-no-income-tax-faces-tax-notice-for-unexplained-money-why-itat-indore-rules-in-her-favour/articleshow/136788732.cms",
-   "https://economictimes.indiatimes.com/industry/auto/auto-news/wheels-of-fortune-how-bajaj-auto-turned-disruption-into-a-growth-engine/articleshow/136769175.cms",
-   "https://economictimes.indiatimes.com/news/sports/cricket/virat-kohli-rises-to-no-2-in-icc-odi-rankings-after-century-against-sri-lanka-shubman-gill-retains-top-spot/articleshow/136789006.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/school-closings-today-december-16-idaho-falls-bonneville-district-93-7-other-schools-shut-wednesday-as-black-ice-hits-roads-west-michigan-snow-raises-closure-concerns/articleshow/136788658.cms"
+   "https://economictimes.indiatimes.com/wealth/tax/wife-gets-rs-15-lakh-cash-alimony-but-pays-no-income-tax-faces-tax-notice-for-unexplained-money-why-itat-indore-rules-in-her-favour/articleshow/136788732.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/us-news/us-soldier-van-dyke-convicted-of-wire-fraud-over-polymarket-bets-on-maduro-raid-case-details-11797643382394.html",
+   "https://www.livemint.com/news/us-news/unitedhealthcare-ceo-murder-luigi-mangione-gets-more-than-35-years-in-prison-for-killing-brian-thompson-11797643187255.html",
+   "https://www.livemint.com/news/indias-startup-chip-incentives-to-exceed-24000-crore-11797601747748.html",
    "https://www.livemint.com/news/us-news/mangione-says-he-is-so-sorry-for-shooting-brian-thompson-11797629370509.html",
    "https://www.livemint.com/news/us-news/new-us-sanctions-target-cuba-s-reliance-on-chinese-solar-panels-11797621935607.html",
    "https://www.livemint.com/news/us-news/thompsons-last-words-to-family-before-murder-i-love-you-guys-11797618966860.html",
@@ -3513,10 +3516,7 @@
    "https://www.livemint.com/news/world/indiauk-trade-ties-what-is-driving-indian-firms-550-million-investment-push-in-britain-amid-scotch-whisky-dispute-11796926913758.html",
    "https://www.livemint.com/news/india/whatsapp-breather-india-relaxes-sim-binding-rules-11796922524880.html",
    "https://www.livemint.com/news/india/india-us-energy-cooperation-supply-chains-critical-minerals-emerging-fuels-technologies-energy-trade-investment-11796917437872.html",
-   "https://www.livemint.com/news/india/chatgpt-india-2026-report-boiled-eggs-top-recipe-searches-users-generate-over-1-billion-images-in-april-alone-11796917145191.html",
-   "https://www.livemint.com/news/india/india-uk-pledge-to-resolve-implementation-hurdles-in-trade-deal-11796915485319.html",
-   "https://www.livemint.com/news/india/2-in-3-trips-abroad-45-budget-on-stays-swiggy-s-crew-decodes-how-indians-are-spending-on-travel-in-2026-11796914848117.html",
-   "https://www.livemint.com/news/india/what-food-safety-issues-did-fda-find-at-gauri-khan-s-torii-and-why-was-the-mumbai-restaurant-s-licence-suspended-11796915240090.html"
+   "https://www.livemint.com/news/india/chatgpt-india-2026-report-boiled-eggs-top-recipe-searches-users-generate-over-1-billion-images-in-april-alone-11796917145191.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -6524,6 +6524,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3
  }
 }
