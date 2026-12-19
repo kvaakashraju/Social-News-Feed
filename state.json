@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/when-will-germany-ban-new-year-s-eve-fireworks/a-80262401?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169022",
@@ -1004,6 +1004,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+   "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
    "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
    "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
    "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
@@ -1301,9 +1303,7 @@
    "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn",
    "https://www.theguardian.com/us-news/2026/dec/15/alligator-alcatraz-jail-ossoff-investigation",
    "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
-   "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-   "https://www.theguardian.com/politics/2026/dec/15/boris-johnson-emerges-irrelevance-biggest-fear-spout-rubbish-ukraine",
-   "https://www.theguardian.com/us-news/2026/dec/15/callum-oakes-us-ice-detention-deported-christmas"
+   "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -1409,6 +1409,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "0bb1b744-fbcb-11f1-8eb8-dbe4a27b6ee4",
+   "5f61e2dc-fbc7-11f1-813a-d98155900c97",
    "7baad216-fba2-11f1-baa2-17fe83286003",
    "671ec550-fbb1-11f1-8139-477526a6e029",
    "99b17b0c-fbac-11f1-b7c7-5134b480ca62",
@@ -1706,11 +1708,10 @@
    "579fe11e-f6f1-11f1-8a7d-93988001c35d",
    "52c2348a-f6f1-11f1-9359-4bf16f20b266",
    "97c6935a-f6f1-11f1-bc8c-1f751e129189",
-   "59ee19f2-f6f3-11f1-89ec-c5c74607293a",
-   "111c75f4-f6f1-11f1-a0a3-4bf16f20b266",
-   "431a2352-f571-11f1-8ef2-49c6e50f7f25"
+   "59ee19f2-f6f3-11f1-89ec-c5c74607293a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71835673",
    "article-71835418",
    "article-71835807",
    "article-71835741",
@@ -2009,8 +2010,7 @@
    "article-71832145",
    "article-71832065",
    "article-71831915",
-   "article-71831823",
-   "article-71831951"
+   "article-71831823"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/chinas-ai-hacking-tool-goes-rogue-81-us-government-services-hit-in-a-day-12488099#publisher=newsstand",
@@ -2315,6 +2315,7 @@
    "https://www.ndtv.com/india-news/tobacco-paan-masala-alcohol-ads-to-face-nationwide-ban-parliament-panel-12472580#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/vajpayee-started-politics-of-governance-pm-modi-made-bjp-a-party-of-governance-nitin-nabin-101797689770537.html",
    "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
    "https://www.hindustantimes.com/india-news/rape-a-male-problem-not-a-womans-fault-rahul-slams-goa-cm-over-remarks-on-sexual-violence-101797695203951.html",
    "https://www.hindustantimes.com/india-news/gauhati-hc-orders-2-lakh-compensation-to-woman-son-illegally-detained-for-33-days-101797694189238.html",
@@ -2613,8 +2614,7 @@
    "https://www.hindustantimes.com/india-news/from-zero-duty-exports-to-protected-farmers-key-questions-on-india-eu-free-trade-agreement-answered-101797440759216.html",
    "https://www.hindustantimes.com/india-news/powerful-statement-industry-leaders-hail-india-eu-fta-bmw-mercedes-benz-expected-to-benefit-101797439554615.html",
    "https://www.hindustantimes.com/india-news/indiaeu-trade-deal-what-it-means-for-indian-businesses-farmers-and-workers-101797440237807.html",
-   "https://www.hindustantimes.com/india-news/european-wines-set-to-get-cheaper-in-india-under-india-eu-trade-deal-101797439689943.html",
-   "https://www.hindustantimes.com/india-news/preferential-market-access-boost-for-indian-students-what-india-gains-from-eu-deal-101797437516085.html"
+   "https://www.hindustantimes.com/india-news/european-wines-set-to-get-cheaper-in-india-under-india-eu-trade-deal-101797439689943.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/technology/tech-news/how-nvidias-bully-madison-huang-is-trying-to-rebuild-her-familys-name-after-father-jensen-huang-admitted-to-having-multiple-affairs/articleshow/136875295.cms",
@@ -3823,6 +3823,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro#12",
    "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o#0",
    "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo#2",
    "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o#12",
@@ -4121,10 +4122,11 @@
    "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo#1",
    "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#4",
    "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o#6",
-   "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#10",
-   "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo#0"
+   "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo#10"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71836183",
+   "article-71836181",
    "article-71836136",
    "article-71836040",
    "article-71836026",
@@ -4422,11 +4424,10 @@
    "article-71820919",
    "article-71820864",
    "article-71820882",
-   "article-71820872",
-   "article-71820852",
-   "article-71820810"
+   "article-71820872"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
    "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
    "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
    "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
@@ -5945,6 +5946,8 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11013099",
+   "https://indianexpress.com/?post_type=article&p=11013092",
    "https://indianexpress.com/?post_type=article&p=11013091",
    "https://indianexpress.com/?post_type=article&p=11013077",
    "https://indianexpress.com/?post_type=article&p=11013079",
@@ -6242,11 +6245,10 @@
    "https://indianexpress.com/?post_type=article&p=11011426",
    "https://indianexpress.com/?post_type=article&p=11011427",
    "https://indianexpress.com/?post_type=article&p=11011299",
-   "https://indianexpress.com/?post_type=article&p=11011420",
-   "https://indianexpress.com/?post_type=article&p=11011417",
-   "https://indianexpress.com/?post_type=article&p=11011369"
+   "https://indianexpress.com/?post_type=article&p=11011420"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/black-sea-drone-attack-targets-oil-tanker-carrying-two-indian-seafarers-126121900831_1.html",
    "https://www.business-standard.com/companies/news/delhivery-adds-2-35-lakh-sq-ft-nagpur-facility-to-expand-logistics-network-126121900870_1.html",
    "https://www.business-standard.com/india-news/mehul-choksi-declared-fugitive-economic-offender-in-6-097-crore-pnb-fraud-126121900808_1.html",
    "https://www.business-standard.com/world-news/france-deploys-70-000-police-officers-as-activists-call-for-fresh-protests-126121900819_1.html",
@@ -6545,15 +6547,13 @@
    "https://www.business-standard.com/india-news/mnre-to-roll-out-1-200-crore-scheme-to-boost-green-hydrogen-production-126121701106_1.html",
    "https://www.business-standard.com/industry/news/listed-firms-emissions-rise-7-1-in-fy26-intensity-declines-13-5-study-126121701094_1.html",
    "https://www.business-standard.com/companies/news/renew-to-invest-13-000-crore-in-2-gw-renewable-energy-projects-in-gujarat-126121701086_1.html",
-   "https://www.business-standard.com/companies/news/cognizant-to-roll-out-salary-hikes-for-eligible-employees-from-april-2027-126121701085_1.html",
-   "https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-47-on-day-2-qib-portion-fully-booked-126121701076_1.html"
+   "https://www.business-standard.com/companies/news/cognizant-to-roll-out-salary-hikes-for-eligible-employees-from-april-2027-126121701085_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://www.france24.com/en/rss": 1
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
