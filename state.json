@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797652893",
    "https://www.aljazeera.com/?t=1797645488",
    "https://www.aljazeera.com/?t=1797647894",
    "https://www.aljazeera.com/?t=1797649383",
@@ -299,10 +300,12 @@
    "https://www.aljazeera.com/?t=1797369706",
    "https://www.aljazeera.com/?t=1797363782",
    "https://www.aljazeera.com/?t=1797372158",
-   "https://www.aljazeera.com/?t=1797362703",
-   "https://www.aljazeera.com/?t=1797355116"
+   "https://www.aljazeera.com/?t=1797362703"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#0",
+   "https://www.bbc.co.uk/news/articles/c804w4evprzko#1",
+   "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#1",
    "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#3",
    "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#2",
    "https://www.bbc.co.uk/news/articles/cmde11wk203jo#3",
@@ -599,10 +602,7 @@
    "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o#2",
    "https://www.bbc.co.uk/news/articles/cm62p1xjx365o#0",
    "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o#0",
-   "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#0",
-   "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o#1",
-   "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o#3",
-   "https://www.bbc.co.uk/news/articles/cm894225d17zo#3"
+   "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf",
@@ -1707,6 +1707,7 @@
    "df6cb678-f5e6-11f1-a79b-edc812a37a3a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71831871",
    "article-71832562",
    "article-71833949",
    "article-71832207",
@@ -2005,8 +2006,7 @@
    "article-71829990",
    "article-71830015",
    "article-71830001",
-   "article-71828590",
-   "article-71829966"
+   "article-71828590"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/trump-says-something-very-dramatic-positive-is-coming-for-cuba-12485366#publisher=newsstand",
@@ -2311,6 +2311,8 @@
    "https://www.ndtv.com/world-news/india-eu-trade-deal-live-updates-pm-narendra-modi-lands-in-belgium-to-sign-mother-of-all-deals-fta-signing-tariff-cuts-12473306#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/politics/yogi-adityanath-holds-caste-outreach-meetings-with-pal-pasi-communities-ahead-of-2027-up-elections-101797652630835.html",
+   "https://www.hindustantimes.com/india-news/amid-hush-up-charge-rjd-insists-on-wait-for-lok-sabha-record-for-action-on-mps-who-allegedly-voted-for-delimitation-101797650820047.html",
    "https://www.hindustantimes.com/cities/lucknow-news/from-kulhad-to-calculations-ayodhya-s-cup-overflows-with-poll-possibilities-101797625108664.html",
    "https://www.hindustantimes.com/india-news/warship-commandos-36-hours-aerial-surveillance-how-navy-busted-drug-ship-with-4-pakistanis-drugs-worth-rs-1-050-crore-101797648657584.html",
    "https://www.hindustantimes.com/india-news/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-action-against-sonia-gandhi-over-alleged-electoral-roll-fraud-101797649000505.html",
@@ -2608,11 +2610,14 @@
    "https://www.hindustantimes.com/india-news/committed-to-constructive-ties-with-bangladesh-eam-jaishankar-on-bangladeshs-victory-day-101797408779257.html",
    "https://www.hindustantimes.com/india-news/rural-jobs-guarantee-scheme-generates-663-3-million-person-days-since-july-1-govt-101797408823799.html",
    "https://www.hindustantimes.com/india-news/33kv-yachuli-yazali-transmission-line-commissioned-in-arunachal-101797408407759.html",
-   "https://www.hindustantimes.com/india-news/full-list-of-delhi-circle-rates-revised-does-your-locality-fall-in-a-b-or-c-category-101797404807286.html",
-   "https://www.hindustantimes.com/india-news/dmk-alleges-irregularities-in-grant-of-noc-to-cm-vijay-s-property-seeks-impartial-probe-101797407778824.html",
-   "https://www.hindustantimes.com/india-news/up-woman-found-dead-family-alleges-murder-by-in-laws-over-dowry-demands-husband-held-101797403349260.html"
+   "https://www.hindustantimes.com/india-news/full-list-of-delhi-circle-rates-revised-does-your-locality-fall-in-a-b-or-c-category-101797404807286.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/miamis-billionaire-bunkers-which-has-mansions-of-jeff-bezos-and-mark-zuckerberg-to-get-high-tech-cameras-to-solve-this-dog-problem/articleshow/136867984.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-wharton-graduate-who-finished-college-in-1999-has-joined-his-wife-in-funding-ai-research-at-his-former-us-university-their-latest-gift-creates-a-permanent-leadership-post-bearing-their-family-name/articleshow/136828132.cms",
+   "https://timesofindia.indiatimes.com/city/kolkata/a-kolkata-couple-books-rs-64-73-lakh-apartment-pays-rs-6-80-lakh-and-takes-rs-51-25-lakh-home-loan-developer-fails-to-complete-construction-by-extended-deadline-consumer-commission-orders-refund-rs-50000-compensation-and-rs-10000-legal-costs/articleshow/136867778.cms",
+   "https://timesofindia.indiatimes.com/world/us/around-20-georgia-neighbours-decorated-their-yards-to-cheer-up-a-boy-undergoing-cancer-treatment-last-christmas-this-year-the-number-has-grown-to-about-60-with-14-foot-reindeer-around-the-neighbourhood/articleshow/136846712.cms",
+   "https://timesofindia.indiatimes.com/relationships/psychology-says-people-who-type-long-messages-but-delete-them-before-sending-may-be-struggling-to-balance-honesty-with-the-fear-of-being-misunderstood-how-overthinking-influences-emotional-expression/articleshow/136848021.cms",
    "https://timesofindia.indiatimes.com/india/bengal-mine-tragedy-rescuers-reach-areas-where-workers-are-likely-trapped-34-of-42-bodies-brought-out-top-developments/articleshow/136868150.cms",
    "https://timesofindia.indiatimes.com/world/us/us-to-deport-4400-somali-refugees-rubio-cites-terror-fraud-and-failure-to-integrate/articleshow/136868062.cms",
    "https://timesofindia.indiatimes.com/india/chinna-chinna-aasai-vaishnaw-showcases-tiny-0-98-sq-mm-led-driver-chip-made-in-india-watch/articleshow/136867791.cms",
@@ -2907,12 +2912,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-man-from-south-carolina-bought-a-montana-property-after-spotting-trails-on-google-maps-believing-he-could-reach-a-national-forest-through-neighbouring-land-the-states-top-court-has-ruled-he-has-no-such-right/articleshow/136817169.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/only-4-kinds-of-venomous-snakes-live-in-the-us-and-scientists-say-the-most-useful-clue-for-most-of-them-is-a-tiny-heat-sensing-pit-between-the-eye-and-nostril-that-lets-rattlesnakes-and-copperheads-hunt-in-the-dark/articleshow/136815522.cms",
    "https://timesofindia.indiatimes.com/life-style/people/rs-1-2-lakh-salary-zero-calls-kashmir-entrepreneurs-hiring-struggle-sparks-debate-over-unemployment-skilled-jobs-and-why-cricket-bat-makers-are-struggling-to-find-local-workers/articleshow/136817672.cms",
-   "https://timesofindia.indiatimes.com/world/us/the-last-surviving-structure-of-a-historic-black-owned-jazz-and-dance-venue-in-charleston-faced-demolition-with-less-than-90-days-allowed-for-its-relocation-preservationists-have-secured-a-deal-to-save-the-building/articleshow/136816033.cms",
-   "https://timesofindia.indiatimes.com/world/us/trump-says-he-has-nothing-to-hide-as-us-congress-overturns-his-epstein-files-veto/articleshow/136836051.cms",
-   "https://timesofindia.indiatimes.com/world/australia/an-australian-woman-left-her-a3-32-million-estate-to-her-only-surviving-child-but-a-family-friend-in-serbia-challenged-her-final-will-a-judge-ordered-the-challenger-to-deposit-a178000-before-the-case-could-proceed/articleshow/136801132.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-tennessee-mother-offered-water-to-a-stranger-who-said-his-car-had-broken-down-the-man-turned-out-to-be-a-social-media-creator-who-with-singer-kane-brown-surprised-her-with-1000-a-new-car-and-a-years-rent/articleshow/136816750.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/meet-mohammad-nazim-shaikh-the-mumbai-pav-seller-who-has-rescued-more-than-300-people-from-drowning-near-the-gateway-of-india-in-36-years-he-began-saving-lives-at-just-16/articleshow/136817526.cms",
-   "https://timesofindia.indiatimes.com/science/nature/a-conservation-charity-took-over-a-scottish-sporting-estate-on-a-100-year-lease-in-2023-around-902-acres-of-degraded-peatland-have-since-been-restored-and-17828-young-native-trees-recorded-regenerating-naturally/articleshow/136815586.cms"
+   "https://timesofindia.indiatimes.com/world/us/the-last-surviving-structure-of-a-historic-black-owned-jazz-and-dance-venue-in-charleston-faced-demolition-with-less-than-90-days-allowed-for-its-relocation-preservationists-have-secured-a-deal-to-save-the-building/articleshow/136816033.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/almost-there-but-not-yet-carney-keeps-us-tariff-deal-within-reach-but-not-in-the-bag/articleshow/136867739.cms",
@@ -6218,6 +6218,10 @@
    "https://indianexpress.com/?post_type=article&p=11010637"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/coal-mine-deaths-who-is-liable-when-mining-is-outsourced-to-private-firms-126121900130_1.html",
+   "https://www.business-standard.com/opinion/columns/india-needs-military-strength-to-prevent-pak-backed-terror-preserve-peace-126121801486_1.html",
+   "https://www.business-standard.com/world-news/whistleblower-warns-faa-s-ai-tool-could-increase-risk-of-plane-collisions-126121900122_1.html",
+   "https://www.business-standard.com/world-news/us-targets-megaspeed-affiliates-in-fresh-crackdown-on-nvidia-chip-exports-126121900121_1.html",
    "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html",
    "https://www.business-standard.com/world-news/jensen-huang-s-daughter-madison-turns-on-charm-to-rebuild-father-s-status-126121900105_1.html",
    "https://www.business-standard.com/markets/news/foreign-investors-shift-focus-to-new-india-in-search-of-growth-beyond-ai-126121900104_1.html",
@@ -6513,11 +6517,7 @@
    "https://www.business-standard.com/industry/banking/rbi-approves-ajay-kanwal-reappointment-as-jana-sfb-chief-for-3-years-126121700704_1.html",
    "https://www.business-standard.com/industry/news/tata-electronics-records-over-187-000-hires-in-tamil-nadu-since-2020-126121700684_1.html",
    "https://www.business-standard.com/sports/commonwealth-games/amit-shah-named-chair-of-gom-for-ahmedabad-s-2030-commonwealth-games-126121700667_1.html",
-   "https://www.business-standard.com/industry/news/india-eu-fta-domestic-alcobev-industry-seeks-safeguards-for-winemakers-126121700662_1.html",
-   "https://www.business-standard.com/markets/news/buzzing-stocks-quick-heal-zooms-115-in-2-weeks-greaves-cotton-soars-113-in-8-weeks-126121700680_1.html",
-   "https://www.business-standard.com/india-news/2-000-monthly-drought-relief-separate-from-pm-kisan-namo-aid-maha-govt-126121700642_1.html",
-   "https://www.business-standard.com/companies/news/tvs-ilp-plans-6-lakh-sq-ft-industrial-logistics-park-in-uttarakhand-126121700643_1.html",
-   "https://www.business-standard.com/world-news/every-uk-household-may-pay-150-annual-media-tax-under-proposed-bbc-reforms-126121700602_1.html"
+   "https://www.business-standard.com/industry/news/india-eu-fta-domestic-alcobev-industry-seeks-safeguards-for-winemakers-126121700662_1.html"
   ]
  },
  "fails": {
@@ -6525,6 +6525,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
