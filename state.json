@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cm894225d17zo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/china-dune-premier-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169032",
@@ -1001,6 +1001,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
    "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
    "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
    "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
@@ -1299,8 +1300,7 @@
    "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
    "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca",
    "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
-   "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs",
-   "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+   "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
@@ -1405,6 +1405,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "a9d620f8-fb90-11f1-ac25-ebf199790a00",
    "00932314-fb91-11f1-b385-c18379b3384e",
    "bb947bc6-fb4c-11f1-8021-03181b061a84",
    "4db8481e-f7cb-11f1-a932-d95a2c438f7f",
@@ -1703,10 +1704,12 @@
    "a4e9d63e-f64f-11f1-8b31-d74c878a1535",
    "2b424f14-f654-11f1-9a02-a31b8369c11d",
    "20ac2ece-f651-11f1-bd6c-c1a791fddef4",
-   "e953e54e-f640-11f1-852e-99664ba6d059",
-   "ac4b43e6-f63a-11f1-8b85-45ca6cd4a193"
+   "e953e54e-f640-11f1-852e-99664ba6d059"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71834208",
+   "article-71834608",
+   "article-71834236",
    "article-71834230",
    "article-71834522",
    "article-71834588",
@@ -2003,10 +2006,7 @@
    "article-71830421",
    "article-71821798",
    "article-71830377",
-   "article-71828105",
-   "article-71830384",
-   "article-71830349",
-   "article-67755463"
+   "article-71828105"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/woman-having-affair-with-married-man-cant-claim-maintenance-as-wife-top-court-12486806#publisher=newsstand",
@@ -4112,6 +4112,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cqy7rrpkdrr8o#12"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71834757",
+   "article-71834702",
    "article-71834581",
    "article-71834570",
    "article-71834468",
@@ -4409,9 +4411,7 @@
    "article-71818914",
    "article-71818731",
    "article-71818550",
-   "article-71818667",
-   "article-71818645",
-   "article-71818633"
+   "article-71818667"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
@@ -6226,6 +6226,7 @@
    "https://indianexpress.com/?post_type=article&p=11011083"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/umar-khalid-gets-four-day-interim-bail-to-attend-to-ailing-mother-126121900441_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/indian-navy-mauritius-crystal-meth-drug-seizure-500-crore-126121900447_1.html",
    "https://www.business-standard.com/industry/banking/bank-unions-oppose-bill-to-raise-fdi-limit-in-psu-banks-threaten-strikes-126121900424_1.html",
    "https://www.business-standard.com/india-news/court-orders-fir-against-sonia-gandhi-over-name-in-voter-list-before-1983-126121900397_1.html",
@@ -6524,8 +6525,7 @@
    "https://www.business-standard.com/finance/personal-finance/car-loan-interest-rates-december-2026-best-bank-rates-car-price-increase-2027-126121700905_1.html",
    "https://www.business-standard.com/economy/news/india-us-pact-to-open-up-export-investment-opportunities-deloitte-126121700858_1.html",
    "https://www.business-standard.com/industry/news/real-estate-leads-aif-investments-in-2026-as-domestic-foreign-bets-rise-126121700896_1.html",
-   "https://www.business-standard.com/content/specials/sfa-india-brings-together-160-professionals-at-the-design-build-symposium-2026-126121500993_1.html",
-   "https://www.business-standard.com/technology/artificial-intelligence/bots-dominated-web-activities-in-2026-anthropic-claude-leads-report-126121700889_1.html"
+   "https://www.business-standard.com/content/specials/sfa-india-brings-together-160-professionals-at-the-design-build-symposium-2026-126121500993_1.html"
   ]
  },
  "fails": {
@@ -6533,6 +6533,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://indianexpress.com/feed/": 1
  }
 }
