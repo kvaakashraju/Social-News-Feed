@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797631210",
    "https://www.aljazeera.com/?t=1797633830",
    "https://www.aljazeera.com/?t=1797623375",
    "https://www.aljazeera.com/?t=1796396021",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797350261",
    "https://www.aljazeera.com/?t=1797362998",
    "https://www.aljazeera.com/?t=1797352804",
-   "https://www.aljazeera.com/?t=1797323752",
-   "https://www.aljazeera.com/?t=1797351704"
+   "https://www.aljazeera.com/?t=1797323752"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
@@ -1303,6 +1303,7 @@
    "https://www.theguardian.com/world/2026/dec/15/norway-world-cup-chant-ro-word-of-the-year"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
    "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
    "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
    "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
@@ -3806,6 +3807,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#4",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o#6",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo#4",
    "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o#3",
@@ -4103,9 +4106,7 @@
    "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo#6",
    "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#0",
    "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#1",
-   "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo#4",
-   "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o#6",
-   "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#12"
+   "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71832661",
@@ -4968,6 +4969,7 @@
    "https://variety.com/?p=1236974571"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237254755",
    "https://deadline.com/?p=1237254744",
    "https://deadline.com/?p=1237254739",
    "https://deadline.com/?p=1237254723",
@@ -5266,8 +5268,7 @@
    "https://deadline.com/?p=1237249507",
    "https://deadline.com/?p=1237242798",
    "https://deadline.com/?p=1237249821",
-   "https://deadline.com/?p=1237249818",
-   "https://deadline.com/?p=1237249737"
+   "https://deadline.com/?p=1237249818"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236780348",
@@ -6522,7 +6523,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 9,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://indianexpress.com/feed/": 10,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
