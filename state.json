@@ -303,6 +303,7 @@
    "https://www.aljazeera.com/?t=1797432375"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3",
    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
    "https://www.bbc.co.uk/news/articles/cvglrr7804rro#1",
    "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#3",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#1",
    "https://www.bbc.co.uk/news/videos/cw772y50ngkpo#2",
    "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro#3",
-   "https://www.bbc.co.uk/news/articles/cxq6e15l223vo#3",
-   "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o#3"
+   "https://www.bbc.co.uk/news/articles/cxq6e15l223vo#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
@@ -1712,6 +1712,8 @@
    "ff8b3894-f6f9-11f1-8e9c-abba87cdaa1e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71836363",
+   "article-71823674",
    "article-71836351",
    "article-71836362",
    "article-71836125",
@@ -2009,9 +2011,7 @@
    "article-71831382",
    "article-71831855",
    "article-71832221",
-   "article-71826755",
-   "article-71831681",
-   "article-71831611"
+   "article-71826755"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/waterlogging-hampers-asansol-mine-rescue-army-divers-deployed-12487914#publisher=newsstand",
@@ -6568,7 +6568,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4
  }
 }
