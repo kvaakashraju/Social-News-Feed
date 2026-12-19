@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797332419",
    "https://www.aljazeera.com/?t=1797657024",
    "https://www.aljazeera.com/?t=1797408951",
    "https://www.aljazeera.com/?t=1797657451",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797266231",
    "https://www.aljazeera.com/?t=1797370383",
    "https://www.aljazeera.com/?t=1797349001",
-   "https://www.aljazeera.com/?t=1797379253",
-   "https://www.aljazeera.com/?t=1797372139"
+   "https://www.aljazeera.com/?t=1797379253"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1",
@@ -1707,6 +1707,9 @@
    "643ac24a-f62e-11f1-ac5c-276cf35ed83e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71834038",
+   "article-71834241",
+   "article-71832517",
    "article-71834211",
    "article-71834194",
    "article-71834110",
@@ -2003,12 +2006,15 @@
    "article-71817485",
    "article-71826875",
    "article-71830127",
-   "article-71821920",
-   "article-71829967",
-   "article-71830068",
-   "article-71830052"
+   "article-71821920"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/kamal-kishore-sharma-murder-case-3-including-minor-shooter-caught-for-killing-punjab-congress-leader-12486034#publisher=newsstand",
+   "https://www.ndtv.com/business-news/us-company-launches-firing-service-ceos-party-emoji-sparks-backlash-12486133#publisher=newsstand",
+   "https://www.ndtv.com/india-news/terror-module-busted-near-loc-in-jammu-and-kashmir-rajouri-1-arrested-pistol-2-grenades-seized-12486113#publisher=newsstand",
+   "https://www.ndtv.com/india-news/babies-swapped-at-birth-bengal-mothers-discover-truth-after-3-years-12486060#publisher=newsstand",
+   "https://www.ndtv.com/india-news/woman-with-mental-health-issues-slaps-cop-creates-ruckus-in-bengaluru-hsr-layout-12486047#publisher=newsstand",
+   "https://www.ndtv.com/world-news/nvidia-row-divides-team-trump-he-says-differences-straightened-out-12485444#publisher=newsstand",
    "https://www.ndtv.com/india-news/gujarat-mlas-have-rs-3-024-crore-in-assets-7th-highest-in-india-report-12485937#publisher=newsstand",
    "https://www.ndtv.com/india-news/bihar-judge-defies-top-court-bail-order-told-to-pay-rs-1-lakh-from-salary-12485921#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-sanctions-2-indian-firms-3-officials-over-iranian-oil-trade-12485730#publisher=newsstand",
@@ -2302,15 +2308,11 @@
    "https://www.ndtv.com/opinion/beyond-representation-the-unfinished-quest-for-justice-in-kashmir-12474780#publisher=newsstand",
    "https://www.ndtv.com/india-news/3-hours-before-murder-a-call-from-police-mohali-congress-chief-kamal-kishore-sharmas-son-shares-alto-threat-details-12474714#publisher=newsstand",
    "https://www.ndtv.com/india-news/defending-the-mandate-opposition-unites-as-nominated-mlas-narrow-majority-in-j-k-12474671#publisher=newsstand",
-   "https://www.ndtv.com/business-news/india-eu-trade-deal-europe-spends-8-euros-on-china-1-on-india-can-trade-deal-rewrite-the-maths-12474546#publisher=newsstand",
-   "https://www.ndtv.com/india-news/man-jailed-for-life-for-raping-stepdaughter-in-maharashtra-12474145#publisher=newsstand",
-   "https://www.ndtv.com/india-news/brs-congress-clash-over-human-egg-racket-ktr-hits-back-at-revanth-reddy-12474504#publisher=newsstand",
-   "https://www.ndtv.com/india-news/new-markets-more-jobs-pm-modi-after-signing-free-trade-deal-with-eu-12474385#publisher=newsstand",
-   "https://www.ndtv.com/india-news/bmw-cars-to-wines-what-gets-cheaper-after-india-eu-euopean-union-trade-deal-fta-narendra-modi-brussels-12474361#publisher=newsstand",
-   "https://www.ndtv.com/india-news/india-signs-free-trade-agreement-with-european-union-12474023#publisher=newsstand",
-   "https://www.ndtv.com/world-news/2-indians-arrested-over-200-million-stolen-nvidia-chips-in-us-12474177#publisher=newsstand"
+   "https://www.ndtv.com/business-news/india-eu-trade-deal-europe-spends-8-euros-on-china-1-on-india-can-trade-deal-rewrite-the-maths-12474546#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/minor-among-two-shooters-held-for-punjab-congress-leader-kamal-kishore-sharma-murder-chandigarh-101797659805230.html",
+   "https://www.hindustantimes.com/india-news/microsoft-offers-rs-74-2-lakh-as-highest-package-at-iim-mumbai-average-stands-at-rs-33-lakh-101797658801546.html",
    "https://www.hindustantimes.com/india-news/uidai-deactivates-over-3-crore-aadhar-numbers-linked-to-deceased-individuals-to-curb-identity-fraud-101797654669759.html",
    "https://www.hindustantimes.com/india-news/rohit-pawar-hospitalised-in-pune-with-fever-after-tractor-rally-overnight-protest-in-nagpur-101797658651471.html",
    "https://www.hindustantimes.com/india-news/jhansi-medical-college-suspends-65-mbbs-students-for-ragging-imposes-25-000-fine-each-officials-101797659260986.html",
@@ -2608,9 +2610,7 @@
    "https://www.hindustantimes.com/india-news/chhattisgarh-cm-targets-dimaagi-naxals-after-assembly-breach-baghel-hits-back-101797416209462.html",
    "https://www.hindustantimes.com/india-news/balaji-telefilms-firing-shooters-identified-pillion-rider-live-streamed-attack-to-bishnoi-aide-101797416508434.html",
    "https://www.hindustantimes.com/india-news/no-record-of-cjp-saurav-das-birth-in-puducherry-parents-details-inconsistent-what-delhi-hc-was-told-101797413710040.html",
-   "https://www.hindustantimes.com/india-news/tmc-moves-disqualification-petitions-against-20-rebels-for-ncpi-switch-kirti-azad-for-delimitation-cross-voting-101797414787718.html",
-   "https://www.hindustantimes.com/india-news/pm-vishwakarma-scheme-boosting-artisans-skills-productivity-and-incomes-iim-mumbai-study-101797414296781.html",
-   "https://www.hindustantimes.com/india-news/balaji-telefilms-firing-new-cctv-video-shows-shooters-fleeing-near-mumbai-infiniti-mall-in-auto-rickshaw-101797413210474.html"
+   "https://www.hindustantimes.com/india-news/tmc-moves-disqualification-petitions-against-20-rebels-for-ncpi-switch-kirti-azad-for-delimitation-cross-voting-101797414787718.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/india/jk-police-bust-terror-hideout-near-loc-one-arrested-pistol-2-grenades-seized/articleshow/136869531.cms",
@@ -2915,6 +2915,9 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/mark-zuckerberg-and-wife-priscilla-chan-welcome-their-fourth-child-meta-ceo-shares-babys-picture-with-a-welcome-message/articleshow/136833111.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/services/retail/nike-plans-hiring-freeze-as-sales-slump-deepens-and-shares-hit-their-lowest-level-since-2013/articleshow/136869604.cms",
+   "https://economictimes.indiatimes.com/nri/latest-updates/us-migration-takes-historic-turn-more-people-leave-than-enter-for-first-time-in-72-years/articleshow/136868822.cms",
+   "https://economictimes.indiatimes.com/markets/expert-view/221-companies-in-ipo-pipeline-nuvamas-shiv-sehgal-on-dalal-streets-next-big-liquidity-test/articleshow/136869848.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/pakistan-franchise-dangles-rs-462-crore-offer-for-virat-kohlis-psl-move-lalit-modi-has-a-sharp-response/articleshow/136869309.cms",
    "https://economictimes.indiatimes.com/news/international/business/binance-crypto-heist-how-a-fake-company-helped-north-korean-hackers-steal-6-3-billion-worlds-largest-crypto-exchange/articleshow/136867440.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/china-cancels-dune-part-three-previews-over-reported-dalai-lama-costume-link/articleshow/136869376.cms",
@@ -3211,10 +3214,7 @@
    "https://economictimes.indiatimes.com/markets/bonds/foreign-currency-bond-sales-hit-record-28-5-billion-in-2026/articleshow/136805723.cms",
    "https://economictimes.indiatimes.com/markets/ipos/fpos/can-carlsberg-india-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136805459.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/luxe-seats-gain-altitude-in-indian-skies-as-global-airlines-scale-up-premium-cabins-to-woo-wealthier-flyers/articleshow/136801483.cms",
-   "https://economictimes.indiatimes.com/industry/energy/power/niti-aayog-proposes-fusion-mission-seeks-to-build-150mw-demonstration-unit-with-blended-funding/articleshow/136801408.cms",
-   "https://economictimes.indiatimes.com/industry/telecom/telecom-news/starlink-eyes-india-manufacturing-for-satellite-internet-terminals/articleshow/136801219.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/houston-house-fire-family-escapes-ripplebrook-drive-blaze-but-suffers-heartbreaking-loss-as-fire-leaves-several-animals-dead/articleshow/136800804.cms",
-   "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-go-global-as-overnight-trading-gains-traction-across-asia/articleshow/136800615.cms"
+   "https://economictimes.indiatimes.com/industry/energy/power/niti-aayog-proposes-fusion-mission-seeks-to-build-150mw-demonstration-unit-with-blended-funding/articleshow/136801408.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/chinakuri-mine-explosion-eastern-coalfields-coal-ministry-west-bengal-underground-mine-blast-mining-safety-11797605568482.html",
@@ -3809,6 +3809,15 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#0",
+   "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#1",
+   "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo#1",
+   "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#2",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo#4",
+   "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo#6",
+   "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko#10",
+   "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#10",
+   "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo#10",
    "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo#2",
    "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#4",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o#6",
@@ -4099,16 +4108,7 @@
    "https://www.bbc.co.uk/sport/athletics/videos/ck7v2pd36dr5o#8",
    "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo#0",
    "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#2",
-   "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#6",
-   "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo#2",
-   "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo#4",
-   "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o#0",
-   "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo#1",
-   "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#2",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo#4",
-   "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo#6",
-   "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#0",
-   "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#1"
+   "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo#6"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71834190",
@@ -6221,6 +6221,7 @@
    "https://indianexpress.com/?post_type=article&p=11010750"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html",
    "https://www.business-standard.com/india-news/delhi-govt-halts-new-traffic-challan-system-after-objections-from-lawyers-126121900180_1.html",
    "https://www.business-standard.com/india-news/delhi-weather-today-temperature-6-2-degrees-aqi-fog-imd-126121900162_1.html",
    "https://www.business-standard.com/technology/tech-news/second-google-engineer-resigns-warns-ai-safety-research-is-falling-behind-126121900075_1.html",
@@ -6519,8 +6520,7 @@
    "https://www.business-standard.com/india-news/rajasthan-eases-seed-registration-norms-extends-validity-to-five-years-126121700764_1.html",
    "https://www.business-standard.com/companies/news/zydus-formycon-s-keytruda-biosimilar-filing-accepted-for-review-in-canada-126121700754_1.html",
    "https://www.business-standard.com/companies/start-ups/india-s-deep-tech-funding-hits-record-3-1-billion-in-2026-as-deals-shrink-126121700741_1.html",
-   "https://www.business-standard.com/finance/personal-finance/fund-review-kotak-large-mid-cap-fund-126121700738_1.html",
-   "https://www.business-standard.com/industry/news/acme-group-japan-based-mitsubishi-gas-ink-pact-for-green-methanol-project-126121700630_1.html"
+   "https://www.business-standard.com/finance/personal-finance/fund-review-kotak-large-mid-cap-fund-126121700738_1.html"
   ]
  },
  "fails": {
@@ -6528,7 +6528,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3,
-  "https://www.moneycontrol.com/rss/latestnews.xml": 1
+  "https://indianexpress.com/feed/": 4
  }
 }
