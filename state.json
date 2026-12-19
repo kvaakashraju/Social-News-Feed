@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797671733",
+   "https://www.aljazeera.com/?t=1797678772",
+   "https://www.aljazeera.com/?t=1797667523",
    "https://www.aljazeera.com/?t=1797678342",
    "https://www.aljazeera.com/?t=1797663648",
    "https://www.aljazeera.com/?t=1797571525",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797403578",
    "https://www.aljazeera.com/?t=1797400942",
    "https://www.aljazeera.com/?t=1797400098",
-   "https://www.aljazeera.com/?t=1797249774",
-   "https://www.aljazeera.com/?t=1797401501",
-   "https://www.aljazeera.com/?t=1797399767",
-   "https://www.aljazeera.com/?t=1797337437"
+   "https://www.aljazeera.com/?t=1797249774"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cm894225d17zo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eastern-europe-can-teach-germany-to-adapt-in-times-of-crisis/a-80204280?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169032",
@@ -1707,6 +1707,10 @@
    "2b424f14-f654-11f1-9a02-a31b8369c11d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71834909",
+   "article-71834868",
+   "article-71834688",
+   "article-71834846",
    "article-71834784",
    "article-71834825",
    "article-71834604",
@@ -2002,11 +2006,7 @@
    "article-71830571",
    "article-71830581",
    "article-71830530",
-   "article-71830572",
-   "article-71830537",
-   "article-71830508",
-   "article-71807265",
-   "article-71830507"
+   "article-71830572"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/foreign-based-fugitive-planned-conspiracy-to-kill-punjab-congress-leader-kamal-kishore-sharma-bhavjit-gill-chandigarh-police-12486988#publisher=newsstand",
@@ -2613,6 +2613,7 @@
    "https://www.hindustantimes.com/india-news/up-man-kidnaps-kills-neighbours-6-year-old-son-out-of-jealousy-held-after-encounter-101797418017722.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/pentagon-task-force-wants-us-military-colleges-to-study-trumps-political-rivals-report/articleshow/136874948.cms",
    "https://timesofindia.indiatimes.com/india/avengers-may-return-but-these-11-things-wont-pm-modis-marvel-themed-bjp-pitch/articleshow/136874676.cms",
    "https://timesofindia.indiatimes.com/india/searching-all-possible-locations-rescue-operation-continues-in-asansol-mine-tragedy/articleshow/136872833.cms",
    "https://timesofindia.indiatimes.com/world/europe/watch-shops-boarded-up-in-paris-as-france-prepares-for-fresh-protests-possible-looting-70000-police-deployed/articleshow/136874525.cms",
@@ -2911,10 +2912,10 @@
    "https://timesofindia.indiatimes.com/world/us/an-arizona-woman-bought-a-condo-in-1997-and-transferred-it-to-her-sister-a-month-later-she-moved-in-with-their-mother-in-2018-but-after-being-evicted-in-2023-she-has-lost-her-latest-bid-to-reclaim-the-home/articleshow/136812932.cms",
    "https://timesofindia.indiatimes.com/india/aap-needs-to-go-for-punjab-to-be-safe-bjp-takes-jibe-after-firing-at-guru-randhawas-home/articleshow/136841407.cms",
    "https://timesofindia.indiatimes.com/life-style/food-news/psychology-says-people-who-save-leftover-food-and-those-who-prefer-cooking-fresh-meals-every-day-may-think-differently-about-waste-and-convenience-why-some-find-creative-ways-to-reuse-yesterdays-food-while-others-prefer-starting-from-scratch/articleshow/136812411.cms",
-   "https://timesofindia.indiatimes.com/defence/news/defence-hq-conclave-india-needs-whole-of-nation-approach-to-tackle-emerging-security-challenges-says-lt-gen-gurmit-singh/articleshow/136840834.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-shocker-22-year-old-woman-murdered-body-allegedly-set-ablaze-inside-flat-child-rescued/articleshow/136837267.cms"
+   "https://timesofindia.indiatimes.com/defence/news/defence-hq-conclave-india-needs-whole-of-nation-approach-to-tackle-emerging-security-challenges-says-lt-gen-gurmit-singh/articleshow/136840834.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/guru-randhawa-breaks-silence-after-shots-fired-at-gurdaspur-home-you-cannot-shake-my-love-for-punjab-and-india/articleshow/136874290.cms",
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/2027-up-polls-will-decide-indias-future-akhilesh-yadav-accuses-bjp-of-using-delimitation-to-retain-power/articleshow/136874147.cms",
    "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/india-eu-fta-export-ambitions-meet-europes-carbon-and-compliance-realities/articleshow/136841468.cms",
    "https://economictimes.indiatimes.com/news/india/2020-delhi-riots-court-grants-umar-khalid-4-day-interim-bail-to-visit-ailing-mother/articleshow/136873149.cms",
@@ -3213,10 +3214,10 @@
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-what-gets-cheaper-which-indian-sectors-gain-and-what-remains-protected/articleshow/136799420.cms",
    "https://economictimes.indiatimes.com/news/india/kolkata-building-fire-several-feared-trapped-inside-shipping-corporation-of-india-premises-as-fire-rages/articleshow/136809786.cms",
    "https://economictimes.indiatimes.com/wealth/invest/gold-silver-rate-today-december-17-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/136805715.cms",
-   "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/priyanka-gandhi-kc-venugopal-to-step-in-to-break-congress-sp-seat-sharing-deadlock/articleshow/136800385.cms",
-   "https://economictimes.indiatimes.com/nri/latest-updates/two-indians-missing-after-chinese-flagged-vessel-sinks-in-gulf-of-aden-19-crew-rescued-sonowal/articleshow/136809308.cms"
+   "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/priyanka-gandhi-kc-venugopal-to-step-in-to-break-congress-sp-seat-sharing-deadlock/articleshow/136800385.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/trends/punctured-tyres-smashed-windshield-how-a-bengaluru-auto-driver-once-an-ias-aspirant-beat-hostility-to-train-women-11797678470513.html",
    "https://www.livemint.com/news/trends/momo-seller-from-chhattisgarh-finds-4-74-carat-diamond-worth-over-rs-10-lakh-in-madhya-pradeshs-panna-mine-11797677311892.html",
    "https://www.livemint.com/news/world/japan-is-rethinking-its-military-future-five-big-changes-in-its-new-defence-strategy-11797675941167.html",
    "https://www.livemint.com/news/india/who-is-safia-sajad-kashmirs-first-female-cadet-from-baramulla-selected-for-republic-day-camp-2027-11797676311080.html",
@@ -3515,8 +3516,7 @@
    "https://www.livemint.com/news/trends/who-is-dilip-kulkarni-madhuri-dixit-keeps-her-promise-to-the-first-1-cr-winner-of-kbc-marathi-kon-honaar-crorepati-11796967796176.html",
    "https://www.livemint.com/news/india/europe-knows-its-oil-imports-may-contain-russian-crude-says-estonia-envoy-11796956906289.html",
    "https://www.livemint.com/news/india/snowfall-today-in-himachal-uttarakhand-dense-fog-in-kolkata-drizzle-likely-in-delhi-imd-weather-forecast-dec-11-11796964063192.html",
-   "https://www.livemint.com/news/centre-asks-states-to-up-surveillance-for-nipah-virus-deploys-central-teams-to-telangana-to-tackle-outbreak-11796909545396.html",
-   "https://www.livemint.com/news/traiaiguidelinesjioairtelvodafoneideacoaipushbackmeityframework-11796891112599.html"
+   "https://www.livemint.com/news/centre-asks-states-to-up-surveillance-for-nipah-virus-deploys-central-teams-to-telangana-to-tackle-outbreak-11796909545396.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3536,6 +3536,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567670.html",
    "https://www.cricinfo.com/ci/content/story/1567665.html",
    "https://www.cricinfo.com/ci/content/story/1567664.html",
    "https://www.cricinfo.com/ci/content/story/1567650.html",
@@ -3812,6 +3813,9 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#0",
+   "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#4",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo#6",
    "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo#2",
    "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko#4",
    "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo#6",
@@ -4108,10 +4112,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo#1",
    "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#4",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro#4",
-   "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo#6",
-   "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o#12",
-   "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#0",
-   "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#6"
+   "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo#6"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71834845",
@@ -4416,6 +4417,7 @@
    "article-71818731"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
    "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
    "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
    "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
@@ -5926,6 +5928,27 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11012781",
+   "https://indianexpress.com/?post_type=article&p=11012867",
+   "https://indianexpress.com/?post_type=article&p=11012854",
+   "https://indianexpress.com/?post_type=article&p=11012848",
+   "https://indianexpress.com/?post_type=article&p=11012804",
+   "https://indianexpress.com/?post_type=article&p=10965376",
+   "https://indianexpress.com/?post_type=article&p=11012829",
+   "https://indianexpress.com/?post_type=article&p=11012812",
+   "https://indianexpress.com/?post_type=article&p=11012816",
+   "https://indianexpress.com/?post_type=article&p=11012794",
+   "https://indianexpress.com/?post_type=article&p=11012717",
+   "https://indianexpress.com/?post_type=article&p=11005035",
+   "https://indianexpress.com/?post_type=article&p=11012805",
+   "https://indianexpress.com/?post_type=article&p=11012791",
+   "https://indianexpress.com/?post_type=article&p=11012787",
+   "https://indianexpress.com/?post_type=article&p=11012789",
+   "https://indianexpress.com/?post_type=article&p=11012648",
+   "https://indianexpress.com/?post_type=article&p=11012780",
+   "https://indianexpress.com/?post_type=article&p=11012782-11012782/",
+   "https://indianexpress.com/?post_type=article&p=11012769",
+   "https://indianexpress.com/?post_type=article&p=11012705-11012705/",
    "https://indianexpress.com/?post_type=article&p=11012741",
    "https://indianexpress.com/?post_type=article&p=11012749",
    "https://indianexpress.com/?post_type=article&p=11012739",
@@ -6204,30 +6227,10 @@
    "https://indianexpress.com/?post_type=article&p=11011216-11011216/",
    "https://indianexpress.com/?post_type=article&p=11011107",
    "https://indianexpress.com/?post_type=article&p=11011196-11011196/",
-   "https://indianexpress.com/article//mehul-choksi-fugitive-economic-offender-mumbai-news-punjab-national-bank-pnb-rs-13000-crore-fraud-case/",
-   "https://indianexpress.com/?post_type=article&p=11011149",
-   "https://indianexpress.com/?post_type=article&p=11011137",
-   "https://indianexpress.com/?post_type=article&p=11011080",
-   "https://indianexpress.com/?post_type=article&p=11010981",
-   "https://indianexpress.com/?post_type=article&p=11011134",
-   "https://indianexpress.com/article//karnataka-kodagu-elephant-attack-people-killed/",
-   "https://indianexpress.com/?post_type=article&p=11011130",
-   "https://indianexpress.com/?post_type=article&p=9906872",
-   "https://indianexpress.com/?post_type=article&p=11011116",
-   "https://indianexpress.com/?post_type=article&p=11011113",
-   "https://indianexpress.com/?post_type=article&p=11011101-11011101/",
-   "https://indianexpress.com/?post_type=article&p=11011000",
-   "https://indianexpress.com/?post_type=article&p=11011061",
-   "https://indianexpress.com/?post_type=article&p=11011105",
-   "https://indianexpress.com/?post_type=article&p=11011030",
-   "https://indianexpress.com/?post_type=article&p=11011063",
-   "https://indianexpress.com/?post_type=article&p=11011032",
-   "https://indianexpress.com/?post_type=article&p=11010831",
-   "https://indianexpress.com/?post_type=article&p=11011071",
-   "https://indianexpress.com/?post_type=article&p=11010893",
-   "https://indianexpress.com/?post_type=article&p=11011083"
+   "https://indianexpress.com/article//mehul-choksi-fugitive-economic-offender-mumbai-news-punjab-national-bank-pnb-rs-13000-crore-fraud-case/"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/bengal-limits-cataract-surgeries-under-ayushman-bharat-to-govt-hospitals-126121900507_1.html",
    "https://www.business-standard.com/india-news/priyanka-calls-case-over-sonia-s-voter-list-entry-completely-political-126121900529_1.html",
    "https://www.business-standard.com/content/specials/cp-plus-wins-india-s-most-trusted-brand-award-at-the-indian-brand-leadership-conclave-2026-by-the-brand-story-126121700638_1.html",
    "https://www.business-standard.com/industry/auto/delhi-records-more-than-51-rise-to-108k-in-ev-registrations-this-year-126121900498_1.html",
@@ -6526,15 +6529,13 @@
    "https://www.business-standard.com/content/specials/tata-aig-car-insurance-for-toyota-innova-crysta-comparing-third-party-comprehensive-and-own-damage-cover-126121600679_1.html",
    "https://www.business-standard.com/companies/news/fortis-healthcare-to-add-400-beds-in-mohali-eyes-expansion-across-punjab-126121700936_1.html",
    "https://www.business-standard.com/world-news/trump-s-ally-howard-lutnick-faces-senate-grilling-over-nvidia-chips-scandal-126121700935_1.html",
-   "https://www.business-standard.com/finance/personal-finance/premium-cakes-buying-guide-christmas-plum-cakes-bento-cakes-ingredients-prices-quality-126121700913_1.html",
-   "https://www.business-standard.com/finance/personal-finance/car-loan-interest-rates-december-2026-best-bank-rates-car-price-increase-2027-126121700905_1.html"
+   "https://www.business-standard.com/finance/personal-finance/premium-cakes-buying-guide-christmas-plum-cakes-bento-cakes-ingredients-prices-quality-126121700913_1.html"
   ]
  },
  "fails": {
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 6
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
