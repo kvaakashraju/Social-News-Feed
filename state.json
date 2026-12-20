@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797773491",
+   "https://www.aljazeera.com/?t=1797710840",
    "https://www.aljazeera.com/?t=1797746576",
    "https://www.aljazeera.com/?t=1797765817",
    "https://www.aljazeera.com/?t=1797764503",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797425430",
    "https://www.aljazeera.com/?t=1797483878",
    "https://www.aljazeera.com/?t=1797471194",
-   "https://www.aljazeera.com/?t=1797471335",
-   "https://www.aljazeera.com/?t=1797476932",
-   "https://www.aljazeera.com/?t=1797480571"
+   "https://www.aljazeera.com/?t=1797471335"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo#0",
@@ -1412,6 +1412,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "818f0164-fc7b-11f1-b835-15a8bb368a18",
    "e6e15786-fc78-11f1-979c-9f8c31060349",
    "3087db6e-fc77-11f1-9947-37d85b10416f",
    "ac91a014-fc77-11f1-85fa-55e4cca8c1e6",
@@ -1710,10 +1711,18 @@
    "474b58f4-f7ad-11f1-bc25-8f3cfa31fab6",
    "768df124-f7af-11f1-9422-73406b5a0155",
    "5b4c63d8-f7ae-11f1-aa46-73dc5cb3e595",
-   "87f3eada-f78d-11f1-9d0c-4bf6fcc9e4eb",
-   "b7796284-f79d-11f1-93ed-2da61e8ff088"
+   "87f3eada-f78d-11f1-9d0c-4bf6fcc9e4eb"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71838236",
+   "article-71837999",
+   "article-71838028",
+   "article-71838170",
+   "article-71838288",
+   "article-71837788",
+   "article-71837800",
+   "article-71838380",
+   "article-71838090",
    "article-71836078",
    "article-71837939",
    "article-71838001",
@@ -2004,16 +2013,7 @@
    "article-71834679",
    "article-71834208",
    "article-71834608",
-   "article-71834236",
-   "article-71834230",
-   "article-71834522",
-   "article-71834588",
-   "article-71817324",
-   "article-71834520",
-   "article-71829967",
-   "article-71834521",
-   "article-71834431",
-   "article-71832364"
+   "article-71834236"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/sunil-jakhars-response-when-asked-if-he-feels-pressure-to-match-bhagwant-manns-wit-12490389#publisher=newsstand",
@@ -2620,6 +2620,12 @@
    "https://www.hindustantimes.com/india-news/tiss-pitches-dedicated-special-purpose-vehicle-for-rehabilitation-of-surrendered-naxal-cadres-101797490809890.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/middle-east/expel-american-ambassador-over-70000-protest-in-lebanons-beirut-in-hezbollahs-biggest-anti-government-rally/articleshow/136897215.cms",
+   "https://timesofindia.indiatimes.com/world/us/trumps-24-karat-gold-coins-sell-for-7-6-million-at-auction-just-47-pieces-featuring-the-us-president-fetch-nearly-80-times-their-combined-face-value/articleshow/136891036.cms",
+   "https://timesofindia.indiatimes.com/india/sonia-gandhi-voter-list-row-delhi-police-seeks-legal-advice-before-filing-report-in-court/articleshow/136896953.cms",
+   "https://timesofindia.indiatimes.com/world/us/two-brothers-bought-147-acres-of-adirondack-forest-in-new-york-in-1973-and-53-years-later-alvin-and-richard-figiel-have-made-sure-it-can-never-be-developed-protecting-land-used-by-black-bears-moose-and-bobcats/articleshow/136873315.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/a-letter-hidden-in-a-polish-archive-sheds-new-light-on-bonnie-prince-charlies-life-after-culloden-the-1759-correspondence-suggests-an-unrecorded-journey-to-russia-in-search-of-support-for-another-attempt-to-reclaim-the-british-throne/articleshow/136851558.cms",
+   "https://timesofindia.indiatimes.com/science/archaeology/a-nomad-in-current-day-kazakhstan-was-buried-with-chinese-silk-2400-years-ago-centuries-before-the-silk-road-officially-opened/articleshow/136849537.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-is-very-impressed-says-that-i-have-been-building-and-using-pcs-for-more-than-45-years-for-years-we-have-had-to-learn-how-to-use-computer-now-just-talk-to-your-pc-and-tell-it-/articleshow/136896595.cms",
    "https://timesofindia.indiatimes.com/city/bhopal/mandla-village-where-married-couples-wear-only-white-for-life-brides-get-just-2-yellow-sarees-for-wedding-and-villagers-say-gond-goddess-commanded-it-as-centuries-old-tradition-of-purity/articleshow/136888843.cms",
    "https://timesofindia.indiatimes.com/city/surat/desperate-shouts-stones-hurled-at-windows-and-unanswered-calls-neighbouring-workers-bid-to-save-9-in-surat-warehouse-fire/articleshow/136896188.cms",
@@ -2913,13 +2919,7 @@
    "https://timesofindia.indiatimes.com/india/provide-data-or-apologise-congress-attacks-amit-shah-over-detect-delete-deport-remark-on-sir/articleshow/136871488.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/bengalurus-hsr-layout-sees-road-side-drama-as-woman-gets-into-heated-arguments-with-cops-video-surfaces/articleshow/136871463.cms",
    "https://timesofindia.indiatimes.com/city/agra/watch-woman-claiming-to-be-up-sis-wife-throws-helmets-boxes-onto-road-after-shopkeeper-objects-to-feeding-monkeys-threatens-to-implicate-family-in-false-case/articleshow/136871151.cms",
-   "https://timesofindia.indiatimes.com/defence/news/no-crew-more-firepower-army-reimagines-ageing-t-72-tanks-for-future-warfare/articleshow/136871537.cms",
-   "https://timesofindia.indiatimes.com/defence/international/russia-warns-of-nato-war-by-2030-sets-six-priorities-boosts-nuclear-and-drone-forces/articleshow/136871426.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/automatic-fit-srh-reveal-who-will-replace-travis-head-as-opener-in-ipl-2027/articleshow/136869851.cms",
-   "https://timesofindia.indiatimes.com/india/ncpsps-rohit-pawar-hospitalised-after-farmers-rally-overnight-vidhan-bhavan-protest-in-nagpur/articleshow/136871398.cms",
-   "https://timesofindia.indiatimes.com/world/us/robin-williams-and-dustin-hoffman-advised-a-13-year-old-charlie-korsmo-to-leave-hollywood-while-filming-hook-he-went-on-to-study-physics-at-mit-and-law-at-yale-and-has-now-rediscovered-letters-from-williams/articleshow/136869215.cms",
-   "https://timesofindia.indiatimes.com/world/us/california-becomes-first-us-state-to-ban-a-widely-used-kitchen-countertop-material-after-hundreds-of-workers-develop-incurable-lung-disease/articleshow/136870427.cms",
-   "https://timesofindia.indiatimes.com/india/fashion-week-in-goa-kanhaiya-kumars-jibe-at-smriti-irani-sparks-row-bjp-hits-back-at-congress/articleshow/136871160.cms"
+   "https://timesofindia.indiatimes.com/defence/news/no-crew-more-firepower-army-reimagines-ageing-t-72-tanks-for-future-warfare/articleshow/136871537.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/punjab-polls-kharge-rs-2100-women-rs-3100-sc-women-rs-2500-pension/articleshow/136892707.cms",
@@ -3224,6 +3224,8 @@
    "https://economictimes.indiatimes.com/news/international/world-news/vance-rubio-or-rubio-vance-trump-says-who-could-beat-his-republican-dream-team-for-2028-us-elections/articleshow/136838144.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/world/who-is-catherine-pollard-guyanese-un-official-proposed-to-lead-the-united-nations-as-interim-secretarygeneral-11797773771878.html",
+   "https://www.livemint.com/news/trends/back-from-canada-after-10-years-hyderabad-mother-breaks-down-2-5-lakh-grade-2-cbse-school-fee-not-a-luxury-school-11797773089580.html",
    "https://www.livemint.com/news/world/destroyed-serbian-tnt-maker-was-among-russia-s-potential-targets-11797766561185.html",
    "https://www.livemint.com/news/india/bank-of-maharashtra-reverses-bcci-s-rs-3-5-crore-weak-maker-checker-system-exploited-what-police-revealed-11797762175774.html",
    "https://www.livemint.com/news/indias-apex-drug-regulator-weighs-cancelling-hand-sanitiser-makers-licences-over-misuse-as-liquor-substitute-11797566900137.html",
@@ -3521,9 +3523,7 @@
    "https://www.livemint.com/news/world/european-airlines-including-ryanair-wizz-air-jet2-hit-by-data-breach-over-575-000-customers-affected-what-we-know-11797042932117.html",
    "https://www.livemint.com/news/india/nipah-virus-alert-haryana-issues-advisory-death-of-three-sirsa-residents-under-scrutiny-as-cases-emerge-in-telangana-11797040497576.html",
    "https://www.livemint.com/news/world/putin-zelenskyy-back-trump-holiday-ceasefire-plan-after-calls-11797025169203.html",
-   "https://www.livemint.com/news/us-news/supreme-court-to-weigh-trump-s-power-to-tap-acting-us-attorneys-11797024055835.html",
-   "https://www.livemint.com/news/us-news/who-is-shuwei-sam-shao-fugitive-chinese-ceo-charged-with-smuggling-nvidia-chips-as-megaspeed-disavows-ties-11797010848878.html",
-   "https://www.livemint.com/news/trends/who-is-santosh-chawre-expat-from-mumbai-wins-25-2l-in-uae-s-big-ticket-draw-what-does-he-plan-to-do-with-this-money-11797010937707.html"
+   "https://www.livemint.com/news/us-news/supreme-court-to-weigh-trump-s-power-to-tap-acting-us-attorneys-11797024055835.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3837,6 +3837,9 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o#1",
+   "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do#3",
+   "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o#5",
    "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo#1",
    "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo#3",
    "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o#3",
@@ -4133,12 +4136,10 @@
    "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o#6",
    "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#0",
    "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#1",
-   "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo#1",
-   "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o#2",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo#4",
-   "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo#6"
+   "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71838286",
    "article-71838273",
    "article-71838204",
    "article-71838214",
@@ -4437,8 +4438,7 @@
    "article-71821769",
    "article-71821777",
    "article-71819709",
-   "article-71821729",
-   "article-71821697"
+   "article-71821729"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
@@ -6582,6 +6582,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://www.moneycontrol.com/rss/latestnews.xml": 1
  }
 }
