@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797795031",
    "https://www.aljazeera.com/?t=1797785898",
    "https://www.aljazeera.com/?t=1797788452",
    "https://www.aljazeera.com/?t=1797790866",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797498129",
    "https://www.aljazeera.com/?t=1797432767",
    "https://www.aljazeera.com/?t=1797491134",
-   "https://www.aljazeera.com/?t=1797495808",
-   "https://www.aljazeera.com/?t=1797499872"
+   "https://www.aljazeera.com/?t=1797495808"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro#2",
@@ -3842,6 +3842,12 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo#0",
+   "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o#1",
+   "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo#1",
+   "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o#3",
+   "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#5",
+   "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo#7",
    "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo#0",
    "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o#1",
    "https://www.bbc.co.uk/iplayer/episode/m00361vh#13",
@@ -4135,13 +4141,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do#4",
    "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#4",
    "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o#6",
-   "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo#6",
-   "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo#8",
-   "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#10",
-   "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#1",
-   "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do#2",
-   "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo#2",
-   "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#4"
+   "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo#6"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71839149",
@@ -4736,6 +4736,7 @@
    "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title"
   ],
   "https://variety.com/feed/": [
+   "https://variety.com/?p=1236980513",
    "https://variety.com/?p=1236980603",
    "https://variety.com/?p=1236980610",
    "https://variety.com/?p=1236978188",
@@ -5034,8 +5035,7 @@
    "https://variety.com/?p=1236974567",
    "https://variety.com/?p=1236975104",
    "https://variety.com/?p=1236974336",
-   "https://variety.com/?p=1236973721",
-   "https://variety.com/?p=1236975103"
+   "https://variety.com/?p=1236973721"
   ],
   "https://deadline.com/feed/": [
    "https://deadline.com/?p=1237255268",
@@ -5340,6 +5340,7 @@
    "https://deadline.com/?p=1237250506"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236780962",
    "https://www.hollywoodreporter.com/?p=1236777756",
    "https://www.hollywoodreporter.com/?p=1236777612",
    "https://www.hollywoodreporter.com/?p=1236780891",
@@ -5638,8 +5639,7 @@
    "https://www.hollywoodreporter.com/?p=1236775592",
    "https://www.hollywoodreporter.com/?p=1236774843",
    "https://www.hollywoodreporter.com/?p=1236775554",
-   "https://www.hollywoodreporter.com/?p=1236775535",
-   "https://www.hollywoodreporter.com/?p=1236775477"
+   "https://www.hollywoodreporter.com/?p=1236775535"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/guru-randhawa-breaks-silence-after-firing-at-his-ancestral-home-in-punjab-you-can-fire-shots-outside-my-walls-but-you-cannot-shake-the-love-i-carry/",
@@ -6595,6 +6595,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 11
+  "https://indianexpress.com/feed/": 12
  }
 }
