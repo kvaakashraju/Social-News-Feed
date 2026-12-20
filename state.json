@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797799388",
+   "https://www.aljazeera.com/?t=1797787746",
    "https://www.aljazeera.com/?t=1797775868",
    "https://www.aljazeera.com/?t=1797785581",
    "https://www.aljazeera.com/?t=1797795031",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797499404",
    "https://www.aljazeera.com/?t=1797488279",
    "https://www.aljazeera.com/?t=1797493045",
-   "https://www.aljazeera.com/?t=1797502790",
-   "https://www.aljazeera.com/?t=1797498129",
-   "https://www.aljazeera.com/?t=1797432767"
+   "https://www.aljazeera.com/?t=1797502790"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro#2",
@@ -2622,6 +2622,10 @@
    "https://www.hindustantimes.com/india-news/will-not-allow-driverless-cars-in-india-as-long-as-i-am-the-minister-nitin-gadkari-101797498974744.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/incompetent-oppn-unconcerned-with-national-interest-govts-biggest-hurdle-amit-shah/articleshow/136904505.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/indigo-board-okays-record-order-for-1000-cfm-engines/articleshow/136903934.cms",
+   "https://timesofindia.indiatimes.com/india/trade-deals-seek-to-protect-small-businesses-and-farmers-piyush-goyal/articleshow/136904506.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/govt-explores-desi-operating-system-for-smartphones-pcs/articleshow/136903928.cms",
    "https://timesofindia.indiatimes.com/india/probe-possible-role-of-your-border-forces-in-intrusions-india-tells-pakistan/articleshow/136904504.cms",
    "https://timesofindia.indiatimes.com/india/trade-deals-will-unlock-markets-worth-rs-1500-lakh-crore-for-india-pm-modi/articleshow/136904501.cms",
    "https://timesofindia.indiatimes.com/business/india-business/tata-sons-may-induct-chandra-as-additional-director-if-agm-deadline-missed/articleshow/136903931.cms",
@@ -2917,11 +2921,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/42nd-test-hundred-joe-root-overtakes-ricky-ponting-to-claim-sole-no-3-spot-in-elite-list/articleshow/136877485.cms",
    "https://timesofindia.indiatimes.com/india/bengal-mine-blast-7-days-on-whats-causing-delays-in-asansol-rescue-operations/articleshow/136876932.cms",
    "https://timesofindia.indiatimes.com/india/goa-needs-liberation-from-bjp-rule-aaps-arvind-kejriwal-targets-government-over-corruption-inflation/articleshow/136877554.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/your-footwork-is-that-of-your-mother-andre-agassi-and-steffi-grafs-daughter-jazs-tennis-video-reminds-fans-of-her-mother/articleshow/136866064.cms",
-   "https://timesofindia.indiatimes.com/india/goa-assembly-elections-2027-can-congress-and-regional-parties-end-bjps-winning-streak/articleshow/136875378.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-philadelphia-man-bought-a-property-in-1985-and-gave-his-brother-power-of-attorney-a-deed-dated-1990-appeared-to-transfer-ownership-but-36-years-later-a-court-has-upheld-an-order-striking-the-forged-deed/articleshow/136877136.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-british-woman-worked-for-nationwide-for-30-years-before-losing-her-job-in-2018-she-won-an-unfair-dismissal-case-but-eight-years-after-her-dismissal-an-appeals-tribunal-has-rejected-her-separate-disability-claims/articleshow/136877259.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/rent-is-due-new-york-influencer-turns-her-forehead-into-an-advertising-billboard-to-earn-extra-money-as-rising-city-costs-push-her-to-find-an-unusual-business-idea-attracting-brands-and-creators/articleshow/136872465.cms"
+   "https://timesofindia.indiatimes.com/sports/international-sports/your-footwork-is-that-of-your-mother-andre-agassi-and-steffi-grafs-daughter-jazs-tennis-video-reminds-fans-of-her-mother/articleshow/136866064.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/on-punjabs-streets-crime-fear-run-alongside-poll-buzz/articleshow/136903370.cms",
@@ -3842,6 +3842,15 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/snooker/articles/ckm22nzneqz7o#2",
+   "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo#3",
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o#3",
+   "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo#4",
+   "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o#5",
+   "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo#5",
+   "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#7",
+   "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o#7",
+   "https://www.bbc.co.uk/sport/boxing/videos/cry44yg2jdkwo#9",
    "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo#1",
    "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo#4",
    "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno#9",
@@ -4132,16 +4141,7 @@
    "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o#8",
    "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo#0",
    "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko#2",
-   "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo#1",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o#1",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o#2",
-   "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o#2",
-   "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o#2",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno#4",
-   "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo#6",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro#12",
-   "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o#0"
+   "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71839149",
@@ -5039,6 +5039,7 @@
    "https://variety.com/?p=1236974567"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237255321",
    "https://deadline.com/?p=1237255325",
    "https://deadline.com/?p=1237255299",
    "https://deadline.com/?p=1237255268",
@@ -5337,10 +5338,10 @@
    "https://deadline.com/?p=1237155940",
    "https://deadline.com/?p=1237250093",
    "https://deadline.com/?p=1237250534",
-   "https://deadline.com/?p=1237249524",
-   "https://deadline.com/?p=1237250515"
+   "https://deadline.com/?p=1237249524"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236780997",
    "https://www.hollywoodreporter.com/?p=1236780988",
    "https://www.hollywoodreporter.com/?p=1236780962",
    "https://www.hollywoodreporter.com/?p=1236777756",
@@ -5639,8 +5640,7 @@
    "https://www.hollywoodreporter.com/?p=1236775223",
    "https://www.hollywoodreporter.com/?p=1236775588",
    "https://www.hollywoodreporter.com/?p=1236775592",
-   "https://www.hollywoodreporter.com/?p=1236774843",
-   "https://www.hollywoodreporter.com/?p=1236775554"
+   "https://www.hollywoodreporter.com/?p=1236774843"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/guru-randhawa-breaks-silence-after-firing-at-his-ancestral-home-in-punjab-you-can-fire-shots-outside-my-walls-but-you-cannot-shake-the-love-i-carry/",
@@ -6596,6 +6596,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 16
+  "https://indianexpress.com/feed/": 17
  }
 }
