@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797743561",
+   "https://www.aljazeera.com/?t=1797748705",
    "https://www.aljazeera.com/?t=1797747541",
    "https://www.aljazeera.com/?t=1797754418",
    "https://www.aljazeera.com/?t=1797758289",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797455025",
    "https://www.aljazeera.com/?t=1797466980",
    "https://www.aljazeera.com/?t=1797456922",
-   "https://www.aljazeera.com/?t=1797466380",
-   "https://www.aljazeera.com/?t=1797465633",
-   "https://www.aljazeera.com/?t=1797458887"
+   "https://www.aljazeera.com/?t=1797466380"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ckddd77d0769o#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-news-magdeburg-marks-two-years-since-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169022",
@@ -1004,6 +1004,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+   "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
+   "https://www.theguardian.com/uk-news/2026/dec/20/senior-police-withdraw-claim-charity-commission-prevent-referrals",
    "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
    "https://www.theguardian.com/lifeandstyle/2026/dec/20/they-should-be-muzzled-the-celebrity-craze-for-40000-trained-attack-dogs",
    "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
@@ -1300,10 +1303,7 @@
    "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
    "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
    "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-   "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
-   "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee",
-   "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-   "https://www.theguardian.com/lifeandstyle/audio/2026/dec/16/richard-coles-vicar-and-broadcaster-podcast"
+   "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
@@ -1411,6 +1411,11 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "e639d61e-fc5a-11f1-b30c-99fce7a9bb51",
+   "368270a6-fc54-11f1-abbd-3ff866a91a8c",
+   "7af863c2-fc53-11f1-bfce-3380d8082731",
+   "7ac19e68-fc54-11f1-8d98-6b0b474e61b6",
+   "f21b2586-fc51-11f1-bcea-41244cb19fb6",
    "8ddb783a-fc53-11f1-87cb-5d25829c1727",
    "dc6b713e-fc22-11f1-85c9-6ff26366610d",
    "2b7604fc-fc4f-11f1-9037-39da53be875a",
@@ -1705,14 +1710,11 @@
    "1bdd31ba-f785-11f1-b168-bfd81b2e3572",
    "6dd4c68c-f76b-11f1-a657-97f2703ea704",
    "b40d3e20-f74a-11f1-9161-e323754baae0",
-   "073f7360-f746-11f1-80e8-8bfc5d391e14",
-   "ffcc0db6-f752-11f1-b4b2-61965471cc3b",
-   "7108b096-f745-11f1-96b0-41d21db0591c",
-   "89c8673c-f733-11f1-93dc-4d7764b62b1f",
-   "badf6d4c-f734-11f1-ad45-4f2b5b6001d0",
-   "01b58010-f70f-11f1-8529-ad5b8fe82d5f"
+   "073f7360-f746-11f1-80e8-8bfc5d391e14"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71837772",
+   "article-71837790",
    "article-71837751",
    "article-71837733",
    "article-71837705",
@@ -2010,9 +2012,7 @@
    "article-71832975",
    "article-71831307",
    "article-71819018",
-   "article-71832757",
-   "article-71830863",
-   "article-71829643"
+   "article-71832757"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/get-your-a-up-here-us-vice-president-jd-vance-as-he-gets-booed-during-speech-2028-republican-presidential-nomination-12490174#publisher=newsstand",
@@ -2317,6 +2317,8 @@
    "https://www.ndtv.com/india-news/west-bengal-ceo-mamata-banerjee-suvendu-adhikari-kolkata-building-fire-sparks-row-over-burning-of-election-records-12479413#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/up-bareilly-man-hacks-wife-to-death-dies-by-suicide-after-dispute-over-younger-sons-vomiting-101797759659203.html",
+   "https://www.hindustantimes.com/india-news/jay-shah-receives-honorary-doctorate-from-gls-university-says-he-wanted-gujarat-s-honour-first-101797760140180.html",
    "https://www.hindustantimes.com/india-news/fir-against-sonia-gandhi-in-voter-roll-case-desperate-attempt-by-bjp-to-divert-attention-from-sir-congress-abhishek-singhvi-101797752033376.html",
    "https://www.hindustantimes.com/india-news/nearly-private-members-bills-pending-in-lok-sabha-bulletin-reveals-rajya-sabha-101797754047762.html",
    "https://www.hindustantimes.com/india-news/reports-of-pilgrims-stranded-at-sabarimala-shockingvijayan-101797758091152.html",
@@ -2614,11 +2616,11 @@
    "https://www.hindustantimes.com/india-news/azam-khan-accuses-bjp-govt-of-targeting-him-says-he-was-jailed-as-he-couldn-t-be-defeated-101797487483133.html",
    "https://www.hindustantimes.com/india-news/sc-again-refuses-to-urgently-list-plea-for-stay-on-release-of-documentary-on-sukesh-chandrashekhar-101797487962379.html",
    "https://www.hindustantimes.com/india-news/fire-breaks-out-kolkata-building-bengal-chief-electoral-officer-strand-road-injuries-trapped-casualties-101797486616191.html",
-   "https://www.hindustantimes.com/india-news/mva-constituents-to-hold-separate-meetings-as-opposition-bloc-is-on-verge-of-split-with-ncpsp-101797487857794.html",
-   "https://www.hindustantimes.com/india-news/ht-interview-aerospace-manufacturing-supply-chains-to-get-fresh-push-with-india-eu-fta-says-febi-chief-101797485246440.html",
-   "https://www.hindustantimes.com/india-news/sanjay-nishad-party-protest-live-updates-lucknow-news-nishad-quota-sc-obc-reservation-up-assembly-sp-bjp-nda-cm-yogi-101797486047817.html"
+   "https://www.hindustantimes.com/india-news/mva-constituents-to-hold-separate-meetings-as-opposition-bloc-is-on-verge-of-split-with-ncpsp-101797487857794.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/should-i-sell-my-faith-jk-mla-defends-only-muslim-chief-minister-in-jk-remark/articleshow/136893286.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-scripts-history-draws-level-with-don-bradman-with-unbeaten-century-against-sri-lanka/articleshow/136893570.cms",
    "https://timesofindia.indiatimes.com/city/hyderabad/two-men-found-dead-in-hyderabad-hotel-room-plastic-bags-cover-faces-nitrogen-cylinders-found/articleshow/136892965.cms",
    "https://timesofindia.indiatimes.com/india/how-ridiculous-is-that-priyanka-gandhi-questions-fir-against-sonia-over-electoral-roll-entry/articleshow/136892604.cms",
    "https://timesofindia.indiatimes.com/business/india-business/man-borrows-rs-50000-for-house-repairs-stops-paying-emis-after-some-paying-instalments-and-leaves-his-two-friends-who-were-guarantors-facing-recovery-thane-co-operative-court-orders-repayment-of-rs-13670-22-with-15-annual-interest-holding-that-the-guarantors-are-liable-if-the-borrower-defaults/articleshow/136892005.cms",
@@ -2916,9 +2918,7 @@
    "https://timesofindia.indiatimes.com/defence/international/tens-of-thousands-of-bombs-airstrike-equipment-trump-clears-7bn-arms-sale-to-israel-despite-dems-oppn/articleshow/136867557.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/dodgy-youtube-stream-sonny-baker-reveals-how-he-tracked-his-rs-24-crore-ipl-deal/articleshow/136867579.cms",
    "https://timesofindia.indiatimes.com/world/us/all-flights-grounded-at-los-angeles-airport-after-radar-glitch/articleshow/136867341.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/axar-patel-is-not-ahead-but-for-how-long-the-battle-threatening-ravindra-jadejas-odi-future/articleshow/136840748.cms",
-   "https://timesofindia.indiatimes.com/world/europe/after-trump-talks-zelenskyy-pushes-to-extend-holiday-truce-with-russia-beyond-jan-8-whats-the-3-phase-plan/articleshow/136866906.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-chef-travelled-through-25-towns-in-tamil-nadu-to-document-over-1000-recipes-and-cooking-techniques-at-29-rasika-venkatesa-runs-a-brooklyn-restaurant-named-after-her-grandmother/articleshow/136827384.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/axar-patel-is-not-ahead-but-for-how-long-the-battle-threatening-ravindra-jadejas-odi-future/articleshow/136840748.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-oppose-bill-raising-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/136893328.cms",
@@ -3223,6 +3223,7 @@
    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-may-shift-onus-of-disclosure-from-fpis-to-india-inc/articleshow/136836403.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/indias-apex-drug-regulator-weighs-cancelling-hand-sanitiser-makers-licences-over-misuse-as-liquor-substitute-11797566900137.html",
    "https://www.livemint.com/news/indiaeu-fta-services-investment-lithuania-ambassador-diana-mickeviien-11797742032679.html",
    "https://www.livemint.com/news/world/japanese-pm-sanae-takaichi-s-govt-to-increase-defence-spending-approves-410-bn-plan-amid-threats-from-china-russia-11797758552302.html",
    "https://www.livemint.com/news/world/green-card-new-rules-want-us-citizenship-trump-admin-widens-vetting-what-extra-information-you-must-provide-now-11797755090508.html",
@@ -3521,8 +3522,7 @@
    "https://www.livemint.com/news/us-news/who-is-shuwei-sam-shao-fugitive-chinese-ceo-charged-with-smuggling-nvidia-chips-as-megaspeed-disavows-ties-11797010848878.html",
    "https://www.livemint.com/news/trends/who-is-santosh-chawre-expat-from-mumbai-wins-25-2l-in-uae-s-big-ticket-draw-what-does-he-plan-to-do-with-this-money-11797010937707.html",
    "https://www.livemint.com/news/trends/at-94-he-studies-astrology-at-2-am-with-a-magnifying-glass-the-story-of-madhya-pradesh-s-retired-officer-s-grit-11797011247834.html",
-   "https://www.livemint.com/news/world/pm-modi-prince-harry-bill-gates-and-sam-altman-among-global-figures-reportedly-exposed-in-massive-passport-data-breach-11797011167308.html",
-   "https://www.livemint.com/news/who-is-prateek-mudgal-24-year-old-stood-54th-in-upsc-without-coaching-gave-up-1-5-lakh-job-to-become-ias-11797009590321.html"
+   "https://www.livemint.com/news/world/pm-modi-prince-harry-bill-gates-and-sam-altman-among-global-figures-reportedly-exposed-in-massive-passport-data-breach-11797011167308.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3832,6 +3832,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo#13",
    "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do#2",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cm4gng7prw11o#3",
    "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo#5",
@@ -4130,10 +4131,10 @@
    "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o#0",
    "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo#1",
    "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#1",
-   "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo#2",
-   "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo#4"
+   "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71837832",
    "article-71837759",
    "article-71837737",
    "article-71837693",
@@ -4432,8 +4433,7 @@
    "article-71821232",
    "article-71819773",
    "article-71819765",
-   "article-71819883",
-   "article-71821460"
+   "article-71819883"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
@@ -6268,6 +6268,8 @@
    "https://indianexpress.com/?post_type=article&p=11011965"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/weight-loss-drugs-reshape-uk-s-christmas-food-drink-shopping-habits-126122000389_1.html",
+   "https://www.business-standard.com/india-news/india-to-host-global-meet-of-180-plus-financial-intelligence-units-in-feb-126122000374_1.html",
    "https://www.business-standard.com/companies/news/ownership-concerns-remains-major-hurdle-for-faster-ev-adoption-honda-126122000330_1.html",
    "https://www.business-standard.com/economy/news/india-eu-trade-pact-may-draw-fresh-investment-boost-exports-to-europe-126122000308_1.html",
    "https://www.business-standard.com/companies/news/igi-eyes-more-acquisitions-after-agl-deal-raises-fy27-guidance-126122000299_1.html",
@@ -6565,9 +6567,7 @@
    "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
    "https://www.business-standard.com/markets/news/sebi-s-gmp-clampdown-will-retail-ipo-participation-take-a-hit-126121800070_1.html",
    "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
-   "https://www.business-standard.com/markets/news/zydus-life-coromandel-international-central-mine-planning-among-breakout-stocks-axis-direct-126121800068_1.html",
-   "https://www.business-standard.com/markets/news/asian-stocks-edge-higher-after-us-tech-rally-yen-awaits-boj-rate-call-126121800061_1.html",
-   "https://www.business-standard.com/world-news/more-people-leave-us-than-enter-for-first-time-in-decades-data-shows-126121800019_1.html"
+   "https://www.business-standard.com/markets/news/zydus-life-coromandel-international-central-mine-planning-among-breakout-stocks-axis-direct-126121800068_1.html"
   ]
  },
  "fails": {
@@ -6575,6 +6575,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 4
+  "https://indianexpress.com/feed/": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
