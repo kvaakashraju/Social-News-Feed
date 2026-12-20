@@ -1004,6 +1004,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
    "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
    "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
    "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
@@ -1302,8 +1303,7 @@
    "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
    "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
    "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-   "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
-   "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany"
+   "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
@@ -1715,6 +1715,9 @@
    "c77d3512-f7ab-11f1-bffa-5fbf7a24f4d4"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71838804",
+   "article-71838517",
+   "article-71838811",
    "article-71838866",
    "article-71838711",
    "article-71838869",
@@ -2011,12 +2014,15 @@
    "article-71835264",
    "article-71788051",
    "article-71835133",
-   "article-71835129",
-   "article-71835035",
-   "article-71835337",
-   "article-71835118"
+   "article-71835129"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/9-years-after-nagrota-attack-arrest-warrant-against-jaish-deputy-chief-abdul-rauf-asghar-12491078#publisher=newsstand",
+   "https://www.ndtv.com/india-news/hooters-sirens-should-go-like-lal-batti-pm-modi-at-bjp-national-executive-meet-12491215#publisher=newsstand",
+   "https://www.ndtv.com/world-news/russian-strikes-kill-4-in-ukraine-kyiv-responds-with-200-drones-and-missiles-12491295#publisher=newsstand",
+   "https://www.ndtv.com/world-news/jensen-huang-alice-huang-us-senate-passes-chip-export-restriction-after-nvidia-chinese-spy-scandal-12491276#publisher=newsstand",
+   "https://www.ndtv.com/india-news/gujarat-aap-mlas-office-set-on-fire-two-computers-stolen-12491208#publisher=newsstand",
+   "https://www.ndtv.com/india-news/amravati-eyes-global-quantum-tech-map-chandrababu-naidu-to-flag-off-exports-to-us-europe-12491192#publisher=newsstand",
    "https://www.ndtv.com/india-news/15-injured-as-tourist-bus-skids-off-snow-covered-road-in-j-ks-sonamarg-12491154#publisher=newsstand",
    "https://www.ndtv.com/world-news/hasina-accuses-bangladesh-regime-of-massacre-calls-for-international-probe-12491103#publisher=newsstand",
    "https://www.ndtv.com/india-news/9-years-after-nargota-attack-arrest-warrant-against-jaish-deputy-chief-abdul-rauf-asghar-12491078#publisher=newsstand",
@@ -2310,13 +2316,7 @@
    "https://www.ndtv.com/world-news/finland-warns-of-russian-phishing-attacks-on-government-messaging-apps-12480273#publisher=newsstand",
    "https://www.ndtv.com/india-news/rape-laws-protect-transgender-women-too-kerala-high-court-denies-bail-to-cop-12480230#publisher=newsstand",
    "https://www.ndtv.com/india-news/mamata-banerjee-denied-asansol-visit-suvendu-adhikari-cites-prohibitory-order-12480261#publisher=newsstand",
-   "https://www.ndtv.com/world-news/nvidia-shares-rose-8-as-us-trade-secretary-howard-lutnick-defended-china-chip-controls-12480243#publisher=newsstand",
-   "https://www.ndtv.com/india-news/centre-releases-climate-finance-taxonomy-to-boost-adaptation-mitigation-aid-12480214#publisher=newsstand",
-   "https://www.ndtv.com/india-news/india-beats-us-china-with-worlds-largest-ai-talent-pool-theres-a-catch-12480259#publisher=newsstand",
-   "https://www.ndtv.com/world-news/no-obligation-to-have-sex-in-marriage-france-passes-key-civil-code-reform-12480263#publisher=newsstand",
-   "https://www.ndtv.com/india-news/madras-high-court-warns-tamil-nadu-of-presidents-rule-over-non-compliance-of-orders-12480035#publisher=newsstand",
-   "https://www.ndtv.com/india-news/balaji-telefilms-firing-accused-arrested-cops-question-family-in-gujarat-12480247#publisher=newsstand",
-   "https://www.ndtv.com/india-news/himanta-sarma-akhil-gogoi-clash-in-assam-assembly-over-tablighi-jamaat-pakistan-comment-12480233#publisher=newsstand"
+   "https://www.ndtv.com/world-news/nvidia-shares-rose-8-as-us-trade-secretary-howard-lutnick-defended-china-chip-controls-12480243#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/miscreants-set-gujarat-aap-mla-gopal-italias-office-ablaze-steal-two-computers-101797781656231.html",
@@ -2621,6 +2621,7 @@
    "https://www.hindustantimes.com/india-news/women-forced-to-do-sit-ups-for-collecting-wood-madhya-pradesh-balaghat-video-dipke-cm-orders-probe-101797493527133.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/middle-east/4-pakistanis-killed-after-attack-in-irans-sistan-balochistan-province-2-injured/articleshow/136899924.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/your-contribution-has-been-immense-gautam-gambhir-gets-emotional-as-long-serving-team-india-member-bids-farewell/articleshow/136897705.cms",
    "https://timesofindia.indiatimes.com/india/sad-bjp-vow-rs-10-lakh-loan-to-help-addicts-10-yr-no-bail-for-peddlers-harsimrat-kaur-badal/articleshow/136899334.cms",
    "https://timesofindia.indiatimes.com/world/us/a-north-carolina-woman-signed-a-prenuptial-agreement-the-day-before-her-1997-wedding-after-24-years-of-marriage-she-argued-it-was-unfair-and-signed-under-pressure-but-judges-have-again-held-her-to-it/articleshow/136899095.cms",
@@ -2919,8 +2920,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/play-till-38-instead-of-retiring-at-36-cummins-backs-marshs-shock-psl-move-sees-career-boost/articleshow/136873856.cms",
    "https://timesofindia.indiatimes.com/india/sever-all-ties-uddhav-flags-sena-cadres-anger-with-ncp-sp-asks-congress-to-discuss-mvas-future/articleshow/136873701.cms",
    "https://timesofindia.indiatimes.com/defence/news/germany-orders-mobile-patriot-systems-india-already-has-similar-capability-in-qr-sam/articleshow/136873792.cms",
-   "https://timesofindia.indiatimes.com/world/us/few-people-really-bother-him-tim-walz-hits-out-at-trump-in-final-address-as-minnesota-governor/articleshow/136873653.cms",
-   "https://timesofindia.indiatimes.com/india/im-a-proud-punjabi-and-indian-guru-randhawa-breaks-silence-after-firing-outside-ancestral-home/articleshow/136873276.cms"
+   "https://timesofindia.indiatimes.com/world/us/few-people-really-bother-him-tim-walz-hits-out-at-trump-in-final-address-as-minnesota-governor/articleshow/136873653.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/nolan-wells-death-mystery-a-change-org-petition-demanding-congressional-investigation-crossed-1-2-million-signatures-how-to-sign/articleshow/136899235.cms",
@@ -3840,6 +3840,11 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo#1",
+   "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#3",
+   "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#5",
+   "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do#7",
+   "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o#7",
    "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#1",
    "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do#3",
    "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o#3",
@@ -4134,14 +4139,10 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o#2",
    "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo#6",
    "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo#6",
-   "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#0",
-   "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#4",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo#6",
-   "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo#2",
-   "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko#4",
-   "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo#6"
+   "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#0"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71838930",
    "article-71838890",
    "article-71838841",
    "article-71838864",
@@ -4440,10 +4441,12 @@
    "article-71822141",
    "article-71822131",
    "article-71822054",
-   "article-71821052",
-   "article-71821038"
+   "article-71821052"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+   "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report",
+   "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
    "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
    "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
    "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
@@ -6586,7 +6589,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 14,
-  "https://www.rbi.org.in/pressreleases_rss.xml": 1
+  "https://indianexpress.com/feed/": 15
  }
 }
