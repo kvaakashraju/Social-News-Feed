@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797748497",
+   "https://www.aljazeera.com/?t=1797749144",
    "https://www.aljazeera.com/?t=1797747709",
    "https://www.aljazeera.com/?t=1797321664",
    "https://www.aljazeera.com/?t=1797737785",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797455559",
    "https://www.aljazeera.com/?t=1797449702",
    "https://www.aljazeera.com/?t=1797458325",
-   "https://www.aljazeera.com/?t=1797454359",
-   "https://www.aljazeera.com/?t=1797440199",
-   "https://www.aljazeera.com/?t=1797440986"
+   "https://www.aljazeera.com/?t=1797454359"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm8686eyen6vo#1",
@@ -1713,6 +1713,9 @@
    "35309100-f714-11f1-b91f-35b34c1789a7"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71837616",
+   "article-71817923",
+   "article-71837577",
    "article-71837623",
    "article-71837632",
    "article-71837587",
@@ -2009,12 +2012,13 @@
    "article-71832809",
    "article-71832512",
    "article-71832805",
-   "article-71832567",
-   "article-71832727",
-   "article-71828085",
-   "article-71832716"
+   "article-71832567"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/maharashtra-man-hits-18-year-old-sons-head-with-gas-cylinder-kills-him-over-phone-use-12489772#publisher=newsstand",
+   "https://www.ndtv.com/india-news/mehul-choksi-pnb-bank-scam-pmla-court-lists-reasons-why-he-got-economic-offender-tag-after-ed-probe-12489747#publisher=newsstand",
+   "https://www.ndtv.com/india-news/ktr-denies-role-in-telangana-fertility-human-eggs-racket-cbi-probe-wife-named-accused-revanth-reddy-12489727#publisher=newsstand",
+   "https://www.ndtv.com/india-news/uddhav-thackeray-on-ncp-sp-sharad-pawar-role-in-mva-alliance-delimitation-one-cannot-sail-in-2-boat-12488442#publisher=newsstand",
    "https://www.ndtv.com/world-news/iran-bans-gta-6-over-violence-nudity-content-12489550#publisher=newsstand",
    "https://www.ndtv.com/india-news/3-villagers-returning-home-after-christmas-shopping-shot-at-in-manipur-12489542#publisher=newsstand",
    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485#publisher=newsstand",
@@ -2310,13 +2314,10 @@
    "https://www.ndtv.com/india-news/haryana-gangster-sunny-ritolia-lover-arrested-from-thailand-in-rohtak-shootout-case-12478617#publisher=newsstand",
    "https://www.ndtv.com/india-news/after-chirag-paswans-party-jdu-preps-for-up-nitish-kumars-son-to-lead-12478380#publisher=newsstand",
    "https://www.ndtv.com/india-news/rahul-gandhis-dalit-remark-in-jinnah-row-then-an-advani-dig-at-bjp-12478206#publisher=newsstand",
-   "https://www.ndtv.com/india-news/you-said-lets-join-congress-kirti-azads-lipstick-powder-attack-on-mahua-moitra-after-disqualification-demand-12478135#publisher=newsstand",
-   "https://www.ndtv.com/world-news/microsoft-outage-live-updates-users-face-sign-in-issues-on-microsoft-365-applications-12477993#publisher=newsstand",
-   "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784#publisher=newsstand",
-   "https://www.ndtv.com/world-news/microsoft-outage-outlook-teams-other-microsoft-365-apps-face-sign-in-issues-12477914#publisher=newsstand",
-   "https://www.ndtv.com/world-news/2-indians-missing-after-projectile-attack-sinks-dominica-flagged-oil-tanker-in-gulf-of-aden-near-djibouti-12478011#publisher=newsstand"
+   "https://www.ndtv.com/india-news/you-said-lets-join-congress-kirti-azads-lipstick-powder-attack-on-mahua-moitra-after-disqualification-demand-12478135#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/bjp-passes-resolution-on-women-s-reservation-at-nec-meet-101797752639945.html",
    "https://www.hindustantimes.com/india-news/exmlas-son-found-dead-at-jaipur-five-star-hotel-woman-involved-in-physical-scuffle-arrested-101797745271132.html",
    "https://www.hindustantimes.com/india-news/indian-air-force-to-induct-indigenous-htt-40-trainer-aircraft-ankur-on-december-22-101797749505806.html",
    "https://www.hindustantimes.com/india-news/24yearold-woman-held-after-bikaner-civic-body-vice-chairman-found-dead-in-jaipur-hotel-police-101797749698989.html",
@@ -2615,8 +2616,7 @@
    "https://www.hindustantimes.com/india-news/teacher-thanks-keralam-govt-after-receiving-compensation-23-years-after-custodial-torture-101797482370814.html",
    "https://www.hindustantimes.com/india-news/bengal-mine-situation-more-complicated-than-initially-thought-tunnel-rescue-expert-arnold-dix-101797481556431.html",
    "https://www.hindustantimes.com/india-news/bengal-coal-mine-blast-live-updates-chinakuri-asansol-explosion-toll-army-australia-arnold-dix-rescue-operation-news-101797479599697.html",
-   "https://www.hindustantimes.com/india-news/flights-cancelled-at-srinagar-airport-due-to-adverse-weather-conditions-iaf-inspecting-runway-101797480143127.html",
-   "https://www.hindustantimes.com/india-news/indiaeu-fta-what-india-gains-and-what-it-offers-101797479994631.html"
+   "https://www.hindustantimes.com/india-news/flights-cancelled-at-srinagar-airport-due-to-adverse-weather-conditions-iaf-inspecting-runway-101797480143127.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/character-conviction-and-collective-effort-gautam-gambhirs-special-post-after-indias-odi-series-win-over-sri-lanka/articleshow/136889300.cms",
@@ -2921,6 +2921,7 @@
    "https://timesofindia.indiatimes.com/real-estate/news/a-quebec-mansion-built-for-nhl-star-simon-gagn-in-2008-was-bought-by-new-owners-in-2013-and-remodelled-with-a-stone-exterior-pool-and-outdoor-kitchen-the-lakeside-home-is-now-listed-for-c9-75-million/articleshow/136821264.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/sports/cricket/character-conviction-gautam-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka/articleshow/136891402.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/winter-session-rijiju-urges-smooth-parliament-proceedings-as-opposition-raises-50-issues/articleshow/136891448.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/what-is-virat-kohli-worth-in-a-free-market-a-pakistan-super-league-owner-puts-it-at-50-million/articleshow/136887863.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-files-fir-against-15-for-aircraft-spares-theft/articleshow/136882755.cms",
@@ -3219,10 +3220,10 @@
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/banking-liquidity-records-widest-shortfall-in-two-years/articleshow/136831615.cms",
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/tractor-loan-defaults-rising-as-drought-bites/articleshow/136831449.cms",
    "https://economictimes.indiatimes.com/industry/media/entertainment/media/celebrity-endorsements-lose-some-shine-tv-ad-volumes-fall-15-in-2026/articleshow/136831591.cms",
-   "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-imports-at-new-high-in-november-since-start-of-iran-war-in-february/articleshow/136831477.cms",
-   "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-beth-hammack-signals-more-rate-hikes-in-2027-as-inflation-risks-persist-goolsbee-flags-ai-spending/articleshow/136830391.cms"
+   "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-imports-at-new-high-in-november-since-start-of-iran-war-in-february/articleshow/136831477.cms"
   ],
   "https://www.livemint.com/rss/news": [
+   "https://www.livemint.com/news/india/pm-modi-taps-into-avengers-doomsday-buzz-invokes-marvel-superheroes-to-highlight-india-s-growth-story-11797752282730.html",
    "https://www.livemint.com/news/india/lupin-sells-brazilian-arm-medquimica-for-40-million-heres-what-changes-11797745950491.html",
    "https://www.livemint.com/news/india/asansol-mine-blast-firm-operating-mine-signed-contract-just-53-days-after-incorporation-one-more-body-recovered-11797741001409.html",
    "https://www.livemint.com/news/india/sonia-gandhi-voter-list-case-fir-over-alleged-electoral-registration-in-1980-before-acquiring-indian-citizenship-11797705238785.html",
@@ -3521,8 +3522,7 @@
    "https://www.livemint.com/news/india/indias-space-boom-isn-t-just-for-isro-shubhanshu-shukla-flags-big-opportunity-for-msmes-across-450-startups-11797001948344.html",
    "https://www.livemint.com/news/mandatory-pre-export-inspection-of-non-basmati-rice-11796997746681.html",
    "https://www.livemint.com/news/india/red-zone-children-in-focus-as-3-000-families-in-haryanas-sirsa-sign-affidavits-vowing-not-to-marry-before-legal-age-11796998262620.html",
-   "https://www.livemint.com/news/us-news/us-raises-minimum-salary-benchmarks-for-h-1b-workers-check-how-much-indians-may-need-to-earn-per-month-in-rupees-11796996349226.html",
-   "https://www.livemint.com/news/trends/muzaffarpur-touch-the-car-challenge-day-7-10-left-for-16-lakh-suv-as-glass-on-head-spoon-rules-kick-in-11796996538644.html"
+   "https://www.livemint.com/news/us-news/us-raises-minimum-salary-benchmarks-for-h-1b-workers-check-how-much-indians-may-need-to-earn-per-month-in-rupees-11796996349226.html"
   ],
   "https://www.moneycontrol.com/rss/latestnews.xml": [
    "https://www.moneycontrol.com/news/recommendations/buy-hdfc-bank-targetrs-1850-icici-securities_17531671.html",
@@ -3832,6 +3832,20 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do#0",
+   "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo#0",
+   "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o#0",
+   "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o#0",
+   "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o#0",
+   "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo#1",
+   "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no#1",
+   "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o#1",
+   "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o#1",
+   "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o#1",
+   "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#2",
+   "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o#3",
+   "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo#5",
+   "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o#7",
    "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo#3",
    "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o#5",
    "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o#2",
@@ -4117,23 +4131,13 @@
    "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko#2",
    "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo#2",
    "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo#2",
-   "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o#4",
-   "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o#6",
-   "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko#10",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o#2",
-   "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo#4",
-   "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#0",
-   "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go#1",
-   "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo#2",
-   "https://www.bbc.co.uk/iplayer/episode/m0036nkn#6",
-   "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o#6",
-   "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo#1",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o#4",
-   "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#6",
-   "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#0"
+   "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o#4"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71837659",
+   "article-71837666",
+   "article-71837663",
+   "article-71837652",
    "article-71837650",
    "article-71837645",
    "article-71837606",
@@ -4429,11 +4433,7 @@
    "article-71821460",
    "article-71819874",
    "article-71821403",
-   "article-71821383",
-   "article-71821295",
-   "article-71819797",
-   "article-71821298",
-   "article-71819758"
+   "article-71821383"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
@@ -6572,6 +6572,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
