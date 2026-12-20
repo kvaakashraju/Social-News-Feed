@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797738733",
+   "https://www.aljazeera.com/?t=1797729152",
    "https://www.aljazeera.com/?t=1797737859",
    "https://www.aljazeera.com/?t=1797733040",
    "https://www.aljazeera.com/?t=1797729492",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1797446039",
    "https://www.aljazeera.com/?t=1797432121",
    "https://www.aljazeera.com/?t=1797445948",
-   "https://www.aljazeera.com/?t=1797445319",
-   "https://www.aljazeera.com/?t=1797439380",
-   "https://www.aljazeera.com/?t=1797442299"
+   "https://www.aljazeera.com/?t=1797445319"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o#0",
+   "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo#0",
    "https://www.bbc.co.uk/news/articles/crgj3p62pw05o#3",
    "https://www.bbc.co.uk/news/articles/cjy5x549lenro#3",
    "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#0",
    "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o#0",
    "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o#1",
-   "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#1",
-   "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#1",
-   "https://www.bbc.co.uk/news/videos/cw772y50ngkpo#2"
+   "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
@@ -2014,6 +2014,10 @@
    "article-71831977"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/lawyers-vs-cops-near-delhi-karkardooma-court-over-new-traffic-challan-rules-official-injured-12488162#publisher=newsstand",
+   "https://www.ndtv.com/india-news/deepak-nandal-gang-sandeep-dahiya-mayank-chawla-shots-fired-at-delhi-fashion-designers-home-us-based-gangster-claims-responsibility-12489135#publisher=newsstand",
+   "https://www.ndtv.com/world-news/baseless-lies-melania-trump-slams-us-lawmaker-over-epstein-files-claims-12489128#publisher=newsstand",
+   "https://www.ndtv.com/opinion/asansol-mine-tragedy-is-reminder-system-hasnt-changed-in-40-years-12489081#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-intelligence-blames-russian-spy-agency-for-serbia-factory-blast-that-killed-16-report-12489072#publisher=newsstand",
    "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241#publisher=newsstand",
    "https://www.ndtv.com/world-news/thousands-protest-against-israels-new-government-block-highway-light-fires-benjamin-netanyahu-vows-to-bring-down-new-government-gadi-eisenkot-new-pm-12489025#publisher=newsstand",
@@ -2309,11 +2313,7 @@
    "https://www.ndtv.com/telangana-news/8-arrested-for-bike-thefts-in-telangana-they-stole-them-for-joyrides-12477287#publisher=newsstand",
    "https://www.ndtv.com/world-news/spacex-says-elon-musk-can-gift-shares-to-children-after-lock-up-waiver-12477276#publisher=newsstand",
    "https://www.ndtv.com/india-news/1-dead-6-rescued-in-major-fire-at-kolkata-building-housing-bengal-poll-body-office-12477166#publisher=newsstand",
-   "https://www.ndtv.com/world-news/not-a-vacation-white-house-on-trumps-lengthy-holiday-stay-in-florida-12477256#publisher=newsstand",
-   "https://www.ndtv.com/business-news/uttar-pradesh-supplementary-budget-yogi-adityanath-focus-on-women-farmers-ahead-of-2027-polls-12477173#publisher=newsstand",
-   "https://www.ndtv.com/telangana-news/k-kavitha-calls-cousin-harish-rao-a-jackal-asks-brother-to-be-careful-12477202#publisher=newsstand",
-   "https://www.ndtv.com/world-news/bangladeshi-politicians-unprovoked-akhand-bangla-threat-to-india-on-victory-day-12477165#publisher=newsstand",
-   "https://www.ndtv.com/opinion/why-china-is-hoarding-gold-and-what-it-knows-about-the-us-12477156#publisher=newsstand"
+   "https://www.ndtv.com/world-news/not-a-vacation-white-house-on-trumps-lengthy-holiday-stay-in-florida-12477256#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/mehul-choksi-travelled-to-many-countries-could-have-returned-to-india-says-special-pmla-court-101797736622632.html",
@@ -2618,6 +2618,7 @@
    "https://www.hindustantimes.com/india-news/madras-hc-grants-bail-to-tvk-legislator-in-harassment-case-101797450528363.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/fcra-bill-wont-be-tabled-in-parliament-winter-session-says-jpc-chief/articleshow/136889111.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/12th-odi-ton-vs-sri-lanka-virat-kohli-sets-unique-world-record/articleshow/136889052.cms",
    "https://timesofindia.indiatimes.com/india/betrayed-dalits-adivasis-bihar-youth-congress-labels-tejashwi-traitor-for-siding-with-bjp-on-delimitation/articleshow/136889013.cms",
    "https://timesofindia.indiatimes.com/world/us/a-mississippi-father-paid-about-70000-a-year-for-his-sons-boarding-school-and-sought-to-stop-paying-child-support-while-the-children-were-away-appeals-judges-have-upheld-an-increase-from-1000-to-6773-a-month/articleshow/136871303.cms",
@@ -2916,10 +2917,11 @@
    "https://timesofindia.indiatimes.com/india/can-topple-in-5-minutes-bjp-mocks-omars-govt-more-stable-claim/articleshow/136861067.cms",
    "https://timesofindia.indiatimes.com/world/uk/delhi-born-british-indian-composer-appears-in-court-charged-with-19-counts-of-historic-indecent-assault-against-boys/articleshow/136861143.cms",
    "https://timesofindia.indiatimes.com/india/army-pays-tribute-to-ladakh-scouts-soldier/articleshow/136861126.cms",
-   "https://timesofindia.indiatimes.com/world/uk/uks-oldest-indian-restaurant-veeraswamy-loses-court-battle-with-crown-estate/articleshow/136861155.cms",
-   "https://timesofindia.indiatimes.com/india/three-medicos-among-4-dead-12-hurt-in-two-road-accidents-in-jammu/articleshow/136861125.cms"
+   "https://timesofindia.indiatimes.com/world/uk/uks-oldest-indian-restaurant-veeraswamy-loses-court-battle-with-crown-estate/articleshow/136861155.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/chinakuri-coal-mine-blast-35-bodies-recovered-seven-still-missing-as-rescue-operation-enters-eighth-day/articleshow/136888893.cms",
+   "https://economictimes.indiatimes.com/news/india/who-reports-7-nipah-cases-5-deaths-in-telangana-rates-public-health-risk-low/articleshow/136888803.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/airlines-make-barely-more-than-a-cup-of-coffee-per-passenger-as-premium-travel-reshapes-profits-mckinsey/articleshow/136888503.cms",
    "https://economictimes.indiatimes.com/news/new-updates/thiruparankundram-hill-to-stop-entry-at-5-pm-instead-of-6-pm-visitors-must-carry-aadhaar-cards-and-addresses-deepathoon-off-limits-under-new-crpf-rules/articleshow/136888388.cms",
    "https://economictimes.indiatimes.com/nri/migrate/no-amnesty-ever-jd-vance-rules-out-legal-status-for-undocumented-immigrants-takes-aim-at-corporate-america/articleshow/136888458.cms",
@@ -3217,9 +3219,7 @@
    "https://economictimes.indiatimes.com/world/business/anyone-who-bought-bitcoin-btc-usd-a-year-ago-is-down-about-half-what-a-nearly-49-loss-means-and-how-long-have-past-recoveries-have-taken/articleshow/136822147.cms",
    "https://economictimes.indiatimes.com/news/india/centre-to-conduct-nationwide-safety-audit-of-all-mines-after-bengal-colliery-disaster/articleshow/136822272.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-may-import-up-to-3-million-tonnes-of-sugar-as-output-falls-short-of-demand-prices-may-ease-food-secretary/articleshow/136821698.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/ai-could-kill-all-humans-why-bernie-sanders-sam-altman-jon-stewart-and-pope-leo-xiv-are-raising-alarm-over-artificial-intelligence-doomsday-fears-in-2026/articleshow/136821635.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-was-never-hanging-by-a-thread-says-piyush-goyal/articleshow/136820845.cms",
-   "https://economictimes.indiatimes.com/markets/ipos/fpos/just-rs-6000-crore-away-can-indias-ipo-market-rake-in-record-2-lakh-crore-before-2026-ends/articleshow/136812522.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/ai-could-kill-all-humans-why-bernie-sanders-sam-altman-jon-stewart-and-pope-leo-xiv-are-raising-alarm-over-artificial-intelligence-doomsday-fears-in-2026/articleshow/136821635.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/sonia-gandhi-voter-list-case-fir-over-alleged-electoral-registration-in-1980-before-acquiring-indian-citizenship-11797705238785.html",
@@ -6263,6 +6263,8 @@
    "https://indianexpress.com/?post_type=article&p=11010799-11010799/"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/brazil-risks-losing-10-billion-in-data-centre-projects-over-tax-delays-126122000095_1.html",
+   "https://www.business-standard.com/world-news/us-stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally-126122000092_1.html",
    "https://www.business-standard.com/world-news/nike-to-limit-hiring-travel-in-cost-cutting-push-as-sales-plunge-126122000084_1.html",
    "https://www.business-standard.com/economy/news/new-tax-rules-banking-norms-and-labour-laws-what-changed-in-2026-126121900425_1.html",
    "https://www.business-standard.com/india-news/who-reports-7-nipah-cases-5-deaths-in-telangana-risk-assessed-as-low-126121901005_1.html",
@@ -6560,9 +6562,7 @@
    "https://www.business-standard.com/world-news/uk-pm-burnham-plans-to-replace-house-of-lords-with-elected-regional-senate-126121701196_1.html",
    "https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html",
    "https://www.business-standard.com/industry/agriculture/stubble-burning-remains-widespread-across-punjab-and-haryana-study-126121701183_1.html",
-   "https://www.business-standard.com/india-news/eci-open-to-extending-maharashtra-sir-deadline-amid-voter-deletion-fears-126121701180_1.html",
-   "https://www.business-standard.com/finance/news/rupee-may-weaken-to-100-per-dollar-by-december-2027-axis-bank-report-126121701173_1.html",
-   "https://www.business-standard.com/finance/news/rbi-governor-meets-msme-entrepreneurs-in-shillong-to-improve-credit-access-126121701172_1.html"
+   "https://www.business-standard.com/india-news/eci-open-to-extending-maharashtra-sir-deadline-amid-voter-deletion-fears-126121701180_1.html"
   ]
  },
  "fails": {
@@ -6570,6 +6570,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4
  }
 }
