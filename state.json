@@ -303,6 +303,7 @@
    "https://www.aljazeera.com/?t=1797437613"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/crgj3p62pw05o#3",
    "https://www.bbc.co.uk/news/articles/cjy5x549lenro#3",
    "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3",
    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o#1",
    "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#1",
    "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#1",
-   "https://www.bbc.co.uk/news/videos/cw772y50ngkpo#2",
-   "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro#3"
+   "https://www.bbc.co.uk/news/videos/cw772y50ngkpo#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
@@ -5313,6 +5313,7 @@
    "https://deadline.com/?p=1237249940"
   ],
   "https://www.hollywoodreporter.com/feed/": [
+   "https://www.hollywoodreporter.com/?p=1236780760",
    "https://www.hollywoodreporter.com/?p=1236780789",
    "https://www.hollywoodreporter.com/?p=1236780502",
    "https://www.hollywoodreporter.com/?post_type=pmc_list&p=1236093424",
@@ -5611,8 +5612,7 @@
    "https://www.hollywoodreporter.com/?p=1236775428",
    "https://www.hollywoodreporter.com/?p=1236775430",
    "https://www.hollywoodreporter.com/?p=1236775423",
-   "https://www.hollywoodreporter.com/?p=1236775211",
-   "https://www.hollywoodreporter.com/?p=1236775218"
+   "https://www.hollywoodreporter.com/?p=1236775211"
   ],
   "https://www.bollywoodhungama.com/rss/news.xml": [
    "https://www.bollywoodhungama.com/news/bollywood/guru-randhawa-breaks-silence-after-firing-at-his-ancestral-home-in-punjab-you-can-fire-shots-outside-my-walls-but-you-cannot-shake-the-love-i-carry/",
@@ -5959,6 +5959,14 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11013122",
+   "https://indianexpress.com/?post_type=article&p=11013130",
+   "https://indianexpress.com/?post_type=article&p=11013119",
+   "https://indianexpress.com/?post_type=article&p=11013120",
+   "https://indianexpress.com/?post_type=article&p=11013132",
+   "https://indianexpress.com/?post_type=article&p=11013254",
+   "https://indianexpress.com/?post_type=article&p=11012888",
+   "https://indianexpress.com/?post_type=article&p=11013131",
    "https://indianexpress.com/?post_type=article&p=11013129",
    "https://indianexpress.com/?post_type=article&p=10996906",
    "https://indianexpress.com/?post_type=article&p=11013211",
@@ -6250,15 +6258,7 @@
    "https://indianexpress.com/?post_type=article&p=11011533",
    "https://indianexpress.com/?post_type=article&p=11011514",
    "https://indianexpress.com/?post_type=article&p=11011448",
-   "https://indianexpress.com/?post_type=article&p=11011458",
-   "https://indianexpress.com/?post_type=article&p=11011490",
-   "https://indianexpress.com/?post_type=article&p=11011507",
-   "https://indianexpress.com/?post_type=article&p=11011404",
-   "https://indianexpress.com/?post_type=article&p=11011357",
-   "https://indianexpress.com/?post_type=article&p=11011385",
-   "https://indianexpress.com/?post_type=article&p=11005101",
-   "https://indianexpress.com/?post_type=article&p=11011461",
-   "https://indianexpress.com/?post_type=article&p=11011415"
+   "https://indianexpress.com/?post_type=article&p=11011458"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
    "https://www.business-standard.com/world-news/us-blacklists-51-entities-linked-to-semiconductor-cloud-computing-sectors-126121901004_1.html",
@@ -6567,7 +6567,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
