@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797809262",
+   "https://www.aljazeera.com/?t=1797804612",
    "https://www.aljazeera.com/?t=1797797416",
    "https://www.aljazeera.com/?t=1797798181",
    "https://www.aljazeera.com/?t=1797799388",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797467871",
    "https://www.aljazeera.com/?t=1797502441",
    "https://www.aljazeera.com/?t=1797503458",
-   "https://www.aljazeera.com/?t=1797502479",
-   "https://www.aljazeera.com/?t=1797499404",
-   "https://www.aljazeera.com/?t=1797488279"
+   "https://www.aljazeera.com/?t=1797502479"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro#2",
@@ -4447,6 +4447,7 @@
    "article-71822316"
   ],
   "https://www.theguardian.com/football/rss": [
+   "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
    "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
    "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
    "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
@@ -5042,6 +5043,7 @@
    "https://variety.com/?p=1236974884"
   ],
   "https://deadline.com/feed/": [
+   "https://deadline.com/?p=1237255364",
    "https://deadline.com/?p=1237255355",
    "https://deadline.com/?p=1237255350",
    "https://deadline.com/?p=1237255334",
@@ -5340,8 +5342,7 @@
    "https://deadline.com/?p=1237250577",
    "https://deadline.com/?p=1237250445",
    "https://deadline.com/?p=1237250578",
-   "https://deadline.com/?p=1237250489",
-   "https://deadline.com/?p=1237250511"
+   "https://deadline.com/?p=1237250489"
   ],
   "https://www.hollywoodreporter.com/feed/": [
    "https://www.hollywoodreporter.com/?p=1236781028",
@@ -6598,6 +6599,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://indianexpress.com/feed/": 1
  }
 }
