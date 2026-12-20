@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797723221",
+   "https://www.aljazeera.com/?t=1797724708",
    "https://www.aljazeera.com/?t=1797722162",
    "https://www.aljazeera.com/?t=1797718984",
    "https://www.aljazeera.com/?t=1797714452",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797437613",
    "https://www.aljazeera.com/?t=1797428455",
    "https://www.aljazeera.com/?t=1797436086",
-   "https://www.aljazeera.com/?t=1797429093",
-   "https://www.aljazeera.com/?t=1797435653",
-   "https://www.aljazeera.com/?t=1797435243"
+   "https://www.aljazeera.com/?t=1797429093"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3",
@@ -3828,6 +3828,7 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o#2",
    "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o#4",
    "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno#4",
    "https://www.bbc.co.uk/programmes/p0pv6rqq#4",
@@ -4126,8 +4127,7 @@
    "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo#6",
    "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo#6",
    "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo#4",
-   "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo#6",
-   "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko#2"
+   "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo#6"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71836271",
@@ -6568,6 +6568,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 3
+  "https://indianexpress.com/feed/": 4
  }
 }
