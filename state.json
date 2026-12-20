@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797759130",
    "https://www.aljazeera.com/?t=1797761184",
    "https://www.aljazeera.com/?t=1797760632",
    "https://www.aljazeera.com/?t=1797757476",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797468777",
    "https://www.aljazeera.com/?t=1797466044",
    "https://www.aljazeera.com/?t=1797461193",
-   "https://www.aljazeera.com/?t=1797473879",
-   "https://www.aljazeera.com/?t=1797462148"
+   "https://www.aljazeera.com/?t=1797473879"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw144zz42exeo#0",
@@ -1411,6 +1411,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "28cce8fa-fc64-11f1-a8e0-7149c591a353",
+   "32cd6696-fc63-11f1-9a1f-f7c42edf2190",
    "c9cb4f2c-fc63-11f1-9d98-3f9851dfc893",
    "be31dbc6-faed-11f1-be67-590aa4ff10b1",
    "030f1bd6-fc52-11f1-829d-7f18868ae200",
@@ -1708,11 +1710,12 @@
    "661eb016-f4a9-11f1-b3de-d79e5a24f729",
    "000b9ae4-f7a8-11f1-b801-6b0f74305ba1",
    "81197e14-f7a1-11f1-9983-0359a63f8a97",
-   "4c37dda4-f7a0-11f1-84df-ff9f69a1082e",
-   "eb005acc-f79d-11f1-b6dd-3b35eab6e371",
-   "d5d1b7f4-f793-11f1-96e8-739d3144d149"
+   "4c37dda4-f7a0-11f1-84df-ff9f69a1082e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71838003",
+   "article-71837882",
+   "article-71837887",
    "article-71837925",
    "article-71837780",
    "article-71837872",
@@ -2009,10 +2012,7 @@
    "article-71831871",
    "article-71832562",
    "article-71833949",
-   "article-71832207",
-   "article-71830937",
-   "article-71829860",
-   "article-71833936"
+   "article-71832207"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/women-cops-in-rajasthan-dont-need-to-choose-between-job-motherhood-court-12490384#publisher=newsstand",
@@ -2619,6 +2619,7 @@
    "https://www.hindustantimes.com/india-news/supreme-court-refuses-to-stall-release-of-netflix-documentary-on-sukesh-chandrashekhar-101797489297541.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/uk/children-made-to-dig-own-graves-pakistani-grooming-gangs-under-scanner-10-things-we-know/articleshow/136895403.cms",
    "https://timesofindia.indiatimes.com/india/chinakuri-mine-blast-2-held-for-damaging-cctv-cameras-as-rescue-teams-recover-35th-body/articleshow/136894780.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/nvidia-ceo-jensen-huang-is-not-on-anthropic-side-on-claude-ban-and-gets-support-from-elon-musk-who-says-that-it-is-a-good-/articleshow/136894988.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms",
@@ -2917,8 +2918,7 @@
    "https://timesofindia.indiatimes.com/city/bengaluru/a-26-year-old-bengaluru-man-ordered-rs-999-ghost-hunting-device-on-amazon-the-parcel-was-marked-delivered-but-never-received-consumer-commission-holds-e-commerce-giant-and-seller-liable-orders-refund-with-6-interest-and-rs-2000-compensation/articleshow/136869835.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/travis-head-scripts-history-becomes-only-the-second-after-kane-williamson-to-achieve-this-rare-test-feat/articleshow/136868080.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/eisenkot-plans-4-month-deadline-for-hamas-to-disarm-or-face-fresh-gaza-offensive/articleshow/136869675.cms",
-   "https://timesofindia.indiatimes.com/india/thiruvananthapuram-congress-general-secretary-arrested-in-keralam-for-sexually-assaulting-16-year-old-boy-inside-car/articleshow/136868997.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-virginia-woman-challenged-a-copy-of-her-fathers-will-after-he-died-in-a-house-fire-her-750-court-payment-arrived-seven-days-late-and-judges-have-now-upheld-a-ruling-that-stripped-her-of-her-inheritance/articleshow/136841011.cms"
+   "https://timesofindia.indiatimes.com/india/thiruvananthapuram-congress-general-secretary-arrested-in-keralam-for-sexually-assaulting-16-year-old-boy-inside-car/articleshow/136868997.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-accuses-bangladesh-forces-of-massacre-as-government-reports-eight-deaths-in-clashes/articleshow/136894809.cms",
@@ -6578,8 +6578,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 7,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
-  "https://www.france24.com/en/rss": 1
+  "https://indianexpress.com/feed/": 8
  }
 }
