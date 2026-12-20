@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-dozens-feared-trapped-after-deadly-coal-mine-explosion/a-80217375?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-dozens-feared-trapped-after-deadly-coal-mine-explosion/a-80217375?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169022",
@@ -1713,6 +1713,10 @@
    "35309100-f714-11f1-b91f-35b34c1789a7"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71837587",
+   "article-71837622",
+   "article-71837621",
+   "article-71662668",
    "article-71837583",
    "article-71837595",
    "article-71837530",
@@ -2008,11 +2012,7 @@
    "article-71828085",
    "article-71832716",
    "article-71831670",
-   "article-71831547",
-   "article-71832177",
-   "article-71832063",
-   "article-71832678",
-   "article-71831825"
+   "article-71831547"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/iran-bans-gta-6-over-violence-nudity-content-12489550#publisher=newsstand",
@@ -2317,6 +2317,7 @@
    "https://www.ndtv.com/world-news/2-indians-missing-after-projectile-attack-sinks-dominica-flagged-oil-tanker-in-gulf-of-aden-near-djibouti-12478011#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/exmlas-son-found-dead-at-jaipur-five-star-hotel-woman-involved-in-physical-scuffle-arrested-101797745271132.html",
    "https://www.hindustantimes.com/india-news/indian-air-force-to-induct-indigenous-htt-40-trainer-aircraft-ankur-on-december-22-101797749505806.html",
    "https://www.hindustantimes.com/india-news/24yearold-woman-held-after-bikaner-civic-body-vice-chairman-found-dead-in-jaipur-hotel-police-101797749698989.html",
    "https://www.hindustantimes.com/india-news/of-the-people-for-the-people-congress-to-launch-poll-manifesto-for-punjab-at-1pm-today-101797748645978.html",
@@ -2615,10 +2616,10 @@
    "https://www.hindustantimes.com/india-news/bengal-mine-situation-more-complicated-than-initially-thought-tunnel-rescue-expert-arnold-dix-101797481556431.html",
    "https://www.hindustantimes.com/india-news/bengal-coal-mine-blast-live-updates-chinakuri-asansol-explosion-toll-army-australia-arnold-dix-rescue-operation-news-101797479599697.html",
    "https://www.hindustantimes.com/india-news/flights-cancelled-at-srinagar-airport-due-to-adverse-weather-conditions-iaf-inspecting-runway-101797480143127.html",
-   "https://www.hindustantimes.com/india-news/indiaeu-fta-what-india-gains-and-what-it-offers-101797479994631.html",
-   "https://www.hindustantimes.com/india-news/sensex-nifty-open-lower-as-investors-assess-india-eu-trade-deal-global-cues-101797477793140.html"
+   "https://www.hindustantimes.com/india-news/indiaeu-fta-what-india-gains-and-what-it-offers-101797479994631.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/otp-breached-1113-transfers-how-rs-92cr-was-stolen-from-bank-of-maharashtra/articleshow/136891369.cms",
    "https://timesofindia.indiatimes.com/city/delhi/firing-at-fashion-designer-mayank-chawlas-house-in-delhis-punjabi-bagh-2-unidentified-men-fire-around-12-rounds/articleshow/136889566.cms",
    "https://timesofindia.indiatimes.com/india/not-a-single-forged-document-congress-on-fir-against-sonia-gandhi-in-electoral-rolls-case/articleshow/136890459.cms",
    "https://timesofindia.indiatimes.com/city/pune/acb-raids-town-planning-dept-officials-home-lodge-room-seizes-over-rs2-5-crore-jewellery-worth-more-than-rs4-crore-in-bribery-case/articleshow/136884763.cms",
@@ -2917,8 +2918,7 @@
    "https://timesofindia.indiatimes.com/world/us/an-indian-origin-high-school-student-in-california-designed-an-app-that-lets-people-control-smart-home-devices-by-voice-while-limiting-what-ai-can-do-his-invention-has-won-a-us-congressional-district-contest/articleshow/136817509.cms",
    "https://timesofindia.indiatimes.com/real-estate/news/a-quebec-mansion-built-for-nhl-star-simon-gagn-in-2008-was-bought-by-new-owners-in-2013-and-remodelled-with-a-stone-exterior-pool-and-outdoor-kitchen-the-lakeside-home-is-now-listed-for-c9-75-million/articleshow/136821264.cms",
    "https://timesofindia.indiatimes.com/life-style/people/in-ladakhs-drass-valley-himalayan-brown-bears-regularly-enter-villages-in-search-of-food-and-livestock-conservationist-muzammil-hussain-is-working-with-residents-to-install-bear-proof-corrals-use-deterrent-lights-and-train-local-youth-as-wildlife-guides/articleshow/136825682.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-automatically-offer-the-last-piece-of-food-to-someone-else-may-have-learned-to-put-others-first-how-family-habits-and-social-conditioning-can-shape-small-acts-of-consideration/articleshow/136821327.cms",
-   "https://timesofindia.indiatimes.com/world/us/luigi-mangione-gets-over-35-years-in-prison-for-killing-unitedhealthcare-ceo-thompson/articleshow/136863620.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-automatically-offer-the-last-piece-of-food-to-someone-else-may-have-learned-to-put-others-first-how-family-habits-and-social-conditioning-can-shape-small-acts-of-consideration/articleshow/136821327.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/defence/egypts-defence-minister-ashraf-salem-zaher-to-visit-india-on-dec-21-22-to-hold-talks-with-rajnath-singh-on-expanding-military-ties/articleshow/136890827.cms",
@@ -3832,6 +3832,8 @@
    "https://www.cricinfo.com/ci/content/story/1564891.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
+   "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o#2",
+   "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o#3",
    "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do#1",
    "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o#1",
    "https://www.bbc.co.uk/sport/rugby-union/articles/cm4gng7prw11o#2",
@@ -4129,9 +4131,7 @@
    "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o#6",
    "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#0",
    "https://www.bbc.co.uk/sport/boxing/articles/c6n9007zy2gjo#1",
-   "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o#2",
-   "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o#2",
-   "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko#4"
+   "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
    "article-71837606",
@@ -6265,6 +6265,10 @@
    "https://indianexpress.com/?post_type=article&p=11011749"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/ftas-open-new-growth-avenues-for-india-s-electronics-digital-services-esc-126122000214_1.html",
+   "https://www.business-standard.com/world-news/nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom-126122000213_1.html",
+   "https://www.business-standard.com/external-affairs-defence-security/news/indian-air-force-to-induct-htt-40-basic-trainer-aircraft-ankur-on-dec-22-126122000206_1.html",
+   "https://www.business-standard.com/health/the-science-of-sugar-and-collagen-understanding-the-chemistry-of-ageing-126122000232_1.html",
    "https://www.business-standard.com/india-news/india-news-chinakuri-coal-mine-blast-35-bodies-recovered-bengal-cm-arrests-rescue-126122000212_1.html",
    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
    "https://www.business-standard.com/industry/news/fmcg-sector-eyes-consumption-recovery-in-2027-as-rural-demand-improves-126122000189_1.html",
@@ -6560,11 +6564,7 @@
    "https://www.business-standard.com/industry/news/india-eu-fta-a-shot-in-the-arm-for-gems-jewellery-and-electronics-exports-126121601540_1.html",
    "https://www.business-standard.com/companies/news/how-a-m-naik-turned-l-t-into-one-of-the-india-s-top-conglomerates-126121701290_1.html",
    "https://www.business-standard.com/economy/uttar-pradesh/industries-surge-but-benefits-lag-for-employees-in-uttar-pradesh-126121701521_1.html",
-   "https://www.business-standard.com/technology/tech-news/claude-duet-built-to-act-as-chief-of-staff-for-users-karan-ahuja-126121701289_1.html",
-   "https://www.business-standard.com/technology/tech-news/indian-firms-must-budget-for-post-quantum-security-now-ibm-s-sandip-patel-126121701514_1.html",
-   "https://www.business-standard.com/budget/news/govt-weighs-risk-based-overhaul-of-related-party-import-scrutiny-in-budget-126121701501_1.html",
-   "https://www.business-standard.com/industry/news/datanomics-microsoft-azure-outage-exposes-india-s-cloud-infra-gap-126121700712_1.html",
-   "https://www.business-standard.com/economy/news/india-eu-fta-china-on-mind-duty-tariff-quota-to-cover-some-eu-carmakers-126121701491_1.html"
+   "https://www.business-standard.com/technology/tech-news/claude-duet-built-to-act-as-chief-of-staff-for-users-karan-ahuja-126121701289_1.html"
   ]
  },
  "fails": {
@@ -6572,7 +6572,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
-  "https://indianexpress.com/feed/": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2,
+  "https://indianexpress.com/feed/": 2
  }
 }
