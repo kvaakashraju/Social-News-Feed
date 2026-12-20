@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797746576",
+   "https://www.aljazeera.com/?t=1797765817",
+   "https://www.aljazeera.com/?t=1797764503",
    "https://www.aljazeera.com/?t=1797761533",
    "https://www.aljazeera.com/?t=1797766039",
    "https://www.aljazeera.com/?t=1797769453",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797471194",
    "https://www.aljazeera.com/?t=1797471335",
    "https://www.aljazeera.com/?t=1797476932",
-   "https://www.aljazeera.com/?t=1797480571",
-   "https://www.aljazeera.com/?t=1797479169",
-   "https://www.aljazeera.com/?t=1797477993",
-   "https://www.aljazeera.com/?t=1797468777"
+   "https://www.aljazeera.com/?t=1797480571"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo#0",
@@ -1004,6 +1004,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
    "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
    "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
    "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
@@ -1302,10 +1303,10 @@
    "https://www.theguardian.com/uk-news/2026/dec/16/uk-police-us-military-38-alleged-offences",
    "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
    "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-   "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
-   "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon"
+   "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
    "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
    "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
    "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -1411,6 +1412,10 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "e6e15786-fc78-11f1-979c-9f8c31060349",
+   "3087db6e-fc77-11f1-9947-37d85b10416f",
+   "ac91a014-fc77-11f1-85fa-55e4cca8c1e6",
+   "fa481b08-fc77-11f1-a8bf-87313e56c340",
    "28cce8fa-fc64-11f1-a8e0-7149c591a353",
    "32cd6696-fc63-11f1-9a1f-f7c42edf2190",
    "c9cb4f2c-fc63-11f1-9d98-3f9851dfc893",
@@ -1706,13 +1711,17 @@
    "768df124-f7af-11f1-9422-73406b5a0155",
    "5b4c63d8-f7ae-11f1-aa46-73dc5cb3e595",
    "87f3eada-f78d-11f1-9d0c-4bf6fcc9e4eb",
-   "b7796284-f79d-11f1-93ed-2da61e8ff088",
-   "661eb016-f4a9-11f1-b3de-d79e5a24f729",
-   "000b9ae4-f7a8-11f1-b801-6b0f74305ba1",
-   "81197e14-f7a1-11f1-9983-0359a63f8a97",
-   "4c37dda4-f7a0-11f1-84df-ff9f69a1082e"
+   "b7796284-f79d-11f1-93ed-2da61e8ff088"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71836078",
+   "article-71837939",
+   "article-71838001",
+   "article-71838005",
+   "article-71837871",
+   "article-71838044",
+   "article-71838123",
+   "article-71837607",
    "article-71837921",
    "article-71838120",
    "article-71835970",
@@ -2004,15 +2013,7 @@
    "article-71829967",
    "article-71834521",
    "article-71834431",
-   "article-71832364",
-   "article-71832390",
-   "article-71834340",
-   "article-71834378",
-   "article-71834356",
-   "article-71834315",
-   "article-71834290",
-   "article-71834192",
-   "article-71834321"
+   "article-71832364"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/sunil-jakhars-response-when-asked-if-he-feels-pressure-to-match-bhagwant-manns-wit-12490389#publisher=newsstand",
@@ -2317,6 +2318,8 @@
    "https://www.ndtv.com/india-news/high-court-seeks-action-against-7-cops-in-tamil-nadu-child-abuse-cover-up-case-12479859#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/air-india-staff-vendors-used-fake-emergencies-false-maintenance-records-to-carry-out-2-5-crore-heist-101797770967552.html",
+   "https://www.hindustantimes.com/india-news/24hour-shutdown-by-kuki-group-paralyses-manipur-after-kangpokpi-ambush-101797773164170.html",
    "https://www.hindustantimes.com/india-news/parliaments-shortest-winter-session-in-2-decades-begins-tomorrow-oppn-to-flag-sir-bengal-mine-tragedy-among-other-issues-101797771240582.html",
    "https://www.hindustantimes.com/india-news/egypts-defence-minister-to-visit-india-hold-talks-with-rajnath-singh-tomorrow-101797771594013.html",
    "https://www.hindustantimes.com/india-news/lost-in-asansol-mine-missing-from-ecl-list-families-search-for-unaccounted-workers-101797771182749.html",
@@ -2614,11 +2617,10 @@
    "https://www.hindustantimes.com/india-news/vijayan-flags-uncertainty-over-west-coast-canal-project-101797491775762.html",
    "https://www.hindustantimes.com/india-news/tn-chief-minister-vijay-hands-over-new-suvs-to-mlas-101797491158817.html",
    "https://www.hindustantimes.com/india-news/in-a-first-tn-mlas-get-suvs-cm-vijay-hands-over-keys-101797490892333.html",
-   "https://www.hindustantimes.com/india-news/tiss-pitches-dedicated-special-purpose-vehicle-for-rehabilitation-of-surrendered-naxal-cadres-101797490809890.html",
-   "https://www.hindustantimes.com/india-news/apple-opens-up-genuine-spare-parts-to-indian-consumers-and-independent-repair-shops-101797490797280.html",
-   "https://www.hindustantimes.com/india-news/balaji-telefilms-firing-incident-one-detained-tushar-khokariya-jaipur-ekta-kapoor-office-mumbai-crime-branch-101797490415131.html"
+   "https://www.hindustantimes.com/india-news/tiss-pitches-dedicated-special-purpose-vehicle-for-rehabilitation-of-surrendered-naxal-cadres-101797490809890.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-is-very-impressed-says-that-i-have-been-building-and-using-pcs-for-more-than-45-years-for-years-we-have-had-to-learn-how-to-use-computer-now-just-talk-to-your-pc-and-tell-it-/articleshow/136896595.cms",
    "https://timesofindia.indiatimes.com/city/bhopal/mandla-village-where-married-couples-wear-only-white-for-life-brides-get-just-2-yellow-sarees-for-wedding-and-villagers-say-gond-goddess-commanded-it-as-centuries-old-tradition-of-purity/articleshow/136888843.cms",
    "https://timesofindia.indiatimes.com/city/surat/desperate-shouts-stones-hurled-at-windows-and-unanswered-calls-neighbouring-workers-bid-to-save-9-in-surat-warehouse-fire/articleshow/136896188.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/india-u19-women-follow-senior-teams-stand-refuse-trophy-from-mohsin-naqvi-after-asia-cup-victory/articleshow/136896781.cms",
@@ -2917,10 +2919,11 @@
    "https://timesofindia.indiatimes.com/india/ncpsps-rohit-pawar-hospitalised-after-farmers-rally-overnight-vidhan-bhavan-protest-in-nagpur/articleshow/136871398.cms",
    "https://timesofindia.indiatimes.com/world/us/robin-williams-and-dustin-hoffman-advised-a-13-year-old-charlie-korsmo-to-leave-hollywood-while-filming-hook-he-went-on-to-study-physics-at-mit-and-law-at-yale-and-has-now-rediscovered-letters-from-williams/articleshow/136869215.cms",
    "https://timesofindia.indiatimes.com/world/us/california-becomes-first-us-state-to-ban-a-widely-used-kitchen-countertop-material-after-hundreds-of-workers-develop-incurable-lung-disease/articleshow/136870427.cms",
-   "https://timesofindia.indiatimes.com/india/fashion-week-in-goa-kanhaiya-kumars-jibe-at-smriti-irani-sparks-row-bjp-hits-back-at-congress/articleshow/136871160.cms",
-   "https://timesofindia.indiatimes.com/world/us/we-arent-defending-anything-were-killing-kids-us-airmans-suicide-raises-question-over-iran-war-toll-report/articleshow/136871079.cms"
+   "https://timesofindia.indiatimes.com/india/fashion-week-in-goa-kanhaiya-kumars-jibe-at-smriti-irani-sparks-row-bjp-hits-back-at-congress/articleshow/136871160.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/punjab-polls-kharge-rs-2100-women-rs-3100-sc-women-rs-2500-pension/articleshow/136892707.cms",
+   "https://economictimes.indiatimes.com/news/india/ensure-respect-for-sanctity-of-international-border-mea-summons-pak-hc-diplomat-lodges-demarche-over-infiltration-attempt/articleshow/136892848.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/no-notice-issued-to-sonia-gandhi-in-voter-list-fraud-case-after-fir-delhi-police/articleshow/136896570.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/did-ethan-klein-leak-tamara-josephs-phone-number-influencer-begs-people-stop-calling-me-please-please-please-im-begging/articleshow/136896345.cms",
    "https://economictimes.indiatimes.com/news/new-updates/navya-naveli-nanda-receives-iim-ahmedabad-degree-shweta-bachchan-shares-emotional-post-so-proud-of-you/articleshow/136896431.cms",
@@ -3218,9 +3221,7 @@
    "https://economictimes.indiatimes.com/tech/funding/blume-ventures-closes-fifth-flagship-fund-at-260-million-boosted-by-government-backed-rdi-fund/articleshow/136828526.cms",
    "https://economictimes.indiatimes.com/tech/technology/with-instinct-off-whatsapp-meta-unleashes-influencers-to-push-muse-in-india/articleshow/136831274.cms",
    "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/paytm-revives-cashfree-bidoyos-ipo-splits-investors/articleshow/136837169.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/vance-rubio-or-rubio-vance-trump-says-who-could-beat-his-republican-dream-team-for-2028-us-elections/articleshow/136838144.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/pm-modi-chairs-meeting-on-asansol-coal-mine-rescue-after-landing-in-delhi/articleshow/136838109.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/for-noel-tata-a-year-to-forget-mukesh-ambani-and-gautam-adani-emerge-as-winners/articleshow/136837375.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/vance-rubio-or-rubio-vance-trump-says-who-could-beat-his-republican-dream-team-for-2028-us-elections/articleshow/136838144.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/world/destroyed-serbian-tnt-maker-was-among-russia-s-potential-targets-11797766561185.html",
@@ -6581,6 +6582,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://indianexpress.com/feed/": 2
+  "https://indianexpress.com/feed/": 3
  }
 }
