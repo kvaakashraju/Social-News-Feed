@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797853910",
    "https://www.aljazeera.com/?t=1797861452",
    "https://www.aljazeera.com/?t=1797848328",
    "https://www.aljazeera.com/?t=1797850853",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797543876",
    "https://www.aljazeera.com/?t=1797543476",
    "https://www.aljazeera.com/?t=1797544128",
-   "https://www.aljazeera.com/?t=1797546351",
-   "https://www.aljazeera.com/?t=1797546147"
+   "https://www.aljazeera.com/?t=1797546351"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6d99dp90v28o#1",
@@ -1007,6 +1007,10 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-rape-husband-impact-statement",
+   "https://www.theguardian.com/uk-news/2026/dec/21/asylum-seeker-no-choice-inaccessible-home-office-accommodation",
+   "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+   "https://www.theguardian.com/us-news/2026/dec/21/ohio-man-rescued-silo",
    "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
    "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
    "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
@@ -1302,11 +1306,7 @@
    "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
    "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
    "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
-   "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-   "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
-   "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-   "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
-   "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues"
+   "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
@@ -1721,6 +1721,19 @@
    "7e73a3f8-f7fe-11f1-8e73-3fde0f363f4a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71840778",
+   "article-71841956",
+   "article-71841600",
+   "article-71841869",
+   "article-71841486",
+   "article-71841672",
+   "article-71841840",
+   "article-71841593",
+   "article-71840268",
+   "article-71841714",
+   "article-71841354",
+   "article-71841918",
+   "article-71841804",
    "article-71841634",
    "article-71841093",
    "article-71841902",
@@ -2007,20 +2020,7 @@
    "article-71837772",
    "article-71837790",
    "article-71837751",
-   "article-71837733",
-   "article-71837705",
-   "article-71837784",
-   "article-71837695",
-   "article-71837564",
-   "article-71837709",
-   "article-71829772",
-   "article-70452174",
-   "article-71837724",
-   "article-71837707",
-   "article-71837684",
-   "article-71837687",
-   "article-71837699",
-   "article-71837616"
+   "article-71837733"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/air-india-crash-report-to-be-made-public-centre-tells-parliament-12495189#publisher=newsstand",
@@ -2325,6 +2325,7 @@
    "https://www.ndtv.com/artificial-intelligence/even-the-fbi-couldnt-rebuild-epsteins-shredded-papers-chatgpt-did-12482942#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/cctv-captures-moment-dtc-bus-ploughs-into-vehicles-killing-8-in-delhis-sangam-vihar-101797860906455.html",
    "https://www.hindustantimes.com/india-news/4member-ncw-panel-formed-to-probe-illegal-oocyte-racket-in-telangana-101797862579917.html",
    "https://www.hindustantimes.com/india-news/jharkhand-assembly-delegation-stopped-from-visiting-chinakuri-mine-prohibitory-orders-cited-101797862280573.html",
    "https://www.hindustantimes.com/india-news/chinakuri-mine-blast-families-refuse-to-accept-bodies-accuse-ecl-of-going-back-on-job-promise-101797859879136.html",
@@ -2623,10 +2624,19 @@
    "https://www.hindustantimes.com/india-news/india-us-sign-memorandum-of-arrangement-for-mutual-submarine-rescue-support-cooperation-101797584542923.html",
    "https://www.hindustantimes.com/india-news/rbi-clarifies-no-rs-10-polymer-banknotes-have-been-issued-cautions-public-against-viral-fake-currency-video-101797582946427.html",
    "https://www.hindustantimes.com/india-news/convene-assembly-address-drought-crop-loss-in-cauvery-delta-stalin-tells-tn-cm-101797583875645.html",
-   "https://www.hindustantimes.com/india-news/piyush-goyal-says-india-s-trade-pacts-with-us-eu-canada-will-benefit-labour-intensive-sectors-101797583348788.html",
-   "https://www.hindustantimes.com/india-news/what-is-hampering-india-s-rescue-effort-after-deadly-coal-mine-blast-101797583440789.html"
+   "https://www.hindustantimes.com/india-news/piyush-goyal-says-india-s-trade-pacts-with-us-eu-canada-will-benefit-labour-intensive-sectors-101797583348788.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/hollowed-out-every-exam-like-termites-rahul-slams-bjp-rss-over-clat-row/articleshow/136925706.cms",
+   "https://timesofindia.indiatimes.com/india/bjp-appoints-ajaybhai-brahmbhatt-as-gujarat-state-president/articleshow/136926093.cms",
+   "https://timesofindia.indiatimes.com/world/us/washington-parents-transferred-a-property-to-their-daughter-and-son-in-law-in-2013-and-accepted-a-deed-signed-only-by-their-daughter-in-2020-appeals-judges-have-now-ruled-that-the-second-deed-was-invalid/articleshow/136923879.cms",
+   "https://timesofindia.indiatimes.com/india/chinakuri-mine-blast-operator-director-naveen-tulsian-arrested-in-gujarat-brought-to-kolkata/articleshow/136925547.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-co-founder-boris-cherny-who-claimed-software-engineering-is-dead-says-he-did-not-trust-claude-to-write-100-code-but-i-realised-that-/articleshow/136921565.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/steve-smith-says-injuries-might-test-our-depths-as-australia-sweat-over-fitness-of-cummins-hazlewood-and-starc/articleshow/136922540.cms",
+   "https://timesofindia.indiatimes.com/world/us/former-nfl-player-bryce-huff-says-he-put-500000-into-a-deal-involving-a-promised-500-million-bank-guarantee-in-2024-he-has-now-sued-in-new-york-and-filed-another-lawsuit-to-recover-a-separate-250000-investment/articleshow/136923968.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/a-golden-lion-tamarin-was-stolen-from-a-french-zoo-in-2015-11-years-later-a-microchip-helps-reunite-her-with-her-keepers-after-she-is-found-in-slovakia/articleshow/136610000.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/his-father-helped-him-get-a-passport-and-visa-for-his-first-foreign-trip-but-died-hours-before-departure-after-the-last-rites-punes-sanchit-barkade-travelled-to-europe-for-science-tour-to-fulfil-fathers-dream/articleshow/136915649.cms",
+   "https://timesofindia.indiatimes.com/india/digvijaya-in-ayodhya-demands-full-disclosure-of-ram-temple-donations-since-1990/articleshow/136925255.cms",
    "https://timesofindia.indiatimes.com/city/delhi/cctv-captures-the-moment-out-of-control-dtc-bus-crashes-into-vehicles-stopped-at-red-light-crossing-in-sangam-vihar-leaving-8-dead-and-35-injured/articleshow/136924325.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ben-stokes-named-kolkata-knight-riders-captain-for-ipl-2027-we-can-bring-that-fourth-trophy-to-kolkata/articleshow/136925495.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/fresh-5-4-magnitude-earthquake-strikes-trkiyes-van-province-a-day-after-5-7-tremor/articleshow/136925346.cms",
@@ -2916,17 +2926,7 @@
    "https://timesofindia.indiatimes.com/city/bhopal/25-crore-devotees-expected-for-simhastha-2028-but-ujjain-has-no-air-pollution-action-plan-despite-7-poor-aqi-days-in-december-mp-govt-tells-assembly-no-proposal-for-smog-towers-or-other-measures/articleshow/136893442.cms",
    "https://timesofindia.indiatimes.com/india/winter-session-51-leaders-from-31-parties-attend-all-party-meet-opposition-flags-tribal-unrest-sir-price-rise/articleshow/136891967.cms",
    "https://timesofindia.indiatimes.com/india/low-visibility-at-lucknow-airport-dammam-lucknow-flight-from-saudi-arabia-diverted-to-delhi/articleshow/136894190.cms",
-   "https://timesofindia.indiatimes.com/city/bareilly/up-horror-man-hacks-wife-to-death-with-axe-injures-son-after-row-over-childs-vomiting-dies-by-suicide/articleshow/136893529.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/the-bats-have-changed-mohammed-azharuddin-on-sachin-tendulkar-vaibhav-sooryavanshi-comparison/articleshow/136892629.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-new-jersey-pest-control-owner-whose-business-used-to-shut-every-november-to-march-now-hangs-christmas-lights-to-keep-his-crew-working-all-winter-and-gives-10-of-the-light-money-to-a-local-food-bank/articleshow/136874047.cms",
-   "https://timesofindia.indiatimes.com/world/canada/an-ontario-widower-lost-the-wedding-ring-engraved-with-a-message-from-his-late-wife-while-volunteering-at-his-grandchildrens-school-eight-years-later-a-metal-detectorist-dug-it-from-a-soccer-field-and-tracked-him-down/articleshow/136874361.cms",
-   "https://timesofindia.indiatimes.com/world/us/tom-ricardi-an-87-year-old-former-massachusetts-game-warden-rescued-180-injured-birds-of-prey-this-year-alone-and-since-1969-he-has-raised-22-eagles-from-eggs-to-help-bring-them-back-after-ddt/articleshow/136873384.cms",
-   "https://timesofindia.indiatimes.com/world/europe/pack-your-things-ukraine-city-mayor-urges-families-to-flee-during-christmas-truce/articleshow/136894097.cms",
-   "https://timesofindia.indiatimes.com/india/sick-and-tired-of-men-blaming-women-rahul-gandhi-slams-victim-blaming-over-rape-violence/articleshow/136893597.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/as-american-government-has-proposed-one-sentence-change-in-its-visa-form-that-will-make-thousands-on-h-1b-l-1-o-1-tn-e-visa-lose-their-existing-approvals-there-is-a-us-visa-category-to-which-this-new-rule-does-not-apply/articleshow/136893762.cms",
-   "https://timesofindia.indiatimes.com/india/bjd-pushes-for-parliament-debate-on-tribal-rights-demands-centres-action-on-mahanadi-dispute/articleshow/136893819.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-crude-oil-fii-activity-and-us-data-to-drive-trade-this-week/articleshow/136893697.cms",
-   "https://timesofindia.indiatimes.com/world/europe/4-dead-65-injured-as-russia-unleashes-fresh-strikes-across-7-ukrainian-regions/articleshow/136893251.cms"
+   "https://timesofindia.indiatimes.com/city/bareilly/up-horror-man-hacks-wife-to-death-with-axe-injures-son-after-row-over-childs-vomiting-dies-by-suicide/articleshow/136893529.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/adani-says-it-is-not-currently-pursuing-material-engagement-on-reported-airline-venture-with-indigo-co-founder-rakesh-gangwal/articleshow/136917574.cms",
@@ -6314,6 +6314,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/ed-searches-zee-entertainment-s-registered-office-in-promoter-linked-probe-126122101182_1.html",
    "https://www.business-standard.com/markets/news/higher-pace-of-aircraft-deliveries-to-drive-further-upgrades-for-hal-126122101170_1.html",
    "https://www.business-standard.com/economy/news/centre-seeks-parliament-nod-for-1-10-trillion-additional-spending-in-fy27-126122101153_1.html",
    "https://www.business-standard.com/markets/news/iifl-finance-shares-plunge-12-3-amid-9-292-crore-tax-penalty-concerns-126122101127_1.html",
@@ -6612,8 +6613,7 @@
    "https://www.business-standard.com/world-news/whistleblower-warns-faa-s-ai-tool-could-increase-risk-of-plane-collisions-126121900122_1.html",
    "https://www.business-standard.com/world-news/us-targets-megaspeed-affiliates-in-fresh-crackdown-on-nvidia-chip-exports-126121900121_1.html",
    "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html",
-   "https://www.business-standard.com/world-news/jensen-huang-s-daughter-madison-turns-on-charm-to-rebuild-father-s-status-126121900105_1.html",
-   "https://www.business-standard.com/markets/news/foreign-investors-shift-focus-to-new-india-in-search-of-growth-beyond-ai-126121900104_1.html"
+   "https://www.business-standard.com/world-news/jensen-huang-s-daughter-madison-turns-on-charm-to-rebuild-father-s-status-126121900105_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2052812",
@@ -6687,6 +6687,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/cctv-captures-moment-dtc-bus-ploughs-into-vehicles-killing-8-in-delhis-sangam-vihar-101797860906455.html",
    "https://www.hindustantimes.com/india-news/dtc-crash-puts-spotlight-on-delhis-deadly-bus-accidents-101797854141157.html",
    "https://www.hindustantimes.com/cities/delhi-news/maintenance-must-ensure-wife-retains-lifestyle-enjoyed-during-marriage-delhi-court-101797849373899.html",
    "https://www.hindustantimes.com/cities/delhi-news/hc-questions-ndmc-over-non-supply-of-water-electricity-to-race-course-mosque-101797848059859.html",
@@ -6731,6 +6732,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/ben-stokes-named-kkr-captain-for-ipl-2027-after-being-acquired-for-inr-14-crore-in-mini-auction-101797862450285.html",
    "https://www.hindustantimes.com/cricket/sa20-dale-steyn-remembers-his-role-in-kavya-maran-buying-sunrisers-eastern-cape-101797859786646.html",
    "https://www.hindustantimes.com/cricket/familiarity-with-durban-super-giants-will-help-says-kane-williamson-101797859693354.html",
    "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-dhruv-jurel-smashes-unbeaten-156-as-up-beat-odisha-101797858957372.html",
@@ -6950,6 +6952,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28331",
    "https://varietyindia.com/?p=28333",
    "https://varietyindia.com/?p=28342",
    "https://varietyindia.com/?p=28327",
@@ -6991,6 +6994,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
