@@ -16,7 +16,6 @@
   {"category": "National", "name": "Hindustan Times (Delhi)", "url": "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml", "checked": false},
   {"category": "National", "name": "ThePrint", "url": "https://theprint.in/feed/", "checked": false, "enabled": false},
   {"category": "Business", "name": "Economic Times (Top Stories)", "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms", "checked": false},
-  {"category": "Business", "name": "Mint (News)", "url": "https://www.livemint.com/rss/news", "checked": false},
   {"category": "Business", "name": "Business Standard (Top Stories)", "url": "https://www.business-standard.com/rss/latest.rss", "checked": false},
   {"category": "Business", "name": "Moneycontrol (Latest)", "url": "https://www.moneycontrol.com/rss/latestnews.xml", "checked": false, "enabled": false},
   {"category": "Sports", "name": "ESPNcricinfo", "url": "https://www.cricinfo.com/rss/content/story/feeds/0.xml", "checked": false},
@@ -26,13 +25,8 @@
   {"category": "Sports", "name": "ESPN", "url": "https://www.espn.com/espn/rss/news", "checked": false, "enabled": false},
   {"category": "Sports", "name": "Sportstar", "url": "https://sportstar.thehindu.com/feeder/default.rss", "checked": false, "only": ["cricket", "BCCI", "IPL", "ICC", "T20", "ODI", "Ranji", "Test series", "Test match", "wicket", "innings", "batter", "bowler", "Team India"]},
   {"category": "Sports", "name": "The Guardian Football", "url": "https://www.theguardian.com/football/rss", "checked": false, "enabled": false},
-  {"category": "Entertainment", "name": "Variety", "url": "https://variety.com/feed/", "checked": false},
-  {"category": "Entertainment", "name": "Deadline", "url": "https://deadline.com/feed/", "checked": false},
-  {"category": "Entertainment", "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/feed/", "checked": false},
-  {"category": "Entertainment", "name": "Bollywood Hungama", "url": "https://www.bollywoodhungama.com/rss/news.xml", "checked": false},
   {"category": "Entertainment", "name": "Times of India (Entertainment)", "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms", "checked": false},
-  {"category": "Entertainment", "name": "The Hindu (Movies)", "url": "https://www.thehindu.com/entertainment/movies/feeder/default.rss", "checked": false},
-  {"category": "Entertainment", "name": "123telugu (Tollywood)", "url": "https://www.123telugu.com/feed", "checked": false},
-  {"category": "Official", "name": "RBI Press Releases", "url": "https://www.rbi.org.in/pressreleases_rss.xml", "checked": true},
-  {"category": "Official", "name": "SEBI", "url": "https://www.sebi.gov.in/sebirss.xml", "checked": false}
+  {"category": "Entertainment", "name": "Variety India", "url": "https://varietyindia.com/feed/", "checked": true},
+  {"category": "Entertainment", "name": "The Hollywood Reporter India", "url": "https://www.hollywoodreporterindia.com/feed/", "checked": true},
+  {"category": "Entertainment", "name": "The Hindu (Movies)", "url": "https://www.thehindu.com/entertainment/movies/feeder/default.rss", "checked": false}
 ]
