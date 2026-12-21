@@ -1008,6 +1008,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+   "https://www.theguardian.com/us-news/2026/dec/21/clavicular-pleads-not-guilty-charges",
    "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
    "https://www.theguardian.com/uk-news/2026/dec/21/second-challenge-wimbledon-tennis-expansion-dismissed-court-of-appeal",
    "https://www.theguardian.com/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat",
@@ -1305,9 +1307,7 @@
    "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
    "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
    "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-   "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-   "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
-   "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
+   "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
@@ -1420,6 +1420,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "c86368e8-fd64-11f1-9625-2de2289bccbf",
+   "d09690ee-fd64-11f1-9aff-eb39fa3b1884",
+   "3b8022ce-fd62-11f1-8225-db3dff79edc7",
    "6dbc09e4-fd5b-11f1-bfda-ddaf4048f7c8",
    "6f6f4066-fd48-11f1-83cf-cd9104a51362",
    "c188f5b6-fd4f-11f1-a1bf-67316cf2e3e5",
@@ -1716,12 +1719,11 @@
    "00e7d8f6-f7f3-11f1-8380-7b7c6b21e923",
    "d1448ac0-f853-11f1-8872-d9c54504462c",
    "5a31c6de-f83d-11f1-aef5-c311e8d8a6bd",
-   "65473030-f834-11f1-9bf3-39188e6abc13",
-   "4abedd88-f822-11f1-9ee6-a7b88ae82b9c",
-   "c87f90d6-f81e-11f1-a54f-0d4191d3f3a1",
-   "b026a9c0-f819-11f1-8f22-f73c7c9f1bd7"
+   "65473030-f834-11f1-9bf3-39188e6abc13"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71842520",
+   "article-71842496",
    "article-71842252",
    "article-71842367",
    "article-71842141",
@@ -2019,9 +2021,7 @@
    "article-71838470",
    "article-71838377",
    "article-71838409",
-   "article-71838483",
-   "article-71838194",
-   "article-71838507"
+   "article-71838483"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/ahead-of-punjab-polls-political-parties-find-faith-in-pilgrimages-12496006#publisher=newsstand",
@@ -2326,6 +2326,10 @@
    "https://www.ndtv.com/india-news/bombay-high-court-bars-ai-tools-from-cloning-singer-shreya-ghoshals-voice-its-her-livelihood-12483750#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/bsf-shares-evidence-countering-pakistan-s-claims-over-punjab-border-incident-hands-over-intruder-s-body-to-pak-rangers-101797872192042.html",
+   "https://www.hindustantimes.com/india-news/neet-aspirant-19-dies-at-pmch-after-alleged-suicide-attempt-at-home-in-patna-say-police-101797854370604.html",
+   "https://www.hindustantimes.com/india-news/foreigners-oci-cardholders-barred-from-participating-in-protests-as-centre-tweaks-immigration-rules-101797873706306.html",
+   "https://www.hindustantimes.com/india-news/gurugram-consumer-commission-orders-developer-to-pay-9-per-cent-interest-for-delay-in-commercial-units-refund-101797869980459.html",
    "https://www.hindustantimes.com/india-news/kunal-kamra-will-face-consequences-if-he-makes-irresponsible-remark-about-eknath-shinde-shiv-sena-101797871625135.html",
    "https://www.hindustantimes.com/india-news/dtc-bus-crash-sangam-vihar-delhi-police-preliminary-probe-indicates-speeding-by-driver-sanjay-101797870655917.html",
    "https://www.hindustantimes.com/india-news/delhis-sunder-nursery-says-stopped-entry-to-park-early-as-a-precaution-amid-overcrowding-at-event-urdu-academy-101797864851373.html",
@@ -2621,13 +2625,15 @@
    "https://www.hindustantimes.com/india-news/amit-shah-meets-ncp-sp-chief-sharad-pawar-at-his-silver-oak-residence-101797595998491.html",
    "https://www.hindustantimes.com/india-news/omar-abdullah-alleges-bjp-plot-to-destabilise-j-k-govt-gets-will-take-us-5-mins-retort-101797595461861.html",
    "https://www.hindustantimes.com/india-news/entitled-to-passport-with-only-mother-s-name-saurav-das-tells-hc-amid-look-out-circular-court-seeks-police-response-101797593136720.html",
-   "https://www.hindustantimes.com/india-news/initial-green-fuel-blend-may-lift-airfares-by-0-8-says-naidu-air-india-flies-saf-to-london-101797592164856.html",
-   "https://www.hindustantimes.com/india-news/rss-chief-mohan-bhagwat-asks-hindus-to-be-powerful-organised-confident-in-civilisational-identity-101797591803567.html",
-   "https://www.hindustantimes.com/india-news/firing-outside-ekta-kapoors-balaji-telefilms-office-accused-who-did-recce-remanded-in-police-custody-till-dec-21-101797590392314.html",
-   "https://www.hindustantimes.com/india-news/govt-promises-crackdown-on-illegal-constructions-across-mumbai-s-mangrove-revenue-bmc-land-101797589223730.html",
-   "https://www.hindustantimes.com/india-news/cab-driver-stabbed-multiple-times-over-fare-in-delhis-bawana-6-boys-held-101797588818649.html"
+   "https://www.hindustantimes.com/india-news/initial-green-fuel-blend-may-lift-airfares-by-0-8-says-naidu-air-india-flies-saf-to-london-101797592164856.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/lucknow/hit-me-with-shoes-and-threatened-to-kill-up-woman-journalist-assaulted-by-fellow-social-media-worker-inside-siddharthnagar-tehsil/articleshow/136929964.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/hubris-or-arrogance-harry-brook-told-to-use-common-sense-after-village-green-slogs-against-sa/articleshow/136929220.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-arizona-man-was-awarded-the-family-house-in-his-divorce-while-his-wife-got-a-timeshare-valued-at-265000-records-revealed-more-than-124000-in-debt-on-it-and-judges-upheld-giving-her-the-house-instead/articleshow/136929492.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-los-angeles-woman-bought-a-1-2-million-home-in-2006-and-later-found-a-foreclosure-notice-on-her-door-after-four-trials-judges-cut-her-3-million-punitive-award-to-500000-but-ordered-a-new-trial-over-ownership/articleshow/136928614.cms",
+   "https://timesofindia.indiatimes.com/world/us/mark-zuckerbergs-wife-priscilla-chan-was-bullied-so-badly-in-seventh-grade-that-she-spent-lunchtime-hiding-in-a-bathroom-robotics-and-tennis-later-helped-her-find-a-sense-of-belonging/articleshow/136912474.cms",
+   "https://timesofindia.indiatimes.com/world/us/cindy-crawfords-son-presley-gerber-bought-a-hollywood-hills-home-for-3-4-million-in-2023-three-months-after-his-death-at-27-the-luxury-property-listed-for-3-6-million-has-found-a-buyer/articleshow/136929105.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/once-my-childhood-inspiration-sri-lanka-star-pavan-rathnayake-shares-special-moment-with-virat-kohli/articleshow/136929927.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/as-tech-layoffs-cross-165000-nvidia-oracle-anthropic-openai-google-amazon-and-microsoft-are-hiring-for-three-roles/articleshow/136928539.cms",
    "https://timesofindia.indiatimes.com/world/europe/why-did-iceland-police-shoot-dead-polar-bear-and-her-cub-after-rare-sighting/articleshow/136929795.cms",
@@ -2921,13 +2927,7 @@
    "https://timesofindia.indiatimes.com/india/three-month-congress-mamata-banerjees-brother-opens-kaka-tea-stall-near-her-kalighat-residence-targets-nephew/articleshow/136896473.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/targeted-assassination-iranian-tech-expert-driver-killed-in-car-blast-near-tehran/articleshow/136897696.cms",
    "https://timesofindia.indiatimes.com/city/thane/thane-loses-nearly-40-of-trees-affected-by-infrastructure-projects-in-five-years-with-3586-felled-as-highways-metro-corridors-and-road-upgrades-make-way-for-urban-development/articleshow/136894208.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/expel-american-ambassador-over-70000-protest-in-lebanons-beirut-in-hezbollahs-biggest-anti-government-rally/articleshow/136897215.cms",
-   "https://timesofindia.indiatimes.com/world/us/trumps-24-karat-gold-coins-sell-for-7-6-million-at-auction-just-47-pieces-featuring-the-us-president-fetch-nearly-80-times-their-combined-face-value/articleshow/136891036.cms",
-   "https://timesofindia.indiatimes.com/india/sonia-gandhi-voter-list-row-delhi-police-seeks-legal-advice-before-filing-report-in-court/articleshow/136896953.cms",
-   "https://timesofindia.indiatimes.com/world/us/two-brothers-bought-147-acres-of-adirondack-forest-in-new-york-in-1973-and-53-years-later-alvin-and-richard-figiel-have-made-sure-it-can-never-be-developed-protecting-land-used-by-black-bears-moose-and-bobcats/articleshow/136873315.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/a-letter-hidden-in-a-polish-archive-sheds-new-light-on-bonnie-prince-charlies-life-after-culloden-the-1759-correspondence-suggests-an-unrecorded-journey-to-russia-in-search-of-support-for-another-attempt-to-reclaim-the-british-throne/articleshow/136851558.cms",
-   "https://timesofindia.indiatimes.com/science/archaeology/a-nomad-in-current-day-kazakhstan-was-buried-with-chinese-silk-2400-years-ago-centuries-before-the-silk-road-officially-opened/articleshow/136849537.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-is-very-impressed-says-that-i-have-been-building-and-using-pcs-for-more-than-45-years-for-years-we-have-had-to-learn-how-to-use-computer-now-just-talk-to-your-pc-and-tell-it-/articleshow/136896595.cms"
+   "https://timesofindia.indiatimes.com/world/middle-east/expel-american-ambassador-over-70000-protest-in-lebanons-beirut-in-hezbollahs-biggest-anti-government-rally/articleshow/136897215.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms",
@@ -6315,6 +6315,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38-126122101081_1.html",
+   "https://www.business-standard.com/content/specials/inside-a-holistic-hair-care-kit-what-it-contains-what-it-treats-and-what-it-costs-126121800229_1.html",
    "https://www.business-standard.com/india-news/datanomics-lok-sabha-to-expand-amid-declining-parliamentary-performance-126122100722_1.html",
    "https://www.business-standard.com/markets/news/cbi-books-suspended-sebi-official-two-others-over-multi-crore-bribery-126122100608_1.html",
    "https://www.business-standard.com/markets/news/fmcg-sector-loses-its-defensive-edge-as-volumes-valuations-slide-126122101424_1.html",
@@ -6612,9 +6614,7 @@
    "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html",
    "https://www.business-standard.com/world-news/china-s-wang-yi-seeks-global-safeguards-against-unchecked-ai-development-126121900615_1.html",
    "https://www.business-standard.com/india-news/sjm-welcomes-three-trade-pacts-urges-govt-not-to-yield-to-us-pressure-126121900558_1.html",
-   "https://www.business-standard.com/india-news/bengal-coal-mine-blast-3-more-accused-surrender-total-arrests-rise-to-six-126121900548_1.html",
-   "https://www.business-standard.com/india-news/bengal-limits-cataract-surgeries-under-ayushman-bharat-to-govt-hospitals-126121900507_1.html",
-   "https://www.business-standard.com/india-news/priyanka-calls-case-over-sonia-s-voter-list-entry-completely-political-126121900529_1.html"
+   "https://www.business-standard.com/india-news/bengal-coal-mine-blast-3-more-accused-surrender-total-arrests-rise-to-six-126121900548_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2052834",
@@ -6663,6 +6663,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-bus-tragedy-dtc-electric-bus-clocked-at-60kmph-before-ploughing-into-vehicles-at-sangam-vihar-driver-arrested/articleshow/136930428.cms",
    "https://timesofindia.indiatimes.com/city/delhi/after-sc-order-new-panel-to-oversee-citys-heritage-sites/articleshow/136929354.cms",
    "https://timesofindia.indiatimes.com/city/delhi/instant-acceleration-blind-spots-make-e-buses-a-safety-challenge-flag-experts/articleshow/136929362.cms",
    "https://timesofindia.indiatimes.com/city/delhi/standing-committee-approves-projects-in-ridge-area-impacting-over-60-trees/articleshow/136929369.cms",
