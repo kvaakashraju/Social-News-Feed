@@ -8,7 +8,7 @@
   {"category": "International", "name": "France 24", "url": "https://www.france24.com/en/rss", "checked": false},
   {"category": "International", "name": "Dawn (Pakistan)", "url": "https://www.dawn.com/feeds/home", "checked": false},
   {"category": "National", "name": "The Hindu (National)", "url": "https://www.thehindu.com/news/national/feeder/default.rss", "checked": false},
-  {"category": "National", "name": "Indian Express (India)", "url": "https://indianexpress.com/feed/", "checked": false},
+  {"category": "National", "name": "Indian Express (India)", "url": "https://indianexpress.com/feed/", "checked": false, "enabled": false},
   {"category": "National", "name": "NDTV Top Stories", "url": "https://feeds.feedburner.com/ndtvnews-top-stories", "checked": false},
   {"category": "National", "name": "Hindustan Times (India)", "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml", "checked": false},
   {"category": "National", "name": "Times of India (Top Stories)", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "checked": false},
