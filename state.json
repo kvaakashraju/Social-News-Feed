@@ -303,6 +303,7 @@
    "https://www.aljazeera.com/?t=1797533606"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/videos/ckn887pp9090o#2",
    "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko#1",
    "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo#1",
    "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
@@ -601,10 +602,11 @@
    "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#0",
    "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#1",
    "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o#1",
-   "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#0",
-   "https://www.bbc.co.uk/news/articles/c6p9d30727jro#0"
+   "https://www.bbc.co.uk/news/articles/cmwy0zje01glo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-policies/a-80270065?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-resistance-is-mounting-against-the-shift-to-the-right/a-80270065?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/cop-deadlock-prompts-calls-for-a-reset-of-climate-diplomacy/a-80020494?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ai-dispute-divides-germany-s-dubbing-industry/a-80004381?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/rembrandt-s-the-night-watch-is-more-alive-than-you-d-expect/a-79972540?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/rule-breaking-is-contagious-and-good-examples-barely-help/a-79980025?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-midterms-in-charts-democrats-win-republicans-take-last-two-seats/a-79841886?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/rembrandt-s-the-night-watch-is-more-alive-than-you-d-expect/a-79972540?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169036",
@@ -1721,6 +1721,10 @@
    "05d0d3cc-f7df-11f1-9199-ffefa5774de3"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71841143",
+   "article-71841119",
+   "article-71841086",
+   "article-71841004",
    "article-71841101",
    "article-71841018",
    "article-71840636",
@@ -2016,11 +2020,7 @@
    "article-71836031",
    "article-71836014",
    "article-71835849",
-   "article-71835717",
-   "article-71835968",
-   "article-71836132",
-   "article-71836057",
-   "article-71835917"
+   "article-71835717"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/friendly-fights-symbol-swap-likely-as-congress-samajwadi-alliance-may-revive-old-seat-formula-in-up-12494494#publisher=newsstand",
@@ -2627,6 +2627,11 @@
    "https://www.hindustantimes.com/india-news/india-all-out-to-nab-every-fugitive-amit-shah-after-deportation-of-jahnvi-malik-kunal-mahajan-in-rohtak-dhaba-shootout-101797580187112.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/rammed-into-everything-that-came-in-its-way-father-searches-for-missing-son-with-photograph-as-crushed-vehicles-and-bloodied-road-paint-grim-picture-at-sangam-vihar-dtc-bus-crash-site/articleshow/136922239.cms",
+   "https://timesofindia.indiatimes.com/india/a-superstars-rise-a-veterans-exit-and-friendships-gone-sour-the-political-plot-twists-of-2026/articleshow/136918894.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-california-father-left-his-son-50000-a-year-for-life-and-earmarked-his-remaining-assets-for-a-family-scholarship-fund-the-son-went-to-court-seeking-the-rest-of-the-inheritance-but-appeal-judges-rejected-his-claim/articleshow/136921726.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-arrived-in-the-us-at-24-with-just-80-harvard-psychologist-mahzarin-banaji-helped-create-a-test-taken-by-over-40-million-people-and-has-now-been-named-winner-of-a-100000-award/articleshow/136921923.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/two-female-gorillas-at-a-seattle-zoo-gave-birth-to-baby-boys-in-2026-the-mothers-ended-up-swapping-their-newborns-and-raising-each-others-babies/articleshow/136853961.cms",
    "https://timesofindia.indiatimes.com/etimes/trending/florence-pugh-zendaya-the-other-fantastic-5-stars-who-defined-hollywoods-2026-b-o-success/articleshow/136916948.cms",
    "https://timesofindia.indiatimes.com/defence/news/13-new-surface-vessels-in-2026-indian-navys-march-towards-a-230-ship-force/articleshow/136921511.cms",
    "https://timesofindia.indiatimes.com/sports/international-sports/former-kentucky-state-wrestling-champion-naomi-santiago-dies-at-20-following-tragic-car-crash-in-miami/articleshow/136919143.cms",
@@ -2921,14 +2926,11 @@
    "https://timesofindia.indiatimes.com/world/us/an-alabama-mother-who-cannot-see-deeded-the-land-where-she-raised-four-children-to-the-great-granddaughter-she-adopted-at-age-5-two-of-her-sons-sued-alleging-undue-influence-and-appeals-judges-upheld-the-gift/articleshow/136877621.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/when-google-co-founder-sergey-brin-found-gemini-banned-for-internal-coding-he-had-a-big-fight-and-turned-to-ceo-sundar-pichai-and-told-him-you-need-to-/articleshow/136892024.cms",
    "https://timesofindia.indiatimes.com/world/us/meet-jaiden-craig-the-alabama-student-experiencing-homelessness-who-earned-a-4-5-gpa-and-scored-33/36-on-the-act-how-he-secured-a-four-year-scholarship-to-harvard/articleshow/136871022.cms",
-   "https://timesofindia.indiatimes.com/world/us/mississippi-farmer-sledge-taylor-first-planted-cover-crops-on-100-acres-in-1979-and-47-years-later-his-familys-panola-county-farm-has-won-the-states-leopold-conservation-award-and-10000/articleshow/136873710.cms",
-   "https://timesofindia.indiatimes.com/real-estate/news/beach-boys-co-founder-brian-wilson-paid-3-5-million-for-a-beverly-hills-hilltop-home-in-1999-and-kept-it-for-the-rest-of-his-life-his-family-has-now-listed-the-0-81-acre-estate-for-11-35-million/articleshow/136878706.cms",
-   "https://timesofindia.indiatimes.com/world/pakistan/balochistan-faces-education-crisis-as-nearly-69-children-remain-out-of-school/articleshow/136892433.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/iran-bans-gta-vi-over-violence-sexual-content/articleshow/136892221.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/california-becomes-first-us-state-to-announce-ban-on-popular-kitchen-accessory-made-with-engineered-stone-australia-did-it-in-2024-as-fears-grow-of-/articleshow/136892030.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/thousands-of-indian-tech-professionals-return-from-us-amid-h-1b-visa-uncertainty/articleshow/136892142.cms"
+   "https://timesofindia.indiatimes.com/world/us/mississippi-farmer-sledge-taylor-first-planted-cover-crops-on-100-acres-in-1979-and-47-years-later-his-familys-panola-county-farm-has-won-the-states-leopold-conservation-award-and-10000/articleshow/136873710.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/save/aadhaar-update-update-your-email-id-through-aadhaar-app-for-free-till-december-31-2026-follow-these-5-steps/articleshow/136922479.cms",
+   "https://economictimes.indiatimes.com/wealth/borrow/will-lenders-auction-your-gold-jewellery-as-gold-prices-have-fallen-know-why-fm-urged-lenders-to-give-borrowers-more-time/articleshow/136921797.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/office-realty-leasing-rises-30-on-track-to-beat-last-year-high/articleshow/71641557.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-intensifies-crackdown-on-hasinas-awami-league-as-unrest-spreads-army-officers-granted-magisterial-powers/articleshow/136920532.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/from-1-to-21-a-barrel-indias-oil-cos-may-see-a-sharp-profit-revival-in-fy28/articleshow/136920397.cms",
@@ -3226,9 +3228,7 @@
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-says-two-japan-chip-materials-companies-committed-to-investing-in-india-govt-to-call-meta-on-restrictive-policy/articleshow/136862453.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/amit-shah-meets-sharad-pawar-as-congree-ncpsp-ties-hit-new-low/articleshow/136862082.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/us-navy-security-specialists-arrested-in-1-million-cash-for-clearance-scheme-that-helped-1000-people-obtain-classified-government-jobs/articleshow/136862236.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/review-welfare-denial-to-sir-deleted-voters-supreme-court-tells-west-bengal-government/articleshow/136862073.cms",
-   "https://economictimes.indiatimes.com/news/india/ancient-indian-wisdom-on-trust-reciprocity-and-the-art-of-giving/articleshow/136862256.cms",
-   "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/shriram-properties-plans-to-add-20-million-sq-ft-projects-in-three-years-mumbai-flats/articleshow/136861922.cms"
+   "https://economictimes.indiatimes.com/news/politics-and-nation/review-welfare-denial-to-sir-deleted-voters-supreme-court-tells-west-bengal-government/articleshow/136862073.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4154,6 +4154,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71841130",
+   "article-71841179",
    "article-71841160",
    "article-71841109",
    "article-71840962",
@@ -4451,9 +4453,7 @@
    "article-71823829",
    "article-71823698",
    "article-71823604",
-   "article-71823524",
-   "article-71823545",
-   "article-71823529"
+   "article-71823524"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6314,6 +6314,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/education/news/rrb-ntpc-graduate-admit-card-2026-released-at-rrb-digialm-com-know-more-nc-126122100899_1.html",
+   "https://www.business-standard.com/economy/news/trade-deals-with-us-canada-eu-open-access-to-60-trn-market-piyush-goyal-126122100906_1.html",
    "https://www.business-standard.com/companies/news/gwalior-telecom-manufacturing-zone-to-begin-production-in-h1-2028-scindia-126122100884_1.html",
    "https://www.business-standard.com/finance/news/rbi-monitoring-nbfcs-gold-loan-portfolios-amid-surge-in-margin-calls-fm-126122100866_1.html",
    "https://www.business-standard.com/companies/news/india-ordered-106-8-million-biryanis-on-swiggy-in-2026-shows-report-126122100862_1.html",
@@ -6611,9 +6613,7 @@
    "https://www.business-standard.com/world-news/serbia-factory-accident-death-toll-rises-to-16-48-rescued-from-rubble-126121900054_1.html",
    "https://www.business-standard.com/companies/news/apar-industries-to-invest-31-million-in-us-facility-create-280-jobs-126121900055_1.html",
    "https://www.business-standard.com/companies/news/us-sanctions-two-indian-companies-three-executives-over-iran-oil-trade-126121900060_1.html",
-   "https://www.business-standard.com/economy/news/us-sanctions-firms-in-india-china-uae-and-pakistan-over-iranian-oil-trade-126121900066_1.html",
-   "https://www.business-standard.com/india-news/ajit-pawar-s-death-case-rohit-pawar-seeks-fir-questions-delay-in-probe-126121900067_1.html",
-   "https://www.business-standard.com/companies/news/lentra-plans-ai-platform-for-banks-eyes-expansion-into-overseas-markets-126121801499_1.html"
+   "https://www.business-standard.com/economy/news/us-sanctions-firms-in-india-china-uae-and-pakistan-over-iranian-oil-trade-126121900066_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2052796",
@@ -6654,6 +6654,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/rammed-into-everything-that-came-in-its-way-father-searches-for-missing-son-with-photograph-as-crushed-vehicles-and-bloodied-road-paint-grim-picture-at-sangam-vihar-dtc-bus-crash-site/articleshow/136922239.cms",
    "https://timesofindia.indiatimes.com/city/delhi/no-room-to-breathe-life-in-shadow-of-towering-garbage-dumps/articleshow/136921389.cms",
    "https://timesofindia.indiatimes.com/city/delhi/kofta-tempered-with-anger-management-secret-behind-old-delhis-breakfast-legend/articleshow/136919589.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-rs-1499-pair-of-shoes-a-rs-6-bag-and-a-three-year-fight-delhi-shopper-gets-rs-10000-as-consumer-commission-directs-bata-to-ensure-all-its-stores-and-dealers-follow-the-national-commissions-carry-bag-rules/articleshow/136919670.cms",
@@ -6681,6 +6682,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/dtc-crash-puts-spotlight-on-delhis-deadly-bus-accidents-101797854141157.html",
    "https://www.hindustantimes.com/cities/delhi-news/maintenance-must-ensure-wife-retains-lifestyle-enjoyed-during-marriage-delhi-court-101797849373899.html",
    "https://www.hindustantimes.com/cities/delhi-news/hc-questions-ndmc-over-non-supply-of-water-electricity-to-race-course-mosque-101797848059859.html",
    "https://www.hindustantimes.com/cities/delhi-news/5-held-1-kg-heroin-seized-as-delhi-police-busted-3-inter-state-drug-networks-from-may-to-july-101797847868207.html",
@@ -6788,6 +6790,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/slow-horses-star-sir-jonathan-pryce-opens-up-about-caring-for-someone-with-dementia-and-how-things-need-to-change-we-have-to-find-a-way-of-living-with-dementia/articleshow/136918480.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tujhe-meri-kasam-actor-raja-bherwani-dies-at-55-due-to-cardiac-arrest-a-day-after-attending-sohail-khans-birthday-party/articleshow/136921805.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/rashmika-mandanna-attends-mysaa-trailer-launch-despite-injury-fans-praise-her-dedication-and-wish-her-speedy-recovery/articleshow/136921270.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/anil-kapoor-misses-nana-patekar-pens-emotional-note-as-welcome-completes-19-years-miss-you-today-and-everyday/articleshow/136920805.cms",
