@@ -42,3 +42,10 @@ Edit `feeds.json` on GitHub (pencil icon). Each entry has a category, a name and
 - If too much arrives, lower `MAX_PER_FEED` or `MAX_PER_RUN` in `notify.py`, or switch off the busiest feeds.
 - To test on your own computer without Telegram: `python notify.py --print-only`.
 - Check each publisher's terms before reposting their headlines or text on Outlook's accounts. Alerts tell you what to look at. They are not permission to republish.
+
+## Topic tags and the cricket filter
+Alerts carry the category tag plus topic tags, for example `#National #Delhi` or `#International #China #War`. The rules are in `topics.json`. Each rule has a tag, the categories it applies to, and keywords. A keyword matches whole words in the headline only. Short capitalised words such as US and ICC match only in capitals. Matching is rough, so expect an occasional miss or wrong tag.
+
+- To change what a tag looks for, edit its `keywords` list. The `BigStars` and `Tollywood` lists are starting points and need names added or removed over time.
+- A feed can have `"only": ["cricket", "IPL", ...]` in `feeds.json`. The bot then sends only stories whose headline or summary contains one of those words. Sportstar uses this to keep cricket only.
+- Switched off in this setup: Moneycontrol, BBC Sport and The Guardian Football.

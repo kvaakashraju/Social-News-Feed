@@ -1,0 +1,28 @@
+[
+  {"tag": "Breaking", "categories": ["National", "International"],
+   "keywords": ["breaking", "live updates"]},
+
+  {"tag": "Delhi", "categories": ["National"],
+   "keywords": ["Delhi", "Noida", "Ghaziabad", "Gurugram", "NCR"]},
+
+  {"tag": "China", "categories": ["International"],
+   "keywords": ["China", "Chinese", "Beijing", "Xi Jinping", "Taiwan"]},
+
+  {"tag": "US", "categories": ["International"],
+   "keywords": ["US", "U.S.", "America", "American", "Trump", "White House", "Pentagon", "Washington"]},
+
+  {"tag": "War", "categories": ["International"],
+   "keywords": ["war", "ceasefire", "missile", "airstrike", "air strike", "Gaza", "Ukraine", "Hamas", "Hezbollah", "Israel", "Iran", "Russia"]},
+
+  {"tag": "Neighbours", "categories": ["International"],
+   "keywords": ["Pakistan", "Bangladesh", "Nepal", "Sri Lanka", "Bhutan", "Myanmar", "Afghanistan", "Maldives", "Islamabad", "Dhaka", "Kathmandu", "Colombo", "Kabul", "Taliban"]},
+
+  {"tag": "BigStars", "categories": ["Entertainment"],
+   "keywords": ["Shah Rukh Khan", "Salman Khan", "Aamir Khan", "Amitabh Bachchan", "Akshay Kumar", "Hrithik Roshan", "Ranbir Kapoor", "Deepika Padukone", "Alia Bhatt", "Ranveer Singh", "Priyanka Chopra", "Katrina Kaif", "Ajay Devgn", "Rajinikanth", "Kamal Haasan"]},
+
+  {"tag": "Tollywood", "categories": ["Entertainment"],
+   "keywords": ["Tollywood", "Telugu", "Prabhas", "Allu Arjun", "Mahesh Babu", "Ram Charan", "Jr NTR", "Chiranjeevi", "Pawan Kalyan", "Rajamouli", "Pushpa", "Vijay Deverakonda"]},
+
+  {"tag": "Review", "categories": ["Entertainment"],
+   "keywords": ["review"]}
+]

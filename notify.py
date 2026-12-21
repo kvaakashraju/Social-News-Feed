@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 FEEDS_FILE = Path(os.environ.get("FEEDS_FILE", ROOT / "feeds.json"))
 STATE_FILE = Path(os.environ.get("STATE_FILE", ROOT / "state.json"))
+TOPICS_FILE = Path(os.environ.get("TOPICS_FILE", ROOT / "topics.json"))
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 PRINT_ONLY = "--print-only" in sys.argv
@@ -37,6 +38,28 @@ def clean(text, limit=300):
     text = html.unescape(re.sub(r"<[^>]+>", " ", text or ""))
     text = re.sub(r"\s+", " ", text).strip()
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
+
+
+def compile_kw(kw):
+    """Whole-word, plural-tolerant matcher. Short all-capital words (US, ICC, NCR)
+    only match in capitals, so 'us' in ordinary text is not read as the US."""
+    exact = kw.isupper() and len(re.sub(r"[^A-Za-z]", "", kw)) <= 3
+    return re.compile(r"(?<!\w)" + re.escape(kw) + r"(?:s|es)?(?!\w)", 0 if exact else re.I)
+
+
+def load_topics():
+    """topics.json: [{"tag": "Delhi", "categories": ["National"], "keywords": [...]}]"""
+    try:
+        rules = json.loads(TOPICS_FILE.read_text())
+    except FileNotFoundError:
+        return []
+    return [(r["tag"], set(r.get("categories", [])), [compile_kw(k) for k in r["keywords"]]) for r in rules]
+
+
+def tags_for(title, category, topics):
+    """Topic tags for a headline. Headline only, so passing mentions do not tag a story."""
+    return [tag for tag, cats, pats in topics
+            if (not cats or category in cats) and any(p.search(title) for p in pats)]
 
 
 def child_text(el, names):
@@ -72,7 +95,8 @@ def parse(data):
             link = entry_link(el)
             key = child_text(el, ("guid", "id")) or link or title
             if key and (title or link):
-                items.append({"key": key, "title": title or link, "link": link})
+                desc = clean(child_text(el, ("description", "summary")), 600)
+                items.append({"key": key, "title": title or link, "link": link, "desc": desc})
     return items
 
 
@@ -120,6 +144,7 @@ def main():
         sys.exit("Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID (or use --print-only).")
 
     feeds = json.loads(FEEDS_FILE.read_text())
+    topics = load_topics()
     state = load_state()
     sent_total = 0
     newly_seeded, working, failing, warnings = [], 0, [], []
@@ -151,15 +176,26 @@ def main():
 
         seen_set = set(seen)
         fresh = [i for i in reversed(items) if i["key"] not in seen_set]   # oldest first
+        only = [compile_kw(k) for k in feed.get("only", [])]
+        if only:                               # keep only stories matching the feed's "only" words
+            keep = []
+            for i in fresh:
+                if any(p.search(i["title"] + " " + i["desc"]) for p in only):
+                    keep.append(i)
+                else:
+                    seen.insert(0, i["key"])   # skipped for good, not re-checked next run
+            fresh = keep
         if len(fresh) > MAX_PER_FEED:          # flood guard: skip the older ones silently
             for i in fresh[:-MAX_PER_FEED]:
                 seen.insert(0, i["key"])
             fresh = fresh[-MAX_PER_FEED:]
-        tag = re.sub(r"[^A-Za-z0-9]", "", cat)
+        cat_tag = re.sub(r"[^A-Za-z0-9]", "", cat)
         for i in fresh:
             if sent_total >= MAX_PER_RUN:
                 break                          # left unseen, sent on a later run
-            msg = f"#{tag} | {name}\n{i['title']}\n{i['link']}".strip()
+            tags = [cat_tag] + tags_for(i["title"], cat, topics)
+            head = " ".join("#" + t for t in tags)
+            msg = f"{head} | {name}\n{i['title']}\n{i['link']}".strip()
             if send(msg):
                 seen.insert(0, i["key"])
                 sent_total += 1
