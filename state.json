@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-women-s-handball-is-on-a-run-but-lack-vital-league-structures/a-80270441?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-man-receiving-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/ai-goes-from-math-dunce-to-genius/a-80067691?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/freigang-banned-germany-star-to-miss-2027-world-cup/a-80063930?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169036",
@@ -1007,6 +1007,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
    "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
    "https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-rape-husband-impact-statement",
    "https://www.theguardian.com/uk-news/2026/dec/21/asylum-seeker-no-choice-inaccessible-home-office-accommodation",
@@ -1305,8 +1306,7 @@
    "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
    "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
    "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
-   "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-   "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms"
+   "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
@@ -1721,6 +1721,13 @@
    "dddc00ba-f803-11f1-b8f5-2d1c67aa3258"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71841816",
+   "article-71842120",
+   "article-71842004",
+   "article-71841700",
+   "article-71841539",
+   "article-71842083",
+   "article-71842116",
    "article-71841923",
    "article-71841919",
    "article-71842108",
@@ -2013,14 +2020,7 @@
    "article-71838034",
    "article-71838111",
    "article-71837868",
-   "article-71838049",
-   "article-71838107",
-   "article-71838006",
-   "article-71838139",
-   "article-71837813",
-   "article-71837942",
-   "article-71837881",
-   "article-71838110"
+   "article-71838049"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/egyptian-archaeologists-find-sarcophagi-linked-to-prince-who-restored-ancient-monuments-12495229#publisher=newsstand",
@@ -2325,6 +2325,9 @@
    "https://www.ndtv.com/world-news/14-women-children-drown-after-boat-overturns-off-italys-lampedusa-island-12483140#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/no-christmas-eve-holiday-for-mps-as-govt-cites-eight-bills-on-parliament-agenda-101797866000400.html",
+   "https://www.hindustantimes.com/india-news/gurugram-fire-tragedy-neighbour-recalls-woman-s-final-moments-as-she-falls-from-balcony-of-burning-flat-101797858945375.html",
+   "https://www.hindustantimes.com/india-news/class-12-student-returning-from-exam-woman-headed-to-party-with-kids-the-lives-lost-in-dtc-bus-crash-101797861047121.html",
    "https://www.hindustantimes.com/india-news/rahul-gandhi-accuses-pm-of-being-compromised-before-us-reiterates-5-questions-on-trade-deal-101797863826423.html",
    "https://www.hindustantimes.com/india-news/telangana-cancels-registrations-of-6-fertility-centres-over-illegal-oocyte-collection-racket-101797865220388.html",
    "https://www.hindustantimes.com/india-news/thar-owner-slaps-e-rickshaw-driver-multiple-times-after-argument-in-noida-arrested-after-video-goes-viral-101797857854975.html",
@@ -2621,12 +2624,15 @@
    "https://www.hindustantimes.com/india-news/construction-cost-of-sivok-rangpo-rail-link-rises-from-rs-1-339-cr-to-rs-17-124-cr-in-18-years-101797587990362.html",
    "https://www.hindustantimes.com/india-news/no-duty-concessions-given-on-dairy-gm-food-maize-piyush-goyal-refutes-rahul-gandhis-claims-on-agricultural-imports-101797585994223.html",
    "https://www.hindustantimes.com/india-news/singapore-flagged-tanker-with-15-indian-seafarers-attacked-in-strait-of-hormuz-all-crew-safe-sonowal-101797585639407.html",
-   "https://www.hindustantimes.com/india-news/india-canada-will-soon-work-on-linking-upi-with-canadian-payment-system-piyush-goyal-101797586273333.html",
-   "https://www.hindustantimes.com/india-news/sc-asks-bengal-govt-to-revisit-orders-denying-welfare-benefits-to-voters-excluded-from-sir-rolls-101797586163631.html",
-   "https://www.hindustantimes.com/india-news/jharkhand-minister-deepak-birua-dies-while-undergoing-treatment-at-mumbai-hospital-says-cm-soren-101797584556236.html",
-   "https://www.hindustantimes.com/india-news/india-us-sign-memorandum-of-arrangement-for-mutual-submarine-rescue-support-cooperation-101797584542923.html"
+   "https://www.hindustantimes.com/india-news/india-canada-will-soon-work-on-linking-upi-with-canadian-payment-system-piyush-goyal-101797586273333.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/boxing/never-lost-hope-nikhat-zareens-golden-comeback-after-knee-surgery/articleshow/136927050.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-may-raise-government-salaries-and-pensions-bill-by-10-20-and-the-fiscal-cost-could-climb-to-1-of-gdp-morgan-stanley-expects-a-consumption-boost-saying-hikes-could-benefit-4-85-million-central-government-employees-and-6-87-million-pensioners/articleshow/136913783.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-woman-buys-rs-85-91-lakh-commercial-property-in-m3m-broadway-waits-nearly-22-months-for-refund-after-allotment-cancellation-consumer-panel-orders-developers-to-pay-9-interest-rs-6-40-lakh-refund-and-rs-1-55-lakh-compensation/articleshow/136923809.cms",
+   "https://timesofindia.indiatimes.com/world/us/raising-canes-founder-todd-graves-was-rejected-by-every-bank-for-his-chicken-only-restaurant-idea-then-worked-at-an-oil-refinery-and-an-alaskan-fishing-boat-before-building-a-billion-dollar-chain/articleshow/136924606.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/conservationists-released-around-7000-zoo-bred-glow-in-the-dark-snails-across-4-french-polynesian-islands-after-decades-of-breeding-work-one-reintroduced-species-has-now-produced-a-wild-born-snail-for-the-first-time-in-over-30-years/articleshow/136924926.cms",
+   "https://timesofindia.indiatimes.com/world/middle-east/watch-boulders-crash-onto-black-sea-coastal-highway-in-turkey-man-runs-to-safety/articleshow/136926355.cms",
    "https://timesofindia.indiatimes.com/india/bsf-hands-over-pakistani-intruders-body-shares-photo-proof-of-weapons-id-to-factcheck-islamabads-claims/articleshow/136926611.cms",
    "https://timesofindia.indiatimes.com/india/nature-to-taunt-mallikarjun-kharge-hits-back-at-pm-modi-over-naraz-fufa-jibe/articleshow/136926500.cms",
    "https://timesofindia.indiatimes.com/city/rajkot/drought-halves-flamingo-numbers-in-kutch/articleshow/136903909.cms",
@@ -2920,13 +2926,7 @@
    "https://timesofindia.indiatimes.com/world/uk/children-made-to-dig-own-graves-pakistani-grooming-gangs-under-scanner-10-things-we-know/articleshow/136895403.cms",
    "https://timesofindia.indiatimes.com/india/chinakuri-mine-blast-2-held-for-damaging-cctv-cameras-as-rescue-teams-recover-35th-body/articleshow/136894780.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/nvidia-ceo-jensen-huang-is-not-on-anthropic-side-on-claude-ban-and-gets-support-from-elon-musk-who-says-that-it-is-a-good-/articleshow/136894988.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms",
-   "https://timesofindia.indiatimes.com/city/kochi/kerala-boy-6-unable-to-walk-after-rare-disease-treatment-stops-after-rs-50l-govt-aid-runs-out-5-other-children-face-similar-families-seek-urgent-support/articleshow/136892963.cms",
-   "https://timesofindia.indiatimes.com/city/bareilly/hit-with-shoes-up-woman-dies-by-suicide-after-in-laws-catch-her-with-lover-and-force-her-to-beat-him/articleshow/136894736.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharma-scripts-history-at-39-achieves-odi-feat-never-managed-by-anyone-before/articleshow/136893935.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-eight-year-old-dairy-cow-had-never-been-allowed-to-raise-her-own-calves-before-arriving-at-a-new-york-sanctuary-within-a-week-she-gave-birth-and-for-the-first-time-she-was-able-to-keep-her-baby/articleshow/136894125.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-chicago-museum-acquired-a-5-5-inch-bronze-sculpture-in-1997-and-later-investigated-its-origins-nearly-three-decades-on-it-has-handed-the-centuries-old-buddhist-figure-to-us-officials-for-return-to-cambodia/articleshow/136894517.cms",
-   "https://timesofindia.indiatimes.com/india/like-jallianwala-bagh-hasina-warns-counter-blow-as-8-die-bangladesh-violence/articleshow/136894701.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/us/why-are-nvda-shares-rising-today-nvidia-stock-rebounds-23-in-six-days-adds-700-billion-in-market-value-how-ai-chip-rentals-could-fuel-its-next-growth-phase/articleshow/136925317.cms",
@@ -3550,6 +3550,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567933.html",
    "https://www.cricinfo.com/ci/content/story/1567924.html",
    "https://www.cricinfo.com/ci/content/story/1567921.html",
    "https://www.cricinfo.com/ci/content/story/1567920.html",
@@ -3848,8 +3849,7 @@
    "https://www.cricinfo.com/ci/content/story/1565467.html",
    "https://www.cricinfo.com/ci/content/story/1565426.html",
    "https://www.cricinfo.com/ci/content/story/1565393.html",
-   "https://www.cricinfo.com/ci/content/story/1565380.html",
-   "https://www.cricinfo.com/ci/content/story/1565313.html"
+   "https://www.cricinfo.com/ci/content/story/1565380.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -6734,6 +6734,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/for-shreyas-iyer-a-t20-opportunity-to-make-an-odi-point-101797866383034.html",
    "https://www.hindustantimes.com/cricket/ben-stokes-named-kkr-captain-for-ipl-2027-after-being-acquired-for-inr-14-crore-in-mini-auction-101797862450285.html",
    "https://www.hindustantimes.com/cricket/sa20-dale-steyn-remembers-his-role-in-kavya-maran-buying-sunrisers-eastern-cape-101797859786646.html",
    "https://www.hindustantimes.com/cricket/familiarity-with-durban-super-giants-will-help-says-kane-williamson-101797859693354.html",
@@ -7000,7 +7001,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5,
-  "https://www.hollywoodreporterindia.com/feed/": 3
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
+  "https://www.hollywoodreporterindia.com/feed/": 4
  }
 }
