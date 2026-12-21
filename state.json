@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797828274",
+   "https://www.aljazeera.com/?t=1797821155",
    "https://www.aljazeera.com/?t=1797821465",
    "https://www.aljazeera.com/?t=1797822551",
    "https://www.aljazeera.com/?t=1797816556",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797516983",
    "https://www.aljazeera.com/?t=1797517528",
    "https://www.aljazeera.com/?t=1797510885",
-   "https://www.aljazeera.com/?t=1797508117",
-   "https://www.aljazeera.com/?t=1797514986",
-   "https://www.aljazeera.com/?t=1797510869"
+   "https://www.aljazeera.com/?t=1797508117"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#0",
@@ -1717,6 +1717,7 @@
    "053c9910-f7bb-11f1-9b82-4b66214d42c6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71839995",
    "article-71837941",
    "article-71840038",
    "article-71840025",
@@ -2015,8 +2016,7 @@
    "article-71835592",
    "article-71835711",
    "article-71832004",
-   "article-71835702",
-   "article-71822096"
+   "article-71835702"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/meta-flags-shirtless-photo-of-amazon-defender-chief-raoni-metuktire-as-nudity-removes-tribute-12492446#publisher=newsstand",
@@ -2623,6 +2623,10 @@
    "https://www.hindustantimes.com/india-news/ashwini-vaishnaw-reviews-mumbai-ahmedabad-bullet-train-progress-says-2027-launch-target-on-schedule-101797527507673.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/gurgaon/massive-fire-breaks-out-on-16th-floor-of-gurgaons-ild-flats-in-sector-37-firefighters-launch-rescue-operation/articleshow/136910236.cms",
+   "https://timesofindia.indiatimes.com/india/party-of-goons-bjps-nishikant-dubey-targets-congress-over-1978-plane-hijack/articleshow/136910542.cms",
+   "https://timesofindia.indiatimes.com/city/thiruvananthapuram/minor-girl-raped-after-accepting-lift-bus-driver-held/articleshow/136904701.cms",
+   "https://timesofindia.indiatimes.com/tv/news/hindi/exclusive-bigg-boss-20-winner-yung-dsa-on-winning-moment-bond-with-scout-and-prize-money-says-winning-the-show-feels-unreal-it-has-brought-a-greater-sense-of-responsibility/articleshow/136908405.cms",
    "https://timesofindia.indiatimes.com/india/bengal-mine-blast-rescuers-use-underwater-cameras-drones-kin-claim-safety-lapses-top-developments/articleshow/136910296.cms",
    "https://timesofindia.indiatimes.com/world/us/trump-graveyard-us-president-taunts-republicans-who-voted-to-impeach-him/articleshow/136909985.cms",
    "https://timesofindia.indiatimes.com/legal/news/woman-buys-rs-8990-water-purifier-husband-feels-electric-current-while-touching-water-dispensed-from-it-she-pays-rs-3500-extra-for-replacement-consumer-commission-awards-her-rs-7000-in-compensation-and-legal-costs/articleshow/136910261.cms",
@@ -2918,13 +2922,12 @@
    "https://timesofindia.indiatimes.com/india/india-france-in-talks-for-emmanuel-macron-visit-in-february/articleshow/136884723.cms",
    "https://timesofindia.indiatimes.com/india/ed-director-rahul-navin-empanelled-for-secy-level-posts/articleshow/136884720.cms",
    "https://timesofindia.indiatimes.com/world/us/mackenzie-scott-nearly-dropped-out-of-college-before-a-roommate-lent-her-1000-she-has-now-donated-50-million-to-a-nonprofit-that-has-helped-more-than-100000-students-pursue-higher-education/articleshow/136781804.cms",
-   "https://timesofindia.indiatimes.com/real-estate/news/actress-marsha-mason-paid-about-1-million-for-bare-land-in-new-mexico-in-1993-turned-it-into-a-228-acre-herb-farm-across-the-river-from-georgia-okeeffes-home-and-the-estate-is-now-listed-for-13-5-million/articleshow/136869656.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-prefer-eating-at-home-and-those-who-frequently-eat-out-may-seek-different-kinds-of-comfort-why-some-associate-home-cooked-meals-with-emotional-security-while-others-enjoy-the-excitement-of-new-food-experiences/articleshow/136870920.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/we-dont-even-need-to-go-to-the-mountains-to-enjoy-real-winter-mother-asks-schools-to-change-morning-timings-for-children-in-in-freezing-winter-cold-social-media-react/articleshow/136848904.cms",
-   "https://timesofindia.indiatimes.com/world/australia/an-australian-man-left-an-estate-valued-at-a430659-to-institutions-and-individuals-when-he-died-aged-92-five-years-later-a-judge-has-removed-the-executor-who-had-paid-himself-but-not-finished-the-distributions/articleshow/136845919.cms",
-   "https://timesofindia.indiatimes.com/world/us/baltimore-sued-four-drug-companies-in-2020-over-an-ingredient-used-in-heartburn-medicine-the-city-has-secured-14-million-in-settlements-and-plans-to-spend-7-5-million-on-housing-children-and-student-programmes/articleshow/136869061.cms"
+   "https://timesofindia.indiatimes.com/real-estate/news/actress-marsha-mason-paid-about-1-million-for-bare-land-in-new-mexico-in-1993-turned-it-into-a-228-acre-herb-farm-across-the-river-from-georgia-okeeffes-home-and-the-estate-is-now-listed-for-13-5-million/articleshow/136869656.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/india-68-billion-ma-boom-fuels-bright-deals-outlook-for-2027-hdfc-bank-ltd-sun-pharma-adani-ports-citigroup-aditya-birla-blackstone-rcb-united-spirits-diageo-plc-gmr-airports-mergers-and-acquisitions-deals/articleshow/136909915.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-shares-in-focus-as-rs-965-crore-buyback-put-on-hold-amid-share-price-volatility/articleshow/136909983.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-labs-shares-in-focus-after-us-fda-issues-crl-for-biosimilar-why-nomura-sees-delay-not-derailment/articleshow/136909791.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/kirti-azad-gets-new-lok-sabha-seat-after-defying-tmc-whip-mahua-moitra-calls-him-traitor/articleshow/136909640.cms",
    "https://economictimes.indiatimes.com/news/new-updates/tamil-nadu-forest-guard-asks-people-to-stop-feeding-monkeys-and-birds-warns-hunger-may-bring-them-into-cities-urges-to-let-wild-animals-find-their-own-food/articleshow/136909011.cms",
    "https://economictimes.indiatimes.com/wealth/legal/will/5-unused-leaves-in-2026-mean-extra-pay-for-5-days-at-year-end-this-new-labour-code-provision-might-have-a-monetary-cheer-for-workers/articleshow/136900102.cms",
@@ -3221,10 +3224,7 @@
    "https://economictimes.indiatimes.com/news/india/india-deports-jahnvi-malik-kunal-mahajan-from-azerbaijan-amit-shah-says-314-fugitives-brought-back-since-2019/articleshow/136844381.cms",
    "https://economictimes.indiatimes.com/wealth/legal/will/delhi-hc-orders-wife-to-vacate-in-laws-house-as-mother-in-law-lives-in-rented-house-son-ordered-to-arrange-separate-accommodation-for-wife/articleshow/136842953.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/rss-chief-mohan-bhagwat-urges-hindus-worldwide-to-take-pride-in-identity-links-indias-rise-to-sanatan-dharma/articleshow/136844600.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/indigo-shares-in-focus-as-adani-group-explores-airline-foray-with-co-founder-rakesh-gangwal/articleshow/136838991.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/winter-session-of-parliament-starts-december-21-behind-the-6-bills-proposed-on-banking-reforms-gst-and-anti-doping/articleshow/136843352.cms",
-   "https://economictimes.indiatimes.com/news/india/i-am-dying-to-come-back-lalit-modi-says-his-heart-belongs-to-india-hopes-to-visit-every-month-from-2027/articleshow/136843693.cms",
-   "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-chinese-refiners-seek-to-loosen-terms-in-gulf-oil-contracts/articleshow/136843824.cms"
+   "https://economictimes.indiatimes.com/markets/stocks/news/indigo-shares-in-focus-as-adani-group-explores-airline-foray-with-co-founder-rakesh-gangwal/articleshow/136838991.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/india/sonowal-shares-update-on-indian-seafarers-amid-attacks-says-all-40-aboard-2-vessels-targeted-in-iraq-red-sea-safe-11797826618594.html",
@@ -6298,6 +6298,8 @@
    "https://indianexpress.com/?post_type=article&p=11012741"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html",
+   "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
    "https://www.business-standard.com/finance/news/rupee-rises-14-paise-to-92-24-against-us-dollar-during-early-trade-126122100146_1.html",
    "https://www.business-standard.com/markets/news/adani-enterprises-sinks-9-on-heavy-volume-stock-hits-8-month-low-126122100142_1.html",
    "https://www.business-standard.com/companies/news/skipper-wins-1-520-crore-orders-across-domestic-global-t-d-markets-126122100150_1.html",
@@ -6595,9 +6597,7 @@
    "https://www.business-standard.com/industry/news/indian-chinese-refiners-seek-flexibility-in-2027-gulf-oil-contracts-126121800643_1.html",
    "https://www.business-standard.com/industry/aviation/govt-mulls-easing-airport-slot-rules-to-make-room-for-new-airlines-126121800617_1.html",
    "https://www.business-standard.com/companies/news/juniper-hotels-approves-up-to-250-crore-fundraise-via-qip-names-cfo-126121800635_1.html",
-   "https://www.business-standard.com/technology/tech-reviews/oneplus-pad-go-2r-review-big-screen-android-tablet-with-limited-ambitions-126121800630_1.html",
-   "https://www.business-standard.com/technology/tech-news/social-media-apps-rethink-engagement-amid-scrutiny-over-addictive-design-126121800628_1.html",
-   "https://www.business-standard.com/industry/news/jsw-severfield-operationalises-first-phase-of-gujarat-steel-facility-126121800568_1.html"
+   "https://www.business-standard.com/technology/tech-reviews/oneplus-pad-go-2r-review-big-screen-android-tablet-with-limited-ambitions-126121800630_1.html"
   ]
  },
  "fails": {
@@ -6605,6 +6605,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.rbi.org.in/pressreleases_rss.xml": 1
+  "https://indianexpress.com/feed/": 1
  }
 }
