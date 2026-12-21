@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797854811",
    "https://www.aljazeera.com/?t=1797875847",
    "https://www.aljazeera.com/?t=1797866738",
    "https://www.aljazeera.com/?t=1797866873",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1796811055",
    "https://www.aljazeera.com/?t=1797444349",
    "https://www.aljazeera.com/?t=1797565678",
-   "https://www.aljazeera.com/?t=1797560464",
-   "https://www.aljazeera.com/?t=1797557825"
+   "https://www.aljazeera.com/?t=1797560464"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6reed4zxn88o#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/freigang-banned-germany-star-to-miss-2027-world-cup/a-80063930?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/germany-news-far-right-state-premier-to-set-out-agenda/live-80226710?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ai-goes-from-math-dunce-to-genius/a-80067691?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169038",
@@ -2024,6 +2024,8 @@
    "article-71838607"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/india-chatgpts-largest-market-by-weekly-users-openai-12496469#publisher=newsstand",
+   "https://www.ndtv.com/india-news/pakistan-tries-to-shift-blame-over-reko-diq-mine-attack-india-shreds-its-propaganda-12496442#publisher=newsstand",
    "https://www.ndtv.com/india-news/after-20-years-rss-backed-student-body-returns-to-hyderabad-for-meet-12496435#publisher=newsstand",
    "https://www.ndtv.com/india-news/class-12-student-killed-in-delhi-bus-tragedy-he-was-on-way-home-after-exam-12496355#publisher=newsstand",
    "https://www.ndtv.com/india-news/assam-womans-post-reaches-himanta-sarma-opens-door-to-fathers-covid-compensation-12496413#publisher=newsstand",
@@ -2321,9 +2323,7 @@
    "https://www.ndtv.com/india-news/top-cop-lands-in-cyber-fraud-net-bihar-gang-uses-punjab-ruse-to-hack-nagaland-police-chiefs-whatsapp-12484833#publisher=newsstand",
    "https://www.ndtv.com/india-news/amit-shah-meets-sharad-pawar-in-mumbai-12484773#publisher=newsstand",
    "https://www.ndtv.com/india-news/amit-shah-equates-indias-military-might-with-us-and-israel-sends-dont-mess-message-to-pakistan-12484715#publisher=newsstand",
-   "https://www.ndtv.com/india-news/madras-high-court-acquits-death-row-convict-in-minors-rape-murder-case-12484713#publisher=newsstand",
-   "https://www.ndtv.com/india-news/at-kaiga-nuclear-plant-a-700-day-nuclear-reactor-run-and-a-woman-writes-history-npcil-12484655#publisher=newsstand",
-   "https://www.ndtv.com/india-news/punjab-power-play-party-must-oversee-government-manish-sisodia-on-delhis-role-in-punjab-12484624#publisher=newsstand"
+   "https://www.ndtv.com/india-news/madras-high-court-acquits-death-row-convict-in-minors-rape-murder-case-12484713#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/bsf-shares-evidence-countering-pakistan-s-claims-over-punjab-border-incident-hands-over-intruder-s-body-to-pak-rangers-101797872192042.html",
@@ -2628,6 +2628,8 @@
    "https://www.hindustantimes.com/india-news/initial-green-fuel-blend-may-lift-airfares-by-0-8-says-naidu-air-india-flies-saf-to-london-101797592164856.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/manny-pacquiao-took-a-3-3-million-advance-from-his-managers-and-a-2023-jury-ordered-him-to-pay-them-5-1-million-an-appeals-court-now-says-the-deal-broke-california-boxing-law-so-he-owes-nothing/articleshow/136924994.cms",
+   "https://timesofindia.indiatimes.com/world/us/meet-kabir-nagrecha-the-22-year-old-indian-origin-entrepreneur-who-started-college-at-13-and-earned-a-phd-at-20-his-california-ai-startup-has-raised-60-million-and-he-is-on-the-forbes-30-under-30-list/articleshow/136911789.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-prospector-discovered-a-7-ounce-gold-nugget-while-filming-a-tutorial-in-the-outback-a-find-worth-an-estimated-a3500045000-could-pay-off-his-caravan/articleshow/136918138.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-womans-two-canary-island-date-palms-grew-so-large-that-their-5-metre-leaves-began-damaging-a-neighbours-boundary-fence-after-a-two-year-dispute-a-court-ordered-her-to-remove-the-trees/articleshow/136917629.cms",
    "https://timesofindia.indiatimes.com/india/chillai-kalan-brings-snow-shivers-to-kashmir-ladakh/articleshow/136931929.cms",
@@ -2925,11 +2927,11 @@
    "https://timesofindia.indiatimes.com/city/lucknow/kicks-punches-and-death-threats-retired-army-man-assaulted-at-lucknow-shop-over-fish-freshness-check/articleshow/136898744.cms",
    "https://timesofindia.indiatimes.com/city/lucknow/cm-kamal-registrations-cross-1-13-crore-yogi-adityanath-eyes-payout-before-christmas/articleshow/136873690.cms",
    "https://timesofindia.indiatimes.com/world/us/four-denver-residents-sued-a-pet-food-manufacturer-over-smells-affecting-nearby-homes-a-judge-has-preliminarily-approved-a-deal-with-a-1-5-million-fund-covering-3761-households-and-1-05-million-for-odour-controls/articleshow/136873749.cms",
-   "https://timesofindia.indiatimes.com/relationships/psychology-says-couples-who-involve-their-parents-in-every-major-disagreement-may-find-it-harder-to-resolve-conflicts-independently-heres-why-boundaries-matter-in-marriage/articleshow/136891991.cms",
-   "https://timesofindia.indiatimes.com/india/pleaded-to-stop-selling-drugs-over-50-people-allegedly-attack-youth-in-punjabs-sangrur/articleshow/136898552.cms",
-   "https://timesofindia.indiatimes.com/india/not-me-people-party-workers-deserve-credit-pm-modi-at-bjps-national-executive-meeting/articleshow/136898111.cms"
+   "https://timesofindia.indiatimes.com/relationships/psychology-says-couples-who-involve-their-parents-in-every-major-disagreement-may-find-it-harder-to-resolve-conflicts-independently-heres-why-boundaries-matter-in-marriage/articleshow/136891991.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi/articleshow/136932598.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-not-shutting-down-in-advanced-talks-with-3-investors-chairman-ajay-singh-tells-employees/articleshow/136923041.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/gujarat-bjp-names-ajay-brahmbhatt-state-chief-ahead-of-2027-assembly-polls/articleshow/136929860.cms",
    "https://economictimes.indiatimes.com/nri/latest-updates/centre-tightens-immigration-rules-after-imran-khan-protest-row-bars-foreigners-oci-cardholders-from-agitations/articleshow/136928824.cms",
    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-shares-fall-over-7-as-nasdaq-100-debut-triggers-profit-booking/articleshow/136931254.cms",
@@ -3227,9 +3229,7 @@
    "https://economictimes.indiatimes.com/news/sports/cricket/ind-vs-sl-3rd-odi-rohit-sharma-eyes-21000-international-runs-virat-kohli-aims-to-end-year-on-high/articleshow/136868255.cms",
    "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
    "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/almost-there-but-not-yet-carney-keeps-us-tariff-deal-within-reach-but-not-in-the-bag/articleshow/136867739.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/weather-today-december-19-cold-day-conditions-in-delhi-up-punjab-haryana-and-himachal-pradesh-imd-forecasts-rain-in-kerala-himachal-and-jk/articleshow/136866844.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/cm-kamal-yojana-online-registration-website-rs-10000-first-instalment-yet-to-be-released-scheme-challenged-in-allahabad-high-court-what-applicants-should-know/articleshow/136867057.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/almost-there-but-not-yet-carney-keeps-us-tariff-deal-within-reach-but-not-in-the-bag/articleshow/136867739.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6617,6 +6617,7 @@
    "https://www.business-standard.com/india-news/mehul-choksi-declared-fugitive-economic-offender-in-6-097-crore-pnb-fraud-126121900808_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2052840",
    "https://www.dawn.com/news/2052848",
    "https://www.dawn.com/news/2052843",
    "https://www.dawn.com/news/2052839",
@@ -6667,6 +6668,11 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/sharat-chauhan-appointed-delhis-new-chief-secretary/articleshow/136930367.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/poori-delhi-aa-gayi-sunder-nursery-fest-ends-early-as-thousands-swamp-park/articleshow/136930372.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/centre-clears-245-cr-super-speciality-block-with-trauma-centre-at-gtb-hospital/articleshow/136930381.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/hc-raps-officials-over-delay-in-improving-juvenile-homes-filling-dcpcr-posts/articleshow/136930353.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/hc-asks-why-power-water-supply-not-restored-to-race-course-mosque/articleshow/136930348.cms",
    "https://timesofindia.indiatimes.com/city/delhi/sunder-nursery-overcrowding-should-serve-as-a-wake-up-call-for-organisers/articleshow/136921458.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-bus-tragedy-dtc-electric-bus-clocked-at-60kmph-before-ploughing-into-vehicles-at-sangam-vihar-driver-arrested/articleshow/136930428.cms",
    "https://timesofindia.indiatimes.com/city/delhi/after-sc-order-new-panel-to-oversee-citys-heritage-sites/articleshow/136929354.cms",
@@ -7023,6 +7029,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
+  "https://www.france24.com/en/rss": 1
  }
 }
