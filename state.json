@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797890729",
+   "https://www.aljazeera.com/?t=1797884482",
    "https://www.aljazeera.com/?t=1797889182",
    "https://www.aljazeera.com/?t=1797888139",
    "https://www.aljazeera.com/?t=1797888295",
@@ -298,11 +300,10 @@
    "https://www.aljazeera.com/?t=1797574404",
    "https://www.aljazeera.com/?t=1797495394",
    "https://www.aljazeera.com/?t=1797573770",
-   "https://www.aljazeera.com/?t=1797575530",
-   "https://www.aljazeera.com/?t=1797572815",
-   "https://www.aljazeera.com/?t=1797570458"
+   "https://www.aljazeera.com/?t=1797575530"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#1",
    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0",
    "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#0",
    "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/crz9dln5z720o#3",
    "https://www.bbc.co.uk/news/articles/c32l5875vrpqo#0",
    "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o#1",
-   "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#1",
-   "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno#3"
+   "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
@@ -907,6 +907,9 @@
    "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
+   "https://news.un.org/en/story/2026/12/1169043",
+   "https://news.un.org/en/story/2026/12/1169042",
+   "https://news.un.org/en/story/2026/12/1169041",
    "https://news.un.org/en/story/2026/12/1169040",
    "https://news.un.org/en/story/2026/12/1169038",
    "https://news.un.org/en/story/2026/12/1169036",
@@ -6839,6 +6842,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-box-office-collection-day-5-robert-downey-jr-starrer-crosses-rs-450-crore-gross-in-india-beats-avengers-endgame-lifetime-collection/articleshow/136933667.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/nora-fatehi-to-record-statement-in-rs-200-crore-sukesh-chandrasekhar-extortion-case-from-dubai-on-december-23-court-allows-her-to-join-proceedings-virtually/articleshow/136927693.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/samay-raina-takes-a-dig-at-malaika-aroras-stand-up-act-on-her-show-moving-in-with-malaika-tells-her-sharam-hi-nahi-aapko/articleshow/136926925.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shankar-mahadevans-son-siddharth-gets-engaged-to-longtime-girlfriend-aahana-khanna-well-played-universe-/articleshow/136926620.cms",
@@ -7039,7 +7043,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 6,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.hollywoodreporterindia.com/feed/": 7
  }
 }
