@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1797575530"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1",
+   "https://www.bbc.co.uk/news/articles/cqkgr84npymno#3",
    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#1",
    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0",
    "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cqn7046m1k77o#1",
    "https://www.bbc.co.uk/news/videos/c98r7638km4eo#2",
    "https://www.bbc.co.uk/news/articles/crz9dln5z720o#3",
-   "https://www.bbc.co.uk/news/articles/c32l5875vrpqo#0",
-   "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o#1",
-   "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o#1"
+   "https://www.bbc.co.uk/news/articles/c32l5875vrpqo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
@@ -1727,6 +1727,7 @@
    "3ecd33bc-f7e6-11f1-9671-15e9431bb6a1"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71841723",
    "article-71842982",
    "article-71842981",
    "article-71842045",
@@ -2025,8 +2026,7 @@
    "article-71838732",
    "article-71838497",
    "article-71838365",
-   "article-71838668",
-   "article-71838051"
+   "article-71838668"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/north-koreas-kim-jong-un-vows-to-bolster-nuclear-forces-12496718#publisher=newsstand",
@@ -2633,6 +2633,7 @@
    "https://www.hindustantimes.com/india-news/initial-green-fuel-blend-may-lift-airfares-by-0-8-says-naidu-air-india-flies-saf-to-london-101797592164856.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/clat-counselling-paused-amid-answer-key-row/articleshow/136935600.cms",
    "https://timesofindia.indiatimes.com/world/us/spacex-successfully-catches-starship-booster-in-latest-test-flight-deploys-24-satellites/articleshow/136935489.cms",
    "https://timesofindia.indiatimes.com/world/us/a-florida-deputy-returned-from-maternity-leave-and-then-sought-time-off-to-care-for-her-badly-burned-military-husband-she-lost-her-job-in-2024-and-a-jury-has-awarded-her-about-1-5-million-in-damages/articleshow/136915147.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/princess-annes-secret-mission-beyond-royal-duties-the-76-year-old-is-breeding-a-critically-endangered-horse-at-her-730-acre-estate-where-fewer-than-500-purebred-suffolk-punch-horses-remain-in-the-uk/articleshow/136915831.cms",
@@ -2931,8 +2932,7 @@
    "https://timesofindia.indiatimes.com/science/archaeology/ancient-bible-passages-predicting-the-return-of-jesus-discovered-after-nearly-2000-years-egyptian-papyrus-fragment-is-among-the-earliest-known-manuscripts-of-the-book-of-revelation/articleshow/136890398.cms",
    "https://timesofindia.indiatimes.com/sports/football/top-stories/there-is-no-money-aiff-faces-rs-51-8-crore-shortfall-after-hosting-brazil-uruguay-friendlies-says-newly-elected-chief/articleshow/136899037.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/a-hero-for-humanity-pilot-smit-machchhar-visits-abu-dhabi-hindu-temple-after-recovery/articleshow/136902058.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/israels-eisenkot-names-pmo-team-as-tel-aviv-clashes-test-his-new-government/articleshow/136902478.cms",
-   "https://timesofindia.indiatimes.com/science/nature/an-american-paper-company-has-sold-development-rights-on-another-11625-acres-along-the-idaho-washington-border-while-retaining-ownership-bringing-the-area-of-permanently-protected-working-forest-to-nearly-34000-acres/articleshow/136883575.cms"
+   "https://timesofindia.indiatimes.com/world/middle-east/israels-eisenkot-names-pmo-team-as-tel-aviv-clashes-test-his-new-government/articleshow/136902478.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi/articleshow/136932598.cms",
@@ -7044,6 +7044,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 9
+  "https://www.hollywoodreporterindia.com/feed/": 10
  }
 }
