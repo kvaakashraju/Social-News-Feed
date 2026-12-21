@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cky86e85y1p2o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/german-auto-workers-on-back-foot-as-costs-competition-bite/a-80036111?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-cautious-investors-are-struggling-to-avoid-the-ai-bubble/a-80016412?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/fifa-says-a-cyberattack-against-it-targeted-a-limited-set-of-personal-and-business-information/a-80062660?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/joshua-kimmich-critcizes-bayern-bosses-over-musiala-health-comments/a-80060155?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169036",
@@ -1007,6 +1007,10 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+   "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+   "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
    "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
    "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
    "https://www.theguardian.com/us-news/2026/dec/21/georgia-murder-suspect-found",
@@ -1302,11 +1306,7 @@
    "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
    "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
    "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
-   "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
-   "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
-   "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
-   "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures"
+   "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
@@ -1721,6 +1721,14 @@
    "7e73a3f8-f7fe-11f1-8e73-3fde0f363f4a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71841641",
+   "article-71841621",
+   "article-71841222",
+   "article-71841504",
+   "article-71841178",
+   "article-71841092",
+   "article-71841651",
+   "article-71841553",
    "article-71841027",
    "article-71841205",
    "article-71841328",
@@ -2012,17 +2020,12 @@
    "article-71837632",
    "article-71837587",
    "article-71837622",
-   "article-71837621",
-   "article-71662668",
-   "article-71837583",
-   "article-71837595",
-   "article-71837530",
-   "article-71837550",
-   "article-71837522",
-   "article-71837540",
-   "article-71837543"
+   "article-71837621"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/air-india-crash-report-to-be-made-public-centre-tells-parliament-12495189#publisher=newsstand",
+   "https://www.ndtv.com/india-news/his-nature-to-taunt-mallikarjun-kharge-on-pm-modis-naraz-fufa-remark-12495188#publisher=newsstand",
+   "https://www.ndtv.com/india-news/chilling-cctv-video-of-dtc-bus-running-over-commuters-in-deadly-delhi-crash-12495170#publisher=newsstand",
    "https://www.ndtv.com/india-news/doctor-slaps-bleeding-man-on-stretcher-in-kanpur-hospital-suspended-12494941#publisher=newsstand",
    "https://www.ndtv.com/india-news/boy-9-killed-by-mothers-boyfriend-in-maharashtra-body-dumped-in-river-12494777#publisher=newsstand",
    "https://www.ndtv.com/world-news/two-polar-bears-shot-in-iceland-after-major-operation-media-12494322#publisher=newsstand",
@@ -2319,10 +2322,7 @@
    "https://www.ndtv.com/world-news/2-killed-10-injured-after-man-with-mental-illness-opens-fire-near-iran-mosque-12483024#publisher=newsstand",
    "https://www.ndtv.com/india-news/men-who-shot-dead-punjab-congress-leader-kamal-kishore-identified-car-recovered-from-himachal-12482993#publisher=newsstand",
    "https://www.ndtv.com/india-news/omar-abdullahs-party-concerned-over-safety-margin-after-5-mlas-nominated-12482991#publisher=newsstand",
-   "https://www.ndtv.com/artificial-intelligence/even-the-fbi-couldnt-rebuild-epsteins-shredded-papers-chatgpt-did-12482942#publisher=newsstand",
-   "https://www.ndtv.com/india-news/will-sunil-jakhar-return-to-congress-like-amarinder-singh-what-the-punjab-bjp-leader-told-ndtv-12482649#publisher=newsstand",
-   "https://www.ndtv.com/india-news/bjp-mla-attacks-maharashtra-government-over-crop-insurance-democracy-or-bureaucracy-12482821#publisher=newsstand",
-   "https://www.ndtv.com/business-news/foxconn-fires-staffers-after-nearly-100-nvidia-chips-worth-crores-go-missing-12482708#publisher=newsstand"
+   "https://www.ndtv.com/artificial-intelligence/even-the-fbi-couldnt-rebuild-epsteins-shredded-papers-chatgpt-did-12482942#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/jharkhand-assembly-delegation-stopped-from-visiting-chinakuri-mine-prohibitory-orders-cited-101797862280573.html",
@@ -3550,6 +3550,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567924.html",
    "https://www.cricinfo.com/ci/content/story/1567921.html",
    "https://www.cricinfo.com/ci/content/story/1567920.html",
    "https://www.cricinfo.com/ci/content/story/1567915.html",
@@ -3848,8 +3849,7 @@
    "https://www.cricinfo.com/ci/content/story/1565426.html",
    "https://www.cricinfo.com/ci/content/story/1565393.html",
    "https://www.cricinfo.com/ci/content/story/1565380.html",
-   "https://www.cricinfo.com/ci/content/story/1565313.html",
-   "https://www.cricinfo.com/ci/content/story/1564877.html"
+   "https://www.cricinfo.com/ci/content/story/1565313.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -4154,6 +4154,9 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71841614",
+   "article-71841876",
+   "article-71841499",
    "article-71841789",
    "article-71841526",
    "article-71841217",
@@ -4450,10 +4453,7 @@
    "article-71824110",
    "article-71824215",
    "article-71824185",
-   "article-71824119",
-   "article-71823937",
-   "article-71823582",
-   "article-71823979"
+   "article-71824119"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6314,6 +6314,10 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/iifl-finance-shares-plunge-12-3-amid-9-292-crore-tax-penalty-concerns-126122101127_1.html",
+   "https://www.business-standard.com/finance/news/rbi-mandates-its-approval-for-short-sales-in-g-secs-by-select-entities-126122101122_1.html",
+   "https://www.business-standard.com/world-news/bangladesh-grants-magistracy-powers-to-army-officers-amid-rising-unrest-126122100104_1.html",
+   "https://www.business-standard.com/companies/news/spicejet-not-shutting-down-in-talks-with-investors-ajay-singh-tells-staff-126122101047_1.html",
    "https://www.business-standard.com/finance/news/gold-loan-nbfcs-scale-back-auctions-focus-on-collections-as-ltvs-rise-126122101099_1.html",
    "https://www.business-standard.com/markets/news/nabard-raises-7-524-crore-at-8-49-sidbi-to-tap-bond-market-on-tuesday-126122101062_1.html",
    "https://www.business-standard.com/economy/news/basmati-rice-industry-weighs-legal-options-as-us-law-threatens-identity-126122101054_1.html",
@@ -6609,11 +6613,7 @@
    "https://www.business-standard.com/world-news/jensen-huang-s-daughter-madison-turns-on-charm-to-rebuild-father-s-status-126121900105_1.html",
    "https://www.business-standard.com/markets/news/foreign-investors-shift-focus-to-new-india-in-search-of-growth-beyond-ai-126121900104_1.html",
    "https://www.business-standard.com/india-news/isro-space-milestones-2026-navic-gaganyaan-skyroot-126121800530_1.html",
-   "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
-   "https://www.business-standard.com/industry/news/diageo-pernod-resist-fssai-push-to-disclose-scotch-content-on-labels-126121801122_1.html",
-   "https://www.business-standard.com/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html",
-   "https://www.business-standard.com/external-affairs-defence-security/news/india-us-navies-sign-pact-for-mutual-submarine-rescue-assistance-126121900023_1.html",
-   "https://www.business-standard.com/world-news/us-gives-online-extremist-group-maniac-murder-cult-terrorist-designation-126121900030_1.html"
+   "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2052811",
@@ -6657,6 +6657,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/cctv-captures-the-moment-out-of-control-dtc-bus-crashes-into-vehicles-stopped-at-red-light-crossing-in-sangam-vihar-leaving-8-dead-and-35-injured/articleshow/136924325.cms",
    "https://timesofindia.indiatimes.com/city/delhi/rammed-into-everything-that-came-in-its-way-father-searches-for-missing-son-with-photograph-as-crushed-vehicles-and-bloodied-road-paint-grim-picture-at-sangam-vihar-dtc-bus-crash-site/articleshow/136922239.cms",
    "https://timesofindia.indiatimes.com/city/delhi/no-room-to-breathe-life-in-shadow-of-towering-garbage-dumps/articleshow/136921389.cms",
    "https://timesofindia.indiatimes.com/city/delhi/kofta-tempered-with-anger-management-secret-behind-old-delhis-breakfast-legend/articleshow/136919589.cms",
@@ -6988,6 +6989,8 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
