@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797841348",
+   "https://www.aljazeera.com/?t=1797833818",
    "https://www.aljazeera.com/?t=1797839546",
    "https://www.aljazeera.com/?t=1797839566",
    "https://www.aljazeera.com/?t=1797833906",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797538820",
    "https://www.aljazeera.com/?t=1797533982",
    "https://www.aljazeera.com/?t=1797450522",
-   "https://www.aljazeera.com/?t=1797538167",
-   "https://www.aljazeera.com/?t=1797499822",
-   "https://www.aljazeera.com/?t=1797525320"
+   "https://www.aljazeera.com/?t=1797538167"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
@@ -1416,6 +1416,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "9e230eb8-fd2c-11f1-af1d-b762b1cc3fab",
    "baa9ce6e-fd22-11f1-9c04-4bebb79f19aa",
    "886bd652-fd1f-11f1-904e-1fd836d5cd44",
    "f917d0be-fd1e-11f1-8f5c-ad5238388cb0",
@@ -1714,10 +1715,11 @@
    "ed8a80c6-f7dc-11f1-b448-876583622e7a",
    "05d0d3cc-f7df-11f1-9199-ffefa5774de3",
    "fe36f1bc-f7d1-11f1-ad8e-f7279e20e223",
-   "5d7ef68a-f7da-11f1-b2eb-633577f27a5d",
-   "b6963b9a-f7d8-11f1-94d9-c38c61509bb8"
+   "5d7ef68a-f7da-11f1-b2eb-633577f27a5d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71840720",
+   "article-71840897",
    "article-71840703",
    "article-71840553",
    "article-71840531",
@@ -2015,11 +2017,16 @@
    "article-71835834",
    "article-71835273",
    "article-71836055",
-   "article-71835976",
-   "article-71835673",
-   "article-71835418"
+   "article-71835976"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/a-statue-for-raja-porus-who-fought-alexander-rises-in-pakistans-punjab-but-whose-king-is-he-anyway-historians-on-jhelum-sikander-and-hydaspes-12493914#publisher=newsstand",
+   "https://www.ndtv.com/india-news/over-3-000-bsf-personnel-to-be-redeployed-from-odisha-to-jammu-international-border-12493946#publisher=newsstand",
+   "https://www.ndtv.com/india-news/one-way-street-raghav-chadha-flags-subscription-traps-in-parliament-12492975#publisher=newsstand",
+   "https://www.ndtv.com/artificial-intelligence/ai-is-helping-hackers-break-things-faster-than-we-fix-them-satya-nadella-12493938#publisher=newsstand",
+   "https://www.ndtv.com/india-news/tamil-nadu-ai-books-scam-widens-as-vigilance-seeks-action-against-officials-12493929#publisher=newsstand",
+   "https://www.ndtv.com/world-news/like-a-gun-maker-nvidia-used-compliance-backdoors-to-strike-gold-in-china-12493901#publisher=newsstand",
+   "https://www.ndtv.com/business-news/we-failed-twice-ritesh-agarwals-oyo-ipo-journey-suffered-2-setbacks-12493891#publisher=newsstand",
    "https://www.ndtv.com/artificial-intelligence/openais-own-researchers-were-unsure-what-their-ai-did-43-of-the-time-12493884#publisher=newsstand",
    "https://www.ndtv.com/delhi-news/dtc-bus-runs-over-people-in-south-delhis-sangam-vihar-many-injured-12493480#publisher=newsstand",
    "https://www.ndtv.com/india-news/karnataka-to-get-official-state-flag-its-protection-under-new-bill-12493486#publisher=newsstand",
@@ -2312,16 +2319,12 @@
    "https://www.ndtv.com/opinion/india-has-the-west-where-it-wants-it-but-theres-a-catch-12482354#publisher=newsstand",
    "https://www.ndtv.com/india-news/ndtv-impact-4-ghost-colleges-lose-recognition-in-madhya-pradesh-12482300#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-reconnaissance-flights-near-cuba-increased-in-2026-cuban-military-12480504#publisher=newsstand",
-   "https://www.ndtv.com/business-news/has-india-revealed-new-rs-10-plastic-currency-notes-a-fact-check-by-rbi-12482267#publisher=newsstand",
-   "https://www.ndtv.com/world-news/secret-studies-fleeing-abroad-how-afghan-women-are-resisting-medical-school-ban-12482165#publisher=newsstand",
-   "https://www.ndtv.com/business-news/oyo-ipo-prism-day-after-rs-3-350-crore-ipo-oyo-shares-jump-25-should-you-buy-12482115#publisher=newsstand",
-   "https://www.ndtv.com/india-news/andhra-woman-lover-plot-husbands-murder-by-electrocution-power-cut-saves-him-12482097#publisher=newsstand",
-   "https://www.ndtv.com/world-news/us-kept-troops-in-gulf-hotels-during-iran-war-put-civilians-at-risk-report-12482062#publisher=newsstand",
-   "https://www.ndtv.com/world-news/judge-releases-the-15-year-old-girl-arrested-after-the-nyc-subway-beating-that-killed-liang-jiecai-12480559#publisher=newsstand",
-   "https://www.ndtv.com/india-news/telangana-congress-leader-baswaraju-saraiah-brother-baswaraju-kumar-stabbed-to-death-inside-bedroom-12482007#publisher=newsstand",
-   "https://www.ndtv.com/india-news/surya-ast-punjab-cm-mast-anurag-thakurs-alcohol-jibe-at-bhagwant-mann-12481942#publisher=newsstand"
+   "https://www.ndtv.com/business-news/has-india-revealed-new-rs-10-plastic-currency-notes-a-fact-check-by-rbi-12482267#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/govt-can-t-use-temple-funds-to-reimburse-salaries-of-hr-ce-officials-madras-high-court-101797850454689.html",
+   "https://www.hindustantimes.com/india-news/pm-modi-mourns-loss-of-lives-after-dtc-bus-crash-kills-6-in-delhi-sangam-vihar-101797849872866.html",
+   "https://www.hindustantimes.com/india-news/yuge-yugeen-artefacts-on-loan-says-centre-silent-on-impact-study-for-source-museums-101797847988043.html",
    "https://www.hindustantimes.com/india-news/it-rammed-into-everything-in-its-way-eyewitnesses-recount-dtc-bus-crash-in-delhi-sangam-vihar-101797849085054.html",
    "https://www.hindustantimes.com/india-news/diljit-dosanjhs-shoutout-to-bjp-led-bengal-govt-after-successful-kolkata-concert-101797845444632.html",
    "https://www.hindustantimes.com/india-news/hc-expresses-concern-over-continued-disconnection-of-water-electricity-to-race-course-masjid-101797848956749.html",
@@ -2618,12 +2621,15 @@
    "https://www.hindustantimes.com/india-news/world-hindu-congress-begins-in-mumbai-rss-chief-mohan-bhagwat-amit-shah-among-top-attendees-101797576898125.html",
    "https://www.hindustantimes.com/india-news/tamil-nadu-mla-tharahai-cuthbert-new-red-scorpio-road-accident-day-after-keys-handed-over-by-cm-vijay-101797577444208.html",
    "https://www.hindustantimes.com/india-news/bilkis-bano-case-sc-dismisses-convict-chandana-s-review-petition-against-conviction-101797577737957.html",
-   "https://www.hindustantimes.com/india-news/collegium-recommends-asg-km-nataraj-for-supreme-court-in-line-to-be-chief-justice-in-2033-101797577279899.html",
-   "https://www.hindustantimes.com/india-news/four-arrested-over-tribal-leader-mahipal-singh-maravis-murder-in-madhya-pradeshs-panna-101797576155423.html",
-   "https://www.hindustantimes.com/india-news/messi-event-row-sit-probe-progressing-guilty-will-be-punished-says-chennithala-101797576000666.html",
-   "https://www.hindustantimes.com/india-news/assam-litterateur-nagen-saikia-dies-at-87-101797575504436.html"
+   "https://www.hindustantimes.com/india-news/collegium-recommends-asg-km-nataraj-for-supreme-court-in-line-to-be-chief-justice-in-2033-101797577279899.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/sangam-vihar-tragedy-5-videos-show-dtc-bus-carnage-6-dead-30-injured-pm-expresses-grief-delhi-govt-orders-probe-as-brake-failure-suspected/articleshow/136918944.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/not-everyone-needs-to-be-aggressive-kl-rahul-shuts-down-expectations-of-an-aggressive-new-avatar-at-delhi-capitals/articleshow/136918967.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-delaware-woman-bought-a-rehoboth-beach-condo-in-2019-to-rent-out-her-board-then-capped-rentals-at-27-units-banned-renters-pets-and-set-a-1250-fee-and-a-court-has-struck-the-rules-down/articleshow/136894990.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-charlotte-couple-had-lived-in-their-new-house-for-just-over-a-week-when-a-neighbours-tree-crashed-through-the-roof-a-10000-standard-deductible-became-21000-because-of-a-separate-wind-and-hail-clause/articleshow/136901934.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-87-year-old-bridge-in-new-hampshire-had-been-listed-in-poor-condition-since-2013-and-faced-demolition-an-11-million-restoration-has-reopened-it-and-engineers-say-it-could-last-another-80-years/articleshow/136912283.cms",
+   "https://timesofindia.indiatimes.com/life-style/relationships/work/bengaluru-woman-quits-big-4-company-within-30-days-of-joining-says-a-prestigious-company-name-alone-isnt-enough/articleshow/136915391.cms",
    "https://timesofindia.indiatimes.com/india/india-has-emerged-as-an-anchor-of-growth-and-reliability-piyush-goyal-hails-trade-deals-in-parliament/articleshow/136918837.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/steve-smith-overtakes-allan-border-to-become-australias-second-highest-test-run-getter/articleshow/136919045.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-heart-arrives-in-dead-of-night-to-give-38-year-old-new-life/articleshow/136901349.cms",
@@ -2917,15 +2923,11 @@
    "https://timesofindia.indiatimes.com/india/not-a-single-forged-document-congress-on-fir-against-sonia-gandhi-in-electoral-rolls-case/articleshow/136890459.cms",
    "https://timesofindia.indiatimes.com/city/pune/acb-raids-town-planning-dept-officials-home-lodge-room-seizes-over-rs2-5-crore-jewellery-worth-more-than-rs4-crore-in-bribery-case/articleshow/136884763.cms",
    "https://timesofindia.indiatimes.com/world/us/california-couple-who-first-met-in-the-1980s-reunite-at-the-same-senior-home-decades-later-and-marry-at-84-and-79-a-month-after-learning-his-cancer-had-worsened/articleshow/136788146.cms",
-   "https://timesofindia.indiatimes.com/science/wildlife/three-australian-zoos-bred-16-critically-endangered-grassland-birds-and-released-them-into-the-wild-in-victoria-most-carry-miniature-trackers-to-help-scientists-understand-how-the-elusive-species-survives/articleshow/136883405.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-parents-and-adults-without-children-reported-similar-levels-of-everyday-happiness-once-relationship-status-was-accounted-for-but-a-study-of-5556-adults-found-a-difference-in-their-sense-of-purpose/articleshow/136890664.cms",
-   "https://timesofindia.indiatimes.com/india/all-party-meet-congress-seeks-special-debate-on-tribal-unrest-sir-in-parliament/articleshow/136890932.cms",
-   "https://timesofindia.indiatimes.com/india/bengal-mine-blast-35-bodies-recovered-army-divers-join-final-search-top-developments/articleshow/136890738.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/vishal-sikka-sees-enormous-opportunity-with-ai-and-that-there-is-enough-work-for-everybody-to-transform-the-world-as-we-know-it-but-says-what-keeps-him-awake-at-night-is-that-universities-in-india-are-/articleshow/136890367.cms",
-   "https://timesofindia.indiatimes.com/world/us/4-killed-in-us-strike-on-drug-boat-in-caribbean-257-dead-in-campaign-so-far-video/articleshow/136890686.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/at-14-melinda-french-gates-father-an-aerospace-engineer-bought-her-a-computer-to-encourage-her-love-of-math-and-science-she-says-i-wanted-it-to-be-in-my-bedroom-so-i-could-/articleshow/136889960.cms"
+   "https://timesofindia.indiatimes.com/science/wildlife/three-australian-zoos-bred-16-critically-endangered-grassland-birds-and-released-them-into-the-wild-in-victoria-most-carry-miniature-trackers-to-help-scientists-understand-how-the-elusive-species-survives/articleshow/136883405.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/politics-and-nation/ravi-shankar-prasad-questions-arnab-goswamis-arrest/articleshow/79035225.cms",
+   "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms",
    "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
    "https://economictimes.indiatimes.com/news/new-updates/jaipur-customer-orders-340-samosas-for-breakfast-while-a-bengaluru-foodie-buys-98-burgers-78-choco-lava-cakes-40-french-fries-among-273-items-report-reveals-indias-most-unusual-food-orders-of-2026/articleshow/136917770.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-crisis-pilots-body-asks-dgca-to-block-flight-restart-until-staffs-salary-dues-are-cleared/articleshow/136918214.cms",
@@ -3223,9 +3225,7 @@
    "https://economictimes.indiatimes.com/industry/cons-products/liquor/pernod-ricard-diageo-other-giants-resist-indian-demands-to-reveal-scotch-secrets-on-labels/articleshow/136854638.cms",
    "https://economictimes.indiatimes.com/world/business/why-is-anthropic-stock-surging-today-ant-hits-record-high-gains-73-from-ipo-as-market-cap-approaches-1-9-trillion/articleshow/136859177.cms",
    "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/developers-may-face-liquidity-crisis-on-nbfc-woes-fitch/articleshow/70700244.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/adani-green-to-seek-board-nod-to-raise-up-to-1-billion/articleshow/100459690.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/at-rs-10000-crore-anil-ambanis-reliance-capital-recovery-may-be-only-43/articleshow/100459486.cms",
-   "https://economictimes.indiatimes.com/tech/technology/apple-faces-indian-engineers-bias-lawsuit/articleshow/81694292.cms"
+   "https://economictimes.indiatimes.com/industry/banking/finance/adani-green-to-seek-board-nod-to-raise-up-to-1-billion/articleshow/100459690.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -3547,6 +3547,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1567893.html",
    "https://www.cricinfo.com/ci/content/story/1567903.html",
    "https://www.cricinfo.com/ci/content/story/1567899.html",
    "https://www.cricinfo.com/ci/content/story/1567894.html",
@@ -3845,8 +3846,7 @@
    "https://www.cricinfo.com/ci/content/story/1565312.html",
    "https://www.cricinfo.com/ci/content/story/1565308.html",
    "https://www.cricinfo.com/ci/content/story/1565302.html",
-   "https://www.cricinfo.com/ci/content/story/1565299.html",
-   "https://www.cricinfo.com/ci/content/story/1564882.html"
+   "https://www.cricinfo.com/ci/content/story/1565299.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -6311,6 +6311,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/ibc-resolution-can-new-owners-restructure-a-company-amid-pending-appeals-126122100728_1.html",
+   "https://www.business-standard.com/markets/news/sebi-warns-investors-against-unregulated-fractional-real-estate-platforms-126122100727_1.html",
+   "https://www.business-standard.com/technology/tech-news/india-renews-indigenous-os-push-competetion-android-windows-126122100725_1.html",
    "https://www.business-standard.com/technology/artificial-intelligence/anthropic-s-ai-research-restrictions-spark-debate-over-safety-competition-126122100699_1.html",
    "https://www.business-standard.com/immigration/american-dream-fades-14-000-indian-tech-professionals-return-from-us-126122100455_1.html",
    "https://www.business-standard.com/india-news/delhi-ncr-air-pollution-very-poor-aqi-calm-winds-december-forecast-126122100661_1.html",
@@ -6607,10 +6610,7 @@
    "https://www.business-standard.com/economy/news/refreshing-the-cheer-india-uk-plan-fta-fix-for-smooth-scotch-flows-126121801476_1.html",
    "https://www.business-standard.com/opinion/columns/siddaramaiah-s-caste-survey-gambit-could-reshape-karnataka-s-2028-politics-126121801472_1.html",
    "https://www.business-standard.com/opinion/columns/india-s-trade-opening-will-test-its-ability-to-compete-and-adapt-globally-126121801466_1.html",
-   "https://www.business-standard.com/opinion/columns/soft-power-lost-in-translation-when-india-explains-itself-too-much-126121801463_1.html",
-   "https://www.business-standard.com/book/where-have-the-birds-gone-flying-in-the-face-of-accelerating-development-126121801456_1.html",
-   "https://www.business-standard.com/companies/news/all-in-the-family-inside-the-battle-for-venu-srinivasan-s-business-empire-126121801446_1.html",
-   "https://www.business-standard.com/finance/personal-finance/are-you-making-these-mf-portfolio-mistakes-a-year-end-review-can-help-126121801442_1.html"
+   "https://www.business-standard.com/opinion/columns/soft-power-lost-in-translation-when-india-explains-itself-too-much-126121801463_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2052798",
@@ -6649,6 +6649,8 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/a-rs-1499-pair-of-shoes-a-rs-6-bag-and-a-three-year-fight-delhi-shopper-gets-rs-10000-as-consumer-commission-directs-bata-to-ensure-all-its-stores-and-dealers-follow-the-national-commissions-carry-bag-rules/articleshow/136919670.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/sangam-vihar-tragedy-5-videos-show-dtc-bus-carnage-6-dead-30-injured-pm-expresses-grief-delhi-govt-orders-probe-as-brake-failure-suspected/articleshow/136918944.cms",
    "https://timesofindia.indiatimes.com/city/delhi/dtc-electric-bus-ploughs-into-several-people-in-delhis-sangam-vihar-crashes-into-wall-5-rushed-to-aiims/articleshow/136916200.cms",
    "https://timesofindia.indiatimes.com/city/delhi/what-happens-to-your-body-when-you-spend-an-entire-winter-breathing-delhis-polluted-air/articleshow/136911484.cms",
    "https://timesofindia.indiatimes.com/city/delhi/beyond-structures-15-artists-capture-essence-of-new-delhi-on-canvas/articleshow/136911766.cms",
