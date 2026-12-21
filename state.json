@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797821465",
    "https://www.aljazeera.com/?t=1797822551",
    "https://www.aljazeera.com/?t=1797816556",
    "https://www.aljazeera.com/?t=1797812326",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797510885",
    "https://www.aljazeera.com/?t=1797508117",
    "https://www.aljazeera.com/?t=1797514986",
-   "https://www.aljazeera.com/?t=1797510869",
-   "https://www.aljazeera.com/?t=1797512796"
+   "https://www.aljazeera.com/?t=1797510869"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#0",
@@ -1717,6 +1717,8 @@
    "053c9910-f7bb-11f1-9b82-4b66214d42c6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71840025",
+   "article-71840003",
    "article-71837981",
    "article-71839971",
    "article-71839974",
@@ -2014,9 +2016,7 @@
    "article-71835702",
    "article-71822096",
    "article-71835716",
-   "article-71835022",
-   "article-71823827",
-   "article-71834906"
+   "article-71835022"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/trinamool-mp-kirti-azads-lok-sabha-seat-changed-days-after-delimitation-row-parliament-winter-session-12492184#publisher=newsstand",
@@ -2321,6 +2321,7 @@
    "https://www.ndtv.com/india-news/over-800-meghalaya-schools-without-electricity-despite-94-literacy-rate-12480716#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/ljps-marathwada-divisional-president-shot-dead-in-maharashtras-beed-101797823536208.html",
    "https://www.hindustantimes.com/india-news/bengal-coal-mine-blast-live-updates-asansol-chinakuri-mine-rescue-operation-death-toll-trapped-miners-army-ndrf-news-101797821638175.html",
    "https://www.hindustantimes.com/india-news/plug-loopholes-jd-u-chief-sanjay-jha-calls-for-a-more-rigorous-bihar-prohibition-law-101797821951358.html",
    "https://www.hindustantimes.com/india-news/asi-begins-documentation-of-tirumala-temple-inscriptions-in-andhra-pradesh-after-nearly-100-years-101797820718909.html",
@@ -2619,10 +2620,11 @@
    "https://www.hindustantimes.com/india-news/cant-bury-savitribai-phules-legacy-hc-pulls-up-bmc-for-offering-sweeper-post-to-bpharm-graduate-101797522177685.html",
    "https://www.hindustantimes.com/india-news/pm-modi-giorgia-meloni-exchange-salute-and-bow-in-brussels-amid-india-eu-fta-signing-watch-101797520608901.html",
    "https://www.hindustantimes.com/india-news/sanjay-nishad-reiterates-support-to-nda-amid-sc-quota-protest-akhilesh-alleges-crocodile-tears-101797511992087.html",
-   "https://www.hindustantimes.com/india-news/four-firs-filed-over-tribal-protest-violence-in-chhattisgarh-101797519845963.html",
-   "https://www.hindustantimes.com/india-news/pm-modi-ukrainian-president-zelensky-meet-in-brussels-review-ties-peace-efforts-101797516424160.html"
+   "https://www.hindustantimes.com/india-news/four-firs-filed-over-tribal-protest-violence-in-chhattisgarh-101797519845963.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/australia/two-brothers-bought-a-blue-mountains-house-for-300000-in-2005-planning-to-renovate-and-sell-21-years-later-a-judge-has-ordered-it-sold-after-the-brother-living-there-rent-free-kept-refusing/articleshow/136895507.cms",
+   "https://timesofindia.indiatimes.com/science/discovery/psychology-says-even-a-painting-of-everyday-objects-such-as-car-keys-can-be-surprisingly-memorable-as-researchers-staged-an-art-competition-to-find-out-which-visual-features-stayed-in-viewers-minds/articleshow/136891591.cms",
    "https://timesofindia.indiatimes.com/city/chandigarh/amritpal-party-candidate-urges-traders-to-defy-extortion-calls-vows-state-protection/articleshow/136902713.cms",
    "https://timesofindia.indiatimes.com/defence/international/chinas-new-fighter-spotted-is-beijing-developing-an-f-35b-style-stealth-jet/articleshow/136909487.cms",
    "https://timesofindia.indiatimes.com/city/guwahati/kangpokpi-shuts-down-over-shooting-cotu-seeks-probe/articleshow/136903075.cms",
@@ -2920,9 +2922,7 @@
    "https://timesofindia.indiatimes.com/world/us/meet-madhvi-chittoor-the-15-year-old-indian-origin-student-from-arvada-colorado-who-saw-a-film-about-ocean-plastic-at-five-her-campaign-helped-155-schools-replace-7-6-million-foam-lunch-trays-a-year/articleshow/136863017.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-great-grandmother-remembered-her-teacher-telling-her-about-the-1953-everest-ascent-seven-decades-later-she-trained-for-two-years-and-reached-the-5364-metre-base-camp-at-the-age-of-81/articleshow/136872961.cms",
    "https://timesofindia.indiatimes.com/life-style/food-news/i-am-a-hindu-and-have-never-killed-an-animal-masterchef-contestant-tells-gordon-ramsay-his-unexpected-response-to-the-contestants-religious-beliefs-and-refusal-to-kill-an-animal-grabs-attention/articleshow/136832716.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/veteran-producer-ks-rama-rao-alleges-nearly-50-bouncers-stormed-his-hyderabad-apartment-to-evict-family-amid-property-dispute-madhapur-police-register-case-after-three-members-of-the-household-were-allegedly-manhandled-report/articleshow/136883726.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/openai-just-admitted-what-can-be-ai-industrys-biggest-problem-says-our-researchers-too-often-do-not-know-what-their-own-ai-models-have-decided-while-running-experiments-this-also-includes-choices-that-/articleshow/136878083.cms",
-   "https://timesofindia.indiatimes.com/india/intruder-opened-fire-india-rejects-pakistans-claim-over-civilian-killing-at-border/articleshow/136882605.cms"
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/veteran-producer-ks-rama-rao-alleges-nearly-50-bouncers-stormed-his-hyderabad-apartment-to-evict-family-amid-property-dispute-madhapur-police-register-case-after-three-members-of-the-household-were-allegedly-manhandled-report/articleshow/136883726.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/legal/will/5-unused-leaves-in-2026-mean-extra-pay-for-5-days-at-year-end-this-new-labour-code-provision-might-have-a-monetary-cheer-for-workers/articleshow/136900102.cms",
@@ -4148,6 +4148,7 @@
    "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo#1"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71840010",
    "article-71839985",
    "article-71840016",
    "article-71840001",
@@ -4446,8 +4447,7 @@
    "article-71822497",
    "article-71822473",
    "article-71822491",
-   "article-71822480",
-   "article-71822448"
+   "article-71822480"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -5995,6 +5995,22 @@
    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html"
   ],
   "https://indianexpress.com/feed/": [
+   "https://indianexpress.com/?post_type=article&p=11014088",
+   "https://indianexpress.com/?post_type=article&p=11014427",
+   "https://indianexpress.com/?post_type=article&p=11014441",
+   "https://indianexpress.com/?post_type=article&p=11014435",
+   "https://indianexpress.com/?post_type=article&p=11014437",
+   "https://indianexpress.com/?post_type=article&p=11014433",
+   "https://indianexpress.com/?post_type=article&p=11014406",
+   "https://indianexpress.com/?post_type=article&p=11014407",
+   "https://indianexpress.com/article//indian-seafarers-safe-after-drone-attack-on-tanker-near-iraq-projectile-strike-in-red-sea/",
+   "https://indianexpress.com/?post_type=article&p=11014395",
+   "https://indianexpress.com/?post_type=article&p=11014396",
+   "https://indianexpress.com/?post_type=article&p=11014328",
+   "https://indianexpress.com/?post_type=article&p=11014360",
+   "https://indianexpress.com/?post_type=article&p=11013668",
+   "https://indianexpress.com/?post_type=article&p=11014156",
+   "https://indianexpress.com/?post_type=article&p=11013394",
    "https://indianexpress.com/?post_type=article&p=11014376",
    "https://indianexpress.com/?post_type=article&p=11014357",
    "https://indianexpress.com/?post_type=article&p=11014332",
@@ -6278,25 +6294,11 @@
    "https://indianexpress.com/?post_type=article&p=11001920",
    "https://indianexpress.com/article//activist-umar-khalid-4-day-interim-bail-ailing-mother-2020-delhi-riots-case/",
    "https://indianexpress.com/?post_type=article&p=11012768-11012768/",
-   "https://indianexpress.com/?post_type=article&p=11012726",
-   "https://indianexpress.com/?post_type=article&p=11012715",
-   "https://indianexpress.com/?post_type=article&p=11012711",
-   "https://indianexpress.com/?post_type=article&p=11012604",
-   "https://indianexpress.com/?post_type=article&p=11012666-11012666/",
-   "https://indianexpress.com/article//delhi-court-orders-fir-against-sonia-gandhi-in-electoral-rolls-voter-id-case-police/",
-   "https://indianexpress.com/?post_type=article&p=11012508",
-   "https://indianexpress.com/?post_type=article&p=11012673",
-   "https://indianexpress.com/?post_type=article&p=10975069",
-   "https://indianexpress.com/?post_type=article&p=11012663",
-   "https://indianexpress.com/?post_type=article&p=11012651",
-   "https://indianexpress.com/?post_type=article&p=11012570",
-   "https://indianexpress.com/?post_type=article&p=11012606",
-   "https://indianexpress.com/?post_type=article&p=11012628",
-   "https://indianexpress.com/?post_type=article&p=11012407",
-   "https://indianexpress.com/?post_type=article&p=11012605",
-   "https://indianexpress.com/?post_type=article&p=11012621"
+   "https://indianexpress.com/?post_type=article&p=11012726"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/bmc-eyes-overseas-bonds-10-000-crore-municipal-debt-to-fund-projects-126122100106_1.html",
+   "https://www.business-standard.com/world-news/from-warren-buffett-to-jensen-huang-global-corporate-newsmakers-of-2026-126122100100_1.html",
    "https://www.business-standard.com/world-news/21-indian-seafarers-safe-after-drone-attack-on-tanker-near-iraq-sonowal-126122100077_1.html",
    "https://www.business-standard.com/health/how-to-stay-fit-after-40-while-lowering-the-risk-of-exercise-injuries-126122100085_1.html",
    "https://www.business-standard.com/industry/news/india-leads-global-second-job-trend-as-young-workers-seek-extra-income-126122100084_1.html",
@@ -6594,9 +6596,7 @@
    "https://www.business-standard.com/economy/news/india-s-interests-fully-protected-in-trade-deal-with-us-piyush-goyal-126121800564_1.html",
    "https://www.business-standard.com/markets/news/unimech-aerospace-hits-52-week-high-gains-4-mofsl-reiterates-buy-rating-126121800553_1.html",
    "https://www.business-standard.com/industry/news/dipam-aims-1-5-trillion-from-divestment-dividend-invits-in-fy27-126121800544_1.html",
-   "https://www.business-standard.com/technology/tech-news/ai-made-apps-widgets-agents-changing-smartphone-experience-126121800541_1.html",
-   "https://www.business-standard.com/india-news/coal-ministry-panel-probe-chinakuri-mine-explosion-report-15-days-126121800527_1.html",
-   "https://www.business-standard.com/india-news/jharkhand-govt-tables-7-841-21-cr-second-supplementary-budget-for-fy27-126121800495_1.html"
+   "https://www.business-standard.com/technology/tech-news/ai-made-apps-widgets-agents-changing-smartphone-experience-126121800541_1.html"
   ]
  },
  "fails": {
@@ -6604,7 +6604,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
-  "https://indianexpress.com/feed/": 6
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7,
+  "https://www.sebi.gov.in/sebirss.xml": 1
  }
 }
