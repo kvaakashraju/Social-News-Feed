@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797942355",
    "https://www.aljazeera.com/?t=1797939383",
    "https://www.aljazeera.com/?t=1797944702",
    "https://www.aljazeera.com/?t=1797946275",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797623345",
    "https://www.aljazeera.com/?t=1797618204",
    "https://www.aljazeera.com/?t=1797615743",
-   "https://www.aljazeera.com/?t=1797609386",
-   "https://www.aljazeera.com/?t=1797619473"
+   "https://www.aljazeera.com/?t=1797609386"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169045",
@@ -1315,6 +1315,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/17/man-found-guilty-of-murdering-woman-and-hiding-her-remains-in-wheelie-bins"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
    "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
    "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
    "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
@@ -1733,6 +1734,20 @@
    "edd329d2-f8ba-11f1-9c8b-17025672e0e9"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71845658",
+   "article-71845470",
+   "article-71844983",
+   "article-71844734",
+   "article-71845865",
+   "article-71845411",
+   "article-71845647",
+   "article-71845100",
+   "article-71845776",
+   "article-71845767",
+   "article-71844038",
+   "article-71845695",
+   "article-71845124",
+   "article-71845678",
    "article-71845578",
    "article-71845294",
    "article-71844985",
@@ -2018,21 +2033,7 @@
    "article-71841753",
    "article-71841348",
    "article-71841829",
-   "article-71842006",
-   "article-71841416",
-   "article-71841844",
-   "article-71841865",
-   "article-71841799",
-   "article-71840778",
-   "article-71841956",
-   "article-71841600",
-   "article-71841869",
-   "article-71841486",
-   "article-71841672",
-   "article-71841840",
-   "article-71841593",
-   "article-71840268",
-   "article-71841714"
+   "article-71842006"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/india-and-saudi-arabia-unveil-delhi-declaration-on-religious-harmony-counter-extremism-12499831#publisher=newsstand",
@@ -2337,6 +2338,9 @@
    "https://www.ndtv.com/india-news/ex-police-officers-son-found-dead-at-congress-mp-tariq-anwars-home-in-patna-suicide-suspected-12487835#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/congress-suspends-former-minister-ramesh-meena-nephew-for-six-years-101797950377143.html",
+   "https://www.hindustantimes.com/india-news/high-taxi-fares-draw-flak-in-goa-tourism-minister-calls-criticism-scripted-narrative-101797950196181.html",
+   "https://www.hindustantimes.com/india-news/cong-mps-protest-on-lakshadweep-cargo-restrictions-issue-priyanka-says-mp-not-being-allowed-to-raise-issues-101797949457497.html",
    "https://www.hindustantimes.com/india-news/govt-ignoring-tribals-not-doing-anything-to-provide-basic-facilities-cjp-abhijeet-dipke-101797942211472.html",
    "https://www.hindustantimes.com/india-news/new-cctv-footage-video-captures-moments-before-dtc-bus-driver-lost-control-ran-over-people-in-delhi-sangam-vihar-101797946522237.html",
    "https://www.hindustantimes.com/india-news/congress-seeks-bjp-govt-s-dismissal-in-chhattisgarh-over-assembly-protest-101797947616083.html",
@@ -2633,12 +2637,11 @@
    "https://www.hindustantimes.com/india-news/centre-empanels-ed-chief-rahul-navin-at-secretary-rank-101797735675604.html",
    "https://www.hindustantimes.com/india-news/stones-pelted-at-india-nepal-train-in-nepal-ac-coach-window-damaged-101797735203245.html",
    "https://www.hindustantimes.com/india-news/bjp-destroyed-goa-inheritance-culture-and-future-rahul-gandhi-attacks-bjp-at-goa-event-101797735047099.html",
-   "https://www.hindustantimes.com/india-news/congress-rjd-tensions-delimitation-vote-youth-congress-sends-rs-101-money-orders-to-tejashwi-yadav-rahul-gandhi-bihar-101797731598649.html",
-   "https://www.hindustantimes.com/india-news/ed-submits-list-of-choksi-s-assets-for-confiscation-under-feo-act-101797707754734.html",
-   "https://www.hindustantimes.com/india-news/clat-2027-results-trigger-rank-concerns-students-seek-independent-review-of-answer-key-101797707510975.html",
-   "https://www.hindustantimes.com/india-news/cji-tightens-adjournment-norms-to-check-delays-in-sc-101797707089272.html"
+   "https://www.hindustantimes.com/india-news/congress-rjd-tensions-delimitation-vote-youth-congress-sends-rs-101-money-orders-to-tejashwi-yadav-rahul-gandhi-bihar-101797731598649.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/mha-tells-parliament-10-wanted-terrorists-linked-to-26/11-attacks-have-active-red-corner-notices/articleshow/136954735.cms",
+   "https://timesofindia.indiatimes.com/city/kochi/punes-gym-sent-him-to-kochi-vyttilas-franchise-and-the-franchise-sent-him-back-to-pune-caught-between-two-gyms-one-member-never-trained-again-and-ernakulams-commission-has-now-told-both-to-repay-him/articleshow/136952411.cms",
    "https://timesofindia.indiatimes.com/sports/more-sports/others/ms-dhoni-backs-indias-global-gaming-ambitions-whenever-it-comes-to-skill-indians-are-very-good/articleshow/136952251.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/us-immigration-authority-shares-10-day-home-address-deadline-says-to-receive-your-immigration-documents-make-sure-that-you-have-updated-your-/articleshow/136948910.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-scripts-history-with-15th-odi-hundred-joins-meg-lanning-at-the-top-of-all-time-list/articleshow/136954962.cms",
@@ -2936,9 +2939,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/166-off-111-balls-out-of-indias-odi-squad-yashasvi-jaiswal-sends-selectors-a-reminder-with-second-consecutive-century-in-vijay-hazare-trophy/articleshow/136920400.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/jj-mccarthys-giants-resurgence-brings-back-bizarre-injury-stories-from-frostbite-to-a-rusty-axe-mishap/articleshow/136918922.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/a-beach-full-of-cigarettes-viral-oman-video-sparks-concern-on-hormuz-shipwreck-watch/articleshow/136916870.cms",
-   "https://timesofindia.indiatimes.com/world/europe/1200-sq-km-regained-ukraine-calls-2026-most-successful-year-in-war-with-russia/articleshow/136919654.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/what-disappoints-me-the-most-world-blitz-chess-champion-bibisara-assaubayeva-hits-back-at-kata-karacsonyi-comparisons-following-gukesh-photo/articleshow/136918735.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/a-rs-1499-pair-of-shoes-a-rs-6-bag-and-a-three-year-fight-delhi-shopper-gets-rs-10000-as-consumer-commission-directs-bata-to-ensure-all-its-stores-and-dealers-follow-the-national-commissions-carry-bag-rules/articleshow/136919670.cms"
+   "https://timesofindia.indiatimes.com/world/europe/1200-sq-km-regained-ukraine-calls-2026-most-successful-year-in-war-with-russia/articleshow/136919654.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/company/corporate-trends/jsw-group-proposes-rs-45000-crore-investment-in-singur-plans-ev-plant-industrial-park-and-township/articleshow/136945136.cms",
@@ -4166,6 +4167,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71845724",
    "article-71845588",
    "article-71845538",
    "article-71845547",
@@ -4464,8 +4466,7 @@
    "article-71827138",
    "article-71827113",
    "article-71826933",
-   "article-71826978",
-   "article-71810350"
+   "article-71826978"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6628,6 +6629,7 @@
    "https://www.business-standard.com/companies/news/godrej-agrovet-passes-70-of-cost-rise-to-consumers-keeps-capex-plans-ceo-126122000397_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053042",
    "https://www.dawn.com/news/2053047",
    "https://www.dawn.com/news/2053034",
    "https://www.dawn.com/news/2053029",
@@ -6711,6 +6713,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-private-universities-bill-2026-to-expand-higher-education-opportunities-make-capital-an-education-hub-cm-rekha-gupta/articleshow/136955366.cms",
    "https://timesofindia.indiatimes.com/city/delhi/air-india-senior-manager-kills-wife-with-hammer-at-delhi-home-calls-police-to-confess-crime-couple-had-21-month-old-twin-daughters/articleshow/136954089.cms",
    "https://timesofindia.indiatimes.com/city/delhi/arre-gayi-bus-gayi-new-driver-cabin-cctv-captures-12-second-sangam-vihar-bus-rampage-as-8-people-die-driver-gives-changing-versions-to-police/articleshow/136951550.cms",
    "https://timesofindia.indiatimes.com/city/delhi/recipes-resources-and-rituals-exploring-the-craft-behind-everyday-living/articleshow/136951694.cms",
@@ -6927,6 +6930,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixit-moves-to-delhi-hc-seeking-protection-of-personality-rights-including-voice-signature-dance-steps-joins-abhishek-and-aishwarya-rai-bachchan-hrithik-roshan-r-madhavan-salman-khan-and-others/articleshow/136955106.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/vijay-sethupathi-reveals-he-suffered-a-loss-of-rs-16-17-crore-for-kadaisi-vivasayi-not-a-single-person-spoke-negatively-about-the-film/articleshow/136954119.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/completely-inappropriate-madhur-bhandarkar-slams-naseeruddin-shahs-comment-that-he-would-kick-the-guy-out-of-his-house-who-would-offer-him-film-like-dhurandhar/articleshow/136954242.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/abishan-jeevinth-visits-nellaiappar-temple-hopes-shiva-rajkumar-wins-national-award-for-picasso-as-he-praises-his-performance/articleshow/136954020.cms",
@@ -7216,6 +7220,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 33
+  "https://www.business-standard.com/rss/latest.rss": 34,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
