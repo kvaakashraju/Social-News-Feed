@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797931865",
    "https://www.aljazeera.com/?t=1797929362",
    "https://www.aljazeera.com/?t=1797846816",
    "https://www.aljazeera.com/?t=1797930586",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797599783",
    "https://www.aljazeera.com/?t=1797604011",
    "https://www.aljazeera.com/?t=1797604259",
-   "https://www.aljazeera.com/?t=1797576730",
-   "https://www.aljazeera.com/?t=1797603038"
+   "https://www.aljazeera.com/?t=1797576730"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#0",
@@ -605,6 +605,9 @@
    "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/what-is-looksmaxxing-risks-bonesmashing-and-warning-signs/a-80059034?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/a-lesson-for-netflix-why-ancient-statues-have-small-penises/a-65151780?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nba-s-\u20ac10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf",
@@ -901,10 +904,7 @@
    "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/g\u00fcndogan-g\u00f6tze-and-\u00f6zil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/stressed-depressed-watching-a-puppy-live-stream-could-help/a-80120376?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/women-s-bundesliga-struggles-ahead-of-world-cup/a-80114234?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/russia-threatens-munich-olympic-bid-over-hockey-ban/a-80119550?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169043",
@@ -1728,6 +1728,7 @@
    "54a5dd42-f8fe-11f1-9fa5-57d38fee821e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71844550",
    "article-71844461",
    "article-71844593",
    "article-71835626",
@@ -2026,8 +2027,7 @@
    "article-71840703",
    "article-71840553",
    "article-71840531",
-   "article-71840595",
-   "article-71840714"
+   "article-71840595"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/centre-summons-meta-officials-for-blocking-posts-on-facebook-instagram-12498998#publisher=newsstand",
@@ -2332,6 +2332,8 @@
    "https://www.ndtv.com/india-news/foreign-based-fugitive-planned-conspiracy-to-kill-punjab-congress-leader-kamal-kishore-sharma-bhavjit-gill-chandigarh-police-12486988#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/modi-reacts-to-samajwadi-party-congress-memes-on-his-us-visit-says-jibes-mocked-india-s-artisans-not-him-101797936806980.html",
+   "https://www.hindustantimes.com/india-news/atmanirbharta-does-not-end-with-delivery-air-chief-dixit-at-htt-40-induction-101797937774466.html",
    "https://www.hindustantimes.com/india-news/over-1-lakh-analysed-food-samples-found-non-compliant-with-safety-standards-govt-in-rs-101797937585632.html",
    "https://www.hindustantimes.com/india-news/look-within-indias-reminder-to-pak-after-maligning-allegations-over-reko-diq-mine-attack-101797936944523.html",
    "https://www.hindustantimes.com/india-news/cbi-charges-former-munitions-india-executive-smpp-ceo-in-ammunition-bribery-case-101797936933794.html",
@@ -2629,11 +2631,13 @@
    "https://www.hindustantimes.com/india-news/air-india-aircraft-parts-worth-rs-2-crore-stolen-delhi-police-registers-fir-101797695689153.html",
    "https://www.hindustantimes.com/india-news/days-after-karthigai-deepam-row-crpf-issues-guidelines-for-temple-dargah-visitors-in-thiruparankundram-101797698253767.html",
    "https://www.hindustantimes.com/india-news/nitish-barred-sanjay-jha-from-home-during-2015-polls-over-fears-he-would-leak-info-to-bjp-prashant-kishor-101797699902932.html",
-   "https://www.hindustantimes.com/india-news/vajpayee-started-politics-of-governance-pm-modi-made-bjp-a-party-of-governance-nitin-nabin-101797689770537.html",
-   "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
-   "https://www.hindustantimes.com/india-news/rape-a-male-problem-not-a-womans-fault-rahul-slams-goa-cm-over-remarks-on-sexual-violence-101797695203951.html"
+   "https://www.hindustantimes.com/india-news/vajpayee-started-politics-of-governance-pm-modi-made-bjp-a-party-of-governance-nitin-nabin-101797689770537.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/europe/empty-accusations-russia-denies-role-in-deadly-serbia-factory-as-us-pins-blame/articleshow/136948966.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/a-former-facebook-canada-employee-was-dismissed-after-selling-his-consulting-business-to-a-technology-company-and-the-employer-stopped-the-vesting-of-his-restricted-stock-units-an-appeals-court-ruled-that-the-stock-was-part-of-his-employment-compensation-and-added-us4-7-million-to-his-damages/articleshow/136946146.cms",
+   "https://timesofindia.indiatimes.com/india/imd-seeks-nic-help-to-restore-services-after-week-of-cyberattacks-on-website/articleshow/136948884.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-woman-moves-consumer-commission-after-pantaloons-charges-rs-7-for-a-paper-carry-bag-retailer-held-guilty-of-unfair-trade-practice-and-directed-to-pay-rs-15000-compensation-and-rs-11000-litigation-costs/articleshow/136945265.cms",
    "https://timesofindia.indiatimes.com/business/international-business/elon-musk-spacex-distribute-shares-to-millions-of-us-children-through-trump-accounts/articleshow/136947231.cms",
    "https://timesofindia.indiatimes.com/india/they-were-making-reels-to-mock-me-pm-modi-hits-out-at-congress-sp-over-trump-carpet-video/articleshow/136948156.cms",
    "https://timesofindia.indiatimes.com/business/india-business/government-summons-meta-over-takedowns-of-posts-on-facebook-instagram/articleshow/136948343.cms",
@@ -2929,13 +2933,11 @@
    "https://timesofindia.indiatimes.com/world/us/an-indian-origin-man-arrived-in-california-for-graduate-school-with-just-7-prem-chand-jain-went-on-to-co-found-a-company-sold-for-1-9-billion-and-has-now-been-named-for-a-lifetime-achievement-award/articleshow/136914075.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-british-estate-agent-who-paid-full-price-for-a-22500-audi-a3-in-2015-has-won-his-car-finance-claim-after-a-judge-ruled-the-dealers-undisclosed-2248-commission-made-the-deal-unfair/articleshow/136913265.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-wives-who-stop-complaining-about-things-that-once-bothered-them-may-have-a-reason-how-repeated-disappointments-emotional-exhaustion-and-unmet-expectations-can-change-communication-in-a-marriage/articleshow/136913895.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/real-life-veer-zaara-meet-ecevit-kzc-aka-ecevit-in-love-the-51-year-old-turkish-man-who-has-waited-27-years-at-the-same-bus-stop-for-his-lost-love/articleshow/136909317.cms",
-   "https://timesofindia.indiatimes.com/india/enemies-of-tribals-rijiju-hits-out-at-congress-over-chhattisgarh-issue-amid-lok-sabha-ruckus/articleshow/136913919.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-understands-why-jpmorgan-ceo-jamie-dimon-compared-paying-ai-labs-for-cyber-defence-to-buying-a-fire-extinguisher-from-the-arsonists-and-asks-are-we-breaking-more-things-than-/articleshow/136912767.cms",
-   "https://timesofindia.indiatimes.com/india/whats-your-foreign-policy-akhilesh-yadav-attacks-modi-govt-over-us-trade-deal/articleshow/136914035.cms",
-   "https://timesofindia.indiatimes.com/india/misogyny-is-not-culture-tamil-minister-takes-on-aiadmk-leader-over-clothing-remarks/articleshow/136913162.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/real-life-veer-zaara-meet-ecevit-kzc-aka-ecevit-in-love-the-51-year-old-turkish-man-who-has-waited-27-years-at-the-same-bus-stop-for-his-lost-love/articleshow/136909317.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain/articleshow/136944073.cms",
+   "https://economictimes.indiatimes.com/news/economy/finance/centre-collected-rs-3-33-lakh-crore-in-excise-on-fuel-in-fy26/articleshow/136948739.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-below-money-above-mumbai-plans-a-global-financial-hub-over-bkcs-underground-station/articleshow/136947918.cms",
    "https://economictimes.indiatimes.com/news/india/india-faces-above-normal-temperatures-as-el-nino-lingers-into-2027-wmo/articleshow/136948051.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-announce-q3-results-on-this-date-should-you-buy-the-stock-after-a-13-drop-in-2026/articleshow/136942097.cms",
@@ -3233,9 +3235,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/trump-administration-escalates-immigration-crackdown-and-fraud-probes-targeting-somali-community-in-minnesota/articleshow/136888174.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/the-big-wolves-off-dalal-street-why-some-of-indias-biggest-companies-are-in-no-hurry-to-list/articleshow/136888111.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/france-protests-73000-demonstrate-over-rising-costs-as-police-fire-tear-gas-and-arrest-hundreds/articleshow/136888043.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/over-20-arrested-29-police-officers-injured-in-violent-tel-aviv-protests/articleshow/136887999.cms",
-   "https://economictimes.indiatimes.com/industry/services/travel/creators-flip-the-script-strangers-steal-travel-show-as-destination-takes-a-back-seat-for-influencers-instagram-youtube-earnings-ladakh-rishikesh-trips/articleshow/136883771.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/ageing-eu-ships-may-directly-set-sail-for-indias-alang-junkyards-move-will-end-flag-switching-practice-of-old-european-vessels/articleshow/136883145.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/over-20-arrested-29-police-officers-injured-in-violent-tel-aviv-protests/articleshow/136887999.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4161,6 +4161,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71844733",
+   "article-71844742",
    "article-71844707",
    "article-71844618",
    "article-71844462",
@@ -4458,9 +4460,7 @@
    "article-71826635",
    "article-71826588",
    "article-71826506",
-   "article-71826523",
-   "article-71826475",
-   "article-71826409"
+   "article-71826523"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6907,6 +6907,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kareena-kapoor-khan-saif-ali-khan-are-on-a-vacation-in-london-for-christmas-with-sons-taimur-jeh-video-goes-viral/articleshow/136949186.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/nandamuri-balakrishna-reveals-he-never-wanted-to-act-in-films-at-dada-event-my-films-are-mass-classics-not-just-mass-movies/articleshow/136948872.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aamir-khan-as-superhero-sajid-nadiadwala-and-r-balki-have-big-plans-reports/articleshow/136948838.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jimmy-shergills-family-stopped-talking-to-him-when-he-decided-to-cut-his-hair-i-say-this-with-folded-hands-that-i-made-a-mistake-but-maybe-it-was-destined/articleshow/136948686.cms",
@@ -7179,6 +7180,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 19
+  "https://www.business-standard.com/rss/latest.rss": 20
  }
 }
