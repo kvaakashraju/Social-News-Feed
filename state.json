@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-amid-deadly-strikes/live-80238867?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-amid-deadly-strikes/live-80238867?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169046",
@@ -2641,6 +2641,8 @@
    "https://www.hindustantimes.com/india-news/several-dead-more-casualties-feared-after-fire-breaks-out-at-furniture-warehouse-in-gujarat-report-101797742619976.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/325-indians-joined-russian-army-140-released-63-killed-says-mea/articleshow/136964005.cms",
+   "https://timesofindia.indiatimes.com/india/6-years-on-government-eases-e-visa-regime-for-chinese-business-travellers/articleshow/136963173.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-london-couple-ignored-a-court-order-to-fix-a-500-gutter-that-sent-rainwater-into-their-neighbours-home-and-now-face-about-60000-in-fines-and-costs-with-the-neighbours-seeking-to-force-a-sale-of-their-1-3m-house/articleshow/136917990.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
    "https://timesofindia.indiatimes.com/life-style/people/varanasi-woman-supriya-rai-saw-damaged-bananas-being-discarded-spent-years-learning-to-preserve-fruits-and-vegetables-and-built-a-dehydration-business-reporting-over-rs-45-lakh-in-annual-turnover/articleshow/136942712.cms",
@@ -2938,9 +2940,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-colorado-man-paid-all-264500-for-a-rental-house-he-bought-with-a-friend-but-they-shared-ownership-after-his-death-appeal-judges-upheld-the-friends-50-stake-and-sole-management-of-the-company-that-owned-it/articleshow/136927383.cms",
    "https://timesofindia.indiatimes.com/world/us/washington-shoppers-bought-groceries-advertised-as-buy-one-get-one-free-but-the-state-alleged-prices-were-raised-before-the-discounts-began-supermarket-giant-albertsons-has-now-agreed-to-a-2-15-million-settlement/articleshow/136924500.cms",
    "https://timesofindia.indiatimes.com/world/uk/british-army-veteran-keith-collet-lost-his-home-after-years-of-personal-tragedy-and-now-lives-in-a-van-he-has-built-a-free-camp-for-homeless-ex-soldiers-but-its-future-is-uncertain/articleshow/136927369.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-isnt-the-only-player-in-the-team-shreyas-iyer-shuts-down-sooryavanshi-hype-ahead-of-sri-lanka-t20is/articleshow/136927816.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/salesforce-had-a-claude-plan-to-raise-revenue-and-prove-that-ai-will-not-hurt-the-companys-revenues-but-it-upset-customers-making-salesforces-president-of-apps-and-marketing-issue-clarification-and-coo-miguel-milano-talks-claude-tax/articleshow/136923523.cms",
-   "https://timesofindia.indiatimes.com/world/uk/uk-man-gets-life-sentence-for-drugging-wife-and-inviting-other-men-to-rape-her/articleshow/136927145.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-isnt-the-only-player-in-the-team-shreyas-iyer-shuts-down-sooryavanshi-hype-ahead-of-sri-lanka-t20is/articleshow/136927816.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/media/entertainment/filmmakers-cut-film-runtime-to-maximise-theatrical-shows/articleshow/136960306.cms",
@@ -7264,7 +7264,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 8,
-  "https://www.hollywoodreporterindia.com/feed/": 6
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 9,
+  "https://www.hollywoodreporterindia.com/feed/": 7
  }
 }
