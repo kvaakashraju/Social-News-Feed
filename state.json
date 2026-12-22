@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797875864",
+   "https://www.aljazeera.com/?t=1797860246",
    "https://www.aljazeera.com/?t=1797919069",
    "https://www.aljazeera.com/?t=1797886823",
    "https://www.aljazeera.com/?t=1797916026",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797586818",
    "https://www.aljazeera.com/?t=1797591987",
    "https://www.aljazeera.com/?t=1797593758",
-   "https://www.aljazeera.com/?t=1797572017",
-   "https://www.aljazeera.com/?t=1797584206",
-   "https://www.aljazeera.com/?t=1797587496"
+   "https://www.aljazeera.com/?t=1797572017"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c32l5875vrpqo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169043",
@@ -1012,6 +1012,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+   "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
    "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
    "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
    "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
@@ -1309,9 +1311,7 @@
    "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
    "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
    "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives",
-   "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-   "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside"
+   "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
@@ -1728,6 +1728,18 @@
    "29905080-f89d-11f1-bf3a-f3fe5018426b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71844183",
+   "article-71840190",
+   "article-71834378",
+   "article-71834321",
+   "article-71843632",
+   "article-71750977",
+   "article-71844128",
+   "article-71751055",
+   "article-71753633",
+   "article-71826832",
+   "article-71759945",
+   "article-71844093",
    "article-71761071",
    "article-71844125",
    "article-71844048",
@@ -2015,21 +2027,10 @@
    "article-71837941",
    "article-71840038",
    "article-71840025",
-   "article-71840003",
-   "article-71837981",
-   "article-71839971",
-   "article-71839974",
-   "article-71837795",
-   "article-71839121",
-   "article-71837794",
-   "article-71838638",
-   "article-71838931",
-   "article-71838556",
-   "article-71838911",
-   "article-71838684",
-   "article-71838147"
+   "article-71840003"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/openai-offers-select-partners-advanced-ai-models-voyager-not-available-to-public-12497925#publisher=newsstand",
    "https://www.ndtv.com/india-news/pm-modi-inaugurates-100-bed-eye-hospital-in-varanasi-12497672#publisher=newsstand",
    "https://www.ndtv.com/delhi-news/delhi-weather-delhi-air-pollution-delhi-records-very-poor-air-quality-as-winter-conditions-intensify-12497065#publisher=newsstand",
    "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-toxic-gases-flooding-blast-risk-why-bengal-mine-rescue-is-delayed-12497844#publisher=newsstand",
@@ -2328,8 +2329,7 @@
    "https://www.ndtv.com/india-news/kamal-kishore-sharma-murder-case-3-including-minor-shooter-caught-for-killing-punjab-congress-leader-12486034#publisher=newsstand",
    "https://www.ndtv.com/business-news/us-company-launches-firing-service-ceos-party-emoji-sparks-backlash-12486133#publisher=newsstand",
    "https://www.ndtv.com/india-news/terror-module-busted-near-loc-in-jammu-and-kashmir-rajouri-1-arrested-pistol-2-grenades-seized-12486113#publisher=newsstand",
-   "https://www.ndtv.com/india-news/babies-swapped-at-birth-bengal-mothers-discover-truth-after-3-years-12486060#publisher=newsstand",
-   "https://www.ndtv.com/india-news/woman-with-mental-health-issues-slaps-cop-creates-ruckus-in-bengaluru-hsr-layout-12486047#publisher=newsstand"
+   "https://www.ndtv.com/india-news/babies-swapped-at-birth-bengal-mothers-discover-truth-after-3-years-12486060#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/woman-gang-raped-after-robbers-threaten-husband-force-him-out-of-room-in-maharashtras-pimpri-101797921654660.html",
@@ -2936,6 +2936,12 @@
    "https://timesofindia.indiatimes.com/city/hyderabad/telangana-woman-boyfriend-kill-husband-to-claim-rs-65-lakh-insurance-stage-murder-as-road-accident/articleshow/136909101.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-sumitomo-mitsui-financial-group-open-to-raising-yes-bank-stake-beyond-25-report/articleshow/136937793.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/bengaluru-woman-who-won-international-gold-in-powerlifting-worked-on-google-assistant-and-gemini-now-leads-search-ai-team/articleshow/136942008.cms",
+   "https://economictimes.indiatimes.com/industry/media/entertainment/media/airtel-introduces-box-free-iptv-service-on-android-smart-tvs-check-wi-fi-plans-starting-at-rs-599/articleshow/136942409.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/all-iphones-hold-a-santa-secret-swipe-type-santa-isnt-real-on-a-ios-keyboard-and-the-last-word-can-come-out-wrong-tech-creator-marques-brownlee-shares-the-trick/articleshow/136941835.cms",
+   "https://economictimes.indiatimes.com/news/politics-and-nation/even-asking-questions-in-parliament-is-now-a-crime-rahul-gandhi-alleges-two-queries-blocked/articleshow/136941686.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/maharashtra-farmer-wont-sell-his-grapes-to-traders-anymore-explains-why-he-plans-to-pack-500-kg-to-1-tonne-of-crimson-grapes-sell-them-directly-to-customers-in-pune/articleshow/136940648.cms",
    "https://economictimes.indiatimes.com/news/defence/iaf-inducts-indigenous-htt-40-trainer-aircraft-named-ankur/articleshow/136939684.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/another-cyberattack-welspun-corp-other-group-companies-in-focus-after-firm-reports-attack-on-subsidiaries/articleshow/136937653.cms",
    "https://economictimes.indiatimes.com/news/new-updates/ooty-turn-shimla-hill-town-witnesses-extreme-cold-conditions-as-a-layer-of-frost-forms-on-surfaces/articleshow/136941410.cms",
@@ -3229,13 +3235,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/was-there-an-earthquake-in-los-angeles-just-now-3-6-magnitude-quake-hits-near-simi-valley-shaking-san-fernando-valley/articleshow/136875783.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/get-some-sleep-anthropic-billionaires-chilling-2027-warning-as-ai-threatens-to-unleash-biological-weapons-overthrow-governments-and-wipe-out-jobs/articleshow/136875480.cms",
    "https://economictimes.indiatimes.com/news/new-updates/vande-bharat-passenger-finds-plastic-rubber-band-in-train-meal-alleges-pantry-manager-tried-to-stop-her-from-complaining-irctc-responds/articleshow/136875809.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/weather-tomorrow-december-20-dense-fog-winter-chill-in-delhi-himachal-bihar-rajasthan-and-tamil-nadu-check-state-wise-forecast/articleshow/136875240.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms",
-   "https://economictimes.indiatimes.com/news/india/guru-randhawa-breaks-silence-after-shots-fired-at-gurdaspur-home-you-cannot-shake-my-love-for-punjab-and-india/articleshow/136874290.cms",
-   "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/2027-up-polls-will-decide-indias-future-akhilesh-yadav-accuses-bjp-of-using-delimitation-to-retain-power/articleshow/136874147.cms",
-   "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/india-eu-fta-export-ambitions-meet-europes-carbon-and-compliance-realities/articleshow/136841468.cms",
-   "https://economictimes.indiatimes.com/news/india/2020-delhi-riots-court-grants-umar-khalid-4-day-interim-bail-to-visit-ailing-mother/articleshow/136873149.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms"
+   "https://economictimes.indiatimes.com/news/new-updates/weather-tomorrow-december-20-dense-fog-winter-chill-in-delhi-himachal-bihar-rajasthan-and-tamil-nadu-check-state-wise-forecast/articleshow/136875240.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6895,6 +6895,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/need-to-address-truth-simi-garewal-opens-up-on-her-two-year-relationship-with-mansoor-ali-khan-pataudi/articleshow/136943147.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/adivi-sesh-appeals-to-tamil-nadu-government-urges-relocation-of-five-assam-elephants-to-sanctuaries-calls-for-shift-to-life-sized-mechanical-elephants/articleshow/136941470.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/i-looked-her-up-on-wikipedia-to-learn-more-about-her-rimi-tomy-and-libin-mathew-share-love-story-how-a-mumbai-gym-meeting-sparked-everything/articleshow/136941360.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mithun-chakraborty-breaks-silence-on-king-controversy-amid-srk-fans-backlash-reveals-conversation-with-shah-rukh-khan-says-i-am-not-against-hindi-films/articleshow/136941177.cms",
@@ -7136,6 +7137,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 2
+  "https://www.business-standard.com/rss/latest.rss": 3,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
