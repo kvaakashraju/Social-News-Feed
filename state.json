@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797908005",
    "https://www.aljazeera.com/?t=1797899714",
    "https://www.aljazeera.com/?t=1797906693",
    "https://www.aljazeera.com/?t=1797906079",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797579679",
    "https://www.aljazeera.com/?t=1797585687",
    "https://www.aljazeera.com/?t=1794835333",
-   "https://www.aljazeera.com/?t=1797579126",
-   "https://www.aljazeera.com/?t=1797584283"
+   "https://www.aljazeera.com/?t=1797579126"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1",
@@ -1727,6 +1727,9 @@
    "50bf1b42-f7d4-11f1-80e3-376e17edad3a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71843755",
+   "article-71843743",
+   "article-71841872",
    "article-71843730",
    "article-71843702",
    "article-71842013",
@@ -2023,10 +2026,7 @@
    "article-71838491",
    "article-71838313",
    "article-71838588",
-   "article-71838761",
-   "article-71838486",
-   "article-71838785",
-   "article-71838613"
+   "article-71838761"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/chinas-3-mers-coronavirus-cases-need-further-probe-but-no-cause-for-alarm-experts-12496955#publisher=newsstand",
@@ -2331,6 +2331,7 @@
    "https://www.ndtv.com/world-news/donald-trump-says-hell-meet-next-year-with-kim-jong-un-12485431#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/pm-modi-varanasi-visit-live-updates-roadshow-up-elections-cm-kamal-yojana-rs-10000-instalment-women-welfare-bjp-sadguru-101797907849560.html",
    "https://www.hindustantimes.com/india-news/air-india-171-crash-report-to-be-made-public-after-investigation-says-minister-101797908517222.html",
    "https://www.hindustantimes.com/india-news/asi-faces-36-staff-shortage-as-india-steps-up-monument-conservation-centre-tells-lok-sabha-101797908499778.html",
    "https://www.hindustantimes.com/india-news/asansol-mine-tragedy-one-of-four-absconding-accused-arrested-in-gujarat-101797907763719.html",
@@ -2629,8 +2630,7 @@
    "https://www.hindustantimes.com/india-news/rare-markhor-goat-rescued-near-loc-in-j-k-s-baramulla-to-be-released-in-dachigam-wildlife-sanctuary-101797613650656.html",
    "https://www.hindustantimes.com/india-news/goa-casino-firing-36-year-old-man-with-alleged-bishnoi-gang-links-arrested-in-madhya-pradesh-101797614669448.html",
    "https://www.hindustantimes.com/india-news/delhi-traffic-police-issues-advisory-for-december-19-20-as-bjp-national-executive-meet-set-to-be-held-at-ggsipu-101797606909553.html",
-   "https://www.hindustantimes.com/india-news/canada-to-invest-250-billion-in-india-over-15-years-under-trade-pact-says-piyush-goyal-101797611308724.html",
-   "https://www.hindustantimes.com/india-news/maharashtra-hospital-deans-suicide-note-alleges-harassment-by-tender-lobby-calls-his-death-administrative-murder-101797606734760.html"
+   "https://www.hindustantimes.com/india-news/canada-to-invest-250-billion-in-india-over-15-years-under-trade-pact-says-piyush-goyal-101797611308724.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/choke-hold-city-hits-months-worst-aqi/articleshow/136930777.cms",
@@ -4160,6 +4160,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71843750",
    "article-71843712",
    "article-71843696",
    "article-71843685",
@@ -4458,8 +4459,7 @@
    "article-71825807",
    "article-71825763",
    "article-71825670",
-   "article-71825688",
-   "article-71825683"
+   "article-71825688"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6320,6 +6320,10 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+   "https://www.business-standard.com/finance/personal-finance/your-health-insurance-says-10-lakh-but-how-much-will-it-actually-pay-126122101423_1.html",
+   "https://www.business-standard.com/world-news/an-insane-gamble-google-researcher-quits-citing-danger-of-ai-race-126122200124_1.html",
+   "https://www.business-standard.com/world-news/is-ai-affecting-the-hiring-of-young-people-more-evidence-points-to-yes-126122200125_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/india-rejects-pakistan-s-allegations-over-reko-diq-attack-as-baseless-126122200030_1.html",
    "https://www.business-standard.com/markets/news/motilal-oswal-bullish-on-hospitality-prefers-indian-hotels-lemon-tree-126122200101_1.html",
    "https://www.business-standard.com/india-news/delhi-pollution-refuses-to-ease-aqi-at-337-transport-tops-local-sources-126122200100_1.html",
@@ -6615,13 +6619,10 @@
    "https://www.business-standard.com/world-news/russia-says-trading-curbs-will-limit-impact-of-us-banks-share-sales-126122000128_1.html",
    "https://www.business-standard.com/world-news/us-govt-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-126122000123_1.html",
    "https://www.business-standard.com/world-news/nobel-booker-oscars-and-more-a-look-at-the-major-winners-of-2026-126121900487_1.html",
-   "https://www.business-standard.com/world-news/wall-street-eyes-us-inflation-data-hopes-for-a-year-end-santa-rally-126122000116_1.html",
-   "https://www.business-standard.com/world-news/us-senate-passes-farm-bill-sends-bipartisan-legislation-to-trump-s-desk-126122000109_1.html",
-   "https://www.business-standard.com/technology/artificial-intelligence/openai-says-researchers-often-can-t-track-key-decisions-made-by-ai-tools-126122000108_1.html",
-   "https://www.business-standard.com/world-news/doj-seeks-to-question-us-commerce-official-over-nvidia-chip-smuggling-probe-126122000103_1.html",
-   "https://www.business-standard.com/world-news/brazil-risks-losing-10-billion-in-data-centre-projects-over-tax-delays-126122000095_1.html"
+   "https://www.business-standard.com/world-news/wall-street-eyes-us-inflation-data-hopes-for-a-year-end-santa-rally-126122000116_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2052935",
    "https://www.dawn.com/news/2052972",
    "https://www.dawn.com/news/2052970",
    "https://www.dawn.com/news/2052941",
@@ -7085,6 +7086,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 28
+  "https://www.hollywoodreporterindia.com/feed/": 29,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
