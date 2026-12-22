@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797954249",
    "https://www.aljazeera.com/?t=1797951331",
    "https://www.aljazeera.com/?t=1797945935",
    "https://www.aljazeera.com/?t=1797951424",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797629359",
    "https://www.aljazeera.com/?t=1797623466",
    "https://www.aljazeera.com/?t=1797624580",
-   "https://www.aljazeera.com/?t=1797607639",
-   "https://www.aljazeera.com/?t=1797615628"
+   "https://www.aljazeera.com/?t=1797607639"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0",
@@ -1014,6 +1014,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
    "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson",
    "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
    "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
@@ -1312,8 +1313,7 @@
    "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
    "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
    "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-   "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
-   "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act"
+   "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
@@ -1433,6 +1433,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "80d78848-fdea-11f1-8a2d-9760f3fd586c",
+   "61b4a642-fe1e-11f1-87ea-f9b65e1c0ea3",
    "b257df88-fe19-11f1-abe9-cbdfd924c0fb",
    "a534954a-fe09-11f1-9335-8508e5295199",
    "d382524a-fdfd-11f1-a7ce-5b8bb315bf8b",
@@ -1730,11 +1732,13 @@
    "6550f196-f920-11f1-9e9e-5b7399fd0366",
    "afb88f9a-f93f-11f1-adca-edaaaa8f4c24",
    "ce76cfac-f92e-11f1-8497-47fe70377c9e",
-   "1db22492-f93c-11f1-8713-c38907f3338e",
-   "cd033986-f937-11f1-b60b-495f8f9ce1f0",
-   "a4cbe488-f935-11f1-bbb7-194c63318420"
+   "1db22492-f93c-11f1-8713-c38907f3338e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71846026",
+   "article-71845386",
+   "article-71846197",
+   "article-71845912",
    "article-71845494",
    "article-71845978",
    "article-71845355",
@@ -2030,11 +2034,7 @@
    "article-71842229",
    "article-71842188",
    "article-71842275",
-   "article-71842231",
-   "article-71841742",
-   "article-71842121",
-   "article-71841466",
-   "article-71840941"
+   "article-71842231"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/years-after-tata-pullout-singur-to-get-new-ev-project-integrated-township-12500206#publisher=newsstand",
@@ -4168,6 +4168,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71846272",
    "article-71846135",
    "article-71845996",
    "article-71845985",
@@ -4466,8 +4467,7 @@
    "article-71827411",
    "article-71827333",
    "article-71827302",
-   "article-71824507",
-   "article-71824519"
+   "article-71824507"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7229,7 +7229,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 38,
-  "https://www.france24.com/en/rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 39,
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
