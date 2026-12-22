@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797941672",
+   "https://www.aljazeera.com/?t=1797940275",
+   "https://www.aljazeera.com/?t=1797930765",
    "https://www.aljazeera.com/?t=1797934839",
    "https://www.aljazeera.com/?t=1797932826",
    "https://www.aljazeera.com/?t=1797934898",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797607795",
    "https://www.aljazeera.com/?t=1797175350",
    "https://www.aljazeera.com/?t=1797611546",
-   "https://www.aljazeera.com/?t=1797588519",
-   "https://www.aljazeera.com/?t=1797610367",
-   "https://www.aljazeera.com/?t=1797606455",
-   "https://www.aljazeera.com/?t=1797602733"
+   "https://www.aljazeera.com/?t=1797588519"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-monet-invites-us-to-slow-down-and-enjoy-the-moment/a-80051011?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169045",
@@ -1730,6 +1730,8 @@
    "78f7826e-f8f3-11f1-b3d8-15b651e0cba8"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71844841",
+   "article-71844649",
    "article-71844615",
    "article-71844761",
    "article-71844840",
@@ -2027,9 +2029,7 @@
    "article-71840709",
    "article-71840948",
    "article-71840918",
-   "article-71840856",
-   "article-71828368",
-   "article-71813851"
+   "article-71840856"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/tamil-nadu-farmer-dies-by-suicide-family-blames-withering-crop-12499510#publisher=newsstand",
@@ -2636,6 +2636,11 @@
    "https://www.hindustantimes.com/india-news/925-crore-siphoned-from-key-bank-of-maharashtra-accounts-in-cyberattack-routed-through-1-100-accounts-bcci-mrrda-mukhyamantri-gram-sadak-yojana-101797727605068.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/football/offside/offside-2026-the-year-football-lost-its-gods-and-nearly-sold-its-soul/articleshow/136951719.cms",
+   "https://timesofindia.indiatimes.com/world/us/i-let-you-down-nvidia-ceo-jensen-huang-apologises-to-staff-in-year-end-note-vows-to-be-a-better-leader/articleshow/136951844.cms",
+   "https://timesofindia.indiatimes.com/world/us/officials-researching-an-old-utah-courthouse-found-a-newspaper-report-about-a-time-capsule-but-had-to-x-ray-the-building-to-locate-it-the-106-year-old-box-contained-medals-photos-and-newspapers-from-1920/articleshow/136949225.cms",
+   "https://timesofindia.indiatimes.com/city/goa/goa-leads-domestic-flight-fare-savings-at-rs-1155-while-guwahati-offers-rs-850-and-bhubaneswar-rs-636-shifting-travel-dates-by-up-to-three-days-can-save-a-typical-rs-630-on-newer-routes-and-rs-210-on-metro-routes-when-booking-30-days-ahead-fare-tracker-data-show/articleshow/136947996.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/think-your-phone-pin-is-private-ai-may-be-able-to-read-your-fingers/articleshow/136944645.cms",
    "https://timesofindia.indiatimes.com/india/this-is-not-modis-country-rahul-gandhi-says-no-dalit-adivasi-farmer-or-minority-will-remain-silent/articleshow/136951073.cms",
    "https://timesofindia.indiatimes.com/world/us/a-california-city-sued-11-homeowners-after-26-oaks-and-20-other-plants-blocking-their-canyon-views-were-cut-on-a-sunday-morning-one-couple-said-they-slept-through-it-but-judges-have-sent-their-case-back-to-court/articleshow/136950124.cms",
    "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-lived-on-land-he-had-inherited-with-a-co-owner-until-unpaid-taxes-led-to-its-sale-the-buyer-passed-it-to-the-co-owner-within-a-month-and-judges-have-now-thrown-out-the-order-against-him/articleshow/136950977.cms",
@@ -2930,12 +2935,7 @@
    "https://timesofindia.indiatimes.com/world/uk/you-wait-till-im-grown-up-two-schoolgirls-who-challenged-sexism-on-bbc-television-in-1971-have-gone-viral-online-where-are-polly-weitzman-and-vivienne-cole-now-55-years-later/articleshow/136912451.cms",
    "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-couple-found-a-nearly-six-foot-swastika-hidden-beneath-a-rug-in-their-historic-homes-basement-after-buying-the-property-in-2023-their-30000-lawsuit-against-the-seller-was-dismissed-by-a-court-that-ruled-the-symbols-were-not-a-material-defect/articleshow/136915858.cms",
    "https://timesofindia.indiatimes.com/city/delhi/dtc-electric-bus-ploughs-into-several-people-in-delhis-sangam-vihar-crashes-into-wall-5-rushed-to-aiims/articleshow/136916200.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/indias-wtc-final-scenario-what-new-zealands-historic-win-over-australia-means/articleshow/136916893.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/watch-spicejet-employees-protest-outside-gurugram-headquarters-over-salary-delays-pending-pf-dues/articleshow/136916602.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/after-new-suvs-and-higher-allowances-vijay-govt-gives-tamil-nadu-mlas-rs-2-lakh-a-month-for-office-expenses/articleshow/136913066.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/watch-ms-dhoni-shows-off-bgmi-skills-eliminates-opponent-and-revives-jonathan-gaming/articleshow/136916234.cms",
-   "https://timesofindia.indiatimes.com/india/40-indians-aboard-2-ships-targeted-in-fresh-middle-east-attacks/articleshow/136913433.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/iit-b-leads-with-a-median-salary-of-rs-39-7-lakh-while-iim-bangalore-reports-rs-32-6-lakh-placement-data-shows-what-graduates-earn-across-engineering-management-science-and-law-colleges-in-bengaluru/articleshow/136910916.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/indias-wtc-final-scenario-what-new-zealands-historic-win-over-australia-means/articleshow/136916893.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/us/us-stocks-to-watch-today-december-22-dow-sp-500-and-nasdaq-futures-diverge-as-chip-stocks-slide-nvidia-amd-paychex-and-kb-home-in-focus/articleshow/136949943.cms",
@@ -6625,6 +6625,7 @@
    "https://www.business-standard.com/companies/news/godrej-agrovet-passes-70-of-cost-rise-to-consumers-keeps-capex-plans-ceo-126122000397_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053035",
    "https://www.dawn.com/news/2053032",
    "https://www.dawn.com/news/2053025",
    "https://www.dawn.com/news/2053016",
@@ -6833,6 +6834,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/jake-fraser-mcgurk-scripts-history-with-fastest-bbl-century-reveals-attempt-to-chase-vaibhav-sooryavanshis-record-101797941662297.html",
    "https://www.hindustantimes.com/cricket/india-vs-sri-lanka-1st-t20i-live-score-ind-vs-sl-updates-today-match-december-22-from-rajkot-101797940023887.html",
    "https://www.hindustantimes.com/cricket/smriti-mandhana-reclaims-no-1-spot-in-icc-womens-odi-batting-rankings-after-south-africa-series-101797936219940.html",
    "https://www.hindustantimes.com/cricket/steve-smith-agrees-to-three-year-psl-deal-with-multan-sultans-worth-4-5-million-101797940046382.html",
@@ -6917,6 +6919,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/fahadh-faasils-asareeri-gets-adults-only-rating-in-singapore-heres-what-the-censor-report-reveals/articleshow/136951693.cms",
+   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/someone-starts-using-your-name-and-voice-mohanlal-explains-why-he-moved-delhi-high-court-over-personality-rights/articleshow/136950544.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/naseeruddin-shah-recalls-strained-relationship-with-father-says-he-was-not-there-for-his-burial-when-he-died-he-disapproved-of-me-i-had-a-dream-which-healed-me/articleshow/136950926.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/who-was-bollu-venkata-krishna-rao-all-about-the-telugu-actor-who-died-at-86-after-receiving-nandi-award/articleshow/136950534.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/simi-garewal-reveals-ratan-tata-was-the-first-man-she-dated-in-her-memoir-i-knew-he-cared-for-me-and-perhaps-even-loved-me/articleshow/136949805.cms",
@@ -7196,6 +7200,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 25
+  "https://www.business-standard.com/rss/latest.rss": 26
  }
 }
