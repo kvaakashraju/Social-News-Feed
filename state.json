@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797967604",
+   "https://www.aljazeera.com/?t=1797962762",
+   "https://www.aljazeera.com/?t=1797957732",
    "https://www.aljazeera.com/?t=1797956705",
    "https://www.aljazeera.com/?t=1797932320",
    "https://www.aljazeera.com/?t=1797946747",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797634858",
    "https://www.aljazeera.com/?t=1797641422",
    "https://www.aljazeera.com/?t=1797635397",
-   "https://www.aljazeera.com/?t=1797639463",
-   "https://www.aljazeera.com/?t=1797629754",
-   "https://www.aljazeera.com/?t=1797513841",
-   "https://www.aljazeera.com/?t=1797602058"
+   "https://www.aljazeera.com/?t=1797639463"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/videos/c9143dddyrlno#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/thyssenkrupp-imports-amazon-tin-to-germany-amid-mining-pollution-probe/a-80231242?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/roya-karimi-from-child-bride-to-top-bodybuilder/a-80159770?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169046",
@@ -1735,6 +1735,8 @@
    "74d5a5e0-f94c-11f1-945f-394d1fd1a741"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71846582",
+   "article-71841885",
    "article-71846536",
    "article-71846191",
    "article-71846443",
@@ -2032,9 +2034,7 @@
    "article-71842520",
    "article-71842496",
    "article-71842252",
-   "article-71842367",
-   "article-71842141",
-   "article-71842636"
+   "article-71842367"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/27-years-on-5th-sikh-takht-finally-gets-a-place-in-delhis-gurdwara-rules-12501313#publisher=newsstand",
@@ -2641,6 +2641,7 @@
    "https://www.hindustantimes.com/india-news/canadas-new-visa-pilot-for-indian-business-travellers-to-begin-in-2027-101797742437546.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/uk/a-british-man-ran-554-miles-from-englands-northernmost-border-to-lands-end-in-14-days-after-losing-his-mother-he-raised-28817-for-the-hospice-that-cared-for-her/articleshow/136948203.cms",
    "https://timesofindia.indiatimes.com/world/us/a-california-celebrity-skincare-nurse-and-her-husband-spent-more-than-4-million-on-lawyers-during-their-divorce-he-was-ordered-to-pay-her-2676861-but-judges-have-now-reversed-the-judgment/articleshow/136959470.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-devon-woman-won-the-fight-over-her-late-mothers-farm-but-stood-to-lose-300000-in-legal-costs-the-court-of-appeal-has-now-sided-with-her-against-her-sister-and-brother-in-law-who-funded-the-failed-claim/articleshow/136895204.cms",
    "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
@@ -2939,8 +2940,7 @@
    "https://timesofindia.indiatimes.com/india/chinakuri-mine-blast-operator-director-naveen-tulsian-arrested-in-gujarat-brought-to-kolkata/articleshow/136925547.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-co-founder-boris-cherny-who-claimed-software-engineering-is-dead-says-he-did-not-trust-claude-to-write-100-code-but-i-realised-that-/articleshow/136921565.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/steve-smith-says-injuries-might-test-our-depths-as-australia-sweat-over-fitness-of-cummins-hazlewood-and-starc/articleshow/136922540.cms",
-   "https://timesofindia.indiatimes.com/world/us/former-nfl-player-bryce-huff-says-he-put-500000-into-a-deal-involving-a-promised-500-million-bank-guarantee-in-2024-he-has-now-sued-in-new-york-and-filed-another-lawsuit-to-recover-a-separate-250000-investment/articleshow/136923968.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/a-golden-lion-tamarin-was-stolen-from-a-french-zoo-in-2015-11-years-later-a-microchip-helps-reunite-her-with-her-keepers-after-she-is-found-in-slovakia/articleshow/136610000.cms"
+   "https://timesofindia.indiatimes.com/world/us/former-nfl-player-bryce-huff-says-he-put-500000-into-a-deal-involving-a-promised-500-million-bank-guarantee-in-2024-he-has-now-sued-in-new-york-and-filed-another-lawsuit-to-recover-a-separate-250000-investment/articleshow/136923968.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/why-did-nvidia-stock-crash-today-after-sp-downgrade-will-trumps-decision-on-the-us-china-chip-export-bill-trigger-another-nvda-sell-off/articleshow/136959870.cms",
@@ -6720,6 +6720,14 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/2-bills-proposed-for-cctvs-at-crowded-places-overhaul-of-prisons/articleshow/136960100.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/airline-exec-hammers-wife-to-death-then-calls-cops/articleshow/136960094.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/djb-to-deploy-robotic-cameras-to-detect-pipeline-leaks/articleshow/136960080.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/woman-dies-3-hospitalised-after-inhaling-angeethi-fumes/articleshow/136960076.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/lawyers-protest-triggers-traffic-chaos-ghazipur-border-ring-road/articleshow/136960078.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/relief-till-jan-30-but-sc-bars-banquet-owner-from-using-siri-monument-area-for-functions/articleshow/136960057.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/weather-cold-mausam-hacked-imd-website-restored-after-week-of-cyberattack/articleshow/136960064.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/cbi-clears-demolition-of-signature-view-flats-dda-to-start-razing-after-grap-curbs-are-lifted/articleshow/136960069.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-to-implement-10-point-road-safety-plan-aap-calls-devi-bus-accidents-acts-of-murder/articleshow/136960012.cms",
    "https://timesofindia.indiatimes.com/city/delhi/cbse-starts-monthly-open-house-to-resolve-schools-affiliation-issues/articleshow/136959990.cms",
    "https://timesofindia.indiatimes.com/city/delhi/temporary-protection-to-unregularised-colonies-draws-questions/articleshow/136959976.cms",
