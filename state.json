@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797977695",
+   "https://www.aljazeera.com/?t=1797977506",
+   "https://www.aljazeera.com/?t=1797969778",
    "https://www.aljazeera.com/?t=1797974360",
    "https://www.aljazeera.com/?t=1797974711",
    "https://www.aljazeera.com/?t=1797974536",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797663829",
    "https://www.aljazeera.com/?t=1797663822",
    "https://www.aljazeera.com/?t=1797594345",
-   "https://www.aljazeera.com/?t=1797659429",
-   "https://www.aljazeera.com/?t=1797332419",
-   "https://www.aljazeera.com/?t=1797657024",
-   "https://www.aljazeera.com/?t=1797408951"
+   "https://www.aljazeera.com/?t=1797659429"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
@@ -902,11 +904,12 @@
    "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-amid-deadly-strikes/live-80238867?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
+   "https://news.un.org/en/story/2026/12/1169058",
+   "https://news.un.org/en/story/2026/12/1169057",
+   "https://news.un.org/en/story/2026/12/1169054",
    "https://news.un.org/en/story/2026/12/1169046",
    "https://news.un.org/en/story/2026/12/1169045",
    "https://news.un.org/en/story/2026/12/1169043",
@@ -7264,7 +7267,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 9,
-  "https://www.hollywoodreporterindia.com/feed/": 7
+  "https://www.hollywoodreporterindia.com/feed/": 8
  }
 }
