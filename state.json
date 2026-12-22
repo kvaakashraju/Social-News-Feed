@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797898586",
    "https://www.aljazeera.com/?t=1797894891",
    "https://www.aljazeera.com/?t=1797888030",
    "https://www.aljazeera.com/?t=1797867273",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797580417",
    "https://www.aljazeera.com/?t=1797580076",
    "https://www.aljazeera.com/?t=1797512195",
-   "https://www.aljazeera.com/?t=1797552331",
-   "https://www.aljazeera.com/?t=1797575246"
+   "https://www.aljazeera.com/?t=1797552331"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1",
@@ -2633,6 +2633,7 @@
    "https://www.hindustantimes.com/india-news/initial-green-fuel-blend-may-lift-airfares-by-0-8-says-naidu-air-india-flies-saf-to-london-101797592164856.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/us-moves-to-block-ai-chip-smuggling-to-china-after-nvidia-smuggling-row/articleshow/136935838.cms",
    "https://timesofindia.indiatimes.com/business/india-business/will-mule-a/cs-face-heat-as-cyber-frauds-surge/articleshow/136935771.cms",
    "https://timesofindia.indiatimes.com/world/us/an-illinois-homeowner-rented-out-her-house-on-airbnb-and-her-homeowners-association-sued-over-a-ban-on-running-any-business-from-a-lot-after-nearly-two-and-a-half-years-she-must-pay-68424-49/articleshow/136916032.cms",
    "https://timesofindia.indiatimes.com/world/us/meet-tarun-batchu-the-18-year-old-indian-origin-entrepreneur-from-ohio-who-began-building-energy-technology-at-12-and-left-college-to-co-found-a-california-startup-that-has-raised-over-11-million/articleshow/136913851.cms",
@@ -2931,8 +2932,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-florida-couple-feared-their-ageing-van-would-not-make-the-journey-to-their-10-year-old-sons-upcoming-surgery-a-charity-and-local-residents-surprised-them-with-a-new-mobility-van-and-4000-for-medical-bills/articleshow/136882671.cms",
    "https://timesofindia.indiatimes.com/science/discovery/scientists-installed-20-cages-on-the-seabed-off-california-and-fed-sea-urchins-different-amounts-of-detached-and-living-kelp-they-discovered-that-the-animals-switched-to-eating-living-kelp-when-drifting-food-ran-low/articleshow/136882823.cms",
    "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-found-a-small-perfume-bottle-at-the-ancient-city-of-colossae-in-turkey-nearly-2000-years-after-it-was-made-advanced-imaging-revealed-greek-writing-invoking-archangels-and-asking-for-protection-suggesting-it-may-have-served-as-an-ancient-protective-talisman/articleshow/136883028.cms",
-   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms",
-   "https://timesofindia.indiatimes.com/india/administration-delaying-lahdcs-formation-to-help-bjp-grab-3-dists-wangchuk/articleshow/136903128.cms"
+   "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi/articleshow/136932598.cms",
@@ -7045,6 +7045,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 15
+  "https://www.hollywoodreporterindia.com/feed/": 16,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
