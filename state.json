@@ -1,6 +1,11 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797894891",
+   "https://www.aljazeera.com/?t=1797888030",
+   "https://www.aljazeera.com/?t=1797867273",
+   "https://www.aljazeera.com/?t=1797895706",
+   "https://www.aljazeera.com/?t=1797890544",
    "https://www.aljazeera.com/?t=1797890729",
    "https://www.aljazeera.com/?t=1797884482",
    "https://www.aljazeera.com/?t=1797889182",
@@ -295,12 +300,7 @@
    "https://www.aljazeera.com/?t=1797580076",
    "https://www.aljazeera.com/?t=1797512195",
    "https://www.aljazeera.com/?t=1797552331",
-   "https://www.aljazeera.com/?t=1797575246",
-   "https://www.aljazeera.com/?t=1797543820",
-   "https://www.aljazeera.com/?t=1797574404",
-   "https://www.aljazeera.com/?t=1797495394",
-   "https://www.aljazeera.com/?t=1797573770",
-   "https://www.aljazeera.com/?t=1797575530"
+   "https://www.aljazeera.com/?t=1797575246"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c32l5875vrpqo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ai-goes-from-math-dunce-to-genius/a-80067691?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/spanish-rider-marc-marquez-announces-motogp-retirement-days-after-clinching-record-8th-world-title/a-80079930?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/saxony-anhalt-afd-government-to-set-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169043",
@@ -7045,6 +7045,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 13
+  "https://www.hollywoodreporterindia.com/feed/": 14
  }
 }
