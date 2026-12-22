@@ -1012,6 +1012,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+   "https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet",
    "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
    "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
    "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
@@ -1309,9 +1311,7 @@
    "https://www.theguardian.com/us-news/2026/dec/17/tom-boy-shipwreck-lake-superior",
    "https://www.theguardian.com/law/2026/dec/17/cps-new-guidance-gangs-drill-music-prevent-racial-bias",
    "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
-   "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
-   "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
-   "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy"
+   "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
@@ -1728,6 +1728,10 @@
    "3b59817c-f89f-11f1-a2b4-25aa12d8353f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71844167",
+   "article-71746416",
+   "article-71747412",
+   "article-71834123",
    "article-71844120",
    "article-71844183",
    "article-71840190",
@@ -2023,11 +2027,7 @@
    "article-71838929",
    "article-71838573",
    "article-71840103",
-   "article-71840068",
-   "article-71839995",
-   "article-71837941",
-   "article-71840038",
-   "article-71840025"
+   "article-71840068"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/2-new-supreme-court-judges-take-oath-strength-rises-to-38-12497624#publisher=newsstand",
@@ -7139,7 +7139,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 5,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.business-standard.com/rss/latest.rss": 6
  }
 }
