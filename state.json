@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797920896",
    "https://www.aljazeera.com/?t=1797875864",
    "https://www.aljazeera.com/?t=1797860246",
    "https://www.aljazeera.com/?t=1797919069",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1797592024",
    "https://www.aljazeera.com/?t=1797586818",
    "https://www.aljazeera.com/?t=1797591987",
-   "https://www.aljazeera.com/?t=1797593758",
-   "https://www.aljazeera.com/?t=1797572017"
+   "https://www.aljazeera.com/?t=1797593758"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po#1",
+   "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#3",
    "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#0",
    "https://www.bbc.co.uk/news/articles/c6y88941pj2vo#1",
    "https://www.bbc.co.uk/news/videos/cqg77970yn5lo#2",
@@ -600,11 +602,11 @@
    "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#0",
    "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo#1",
    "https://www.bbc.co.uk/news/articles/c820q7g14q55o#1",
-   "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#0",
-   "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o#3",
-   "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0"
+   "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/greener-skies-how-the-aviation-industry-can-reduce-its-climate-impact/a-79876959?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/how-east-germany-turbocharged-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169043",
@@ -1728,6 +1728,9 @@
    "3b59817c-f89f-11f1-a2b4-25aa12d8353f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71844181",
+   "article-71844259",
+   "article-71844155",
    "article-71844167",
    "article-71746416",
    "article-71747412",
@@ -2024,10 +2027,7 @@
    "article-71840155",
    "article-71817324",
    "article-71840180",
-   "article-71838929",
-   "article-71838573",
-   "article-71840103",
-   "article-71840068"
+   "article-71838929"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/2-new-supreme-court-judges-take-oath-strength-rises-to-38-12497624#publisher=newsstand",
@@ -2332,6 +2332,8 @@
    "https://www.ndtv.com/world-news/us-president-donald-trumps-harvard-university-foreign-student-ban-remains-blocked-as-court-dismisses-appeal-12486293#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/250-kg-silver-700-gram-gold-worth-4-72-crore-stolen-from-jewellery-showroom-in-rajasthans-jaipur-101797926285694.html",
+   "https://www.hindustantimes.com/india-news/yogi-adityanath-cried-in-lok-sabha-pm-narendra-modi-recalls-uttar-pradesh-cm-appeal-on-brain-fever-varanasi-visit-101797925725075.html",
    "https://www.hindustantimes.com/india-news/bombay-high-court-commutes-death-sentence-of-two-convicts-in-2016-kopardi-gang-rape-murder-case-101797925028888.html",
    "https://www.hindustantimes.com/india-news/eci-publishes-final-electoral-roll-in-andhra-pradesh-post-sir-with-37-81-million-voters-101797925711316.html",
    "https://www.hindustantimes.com/india-news/5-held-for-killing-telangana-congress-leader-kumaraswamy-police-101797925592164.html",
@@ -2629,9 +2631,7 @@
    "https://www.hindustantimes.com/india-news/sjm-welcomes-india-s-trade-deals-says-they-signal-a-vision-of-a-new-india-101797670783296.html",
    "https://www.hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html",
    "https://www.hindustantimes.com/india-news/stranded-pilgrims-10-hour-queues-vijayan-seeks-cm-satheesan-s-direct-intervention-at-sabarimala-101797667847223.html",
-   "https://www.hindustantimes.com/india-news/moments-after-asansol-mine-blast-caught-on-camera-local-recounts-chaos-people-scurrying-all-across-101797665438567.html",
-   "https://www.hindustantimes.com/india-news/massive-disenfranchisement-rahul-gandhi-kharge-write-to-pm-modi-seek-sir-debate-in-winter-session-101797662871315.html",
-   "https://www.hindustantimes.com/india-news/goa-govt-will-ensure-secure-employment-for-every-youth-by-next-liberation-day-cm-sawant-101797663713319.html"
+   "https://www.hindustantimes.com/india-news/moments-after-asansol-mine-blast-caught-on-camera-local-recounts-chaos-people-scurrying-all-across-101797665438567.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-everyone-is-watching-vaibhav-sooryavanshi-in-focus-as-first-international-match-in-india-awaits/articleshow/136943758.cms",
@@ -6695,6 +6695,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/indian-ca-pays-nearly-rs-3-lakh-for-lufthansa-business-class-ticket-is-told-vegetarian-meals-on-menu-are-unavailable-during-8-hour-flight-from-munich-to-india-alleges-airline-prioritises-western-passengers-food-preferences-and-calls-it-racial-bias/articleshow/136943927.cms",
    "https://timesofindia.indiatimes.com/city/delhi/lawrence-bishnoi-gang-shooter-himanshu-goswami-arrested-in-assam-over-balaji-telefilms-attack-also-wanted-in-goa-casino-firing-case/articleshow/136940184.cms",
    "https://timesofindia.indiatimes.com/city/delhi/paying-home-loan-emis-and-income-tax-cannot-be-an-excuse-to-deny-an-estranged-wife-and-3-children-adequate-maintenance-rules-supreme-court-raises-monthly-payout-from-rs-9500-to-rs-25000/articleshow/136939063.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhis-blood-spattered-road-was-left-with-schoolbag-and-lone-shoe-after-dtc-bus-rammed-multiple-vehicles-at-red-signal-killing-8-witnesses-say-people-had-no-time-to-escape/articleshow/136936820.cms",
@@ -6895,6 +6896,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-advance-booking-shah-rukh-khans-film-headed-for-rs-40-crore-weekend-ahead-of-release/articleshow/136943755.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/need-to-address-truth-simi-garewal-opens-up-on-her-two-year-relationship-with-mansoor-ali-khan-pataudi/articleshow/136943147.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/adivi-sesh-appeals-to-tamil-nadu-government-urges-relocation-of-five-assam-elephants-to-sanctuaries-calls-for-shift-to-life-sized-mechanical-elephants/articleshow/136941470.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/i-looked-her-up-on-wikipedia-to-learn-more-about-her-rimi-tomy-and-libin-mathew-share-love-story-how-a-mumbai-gym-meeting-sparked-everything/articleshow/136941360.cms",
@@ -7139,6 +7141,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 6
+  "https://www.business-standard.com/rss/latest.rss": 7,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
