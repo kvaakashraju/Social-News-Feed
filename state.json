@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797945935",
    "https://www.aljazeera.com/?t=1797951424",
    "https://www.aljazeera.com/?t=1797945488",
    "https://www.aljazeera.com/?t=1797950476",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797624580",
    "https://www.aljazeera.com/?t=1797607639",
    "https://www.aljazeera.com/?t=1797615628",
-   "https://www.aljazeera.com/?t=1797621128",
-   "https://www.aljazeera.com/?t=1797623345"
+   "https://www.aljazeera.com/?t=1797621128"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/syrian-mother-daughter-stuck-at-munich-airport-amid-asylum-dispute/a-80279246?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169045",
@@ -1013,6 +1013,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+   "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
    "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
    "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
    "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
@@ -1310,9 +1312,7 @@
    "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
    "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
    "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
-   "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-   "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-   "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises"
+   "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
@@ -1432,6 +1432,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "b257df88-fe19-11f1-abe9-cbdfd924c0fb",
    "a534954a-fe09-11f1-9335-8508e5295199",
    "d382524a-fdfd-11f1-a7ce-5b8bb315bf8b",
    "5a1379d4-fe02-11f1-bce9-93e99f8d0fd7",
@@ -1730,10 +1731,20 @@
    "ce76cfac-f92e-11f1-8497-47fe70377c9e",
    "1db22492-f93c-11f1-8713-c38907f3338e",
    "cd033986-f937-11f1-b60b-495f8f9ce1f0",
-   "a4cbe488-f935-11f1-bbb7-194c63318420",
-   "edd329d2-f8ba-11f1-9c8b-17025672e0e9"
+   "a4cbe488-f935-11f1-bbb7-194c63318420"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71845855",
+   "article-71844678",
+   "article-71846007",
+   "article-71845798",
+   "article-71845447",
+   "article-71845037",
+   "article-71845751",
+   "article-71845676",
+   "article-71845618",
+   "article-71845994",
+   "article-71845381",
    "article-71845045",
    "article-71844895",
    "article-71845503",
@@ -2022,18 +2033,7 @@
    "article-71841919",
    "article-71842108",
    "article-71842051",
-   "article-71841289",
-   "article-71841953",
-   "article-71842015",
-   "article-71842132",
-   "article-71841934",
-   "article-71842084",
-   "article-71842067",
-   "article-71840836",
-   "article-71840943",
-   "article-71842131",
-   "article-71841388",
-   "article-71842114"
+   "article-71841289"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/years-after-tata-pullout-singur-to-get-new-ev-project-integrated-township-12500206#publisher=newsstand",
@@ -2640,6 +2640,7 @@
    "https://www.hindustantimes.com/india-news/congress-rjd-tensions-delimitation-vote-youth-congress-sends-rs-101-money-orders-to-tejashwi-yadav-rahul-gandhi-bihar-101797731598649.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/stop-illegal-blockade-against-cuba-china-warns-us-against-military-action-vows-all-necessary-measures/articleshow/136954971.cms",
    "https://timesofindia.indiatimes.com/city/delhi/air-india-senior-manager-kills-wife-with-hammer-at-delhi-home-calls-police-to-confess-crime-couple-had-21-month-old-twin-daughters/articleshow/136954089.cms",
    "https://timesofindia.indiatimes.com/india/i-will-go-to-asansol-rahul-gandhi-reiterates-visit-plan-after-cm-adhikari-bars-entry-to-tragedy-site/articleshow/136955365.cms",
    "https://timesofindia.indiatimes.com/business/india-business/us-house-passes-chip-bill-331-0-what-trumps-china-crackdown-means-for-india/articleshow/136955373.cms",
@@ -2938,10 +2939,12 @@
    "https://timesofindia.indiatimes.com/science/wildlife/two-female-gorillas-at-a-seattle-zoo-gave-birth-to-baby-boys-in-2026-the-mothers-ended-up-swapping-their-newborns-and-raising-each-others-babies/articleshow/136853961.cms",
    "https://timesofindia.indiatimes.com/etimes/trending/florence-pugh-zendaya-the-other-fantastic-5-stars-who-defined-hollywoods-2026-b-o-success/articleshow/136916948.cms",
    "https://timesofindia.indiatimes.com/defence/news/13-new-surface-vessels-in-2026-indian-navys-march-towards-a-230-ship-force/articleshow/136921511.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/former-kentucky-state-wrestling-champion-naomi-santiago-dies-at-20-following-tragic-car-crash-in-miami/articleshow/136919143.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/166-off-111-balls-out-of-indias-odi-squad-yashasvi-jaiswal-sends-selectors-a-reminder-with-second-consecutive-century-in-vijay-hazare-trophy/articleshow/136920400.cms"
+   "https://timesofindia.indiatimes.com/sports/international-sports/former-kentucky-state-wrestling-champion-naomi-santiago-dies-at-20-following-tragic-car-crash-in-miami/articleshow/136919143.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/politics-and-nation/ravi-kishan-accuses-congress-of-looting-adivasis-during-heated-lok-sabha-protest/articleshow/136955305.cms",
+   "https://economictimes.indiatimes.com/small-biz/sme-sector/uncorking-competition-wine-industry-braces-for-challenge-as-european-wines-get-cheaper-under-india-eu-fta/articleshow/136911520.cms",
+   "https://economictimes.indiatimes.com/industry/banking/finance/jio-financial-allianz-pump-rs-100-crore-into-reinsurance-business/articleshow/136955247.cms",
    "https://economictimes.indiatimes.com/world/us/the-10-billion-bitcoin-bet-expiring-on-christmas-morning-and-why-most-of-it-is-already-lost/articleshow/136951318.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/jsw-group-proposes-rs-45000-crore-investment-in-singur-plans-ev-plant-industrial-park-and-township/articleshow/136945136.cms",
    "https://economictimes.indiatimes.com/world/business/gold-usually-shines-when-markets-are-nervous-so-why-is-it-falling-how-high-interest-rates-work-against-gold-owners-explained-simply/articleshow/136950528.cms",
@@ -3238,10 +3241,7 @@
    "https://economictimes.indiatimes.com/news/india/four-killed-27-injured-as-bus-carrying-wedding-guests-collides-with-tanker-on-rajasthans-nagaur-jodhpur-highway-pm-modi-expresses-grief/articleshow/136890274.cms",
    "https://economictimes.indiatimes.com/news/india/pm-modi-to-release-first-rs-10000-cm-kamal-instalment-for-women-in-varanasi-on-december-22/articleshow/136890314.cms",
    "https://economictimes.indiatimes.com/industry/media/entertainment/fred-agains-india-tour-puts-indian-electronic-music-on-the-global-stage/articleshow/136890039.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms",
-   "https://economictimes.indiatimes.com/news/india/nine-killed-in-fire-at-furniture-warehouse-in-gujarats-surat-died-of-suffocation/articleshow/136890212.cms",
-   "https://economictimes.indiatimes.com/news/economy/agriculture/foodgrain-output-loss-estimated-at-38-million-tonnes-maharashtra-sees-over-40-of-crop-loss-value-sbi-research/articleshow/136890085.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4167,6 +4167,9 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71845996",
+   "article-71845985",
+   "article-71846009",
    "article-71845724",
    "article-71845588",
    "article-71845538",
@@ -4463,10 +4466,7 @@
    "article-71827302",
    "article-71824507",
    "article-71824519",
-   "article-71827138",
-   "article-71827113",
-   "article-71826933",
-   "article-71826978"
+   "article-71827138"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6629,6 +6629,7 @@
    "https://www.business-standard.com/companies/news/godrej-agrovet-passes-70-of-cost-rise-to-consumers-keeps-capex-plans-ceo-126122000397_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053045",
    "https://www.dawn.com/news/2053049",
    "https://www.dawn.com/news/2053042",
    "https://www.dawn.com/news/2053047",
@@ -6714,6 +6715,8 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/co-firing-of-biomass-mandated-for-two-more-thermal-power-plants/articleshow/136955997.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/iit-ds-batch-2001-pledges-over-39cr-towards-hostels-students-well-being/articleshow/136955747.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-private-universities-bill-2026-to-expand-higher-education-opportunities-make-capital-an-education-hub-cm-rekha-gupta/articleshow/136955366.cms",
    "https://timesofindia.indiatimes.com/city/delhi/air-india-senior-manager-kills-wife-with-hammer-at-delhi-home-calls-police-to-confess-crime-couple-had-21-month-old-twin-daughters/articleshow/136954089.cms",
    "https://timesofindia.indiatimes.com/city/delhi/arre-gayi-bus-gayi-new-driver-cabin-cctv-captures-12-second-sangam-vihar-bus-rampage-as-8-people-die-driver-gives-changing-versions-to-police/articleshow/136951550.cms",
@@ -6774,6 +6777,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/airline-employee-kills-wife-with-hammer-at-delhi-home-calls-police-to-confess-101797951922289.html",
    "https://www.hindustantimes.com/cities/delhi-news/2023-parliament-security-breach-case-delhi-hc-expresses-displeasure-over-accused-taking-dates-in-trial-court-101797935317198.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-grants-time-to-satyendar-jain-to-respond-to-acb-s-plea-challenging-his-bail-in-corruption-case-101797934752177.html",
    "https://www.hindustantimes.com/cities/delhi-news/domestic-help-steals-rs-60-lakh-diamond-jewellery-from-elderly-woman-s-house-in-delhi-101797932523654.html",
@@ -6932,6 +6936,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/offer-kisne-ki-hai-rakesh-bedi-reacts-to-naseeruddin-shahs-remark-about-aditya-dhars-dhurandhar/articleshow/136955603.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/madhuri-dixit-moves-to-delhi-hc-seeking-protection-of-personality-rights-including-voice-signature-dance-steps-joins-abhishek-and-aishwarya-rai-bachchan-hrithik-roshan-r-madhavan-salman-khan-and-others/articleshow/136955106.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/vijay-sethupathi-reveals-he-suffered-a-loss-of-rs-16-17-crore-for-kadaisi-vivasayi-not-a-single-person-spoke-negatively-about-the-film/articleshow/136954119.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/completely-inappropriate-madhur-bhandarkar-slams-naseeruddin-shahs-comment-that-he-would-kick-the-guy-out-of-his-house-who-would-offer-him-film-like-dhurandhar/articleshow/136954242.cms",
@@ -7151,6 +7156,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28397",
    "https://varietyindia.com/?p=28401",
    "https://varietyindia.com/?p=28410",
    "https://varietyindia.com/?p=28406",
@@ -7222,9 +7228,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 35,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2,
-  "https://www.france24.com/en/rss": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 1
+  "https://www.business-standard.com/rss/latest.rss": 36,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
