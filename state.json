@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797971137",
    "https://www.aljazeera.com/?t=1797964152",
    "https://www.aljazeera.com/?t=1797962933",
    "https://www.aljazeera.com/?t=1797965763",
@@ -299,10 +300,14 @@
    "https://www.aljazeera.com/?t=1797645488",
    "https://www.aljazeera.com/?t=1797647894",
    "https://www.aljazeera.com/?t=1797649383",
-   "https://www.aljazeera.com/?t=1797640683",
-   "https://www.aljazeera.com/?t=1797643784"
+   "https://www.aljazeera.com/?t=1797640683"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
+   "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0",
+   "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#1",
+   "https://www.bbc.co.uk/news/articles/cmn003y2p407o#1",
+   "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#1",
    "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1",
    "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o#1",
    "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#0",
@@ -597,14 +602,11 @@
    "https://www.bbc.co.uk/news/articles/c893rvrl5n29o#1",
    "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo#2",
    "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#0",
-   "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#1",
-   "https://www.bbc.co.uk/news/articles/c893rvrl5n29o#0",
-   "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o#1",
-   "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#0",
-   "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o#0",
-   "https://www.bbc.co.uk/news/videos/c9143dddyrlno#0"
+   "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-amid-deadly-strikes/live-80238867?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-five-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169046",
@@ -1735,6 +1735,8 @@
    "080091ac-f936-11f1-b648-3bf5fa1b581a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71845933",
+   "article-71846217",
    "article-71846651",
    "article-71845832",
    "article-71846582",
@@ -2032,9 +2034,7 @@
    "article-71842767",
    "article-71842504",
    "article-71842558",
-   "article-71842397",
-   "article-71842520",
-   "article-71842496"
+   "article-71842397"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/thousands-of-journalists-personal-data-stolen-in-cyberattack-in-france-12501378#publisher=newsstand",
@@ -2641,6 +2641,8 @@
    "https://www.hindustantimes.com/india-news/several-dead-more-casualties-feared-after-fire-breaks-out-at-furniture-warehouse-in-gujarat-report-101797742619976.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/20-years-on-supreme-court-relief-for-man-in-gutka-murder-case/articleshow/136962526.cms",
+   "https://timesofindia.indiatimes.com/india/government-summons-meta-over-takedown-of-fb-insta-posts/articleshow/136962572.cms",
    "https://timesofindia.indiatimes.com/india/of-38-judges-in-sc-now-9-may-go-on-to-be-cjis/articleshow/136962510.cms",
    "https://timesofindia.indiatimes.com/india/jawan-killed-another-wounded-as-avalanche-hits-army-post-in-kupwara/articleshow/136961800.cms",
    "https://timesofindia.indiatimes.com/india/boys-dragon-doodle-takes-ladakh-story-to-oscar-shortlist/articleshow/136962117.cms",
@@ -2938,9 +2940,7 @@
    "https://timesofindia.indiatimes.com/india/nature-to-taunt-mallikarjun-kharge-hits-back-at-pm-modi-over-naraz-fufa-jibe/articleshow/136926500.cms",
    "https://timesofindia.indiatimes.com/city/rajkot/drought-halves-flamingo-numbers-in-kutch/articleshow/136903909.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/keep-the-pressure-on-them-sunil-gavaskar-asks-indian-media-to-keep-sandpapergate-row-alive-during-bgt/articleshow/136925729.cms",
-   "https://timesofindia.indiatimes.com/india/flooded-tunnels-toxic-gases-why-asansol-mine-rescuers-are-planning-to-drill-350-metre-borehole/articleshow/136925336.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-new-heights-deal-faces-a-new-challenge-as-the-brothers-confront-a-difficult-choice/articleshow/136914387.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/several-indian-workers-killed-in-uaes-sharjah-as-truck-rams-bus/articleshow/136926462.cms"
+   "https://timesofindia.indiatimes.com/india/flooded-tunnels-toxic-gases-why-asansol-mine-rescuers-are-planning-to-drill-350-metre-borehole/articleshow/136925336.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/media/entertainment/filmmakers-cut-film-runtime-to-maximise-theatrical-shows/articleshow/136960306.cms",
@@ -7262,6 +7262,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
