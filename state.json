@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798037341",
+   "https://www.aljazeera.com/?t=1798035085",
    "https://www.aljazeera.com/?t=1798038065",
    "https://www.aljazeera.com/?t=1798036110",
    "https://www.aljazeera.com/?t=1798033485",
@@ -298,11 +300,10 @@
    "https://www.aljazeera.com/?t=1797714452",
    "https://www.aljazeera.com/?t=1797705840",
    "https://www.aljazeera.com/?t=1797713939",
-   "https://www.aljazeera.com/?t=1797712262",
-   "https://www.aljazeera.com/?t=1797717369",
-   "https://www.aljazeera.com/?t=1797716512"
+   "https://www.aljazeera.com/?t=1797712262"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cmeww1742pv7o#0",
    "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o#2",
    "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo#0",
    "https://www.bbc.co.uk/news/articles/cqm22902kn23o#1",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo#1",
    "https://www.bbc.co.uk/news/articles/c64gn10x8v3go#0",
    "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko#0",
-   "https://www.bbc.co.uk/news/articles/cm2klej1zw49o#1",
-   "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo#0"
+   "https://www.bbc.co.uk/news/articles/cm2klej1zw49o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
@@ -1020,6 +1020,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
    "https://www.theguardian.com/us-news/2026/dec/23/republican-kansas-mayor-joe-ceballos-pardoned-non-citizen-voting",
    "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
    "https://www.theguardian.com/uk-news/2026/dec/23/mark-tyrrell-police-jailed-raping-vulnerable-woman",
@@ -1318,8 +1319,7 @@
    "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
    "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
    "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-   "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit"
+   "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -1443,6 +1443,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "d6ea44c8-fee4-11f1-92fb-a50934663451",
+   "e0663f94-fee3-11f1-a64b-470167b35837",
    "167d1c54-fee1-11f1-a995-ad92874ae148",
    "0a4792e4-fedb-11f1-ae51-cb4f0a09ce47",
    "7c45d0fa-fed5-11f1-8ab7-25cf1fc35430",
@@ -1740,11 +1742,21 @@
    "ae96457a-f8b9-11f1-90a7-bf8dfb501b8c",
    "c1884342-f8ad-11f1-ab2d-9955f1c55dfc",
    "ea8fe64c-f8a2-11f1-b66e-61717b338407",
-   "bc8405ee-f8a2-11f1-8e2b-0b51ba34d9c4",
-   "57cf20f2-f8a2-11f1-aeda-d5853d8bb127",
-   "7433ebec-f96a-11f1-bd95-f1811420c11a"
+   "bc8405ee-f8a2-11f1-8e2b-0b51ba34d9c4"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71849831",
+   "article-71849772",
+   "article-71849540",
+   "article-71849439",
+   "article-71848798",
+   "article-71849480",
+   "article-71849392",
+   "article-71849281",
+   "article-71849144",
+   "article-71848567",
+   "article-71849602",
+   "article-71849623",
    "article-71849435",
    "article-71849026",
    "article-71849093",
@@ -2032,19 +2044,7 @@
    "article-71845509",
    "article-71844784",
    "article-71845049",
-   "article-71845370",
-   "article-71845302",
-   "article-71845388",
-   "article-71845011",
-   "article-71845107",
-   "article-71845231",
-   "article-71845635",
-   "article-71845363",
-   "article-71844331",
-   "article-71845543",
-   "article-71845095",
-   "article-71842151",
-   "article-71845217"
+   "article-71845370"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/in-sonia-gandhi-voter-list-row-congress-cites-1982-report-on-official-error-bjp-renews-claim-with-magazine-clips-12505262#publisher=newsstand",
@@ -4178,6 +4178,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71849850",
+   "article-71849722",
    "article-71849779",
    "article-71849753",
    "article-71849663",
@@ -4475,9 +4477,7 @@
    "article-71830952",
    "article-71830949",
    "article-71830837",
-   "article-71830888",
-   "article-71830832",
-   "article-71830059"
+   "article-71830888"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6338,6 +6338,10 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/nine-workers-die-of-suspected-carbon-monoxide-poisoning-in-odisha-126122301313_1.html",
+   "https://www.business-standard.com/industry/news/ifba-urges-centre-to-curb-misleading-claims-on-no-palm-oil-food-labels-126122301308_1.html",
+   "https://www.business-standard.com/industry/news/delhi-assembly-okays-bill-to-ease-registration-of-doctors-from-other-states-126122300968_1.html",
+   "https://www.business-standard.com/economy/news/decoded-from-cash-glut-to-cash-crunch-in-just-3-months-for-indian-banks-126122301212_1.html",
    "https://www.business-standard.com/industry/agriculture/govt-recovers-rs-4-19-crore-excess-foodgrain-storage-shortages-h1-fy27-126122301300_1.html",
    "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html",
    "https://www.business-standard.com/finance/news/dri-probes-65-cr-igst-refund-claims-after-11-containers-found-nearly-empty-126122301292_1.html",
@@ -6633,11 +6637,7 @@
    "https://www.business-standard.com/india-news/clat-2027-controversy-what-went-wrong-and-what-happens-to-admissions-now-126122200170_1.html",
    "https://www.business-standard.com/industry/aviation/akasa-air-plans-to-order-more-aircrafts-within-two-years-ipo-by-2030-126122200166_1.html",
    "https://www.business-standard.com/markets/news/sagar-defence-engineering-ipo-review-why-are-brokerages-mixed-on-the-3-409-crore-offer-126122200164_1.html",
-   "https://www.business-standard.com/world-news/banks-pensions-cancel-leave-to-tackle-australia-s-cyberattack-wave-126122200163_1.html",
-   "https://www.business-standard.com/markets/news/supreet-chemicals-ipo-opens-today-should-investors-subscribe-126122200155_1.html",
-   "https://www.business-standard.com/markets/news/sebi-board-meeting-december-22-fpi-relief-sme-ipo-reforms-agenda-126122200154_1.html",
-   "https://www.business-standard.com/india-news/parliament-winter-session-2026-goyal-to-speak-on-trade-agreements-today-126122200153_1.html",
-   "https://www.business-standard.com/technology/artificial-intelligence/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement-126122200152_1.html"
+   "https://www.business-standard.com/world-news/banks-pensions-cancel-leave-to-tackle-australia-s-cyberattack-wave-126122200163_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053272",
@@ -6763,6 +6763,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/bioremediation-in-kushak-nallah-to-check-pollution-odour/articleshow/136988992.cms",
    "https://timesofindia.indiatimes.com/city/delhi/12-mcd-zones-get-rs-50-lakh-each-to-turn-1000-garbage-points-green-in-100-days/articleshow/136989002.cms",
    "https://timesofindia.indiatimes.com/city/delhi/darshan-raval-delhi-se-bhi-mujhe-bahut-pyaar-mila-hai/articleshow/136988908.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-braces-for-2-days-of-dense-fog-as-imd-issues-orange-alert-visibility-likely-to-drop-over-next-9-hours/articleshow/136988290.cms",
@@ -7065,6 +7066,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-salman-khan-aamir-khan-rekha-and-other-stars-come-together-to-celebrate-25-years-of-farhan-akhtar-and-ritesh-sidhwanis-production-house/articleshow/136988620.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-advance-box-office-collection-shah-rukh-khans-film-crosses-rs-55-crore-in-total-pre-sales-including-weekend-eyes-massive-christmas-eve-opening/articleshow/136987487.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jiiva-opens-up-about-his-late-father-rb-choudarys-last-wish-for-their-production-house-says-he-wants-to-make-this-sequel/articleshow/136986987.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/inji-vellam-second-single-cuckoo-out-vijay-sethupathi-and-sai-pallavi-shine-in-ar-rahmans-composition/articleshow/136986928.cms",
@@ -7477,6 +7479,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
