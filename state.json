@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798047103",
    "https://www.aljazeera.com/?t=1798054223",
    "https://www.aljazeera.com/?t=1798050313",
    "https://www.aljazeera.com/?t=1798043687",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797747455",
    "https://www.aljazeera.com/?t=1797743299",
    "https://www.aljazeera.com/?t=1796192612",
-   "https://www.aljazeera.com/?t=1797740991",
-   "https://www.aljazeera.com/?t=1797738733"
+   "https://www.aljazeera.com/?t=1797740991"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw200m0pekdro#0",
@@ -1021,6 +1021,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
    "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
    "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
    "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
@@ -1319,8 +1320,7 @@
    "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
    "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
    "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
-   "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-   "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+   "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -6641,6 +6641,8 @@
    "https://www.business-standard.com/industry/news/highway-developers-seek-govt-intervention-over-ham-project-payment-delays-126122200298_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053296",
+   "https://www.dawn.com/news/2053293",
    "https://www.dawn.com/news/2053298",
    "https://www.dawn.com/news/2053279",
    "https://www.dawn.com/news/2053283",
@@ -6770,6 +6772,10 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/man-killed-by-minor-in-road-rage/articleshow/136992592.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/dtc-accident-probe-points-to-drivers-fault-says-brakes-were-working/articleshow/136992704.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/deadly-dtc-bus-rampage-delhi-police-record-statements/articleshow/136992679.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/beyond-school-gate-a-journey-fraught-with-risks/articleshow/136992685.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-roads-turn-deadlier-fatalities-jump-11/articleshow/136992528.cms",
    "https://timesofindia.indiatimes.com/city/delhi/air-pollution-claimed-above-20l-lives-in-india-in-2023/articleshow/136992537.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhis-traffic-woes-too-few-cops-too-many-choke-points/articleshow/136992523.cms",
@@ -7516,7 +7522,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 5
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
