@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797949213",
+   "https://www.aljazeera.com/?t=1797974493",
    "https://www.aljazeera.com/?t=1797975763",
    "https://www.aljazeera.com/?t=1797978899",
    "https://www.aljazeera.com/?t=1797955768",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797668765",
    "https://www.aljazeera.com/?t=1797315848",
    "https://www.aljazeera.com/?t=1797658898",
-   "https://www.aljazeera.com/?t=1797663158",
-   "https://www.aljazeera.com/?t=1797659457",
-   "https://www.aljazeera.com/?t=1797663829"
+   "https://www.aljazeera.com/?t=1797663158"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
@@ -1436,6 +1436,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "575a73a2-fe69-11f1-828b-9be53a658a01",
    "1be1aa92-fe4c-11f1-b2d5-87a8fe254ccb",
    "4be180c0-fe45-11f1-a7f3-b30db70da5a9",
    "a7277fc6-fe44-11f1-a753-dd2ef445132d",
@@ -1734,10 +1735,10 @@
    "d209d7c8-f883-11f1-b591-87a15028c6f1",
    "9d7fd46c-f94b-11f1-a7d3-ebf77af35370",
    "fc9b340a-f94b-11f1-9aa5-f109c9239a1f",
-   "58561cc0-f94b-11f1-86c3-afe87c70a757",
-   "2d3dd742-f948-11f1-8c8b-b34ca90573d2"
+   "58561cc0-f94b-11f1-86c3-afe87c70a757"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71844188",
    "article-71846308",
    "article-71846076",
    "article-71845003",
@@ -2036,8 +2037,7 @@
    "article-71842785",
    "article-71842526",
    "article-71842409",
-   "article-71842718",
-   "article-71842450"
+   "article-71842718"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/delhi-airline-worker-stabbed-to-death-while-returning-home-from-work-in-robbery-bid-12501638#publisher=newsstand",
@@ -2644,6 +2644,11 @@
    "https://www.hindustantimes.com/india-news/several-dead-more-casualties-feared-after-fire-breaks-out-at-furniture-warehouse-in-gujarat-report-101797742619976.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/always-a-pleasure-to-watch-vaibhav-abhishek-sharma-opens-up-on-explosive-partnership-with-sooryavanshi/articleshow/136959757.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-california-man-secretly-placed-seven-deeds-of-trust-on-his-familys-home-before-divorce-trial-and-a-judge-gave-his-wife-the-entire-property-after-18-appeals-he-has-lost-another-bid-to-overturn-the-ruling/articleshow/136945948.cms",
+   "https://timesofindia.indiatimes.com/india/gunmen-in-lawyers-robes-kill-2-inside-ajmer-court-godara-gang-owns-up/articleshow/136965807.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/cheating-hiding-evidence-and-more-how-anthropics-ai-agents-misled-their-creators-more-than-the-company-realised/articleshow/136965756.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-idaho-firefighter-zipped-a-tortoise-named-yoda-into-his-coat-pocket-as-its-enclosure-burned-in-a-school-fire-in-2016-10-years-later-the-two-have-reunited-in-the-very-same-classroom/articleshow/136940733.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/best-friend-of-israel-eisenkot-praises-trump-after-first-meeting-at-mar-a-lago/articleshow/136965752.cms",
    "https://timesofindia.indiatimes.com/world/us/philip-glass-who-composed-music-for-the-truman-show-stopped-paying-his-longtime-producer-and-a-colleague-under-a-2002-consulting-deal-new-york-appeal-judges-have-now-upheld-a-1-08-million-judgment-against-his-side/articleshow/136925541.cms",
    "https://timesofindia.indiatimes.com/world/us/a-huntsville-city-employee-stayed-late-to-return-lost-cash-and-ended-up-saving-a-man-trapped-in-a-car-in-a-creek-david-atwells-unexpected-rescue-has-now-been-recognised-as-an-everyday-act-of-heroism/articleshow/136937813.cms",
@@ -2938,12 +2943,7 @@
    "https://timesofindia.indiatimes.com/world/us/two-california-couples-bought-30-acres-together-in-1976-and-shared-an-old-farm-road-for-decades-50-years-later-appeals-judges-have-ruled-that-new-owners-can-keep-using-it-instead-of-building-a-177000-alternative/articleshow/136927664.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-having-no-plans-for-the-weekend-can-make-some-people-anxious-instead-of-relaxed-why-an-empty-sunday-may-feel-harder-than-a-busy-one/articleshow/136915539.cms",
    "https://timesofindia.indiatimes.com/world/uk/3-indian-origin-people-sentenced-in-uk-over-5-2-million-vat-fraud-claims/articleshow/136930846.cms",
-   "https://timesofindia.indiatimes.com/city/lucknow/hit-me-with-shoes-and-threatened-to-kill-up-woman-journalist-assaulted-by-fellow-social-media-worker-inside-siddharthnagar-tehsil/articleshow/136929964.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/hubris-or-arrogance-harry-brook-told-to-use-common-sense-after-village-green-slogs-against-sa/articleshow/136929220.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-arizona-man-was-awarded-the-family-house-in-his-divorce-while-his-wife-got-a-timeshare-valued-at-265000-records-revealed-more-than-124000-in-debt-on-it-and-judges-upheld-giving-her-the-house-instead/articleshow/136929492.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-los-angeles-woman-bought-a-1-2-million-home-in-2006-and-later-found-a-foreclosure-notice-on-her-door-after-four-trials-judges-cut-her-3-million-punitive-award-to-500000-but-ordered-a-new-trial-over-ownership/articleshow/136928614.cms",
-   "https://timesofindia.indiatimes.com/world/us/mark-zuckerbergs-wife-priscilla-chan-was-bullied-so-badly-in-seventh-grade-that-she-spent-lunchtime-hiding-in-a-bathroom-robotics-and-tennis-later-helped-her-find-a-sense-of-belonging/articleshow/136912474.cms",
-   "https://timesofindia.indiatimes.com/world/us/cindy-crawfords-son-presley-gerber-bought-a-hollywood-hills-home-for-3-4-million-in-2023-three-months-after-his-death-at-27-the-luxury-property-listed-for-3-6-million-has-found-a-buyer/articleshow/136929105.cms"
+   "https://timesofindia.indiatimes.com/city/lucknow/hit-me-with-shoes-and-threatened-to-kill-up-woman-journalist-assaulted-by-fellow-social-media-worker-inside-siddharthnagar-tehsil/articleshow/136929964.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/media/entertainment/filmmakers-cut-film-runtime-to-maximise-theatrical-shows/articleshow/136960306.cms",
@@ -7271,7 +7271,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 16,
-  "https://www.france24.com/en/rss": 1
+  "https://www.hollywoodreporterindia.com/feed/": 17
  }
 }
