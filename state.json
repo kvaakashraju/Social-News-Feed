@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798004867",
    "https://www.aljazeera.com/?t=1797944024",
    "https://www.aljazeera.com/?t=1797968899",
    "https://www.aljazeera.com/?t=1798011558",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797685522",
    "https://www.aljazeera.com/?t=1797115358",
    "https://www.aljazeera.com/?t=1797689162",
-   "https://www.aljazeera.com/?t=1797687434",
-   "https://www.aljazeera.com/?t=1797671308"
+   "https://www.aljazeera.com/?t=1797687434"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#0",
@@ -1017,6 +1017,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
+   "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
+   "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast",
    "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
    "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
    "https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service",
@@ -1313,10 +1316,7 @@
    "https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
    "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
    "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response",
-   "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-   "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-   "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
-   "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+   "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
@@ -1437,6 +1437,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "7f05eca4-feb1-11f1-9387-d90d3ce0c4a5",
+   "d29edb56-feb0-11f1-8cfb-3907b4989b02",
    "fee3f17a-fea5-11f1-8a9a-4f5dedd12ede",
    "5ec74014-fe7a-11f1-b5e5-cb46636451bc",
    "3090a334-f92a-11f1-9976-173028aa664f",
@@ -1734,11 +1736,12 @@
    "5912bb90-f960-11f1-93dd-07c6624e6c06",
    "094ced7e-f8a7-11f1-9bdf-71696f4bb3e6",
    "974f2ac0-f95a-11f1-9919-3b72dc998493",
-   "9b019d16-f940-11f1-bafb-2b555ddbae38",
-   "3bb23848-f959-11f1-ac75-e1fad8672244",
-   "059abb6c-f56d-11f1-8b2b-7b4760a0ebe6"
+   "9b019d16-f940-11f1-bafb-2b555ddbae38"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71848286",
+   "article-71848183",
+   "article-71848272",
    "article-71848147",
    "article-71848187",
    "article-71848235",
@@ -2035,10 +2038,7 @@
    "article-71843632",
    "article-71750977",
    "article-71844128",
-   "article-71751055",
-   "article-71753633",
-   "article-71826832",
-   "article-71759945"
+   "article-71751055"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/cops-remove-body-of-alleged-drug-victim-from-protest-by-family-in-punjab-mansa-12503187#publisher=newsstand",
@@ -2645,6 +2645,11 @@
    "https://www.hindustantimes.com/india-news/asansol-mine-rescue-experts-to-dig-borewells-to-detect-toxic-gases-reach-trapped-miners-101797818351568.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/akin-to-murder-rahul-gandhi-after-meeting-families-of-asansol-mine-blast-victims-amid-police-restrictions/articleshow/136976374.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/ground-reporta-tale-of-two-rides-rushed-boarding-packed-buses-sudden-brakes/articleshow/136960001.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/axar-patel-creates-unwanted-t20i-record-becomes-first-bowler-to-register-this-feat/articleshow/136976072.cms",
+   "https://timesofindia.indiatimes.com/city/rajkot/field-of-tears-jilted-lover-stabs-20-year-old-to-death/articleshow/136960818.cms",
+   "https://timesofindia.indiatimes.com/india/get-power-by-any-means-op-rajbhar-accuses-akhilesh-yadav-of-compromising-his-ideology-over-seat-sharing-deal/articleshow/136976674.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/immediate-arrest-bangladesh-warns-convicted-awami-league-leaders-against-attempting-return/articleshow/136975891.cms",
    "https://timesofindia.indiatimes.com/india/lok-sabha-panel-gets-more-time-to-examine-bill-on-removing-pm-cms-jailed-for-30-days/articleshow/136976123.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ill-be-there-as-an-elder-brother-abhishek-sharmas-special-message-to-vaibhav-sooryavanshi-before-home-debut/articleshow/136972559.cms",
@@ -2939,12 +2944,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/six-sixes-in-an-over-or-fastest-t20i-ton-vaibhav-sooryavanshi-reveals-his-biggest-t20-dream-watch/articleshow/136939330.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-shreyas-iyers-big-test-awaits-as-india-turn-to-t20s/articleshow/136937759.cms",
    "https://timesofindia.indiatimes.com/city/jaipur/thieves-rent-adjoining-shop-for-a-month-break-wall-to-steal-rs-3cr-jewellery-from-showroom/articleshow/136931692.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/iraq-iran-launch-joint-probe-into-strike-that-killed-4-us-blamed/articleshow/136939338.cms",
-   "https://timesofindia.indiatimes.com/city/kolkata/demand-for-govt-jobs-instant-compensation-stalls-body-handover-bengal-chief-minister-intervenes-ecl-word-on-jobs-likely-on-tuesday/articleshow/136932948.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/kim-jong-un-doubles-down-on-nuclear-buildup-orders-expansion-of-forces-in-2027/articleshow/136939343.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/landlord-withholds-tenants-rs-2-24-crore-security-deposit-after-early-exit-claiming-loss-of-future-rent-bombay-high-court-orders-full-refund-with-15-interest-from-july-2017-warning-that-landlords-two-flats-can-be-sold-if-he-fails-to-pay/articleshow/136928000.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-texas-teacher-promised-her-fourth-graders-a-surprise-if-they-behaved-all-day-then-climbed-onto-their-desks-dressed-as-a-character-from-elf-a-video-of-the-reward-had-passed-1-4-million-views-by-december-12/articleshow/136917675.cms",
-   "https://timesofindia.indiatimes.com/etimes/trending/woman-earning-rs-21-lpa-faces-four-marriage-rejections-in-a-year-they-want-the-salary-and-the-silence/articleshow/136918263.cms"
+   "https://timesofindia.indiatimes.com/world/middle-east/iraq-iran-launch-joint-probe-into-strike-that-killed-4-us-blamed/articleshow/136939338.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/priyanka-gandhi-seeks-centres-intervention-in-lakshadweep-supply-crisis/articleshow/136975120.cms",
@@ -3568,6 +3568,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568122.html",
    "https://www.cricinfo.com/ci/content/story/1568119.html",
    "https://www.cricinfo.com/ci/content/story/1568116.html",
    "https://www.cricinfo.com/ci/content/story/1568112.html",
@@ -3866,8 +3867,7 @@
    "https://www.cricinfo.com/ci/content/story/1565540.html",
    "https://www.cricinfo.com/ci/content/story/1565569.html",
    "https://www.cricinfo.com/ci/content/story/1565593.html",
-   "https://www.cricinfo.com/ci/content/story/1565591.html",
-   "https://www.cricinfo.com/ci/content/story/1565549.html"
+   "https://www.cricinfo.com/ci/content/story/1565591.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -6332,6 +6332,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/around-10-700-cr-returned-to-over-4-8-million-sahara-depositors-govt-126122300531_1.html",
    "https://www.business-standard.com/budget/news/budget-2027-assocham-pitches-tax-customs-reforms-relief-for-msmes-126122300590_1.html",
    "https://www.business-standard.com/politics/jpc-examining-bill-to-remove-jailed-pm-cms-more-time-to-submit-report-126122300526_1.html",
    "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html",
@@ -6630,10 +6631,10 @@
    "https://www.business-standard.com/education/news/delhi-hc-stays-clat-ug-2027-counselling-till-next-hearing-on-january-7-126122101262_1.html",
    "https://www.business-standard.com/companies/news/ed-searches-zee-entertainment-s-registered-office-in-promoter-linked-probe-126122101182_1.html",
    "https://www.business-standard.com/markets/news/higher-pace-of-aircraft-deliveries-to-drive-further-upgrades-for-hal-126122101170_1.html",
-   "https://www.business-standard.com/economy/news/centre-seeks-parliament-nod-for-1-10-trillion-additional-spending-in-fy27-126122101153_1.html",
-   "https://www.business-standard.com/markets/news/iifl-finance-shares-plunge-12-3-amid-9-292-crore-tax-penalty-concerns-126122101127_1.html"
+   "https://www.business-standard.com/economy/news/centre-seeks-parliament-nod-for-1-10-trillion-additional-spending-in-fy27-126122101153_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053242",
    "https://www.dawn.com/news/2053238",
    "https://www.dawn.com/news/2053229",
    "https://www.dawn.com/news/2053228",
@@ -7029,6 +7030,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/clint-eastwood-passes-away-kollywood-stars-karthi-vikram-prabhu-karthik-subbaraj-and-others-pay-tribute-to-hollywood-legend/articleshow/136976525.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/malaika-arora-recalls-feeling-numb-during-her-first-performance-on-moving-train-for-shah-rukh-khans-chaiyya-chaiyya/articleshow/136976044.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ajith-mobbed-by-fans-on-the-sets-of-daredevil-in-chennai-police-escort-actor-amid-huge-crowd/articleshow/136975441.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwood-and-christina-sandera-the-quiet-romance-that-began-at-a-carmel-hotel-and-lasted-a-decade/articleshow/136973652.cms",
@@ -7403,6 +7405,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
