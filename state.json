@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169058",
@@ -1739,6 +1739,11 @@
    "e0872ea0-f94f-11f1-9c66-63e75e483df9"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71847926",
+   "article-71847873",
+   "article-71847841",
+   "article-71847908",
+   "article-71821337",
    "article-71847840",
    "article-71847848",
    "article-71847836",
@@ -2033,14 +2038,17 @@
    "article-71843905",
    "article-71842528",
    "article-71843882",
-   "article-71843869",
-   "article-71841098",
-   "article-71843805",
-   "article-71843831",
-   "article-71841711",
-   "article-71843764"
+   "article-71843869"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/business-news/delhi-ncr-5-most-expensive-residential-luxury-property-deals-in-2026-who-paid-how-much-12502607#publisher=newsstand",
+   "https://www.ndtv.com/india-news/9-workers-suffocate-to-death-after-generator-smoke-fills-odisha-house-12502585#publisher=newsstand",
+   "https://www.ndtv.com/india-news/rs-1-to-rs-15-raghav-chadha-flags-hidden-fees-by-food-delivery-apps-12499850#publisher=newsstand",
+   "https://www.ndtv.com/india-news/punjabi-singer-actor-gippy-grewals-home-being-searched-by-probe-agency-ed-12502446#publisher=newsstand",
+   "https://www.ndtv.com/cities/thane-police-recover-lost-bag-with-saudi-riyals-worth-rs-13-lakh-12502469#publisher=newsstand",
+   "https://www.ndtv.com/india-news/australian-national-rishi-levi-wanted-in-rs-239-crore-bank-fraud-case-extradited-from-philippines-12502468#publisher=newsstand",
+   "https://www.ndtv.com/world-news/tesla-sued-over-2025-crash-after-its-autopilot-failed-to-save-doctor-driver-12501798#publisher=newsstand",
+   "https://www.ndtv.com/business-news/intel-eyes-22-billion-deal-as-nvidia-faces-major-china-setback-12502477#publisher=newsstand",
    "https://www.ndtv.com/andhra-pradesh-news/kalyanapulova-decade-long-wait-ends-as-bus-service-finally-reaches-this-andhra-village-12502372#publisher=newsstand",
    "https://www.ndtv.com/chennai-news/on-way-home-chennai-techie-hits-pothole-loses-control-of-bike-dies-12502376#publisher=newsstand",
    "https://www.ndtv.com/world-news/jensen-huang-promises-reforms-to-keep-track-of-nvidia-ai-chips-12501094#publisher=newsstand",
@@ -2332,17 +2340,10 @@
    "https://www.ndtv.com/india-news/no-notice-to-sonia-gandhi-yet-as-police-seek-legal-advice-in-voter-list-case-12491063#publisher=newsstand",
    "https://www.ndtv.com/india-news/india-hands-over-brics-chairship-to-china-12490583#publisher=newsstand",
    "https://www.ndtv.com/india-news/in-assam-a-man-was-declared-brain-dead-his-organs-now-help-others-survive-12490996#publisher=newsstand",
-   "https://www.ndtv.com/india-news/nalini-was-a-victim-too-priyanka-gandhi-on-meeting-forgiving-father-rajiv-gandhis-assassination-convict-12490959#publisher=newsstand",
-   "https://www.ndtv.com/world-news/2-lakh-hezbollah-supporters-rally-in-beirut-as-lebanon-wants-to-disarm-group-12490920#publisher=newsstand",
-   "https://www.ndtv.com/india-news/2-nihang-sikhs-injured-in-bloody-clash-in-punjabs-sangrur-family-alleges-drug-link-12490793#publisher=newsstand",
-   "https://www.ndtv.com/india-news/sunil-jakhars-response-when-asked-if-he-feels-pressure-to-match-bhagwant-manns-wit-12490389#publisher=newsstand",
-   "https://www.ndtv.com/world-news/hasina-accuses-bangladesh-government-of-massacre-after-clashes-leave-8-dead-12490639#publisher=newsstand",
-   "https://www.ndtv.com/india-news/so-much-vendetta-tamil-nadu-minister-keerthana-slams-trolling-over-her-airport-attire-temple-visit-row-12490563#publisher=newsstand",
-   "https://www.ndtv.com/india-news/punjab-assembly-polls-2027-akali-bjp-clash-likely-over-kotkapura-seat-may-revive-2015-sacrilege-issue-12490590#publisher=newsstand",
-   "https://www.ndtv.com/india-news/lion-spotted-near-mount-datar-in-gujarats-junagadh-video-goes-viral-12490550#publisher=newsstand",
-   "https://www.ndtv.com/india-news/women-cops-in-rajasthan-dont-need-to-choose-between-job-motherhood-court-12490384#publisher=newsstand"
+   "https://www.ndtv.com/india-news/nalini-was-a-victim-too-priyanka-gandhi-on-meeting-forgiving-father-rajiv-gandhis-assassination-convict-12490959#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/union-education-ministry-asks-iits-for-details-on-accenture-s-withdrawal-of-campus-selections-101798007927016.html",
    "https://www.hindustantimes.com/india-news/udhayanidhi-stalin-sparks-row-over-allegedly-double-meaning-remark-on-congress-mla-101798005293751.html",
    "https://www.hindustantimes.com/india-news/security-forces-launch-search-operation-in-jammu-and-kashmir-kathua-following-suspicious-movement-101798005601191.html",
    "https://www.hindustantimes.com/india-news/overcrowding-in-sabarimala-due-to-unprecedented-rush-no-lapse-in-arrangements-kerala-cm-101798005482495.html",
@@ -2641,8 +2642,7 @@
    "https://www.hindustantimes.com/india-news/returned-home-after-unlocking-markets-worth-rs-1-500-lakh-crore-pm-modi-on-three-trade-agreements-101797781214540.html",
    "https://www.hindustantimes.com/india-news/nes-first-multi-organ-donation-assam-donor-s-heart-reach-wb-other-organs-go-to-guwahati-patients-101797780005431.html",
    "https://www.hindustantimes.com/india-news/world-never-lacked-faith-in-india-congress-misdeeds-pushed-nation-among-fragile-economies-pm-modi-101797778539232.html",
-   "https://www.hindustantimes.com/india-news/mp-govt-defers-ministers-performance-review-amid-speculation-of-cabinet-reshuffle-101797778444283.html",
-   "https://www.hindustantimes.com/india-news/3-year-old-girl-dies-after-falling-from-7th-floor-balcony-in-faridabad-101797777548587.html"
+   "https://www.hindustantimes.com/india-news/mp-govt-defers-ministers-performance-review-amid-speculation-of-cabinet-reshuffle-101797778444283.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-create-history-against-sri-lanka-leave-pakistan-behind-with-record-breaking-t20i-feat/articleshow/136970834.cms",
@@ -4172,6 +4172,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71847951",
+   "article-71847931",
    "article-71847866",
    "article-71847839",
    "article-71847824",
@@ -4469,9 +4471,7 @@
    "article-71828534",
    "article-71828517",
    "article-71828443",
-   "article-71828482",
-   "article-71828134",
-   "article-71828429"
+   "article-71828482"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6332,6 +6332,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html",
+   "https://www.business-standard.com/india-news/ongc-to-appeal-against-7-60-crore-gst-demand-from-tamil-nadu-for-fy23-126122300338_1.html",
    "https://www.business-standard.com/education/news/cgbse-revises-class-12th-board-exam-2027-timetable-to-avoid-jee-main-clash-nc-126122300332_1.html",
    "https://www.business-standard.com/markets/news/force-motors-zooms-35-in-one-month-stock-hits-new-high-in-tepid-market-126122300318_1.html",
    "https://www.business-standard.com/world-news/japan-takes-beer-brewing-to-space-with-experiment-aboard-the-iss-126122300323_1.html",
@@ -6629,11 +6631,10 @@
    "https://www.business-standard.com/india-news/india-s-ai-powered-karatometer-detects-rhenium-adulteration-in-gold-126122100769_1.html",
    "https://www.business-standard.com/economy/analysis/seven-pairs-of-shoes-and-the-economics-of-changing-our-minds-126122100738_1.html",
    "https://www.business-standard.com/companies/news/ibc-resolution-can-new-owners-restructure-a-company-amid-pending-appeals-126122100728_1.html",
-   "https://www.business-standard.com/markets/news/sebi-warns-investors-against-unregulated-fractional-real-estate-platforms-126122100727_1.html",
-   "https://www.business-standard.com/technology/tech-news/india-renews-indigenous-os-push-competetion-android-windows-126122100725_1.html",
-   "https://www.business-standard.com/technology/artificial-intelligence/anthropic-s-ai-research-restrictions-spark-debate-over-safety-competition-126122100699_1.html"
+   "https://www.business-standard.com/markets/news/sebi-warns-investors-against-unregulated-fractional-real-estate-platforms-126122100727_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053222",
    "https://www.dawn.com/news/2053220",
    "https://www.dawn.com/news/2053219",
    "https://www.dawn.com/news/2053120",
@@ -7171,6 +7172,8 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collections-day-17-vs-gunmaaster-g9-day-23-shraddha-kapoor-starrer-crosses-rs-160-89-cr-globally-emraan-hashmi-thriller-stands-at-rs-28-99-cr-worldwide/articleshow/136907757.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71844065",
+   "article-71847901",
    "article-71847912",
    "article-70411374",
    "article-71844907",
@@ -7281,6 +7284,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28441",
    "https://varietyindia.com/?p=28435",
    "https://varietyindia.com/?p=28426",
    "https://varietyindia.com/?p=28428",
@@ -7366,6 +7370,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
+  "https://www.france24.com/en/rss": 1
  }
 }
