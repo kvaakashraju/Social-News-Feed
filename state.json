@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798052819",
+   "https://www.aljazeera.com/?t=1798050209",
+   "https://www.aljazeera.com/?t=1798039540",
+   "https://www.aljazeera.com/?t=1798049355",
    "https://www.aljazeera.com/?t=1798049421",
    "https://www.aljazeera.com/?t=1798024425",
    "https://www.aljazeera.com/?t=1798040121",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1797737859",
    "https://www.aljazeera.com/?t=1797733040",
    "https://www.aljazeera.com/?t=1797729492",
-   "https://www.aljazeera.com/?t=1797606343",
-   "https://www.aljazeera.com/?t=1797721889",
-   "https://www.aljazeera.com/?t=1797730703",
-   "https://www.aljazeera.com/?t=1797728911",
-   "https://www.aljazeera.com/?t=1797728125"
+   "https://www.aljazeera.com/?t=1797606343"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw200m0pekdro#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/nine-olympic-sports-fight-for-survival-ahead-of-brisbane/a-80240868?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-news-government-seeks-to-revoke-protections-for-syrians/live-80247041?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-news-government-seeks-to-revoke-protections-for-syrians/live-80247041?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169064",
@@ -1021,6 +1021,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+   "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
    "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
    "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
    "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
@@ -1318,9 +1320,7 @@
    "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
    "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
    "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-   "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
-   "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
-   "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft"
+   "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -1746,6 +1746,11 @@
    "3b686f08-f8a3-11f1-8cd9-7564c245930e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71850153",
+   "article-71849975",
+   "article-71848922",
+   "article-71849689",
+   "article-71848581",
    "article-71849682",
    "article-71849358",
    "article-71848782",
@@ -2040,12 +2045,7 @@
    "article-71846094",
    "article-71844776",
    "article-71846048",
-   "article-71845481",
-   "article-71831460",
-   "article-71845472",
-   "article-71845597",
-   "article-71845855",
-   "article-71844678"
+   "article-71845481"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/nine-killed-in-suspected-mass-shooting-near-south-africas-johannesburg-12506021#publisher=newsstand",
@@ -2350,6 +2350,7 @@
    "https://www.ndtv.com/delhi-news/dtc-bus-runs-over-people-in-south-delhis-sangam-vihar-many-injured-12493480#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/probe-in-dwarapalaka-idols-gold-loss-case-completed-draft-chargesheet-ready-sit-to-kerala-hc-101798052206906.html",
    "https://www.hindustantimes.com/india-news/ayush-sector-supports-17-6-lakh-livelihoods-womem-accpunt-for-43-pc-jadhav-101798051891828.html",
    "https://www.hindustantimes.com/india-news/anti-doping-bill-passed-in-rajya-sabha-union-minister-mansukh-mandaviya-says-no-criminal-action-against-athletes-101798046769708.html",
    "https://www.hindustantimes.com/india-news/grateful-for-your-warmth-mohammed-shamis-insta-post-after-meeting-pm-modi-101798043976039.html",
@@ -2648,8 +2649,7 @@
    "https://www.hindustantimes.com/india-news/delhi-court-frames-money-laundering-charges-against-tejashwi-yadav-rabri-devi-in-irctc-case-101797843016535.html",
    "https://www.hindustantimes.com/india-news/two-groups-of-school-students-clash-in-northwest-delhi-19-year-old-stabbed-101797841655195.html",
    "https://www.hindustantimes.com/india-news/india-meets-record-271-gw-power-demand-as-electricity-shortages-hit-historic-low-power-ministry-101797841336068.html",
-   "https://www.hindustantimes.com/india-news/over-500-families-stranded-in-up-villages-for-second-day-after-canal-breach-in-sultanpur-101797840550997.html",
-   "https://www.hindustantimes.com/india-news/supreme-court-refuses-plea-to-end-32-week-pregnancy-backs-karnataka-hc-order-101797840795610.html"
+   "https://www.hindustantimes.com/india-news/over-500-families-stranded-in-up-villages-for-second-day-after-canal-breach-in-sultanpur-101797840550997.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/world/uk/uk-grooming-gangs-forced-children-to-undergo-abortions-dig-their-graves-report/articleshow/136977530.cms",
@@ -2954,6 +2954,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-west-virginia-family-has-fought-since-2012-over-the-road-to-a-cemetery-with-50-graves-including-military-veterans-judges-have-now-ruled-out-one-route-and-sent-a-puzzling-1923-deed-back-to-a-lower-court/articleshow/136951225.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/no-more-one-click-payouts-banks-tighten-rules-for-business-payments-amid-cyber-scares/articleshow/136994268.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/nj-state-of-emergency-new-jersey-declares-emergency-ahead-of-christmas-storm-heavy-rain-strong-winds-and-flooding-expected/articleshow/136993957.cms",
    "https://economictimes.indiatimes.com/news/india/nsa-ajit-doval-says-shift-from-humanity-to-materialism-fuels-global-turmoil/articleshow/136993670.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/oracle-layoffs-soon-larry-ellisons-263-billion-ai-bet-sparks-fears-of-41000-more-job-cuts-as-employees-face-100-hour-workweeks-and-sleepless-nights/articleshow/136992328.cms",
@@ -3252,8 +3253,7 @@
    "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
    "https://economictimes.indiatimes.com/news/new-updates/jaipur-customer-orders-340-samosas-for-breakfast-while-a-bengaluru-foodie-buys-98-burgers-78-choco-lava-cakes-40-french-fries-among-273-items-report-reveals-indias-most-unusual-food-orders-of-2026/articleshow/136917770.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-crisis-pilots-body-asks-dgca-to-block-flight-restart-until-staffs-salary-dues-are-cleared/articleshow/136918214.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/china-mers-outbreak-can-it-spread-to-other-countries-all-you-need-to-know/articleshow/136918614.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/bse-shares-jump-60-in-2026-but-brokerages-still-see-up-to-18-upside-what-do-they-expect/articleshow/136913361.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/china-mers-outbreak-can-it-spread-to-other-countries-all-you-need-to-know/articleshow/136918614.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -7089,6 +7089,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-akshay-kumar-r-madhavan-kartik-aaryan-suniel-shetty-and-more-arrive-as-anil-kapoor-rings-in-his-70th-birthday-with-bollywood-friends-pics/articleshow/136994953.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-like-to-be-very-private-about-my-relationships-samay-raina-breaks-silence-on-medha-shankr-dating-rumours-on-koffee-with-karan-season-9/articleshow/136993138.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-explains-why-he-filed-defamation-suit-against-carryminati-you-are-making-fun-of-that-effeminate-side-of-me-if-he-does-it-again-i-will-take-him-back-to-court/articleshow/136992190.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/today-the-entire-industry-stands-against-you-gajendra-chauhan-hits-out-at-naseeruddin-shah-amid-dhurandhar-row/articleshow/136991855.cms",
@@ -7508,6 +7509,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 2
+  "https://www.hollywoodreporterindia.com/feed/": 3
  }
 }
