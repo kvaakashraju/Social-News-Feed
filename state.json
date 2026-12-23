@@ -1,6 +1,11 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798054223",
+   "https://www.aljazeera.com/?t=1798050313",
+   "https://www.aljazeera.com/?t=1798043687",
+   "https://www.aljazeera.com/?t=1798052610",
+   "https://www.aljazeera.com/?t=1798051473",
    "https://www.aljazeera.com/?t=1798052819",
    "https://www.aljazeera.com/?t=1798050209",
    "https://www.aljazeera.com/?t=1798039540",
@@ -295,12 +300,7 @@
    "https://www.aljazeera.com/?t=1797743299",
    "https://www.aljazeera.com/?t=1796192612",
    "https://www.aljazeera.com/?t=1797740991",
-   "https://www.aljazeera.com/?t=1797738733",
-   "https://www.aljazeera.com/?t=1797729152",
-   "https://www.aljazeera.com/?t=1797737859",
-   "https://www.aljazeera.com/?t=1797733040",
-   "https://www.aljazeera.com/?t=1797729492",
-   "https://www.aljazeera.com/?t=1797606343"
+   "https://www.aljazeera.com/?t=1797738733"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw200m0pekdro#0",
@@ -1021,6 +1021,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
    "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
    "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
    "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
@@ -1319,8 +1320,7 @@
    "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
    "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
    "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-   "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-   "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+   "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -2652,6 +2652,8 @@
    "https://www.hindustantimes.com/india-news/over-500-families-stranded-in-up-villages-for-second-day-after-canal-breach-in-sultanpur-101797840550997.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-73-year-old-washington-man-with-no-heirs-has-donated-27-acres-of-forest-containing-a-roughly-500-year-old-fir-known-as-grandfather-he-will-continue-living-on-the-land-while-a-trust-protects-it/articleshow/136944687.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-toddler-survived-10-hour-open-heart-surgery-but-his-insurer-later-demanded-335206-after-months-of-denials-and-a-media-inquiry-it-agreed-to-cover-nearly-all-the-costs/articleshow/136993976.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/no-flights-sheikh-hasina-to-take-the-land-route-awami-league-supremo-asks-workers-to-gather-at-petrapole-border-by-december-26/articleshow/136995282.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-85-year-old-sydney-mother-transferred-her-two-thirds-share-of-a-family-home-worth-1-325-million-to-her-daughter-for-1-in-2013-13-years-later-a-judge-has-set-aside-the-deal-after-her-younger-daughter-challenged-it/articleshow/136946298.cms",
    "https://timesofindia.indiatimes.com/world/us/a-tennessee-man-and-his-sons-built-a-fence-in-the-1990s-to-settle-a-land-dispute-three-decades-later-his-ex-wife-has-won-ownership-of-the-disputed-strip-after-new-neighbours-removed-part-of-the-fence/articleshow/136995365.cms",
@@ -2949,11 +2951,11 @@
    "https://timesofindia.indiatimes.com/science/earth/scientists-reveal-why-temperatures-crossed-100f-in-parts-of-the-us-in-march-2026-two-unusual-atmospheric-wave-patterns-helped-keep-summer-like-heat-in-place-for-more-than-10-days/articleshow/136947590.cms",
    "https://timesofindia.indiatimes.com/world/pakistan/we-were-once-ahead-of-india-shehbaz-sharifs-rare-admission-on-pakistans-economic-slide-then-a-no-ones-fault-defence/articleshow/136954189.cms",
    "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms",
-   "https://timesofindia.indiatimes.com/india/yusuf-pathan-files-rs-2-crore-defamation-suit-against-mahua-moitra-over-traitor-remark/articleshow/136952394.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/scotch-on-the-rocks-why-customs-sought-162-5-duty-vs-75-despite-india-uk-deal-and-the-resolution/articleshow/136948849.cms",
-   "https://timesofindia.indiatimes.com/city/kolkata/singur-to-get-rs-45000-crore-jsw-group-investment-for-ev-manufacturing-hub-industrial-park-and-township-announces-bengal-cm-suvendu-adhikari-nearly-2-decades-after-tata-nano-exit/articleshow/136953939.cms"
+   "https://timesofindia.indiatimes.com/india/yusuf-pathan-files-rs-2-crore-defamation-suit-against-mahua-moitra-over-traitor-remark/articleshow/136952394.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/could-free-spacex-stock-through-a-trump-account-make-your-child-a-millionaire-heres-how-parents-can-claim-elon-musks-gift-eligibility-rules-and-deadline-explained/articleshow/136995077.cms",
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/no-more-one-click-payouts-banks-tighten-rules-for-business-payments-amid-cyber-scares/articleshow/136994268.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/nj-state-of-emergency-new-jersey-declares-emergency-ahead-of-christmas-storm-heavy-rain-strong-winds-and-flooding-expected/articleshow/136993957.cms",
    "https://economictimes.indiatimes.com/news/india/nsa-ajit-doval-says-shift-from-humanity-to-materialism-fuels-global-turmoil/articleshow/136993670.cms",
@@ -3251,9 +3253,7 @@
    "https://economictimes.indiatimes.com/news/politics-and-nation/ravi-shankar-prasad-questions-arnab-goswamis-arrest/articleshow/79035225.cms",
    "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms",
    "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/jaipur-customer-orders-340-samosas-for-breakfast-while-a-bengaluru-foodie-buys-98-burgers-78-choco-lava-cakes-40-french-fries-among-273-items-report-reveals-indias-most-unusual-food-orders-of-2026/articleshow/136917770.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-crisis-pilots-body-asks-dgca-to-block-flight-restart-until-staffs-salary-dues-are-cleared/articleshow/136918214.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/china-mers-outbreak-can-it-spread-to-other-countries-all-you-need-to-know/articleshow/136918614.cms"
+   "https://economictimes.indiatimes.com/news/new-updates/jaipur-customer-orders-340-samosas-for-breakfast-while-a-bengaluru-foodie-buys-98-burgers-78-choco-lava-cakes-40-french-fries-among-273-items-report-reveals-indias-most-unusual-food-orders-of-2026/articleshow/136917770.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6641,6 +6641,7 @@
    "https://www.business-standard.com/industry/news/highway-developers-seek-govt-intervention-over-ham-project-payment-delays-126122200298_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053298",
    "https://www.dawn.com/news/2053279",
    "https://www.dawn.com/news/2053283",
    "https://www.dawn.com/news/2053268",
@@ -6769,6 +6770,10 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-roads-turn-deadlier-fatalities-jump-11/articleshow/136992528.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/air-pollution-claimed-above-20l-lives-in-india-in-2023/articleshow/136992537.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/delhis-traffic-woes-too-few-cops-too-many-choke-points/articleshow/136992523.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/dense-fog-causes-11-flight-cancellations-city-gulps-very-poor-air/articleshow/136992533.cms",
    "https://timesofindia.indiatimes.com/city/delhi/police-foil-murder-plot-arrest-3-sharpshooters/articleshow/136992382.cms",
    "https://timesofindia.indiatimes.com/city/delhi/mcd-heritage-walks-bring-spotlight-back-on-forgotten-sites-too/articleshow/136992373.cms",
    "https://timesofindia.indiatimes.com/city/delhi/taller-buildings-bigger-risks-is-delhi-equipped-to-fight-highrise-fires/articleshow/136992318.cms",
@@ -7091,6 +7096,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/virat-kohli-had-a-massive-entourage-rahul-dravid-carried-his-own-kit-bag-shah-rukh-khan-was-approachable-writer-anuja-chauhan-recalls-ad-shoots-with-stars/articleshow/136995246.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-akshay-kumar-r-madhavan-kartik-aaryan-suniel-shetty-and-more-arrive-as-anil-kapoor-rings-in-his-70th-birthday-with-bollywood-friends-pics/articleshow/136994953.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-like-to-be-very-private-about-my-relationships-samay-raina-breaks-silence-on-medha-shankr-dating-rumours-on-koffee-with-karan-season-9/articleshow/136993138.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-explains-why-he-filed-defamation-suit-against-carryminati-you-are-making-fun-of-that-effeminate-side-of-me-if-he-does-it-again-i-will-take-him-back-to-court/articleshow/136992190.cms",
@@ -7511,6 +7517,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 4
+  "https://www.hollywoodreporterindia.com/feed/": 5
  }
 }
