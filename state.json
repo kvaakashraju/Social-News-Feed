@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797968899",
    "https://www.aljazeera.com/?t=1798011558",
    "https://www.aljazeera.com/?t=1798011733",
    "https://www.aljazeera.com/?t=1797929164",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797689162",
    "https://www.aljazeera.com/?t=1797687434",
    "https://www.aljazeera.com/?t=1797671308",
-   "https://www.aljazeera.com/?t=1797676275",
-   "https://www.aljazeera.com/?t=1797681882"
+   "https://www.aljazeera.com/?t=1797676275"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-\u200bsheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-news-afd-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-news-afd-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169058",
@@ -1017,6 +1017,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
    "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
    "https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service",
    "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
@@ -1315,8 +1316,7 @@
    "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
    "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
    "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
-   "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-   "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+   "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
@@ -1739,6 +1739,13 @@
    "059abb6c-f56d-11f1-8b2b-7b4760a0ebe6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71848184",
+   "article-71826451",
+   "article-71848231",
+   "article-71848131",
+   "article-71835770",
+   "article-71826336",
+   "article-71848182",
    "article-71848195",
    "article-71848061",
    "article-71848149",
@@ -2031,16 +2038,16 @@
    "article-71844048",
    "article-71844036",
    "article-71844061",
-   "article-71844047",
-   "article-71840913",
-   "article-71844041",
-   "article-71769127",
-   "article-71844051",
-   "article-71843828",
-   "article-71844014",
-   "article-71843973"
+   "article-71844047"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/cops-remove-body-of-alleged-drug-victim-from-protest-by-family-in-punjab-mansa-12503187#publisher=newsstand",
+   "https://www.ndtv.com/india-news/rahul-gandhi-stopped-from-visiting-bengal-coal-mine-site-forced-to-turn-back-12503177#publisher=newsstand",
+   "https://www.ndtv.com/india-news/ex-nokia-india-head-tarun-chhabra-appointed-bsnl-chairman-managing-director-12503179#publisher=newsstand",
+   "https://www.ndtv.com/india-news/massive-anti-terror-mock-drill-at-gujarat-port-attack-hostages-gunfire-12503122#publisher=newsstand",
+   "https://www.ndtv.com/opinion/hanuman-ansh-to-ramayan-why-indias-box-office-is-suddenly-full-of-gods-and-gurus-12503067#publisher=newsstand",
+   "https://www.ndtv.com/mumbai-news/77-year-old-man-strangled-pushed-to-floor-by-son-daughter-in-law-in-mumbai-12503098#publisher=newsstand",
+   "https://www.ndtv.com/artificial-intelligence/elon-musk-doesnt-sound-like-the-humans-are-fully-in-control-of-ai-12503064#publisher=newsstand",
    "https://www.ndtv.com/india-news/delhi-bus-crash-drivers-negligence-delhi-transport-minister-rules-out-brake-failure-in-dtc-bus-crash-12502965#publisher=newsstand",
    "https://www.ndtv.com/world-news/abortions-by-beating-graves-on-gun-point-latest-in-uk-grooming-gang-horrors-12502917#publisher=newsstand",
    "https://www.ndtv.com/artificial-intelligence/claude-maker-says-sorry-to-its-ai-as-critics-warn-of-a-dangerous-path-12502945#publisher=newsstand",
@@ -2333,14 +2340,7 @@
    "https://www.ndtv.com/india-news/at-bjp-national-executive-focus-on-winning-formula-for-next-years-polls-12491634#publisher=newsstand",
    "https://www.ndtv.com/india-news/honest-engine-vs-tiger-zinda-hai-how-punjab-poll-battle-is-heating-up-12491614#publisher=newsstand",
    "https://www.ndtv.com/india-news/citing-varanasis-biscuits-pm-modi-explains-what-trade-deals-can-do-for-india-12491446#publisher=newsstand",
-   "https://www.ndtv.com/india-news/meat-adulteration-in-hyderabad-beef-mixed-with-mutton-79-kg-seized-12491414#publisher=newsstand",
-   "https://www.ndtv.com/india-news/2-men-found-dead-in-hyderabad-hotel-police-suspect-nitrogen-gas-suicide-12491413#publisher=newsstand",
-   "https://www.ndtv.com/india-news/warnings-ignored-sop-bypassed-bogus-reports-what-led-to-bengal-mine-horror-12491405#publisher=newsstand",
-   "https://www.ndtv.com/world-news/baby-dies-of-hypothermia-in-freezing-gaza-4th-since-november-12491393#publisher=newsstand",
-   "https://www.ndtv.com/india-news/gujarat-cop-found-hanging-in-panchmahal-forest-family-demands-probe-12491384#publisher=newsstand",
-   "https://www.ndtv.com/india-news/9-years-after-nagrota-attack-arrest-warrant-against-jaish-deputy-chief-abdul-rauf-asghar-12491078#publisher=newsstand",
-   "https://www.ndtv.com/india-news/hooters-sirens-should-go-like-lal-batti-pm-modi-at-bjp-national-executive-meet-12491215#publisher=newsstand",
-   "https://www.ndtv.com/world-news/russian-strikes-kill-4-in-ukraine-kyiv-responds-with-200-drones-and-missiles-12491295#publisher=newsstand"
+   "https://www.ndtv.com/india-news/meat-adulteration-in-hyderabad-beef-mixed-with-mutton-79-kg-seized-12491414#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/no-additional-power-needed-in-nov-dec-hence-no-gna-deal-keralam-cm-101798014461787.html",
@@ -2947,6 +2947,11 @@
    "https://timesofindia.indiatimes.com/india/surest-indicator-of-insecurity-congress-mp-manish-tewari-on-centres-order-barring-foreigners-from-anti-government-protests/articleshow/136937878.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/politics-and-nation/mns-leader-avinash-jadhav-warns-of-kharegaon-toll-plaza-vandalism-if-collection-restarts/articleshow/136975278.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-attempted-to-return-to-bangladesh-on-foot-stopped-at-border-claims-pm-tarique-rahmans-close-aide/articleshow/136970577.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/animal-maker-sandeep-vanga-hits-out-at-attention-seeking-actor-says-everyone-wants-to-enter-grand-prix-but-not-everyone-has-engine/articleshow/136972048.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/these-bfs-and-gfs-will-come-and-go-all-your-life-but-these-10th-grade-years-wont-mothers-parenting-advice-to-teenage-daughter-on-crushes-relationships-and-focusing-on-life/articleshow/136974993.cms",
+   "https://economictimes.indiatimes.com/et-awards/hr-excellence-awards/et-hr-excellence-awards-five-people-strategies-setting-new-directions-for-the-modern-workplace/articleshow/136948467.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/more-than-australias-rail-network-ashwini-vaishnaw-says-india-added-over-36000-km-of-tracks-in-10-years-up-alone-laid-tracks-equal-to-switzerlands-entire-railway-network/articleshow/136974531.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-convoy-stopped-at-niyamatpur-while-en-route-to-chinakuri-coal-mine-site-in-west-bengal/articleshow/136973521.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/ipl-2027-lakshmi-mittals-complete-1-65-billion-rajasthan-royals-takeover-aditya-named-lead-owner-poonawalla/articleshow/136974202.cms",
@@ -3241,12 +3246,7 @@
    "https://economictimes.indiatimes.com/wealth/plan/rs-20-lakh-education-goal-may-cost-rs-63-lakh-in-15-years-how-inflation-can-derail-your-savings-plan/articleshow/136857553.cms",
    "https://economictimes.indiatimes.com/wealth/invest/best-performing-stock-markets-in-2026-japan-tops-the-list-india-rises-to-4th-spot/articleshow/136857701.cms",
    "https://economictimes.indiatimes.com/wealth/plan/planning-for-your-childs-future-how-much-to-invest-monthly-for-education-and-marriage-goals/articleshow/136857989.cms",
-   "https://economictimes.indiatimes.com/wealth/spend/average-indian-wedding-costs-rs-40-9-lakh-nearly-a-years-household-income-how-families-fund-the-big-day/articleshow/136858295.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/tokenisation-of-financial-assets-how-indias-demat-2-0-pilot-works-and-what-investors-should-know/articleshow/136854233.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/parliament-session-starting-today-to-make-parties-realignment-clearer/articleshow/136903679.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/no-likes-no-views-no-repost-counts-elon-musk-plans-another-big-change-to-x/articleshow/136910540.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/india-68-billion-ma-boom-fuels-bright-deals-outlook-for-2027-hdfc-bank-ltd-sun-pharma-adani-ports-citigroup-aditya-birla-blackstone-rcb-united-spirits-diageo-plc-gmr-airports-mergers-and-acquisitions-deals/articleshow/136909915.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-shares-in-focus-as-rs-965-crore-buyback-put-on-hold-amid-share-price-volatility/articleshow/136909983.cms"
+   "https://economictimes.indiatimes.com/wealth/spend/average-indian-wedding-costs-rs-40-9-lakh-nearly-a-years-household-income-how-families-fund-the-big-day/articleshow/136858295.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4172,6 +4172,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71848249",
    "article-71848216",
    "article-71848138",
    "article-71848056",
@@ -4470,8 +4471,7 @@
    "article-71829701",
    "article-71829698",
    "article-71829687",
-   "article-71829670",
-   "article-71829665"
+   "article-71829670"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6332,6 +6332,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html",
+   "https://www.business-standard.com/finance/personal-finance/up-s-cm-kamal-yojana-for-women-terms-set-for-second-rs-10-000-instalment-126122300538_1.html",
+   "https://www.business-standard.com/india-news/india-imposes-5-year-anti-dumping-duty-on-chinese-refrigerant-imports-126122300537_1.html",
    "https://www.business-standard.com/industry/news/tonino-lamborghini-raveshia-realty-branded-residences-mumbai-bandra-126122300527_1.html",
    "https://www.business-standard.com/companies/news/govt-appoints-former-nokia-india-country-head-tarun-chhabra-as-new-bsnl-cmd-126122300364_1.html",
    "https://www.business-standard.com/india-news/new-bus-safety-rules-three-stage-checks-video-proof-registration-april-2027-126122300494_1.html",
@@ -6628,12 +6631,10 @@
    "https://www.business-standard.com/companies/news/spicejet-not-shutting-down-in-talks-with-investors-ajay-singh-tells-staff-126122101047_1.html",
    "https://www.business-standard.com/finance/news/gold-loan-nbfcs-scale-back-auctions-focus-on-collections-as-ltvs-rise-126122101099_1.html",
    "https://www.business-standard.com/markets/news/nabard-raises-7-524-crore-at-8-49-sidbi-to-tap-bond-market-on-tuesday-126122101062_1.html",
-   "https://www.business-standard.com/economy/news/basmati-rice-industry-weighs-legal-options-as-us-law-threatens-identity-126122101054_1.html",
-   "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html",
-   "https://www.business-standard.com/finance/news/fm-introduces-three-gst-amendment-bills-in-lok-sabha-to-ease-norms-126122101036_1.html",
-   "https://www.business-standard.com/industry/news/rajasthan-s-neemrana-kotputli-project-to-boost-green-power-transmission-126122101026_1.html"
+   "https://www.business-standard.com/economy/news/basmati-rice-industry-weighs-legal-options-as-us-law-threatens-identity-126122101054_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053238",
    "https://www.dawn.com/news/2053229",
    "https://www.dawn.com/news/2053228",
    "https://www.dawn.com/news/2053227",
@@ -7399,7 +7400,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://www.france24.com/en/rss": 1
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
