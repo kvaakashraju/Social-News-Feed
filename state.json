@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798036110",
    "https://www.aljazeera.com/?t=1798033485",
    "https://www.aljazeera.com/?t=1798035155",
    "https://www.aljazeera.com/?p=5271267",
@@ -299,10 +300,10 @@
    "https://www.aljazeera.com/?t=1797712262",
    "https://www.aljazeera.com/?t=1797717369",
    "https://www.aljazeera.com/?t=1797716512",
-   "https://www.aljazeera.com/?t=1797712937",
-   "https://www.aljazeera.com/?t=1797707617"
+   "https://www.aljazeera.com/?t=1797712937"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o#2",
    "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo#0",
    "https://www.bbc.co.uk/news/articles/cqm22902kn23o#1",
    "https://www.bbc.co.uk/news/articles/c8755641ylxeo#1",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c64gn10x8v3go#0",
    "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko#0",
    "https://www.bbc.co.uk/news/articles/cm2klej1zw49o#1",
-   "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo#0",
-   "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo#1"
+   "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-all-1573-rdf",
@@ -1020,6 +1020,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+   "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
    "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
    "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
    "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
@@ -1317,9 +1319,7 @@
    "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
    "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
    "https://www.theguardian.com/us-news/2026/dec/18/manic-murder-cult-foreign-terrorist-organization",
-   "https://www.theguardian.com/us-news/2026/dec/18/olivia-kim-quinn-family-cbp",
-   "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-   "https://www.theguardian.com/us-news/2026/dec/18/ladera-ranch-cancer-cluster"
+   "https://www.theguardian.com/us-news/2026/dec/18/olivia-kim-quinn-family-cbp"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -1745,6 +1745,12 @@
    "dc79d18c-f963-11f1-92af-b9e750ac013b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71849607",
+   "article-71849401",
+   "article-71849517",
+   "article-71848905",
+   "article-71849464",
+   "article-71840531",
    "article-71849530",
    "article-71849420",
    "article-71849202",
@@ -2038,13 +2044,7 @@
    "article-71845060",
    "article-71845359",
    "article-71844823",
-   "article-71841330",
-   "article-71845244",
-   "article-71844765",
-   "article-71844846",
-   "article-71844427",
-   "article-71845257",
-   "article-71844828"
+   "article-71841330"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/russia-warns-of-response-on-massive-scale-if-ukraine-breaches-ceasefire-12504781#publisher=newsstand",
@@ -2651,6 +2651,10 @@
    "https://www.hindustantimes.com/india-news/karnataka-govt-signs-mou-with-open-university-to-offer-free-higher-education-to-inmates-101797836834465.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/she-remains-in-new-delhi-bangladesh-envoy-debunks-reports-of-sheikh-hasinas-kolkata-arrival/articleshow/136987779.cms",
+   "https://timesofindia.indiatimes.com/india/our-alliance-is-over-bihar-congress-chief-says-rahul-gandhi-has-sent-clear-signal-on-rjd-ties/articleshow/136986057.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/australian-government-has-a-scam-alert-for-citizens-after-countrys-biggest-retail-store-remains-offline-since-10-plus-days-after-hacking-attack-says-do-not-open-any-email-that-says-or-asks-you-to-/articleshow/136970535.cms",
+   "https://timesofindia.indiatimes.com/world/us/peanuts-a-day-trump-defends-g20-stay-at-his-resort-as-democrat-seeks-earnings-details/articleshow/136987934.cms",
    "https://timesofindia.indiatimes.com/business/international-business/large-scale-trade-war-why-trump-has-warned-us-firms-on-chip-sales-ban-to-china/articleshow/136987342.cms",
    "https://timesofindia.indiatimes.com/business/india-business/gold-vs-silver-after-spectacular-crash-in-2026-which-precious-metal-has-a-better-future-in-2027/articleshow/136985705.cms",
    "https://timesofindia.indiatimes.com/india/after-terrorism-punjab-losing-another-generation-to-drugs-raghav-chadha-in-rajya-sabha/articleshow/136986196.cms",
@@ -2946,13 +2950,11 @@
    "https://timesofindia.indiatimes.com/business/india-business/the-year-india-struck-big-bargains-what-its-biggest-trade-breakthroughs-bring-to-the-table-us-eu-canada/articleshow/136947510.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/18-balls-to-50-14-more-to-100-jake-fraser-mcgurk-goes-ballistic-scores-fastest-century-in-big-bash-history/articleshow/136947469.cms",
    "https://timesofindia.indiatimes.com/legal/news/doctor-pays-rs-13-58-lakh-for-five-insurance-policies-after-being-promised-one-time-payment-later-asked-to-pay-every-year-kolkata-consumer-court-holds-insurer-and-bank-liable-orders-refund-with-rs-50k-compensation/articleshow/136947400.cms",
-   "https://timesofindia.indiatimes.com/world/china/china-warns-us-against-frantic-ai-curbs-threatens-countermeasures-after-congress-passes-chip-bill/articleshow/136947846.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/low-water-reserves-slow-rabi-sowing-raise-concerns-over-food-inflation-in-coming-months/articleshow/136947699.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/california-court-tells-zoho-founder-sridhar-vembu-to-furnish-a-1-7-billion-bond-in-divorce-proceedings-says-suspects-significant-shenanigans/articleshow/136944517.cms",
-   "https://timesofindia.indiatimes.com/india/atishi-among-6-aap-mlas-suspended-for-causing-disorder-in-delhi-assembly/articleshow/136945108.cms",
-   "https://timesofindia.indiatimes.com/defence/news/indias-underwater-war-machines-mdl-seeks-top-tier-engines-stealth-masts-for-six-submarines/articleshow/136947036.cms"
+   "https://timesofindia.indiatimes.com/world/china/china-warns-us-against-frantic-ai-curbs-threatens-countermeasures-after-congress-passes-chip-bill/articleshow/136947846.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/world/us/whats-open-and-closed-on-christmas-2026-walmart-target-costco-grocery-stores-restaurants-banks/articleshow/136983255.cms",
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/chandrasekaran-warns-of-lasting-volatility-as-tata-steps-up-ai-manufacturing-investments/articleshow/136979334.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-h1-exports-to-fta-partners-up-89-from-fy18-govt/articleshow/136986638.cms",
    "https://economictimes.indiatimes.com/world/business/the-santa-claus-rally-starts-thursday-but-it-has-a-weak-record-when-the-fed-is-raising-rates-what-investors-should-know-before-betting-on-it/articleshow/136982175.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/new-york-weather-flood-watch-issued-for-all-5-boroughs-on-december-24-as-christmas-eve-storm-threatens-nyc-with-4-inches-of-rain-65-mph-winds-officials-urge-residents-to-charge-phones-secure-loose-outdoor-items/articleshow/136985025.cms",
@@ -3250,9 +3252,7 @@
    "https://economictimes.indiatimes.com/news/politics-and-nation/lets-bring-a-smile-to-naraz-fufas-face-pm-narendra-modi-pitches-indias-growth-trade-deals-ahead-of-parliaments-winter-session/articleshow/136911137.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jefferies-says-proposed-airport-slot-changes-may-open-aviation-market-to-new-airlines-challenge-incumbents/articleshow/136910867.cms",
    "https://economictimes.indiatimes.com/news/economy/policy/union-budget-2027-expectations-turning-eureka-into-enterprise-in-budget-who-will-fund-indias-next-big-thing/articleshow/136915506.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/rakesh-gangwal-helped-build-indigo-now-he-may-help-adani-rival-it/articleshow/136915582.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/railways/man-travels-first-class-on-mumbai-local-train-using-tickets-from-self-made-railone-app-5-months-of-free-rides-end-after-andheri-tte-spots-one-wrong-colour-65-fake-train-tickets-found-on-his-phone/articleshow/136914437.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/pnb-revises-fd-interest-rates-new-680-day-fd-offers-up-to-7-5-interest-check-latest-rates/articleshow/136914388.cms"
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/rakesh-gangwal-helped-build-indigo-now-he-may-help-adani-rival-it/articleshow/136915582.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4178,6 +4178,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71849663",
+   "article-71849370",
    "article-71849545",
    "article-71849484",
    "article-71849400",
@@ -4475,9 +4477,7 @@
    "article-71830832",
    "article-71830059",
    "article-71830652",
-   "article-71818059",
-   "article-71830649",
-   "article-71830551"
+   "article-71818059"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6338,6 +6338,10 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/start-ups/mintoak-raman-khanduja-fintech-bank-merchant-payments-apps-global-expansion-ipo-126122301242_1.html",
+   "https://www.business-standard.com/india-news/govt-says-gaganyaan-systems-ready-first-uncrewed-mission-due-in-2027-126122300982_1.html",
+   "https://www.business-standard.com/companies/news/a-world-of-change-and-instability-is-the-new-normal-n-chandrasekaran-126122301235_1.html",
+   "https://www.business-standard.com/industry/news/hospital-chains-look-beyond-metros-smaller-cities-may-get-40-of-new-beds-126122301223_1.html",
    "https://www.business-standard.com/india-news/eleven-days-on-hunt-for-trapped-miners-at-bengal-mine-remains-elusive-126122301203_1.html",
    "https://www.business-standard.com/budget/news/fertiliser-subsidy-spending-tops-fy27-be-as-parliament-approves-extra-funds-126122301181_1.html",
    "https://www.business-standard.com/companies/news/india-adds-135-greenfield-gccs-in-2026-up-from-100-in-2025-unearthiq-data-126122301168_1.html",
@@ -6633,11 +6637,7 @@
    "https://www.business-standard.com/finance/personal-finance/your-health-insurance-says-10-lakh-but-how-much-will-it-actually-pay-126122101423_1.html",
    "https://www.business-standard.com/world-news/an-insane-gamble-google-researcher-quits-citing-danger-of-ai-race-126122200124_1.html",
    "https://www.business-standard.com/world-news/is-ai-affecting-the-hiring-of-young-people-more-evidence-points-to-yes-126122200125_1.html",
-   "https://www.business-standard.com/external-affairs-defence-security/news/india-rejects-pakistan-s-allegations-over-reko-diq-attack-as-baseless-126122200030_1.html",
-   "https://www.business-standard.com/markets/news/motilal-oswal-bullish-on-hospitality-prefers-indian-hotels-lemon-tree-126122200101_1.html",
-   "https://www.business-standard.com/india-news/delhi-pollution-refuses-to-ease-aqi-at-337-transport-tops-local-sources-126122200100_1.html",
-   "https://www.business-standard.com/markets/news/kotak-neo-raises-hal-target-price-buy-rating-on-alivus-life-here-s-why-126122200094_1.html",
-   "https://www.business-standard.com/finance/personal-finance/health-insurance-fine-print-caps-and-exclusions-can-leave-you-paying-lakhs-126122101385_1.html"
+   "https://www.business-standard.com/external-affairs-defence-security/news/india-rejects-pakistan-s-allegations-over-reko-diq-attack-as-baseless-126122200030_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053235",
@@ -7060,6 +7060,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-advance-box-office-collection-shah-rukh-khans-film-crosses-rs-55-crore-in-total-pre-sales-including-weekend-eyes-massive-christmas-eve-opening/articleshow/136987487.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jiiva-opens-up-about-his-late-father-rb-choudarys-last-wish-for-their-production-house-says-he-wants-to-make-this-sequel/articleshow/136986987.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/inji-vellam-second-single-cuckoo-out-vijay-sethupathi-and-sai-pallavi-shine-in-ar-rahmans-composition/articleshow/136986928.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/holier-than-thou-attitude-chinmayi-sripaada-slams-anil-kapoor-for-refusing-to-switch-from-hindi-to-english-for-tamil-actors/articleshow/136985362.cms",
@@ -7470,6 +7471,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 3
+  "https://www.hollywoodreporterindia.com/feed/": 4
  }
 }
