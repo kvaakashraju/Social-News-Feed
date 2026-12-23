@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798043743",
+   "https://www.aljazeera.com/?t=1798024572",
    "https://www.aljazeera.com/?t=1798035080",
    "https://www.aljazeera.com/?t=1798031630",
    "https://www.aljazeera.com/?t=1797854374",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797721630",
    "https://www.aljazeera.com/?t=1797723221",
    "https://www.aljazeera.com/?t=1797724708",
-   "https://www.aljazeera.com/?t=1797722162",
-   "https://www.aljazeera.com/?t=1797718984",
-   "https://www.aljazeera.com/?t=1797714452"
+   "https://www.aljazeera.com/?t=1797722162"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cme33zrnk2ero#0",
@@ -907,6 +907,7 @@
    "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
+   "https://news.un.org/en/story/2026/12/1169064",
    "https://news.un.org/en/story/2026/12/1169062",
    "https://news.un.org/en/story/2026/12/1169061",
    "https://news.un.org/en/story/2026/12/1169060",
@@ -1020,6 +1021,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
    "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
    "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises",
    "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
@@ -1318,8 +1320,7 @@
    "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump",
    "https://www.theguardian.com/us-news/2026/dec/18/sea-lion-backyard-california",
    "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-   "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
-   "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+   "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -1443,6 +1444,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "c7adf2b8-feec-11f1-9f54-7113a9fcab60",
    "d6ea44c8-fee4-11f1-92fb-a50934663451",
    "e0663f94-fee3-11f1-a64b-470167b35837",
    "167d1c54-fee1-11f1-a995-ad92874ae148",
@@ -1741,10 +1743,14 @@
    "8833757c-f8a2-11f1-9dd5-71dc74ce4e6a",
    "ae96457a-f8b9-11f1-90a7-bf8dfb501b8c",
    "c1884342-f8ad-11f1-ab2d-9955f1c55dfc",
-   "ea8fe64c-f8a2-11f1-b66e-61717b338407",
-   "bc8405ee-f8a2-11f1-8e2b-0b51ba34d9c4"
+   "ea8fe64c-f8a2-11f1-b66e-61717b338407"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71845387",
+   "article-71850134",
+   "article-71849628",
+   "article-71849916",
+   "article-71849670",
    "article-71849978",
    "article-71849601",
    "article-71849851",
@@ -2039,12 +2045,7 @@
    "article-71845658",
    "article-71845470",
    "article-71844983",
-   "article-71844734",
-   "article-71845865",
-   "article-71845411",
-   "article-71845647",
-   "article-71845100",
-   "article-71845776"
+   "article-71844734"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/in-sonia-gandhi-voter-list-row-congress-cites-1982-report-on-official-error-bjp-renews-claim-with-magazine-clips-12505262#publisher=newsstand",
@@ -2651,6 +2652,8 @@
    "https://www.hindustantimes.com/india-news/dri-seizes-4-5kg-cocaine-arrest-two-kenyan-national-at-mumbai-international-airport-101797839655062.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/one-day-cricket-has-shown-me-a-lot-of-lows-shafali-verma-on-maiden-odi-ton-after-scripting-womens-cricket-history/articleshow/136987348.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/dont-act-like-my-mother-in-law-delhi-cm-rekha-gupta-hits-back-at-aap-over-saree-jibe/articleshow/136989790.cms",
    "https://timesofindia.indiatimes.com/sports/more-sports/shooting/indian-woman-coach-can-be-demeaned-and-humiliated-deepalis-damning-indictment-of-rifle-federation/articleshow/136990117.cms",
    "https://timesofindia.indiatimes.com/sports/international-sports/caitlin-clark-joined-a-100-million-nwsl-expansion-pursuit-as-the-indiana-fever-star-explored-a-future-beyond-the-basketball-court/articleshow/136957945.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-100-million-success-story-has-a-humble-family-chapter-their-dad-once-took-a-second-job-for-christmas/articleshow/136970034.cms",
@@ -2948,11 +2951,10 @@
    "https://timesofindia.indiatimes.com/science/wildlife/six-us-zoos-raised-more-than-2300-snails-for-a-conservation-mission-in-french-polynesia-while-returning-zoo-bred-snails-to-the-islands-scientists-found-a-species-thought-extinct-still-alive-on-tahiti/articleshow/136947540.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/sam-altman-is-building-a-suspected-doomsday-bunker-for-ai-apocalypse-as-openai-ceo-spends-over-30-million-upgrading-his-sprawling-950-acre-napa-valley-compound-with-off-grid-solar-power-and-emergency-generators/articleshow/136944507.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/now-steve-smith-joins-psl-money-rush-to-sign-2-9-million-three-year-deal-with-multan-sultans/articleshow/136950126.cms",
-   "https://timesofindia.indiatimes.com/india/suvendu-adhikari-says-rahul-gandhi-welcome-to-visit-asansol-not-allowed-at-chinakuri-mine-site/articleshow/136950007.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-planned-iran-attack-on-last-day-in-office-failed-to-secure-us-israeli-military-backing-report/articleshow/136950349.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-mahomes-109-yard-nightmare-exposes-a-familiar-kansas-city-chiefs-problem-after-painful-patriots-defeat/articleshow/136944043.cms"
+   "https://timesofindia.indiatimes.com/india/suvendu-adhikari-says-rahul-gandhi-welcome-to-visit-asansol-not-allowed-at-chinakuri-mine-site/articleshow/136950007.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/us-economy-grows-4-3-in-q3-2026-fastest-pace-in-two-years-as-consumer-spending-investment-pick-up/articleshow/136989555.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/ai-predictions-for-2027-from-superhuman-ai-to-emergence-of-superintelligence-what-experts-fear-is-coming-next/articleshow/136988701.cms",
    "https://economictimes.indiatimes.com/world/money/nearly-9-in-10-trump-accounts-havent-been-claimed-leaving-billions-unmanaged-what-happens-to-your-childs-money-if-you-never-claim-it/articleshow/136982481.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/what-is-mers-virus-china-confirms-3-cases-including-1-death-as-us-expert-warns-of-a-hospital-nightmare-where-infections-could-spread-undetected-among-patients-and-doctors/articleshow/136987485.cms",
@@ -3251,8 +3253,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/malaysia-political-crisis-deepens-as-anwar-ibrahims-key-ally-threatens-to-quit-government/articleshow/136916836.cms",
    "https://economictimes.indiatimes.com/news/new-updates/3000-year-old-tamils-followed-special-burial-ritual-for-the-dead-two-ice-age-skeletons-with-bent-knees-resting-on-their-sides-found-170-cm-below-ground-in-tenkasi-with-painted-pots-next-to-them/articleshow/136916023.cms",
    "https://economictimes.indiatimes.com/news/economy/finance/winter-session-finance-minister-sitharaman-seeks-parliament-nod-for-rs-1-58-lakh-crore-additional-spending-in-fy27/articleshow/136916610.cms",
-   "https://economictimes.indiatimes.com/news/india/ftas-boost-indias-global-standing-open-new-avenues-for-growth-eam-s-jaishankar-in-lok-sabha/articleshow/136916622.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-employees-protest-over-salary-delays-unpaid-pf-dues/articleshow/136916702.cms"
+   "https://economictimes.indiatimes.com/news/india/ftas-boost-indias-global-standing-open-new-avenues-for-growth-eam-s-jaishankar-in-lok-sabha/articleshow/136916622.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6338,6 +6339,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/reliance-consolidates-network18-holding-through-1-779-crore-stake-deal-126122301406_1.html",
+   "https://www.business-standard.com/companies/news/csm-technologies-bags-250-000-zambia-deal-for-electronic-auction-platform-126122301404_1.html",
+   "https://www.business-standard.com/companies/news/france-s-vinci-highways-enters-india-with-1-5-bn-macquarie-highway-deal-126122301386_1.html",
    "https://www.business-standard.com/politics/pm-modi-cites-trade-agreements-benefits-to-woo-uttar-pradesh-farmers-126122301261_1.html",
    "https://www.business-standard.com/india-news/nine-workers-die-of-suspected-carbon-monoxide-poisoning-in-odisha-126122301313_1.html",
    "https://www.business-standard.com/industry/news/ifba-urges-centre-to-curb-misleading-claims-on-no-palm-oil-food-labels-126122301308_1.html",
@@ -6634,10 +6638,7 @@
    "https://www.business-standard.com/world-news/musk-spacex-begin-giving-shares-to-us-children-through-trump-accounts-126122200198_1.html",
    "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html",
    "https://www.business-standard.com/markets/news/vijay-kedia-owned-zaggle-share-price-snaps-6-day-losing-run-jumps-8-on-order-win-126122200191_1.html",
-   "https://www.business-standard.com/education/news/cuet-pg-2027-application-window-opens-direct-link-and-key-dates-here-nc-126122200187_1.html",
-   "https://www.business-standard.com/india-news/clat-2027-controversy-what-went-wrong-and-what-happens-to-admissions-now-126122200170_1.html",
-   "https://www.business-standard.com/industry/aviation/akasa-air-plans-to-order-more-aircrafts-within-two-years-ipo-by-2030-126122200166_1.html",
-   "https://www.business-standard.com/markets/news/sagar-defence-engineering-ipo-review-why-are-brokerages-mixed-on-the-3-409-crore-offer-126122200164_1.html"
+   "https://www.business-standard.com/education/news/cuet-pg-2027-application-window-opens-direct-link-and-key-dates-here-nc-126122200187_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053278",
@@ -7485,7 +7486,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
