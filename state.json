@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797986516",
    "https://www.aljazeera.com/?t=1797949213",
    "https://www.aljazeera.com/?t=1797974493",
    "https://www.aljazeera.com/?t=1797975763",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797667321",
    "https://www.aljazeera.com/?t=1797668765",
    "https://www.aljazeera.com/?t=1797315848",
-   "https://www.aljazeera.com/?t=1797658898",
-   "https://www.aljazeera.com/?t=1797663158"
+   "https://www.aljazeera.com/?t=1797658898"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
@@ -1017,6 +1017,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+   "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
    "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
    "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
    "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
@@ -1314,9 +1316,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
    "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
    "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-   "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
-   "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
-   "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland"
+   "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
@@ -2644,6 +2644,9 @@
    "https://www.hindustantimes.com/india-news/several-dead-more-casualties-feared-after-fire-breaks-out-at-furniture-warehouse-in-gujarat-report-101797742619976.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/well-see-donald-trump-unsure-on-signing-bill-to-ban-ai-chip-export-warns-of-a-hit-to-us-stocks/articleshow/136965977.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/a-hyderabad-woman-resumed-cycling-just-months-after-major-surgery-and-joined-nine-men-on-a-cross-country-ride-she-covered-around-4000-km-from-srinagar-to-kanyakumari-in-21-days/articleshow/136945437.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/a-california-condor-broke-two-bones-in-its-wing-on-one-of-its-first-flights-in-oregon-in-2025-vets-repaired-the-wing-with-a-steel-pin-and-months-of-care-followed-and-the-bird-is-now-flying-free-in-california/articleshow/136929385.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/always-a-pleasure-to-watch-vaibhav-abhishek-sharma-opens-up-on-explosive-partnership-with-sooryavanshi/articleshow/136959757.cms",
    "https://timesofindia.indiatimes.com/world/us/a-california-man-secretly-placed-seven-deeds-of-trust-on-his-familys-home-before-divorce-trial-and-a-judge-gave-his-wife-the-entire-property-after-18-appeals-he-has-lost-another-bid-to-overturn-the-ruling/articleshow/136945948.cms",
    "https://timesofindia.indiatimes.com/india/gunmen-in-lawyers-robes-kill-2-inside-ajmer-court-godara-gang-owns-up/articleshow/136965807.cms",
@@ -2940,12 +2943,12 @@
    "https://timesofindia.indiatimes.com/india/baseless-allegations-india-rejects-claims-of-intelligence-role-in-reko-diq-attack-reminds-pakistan-of-terror-links/articleshow/136931604.cms",
    "https://timesofindia.indiatimes.com/world/us/a-maryland-couple-stopped-paying-dues-saying-they-had-been-shut-out-of-their-three-camping-plots-since-2022-they-challenged-the-rules-allowing-the-lockout-but-judges-upheld-more-than-20000-in-judgments/articleshow/136930306.cms",
    "https://timesofindia.indiatimes.com/world/us/a-man-discovered-from-pension-fund-employees-that-his-mother-in-mexico-had-died-his-sister-inherited-her-estate-and-transferred-a-maryland-home-to-herself-but-judges-refused-his-bid-to-reopen-the-us-estate/articleshow/136930937.cms",
-   "https://timesofindia.indiatimes.com/world/us/two-california-couples-bought-30-acres-together-in-1976-and-shared-an-old-farm-road-for-decades-50-years-later-appeals-judges-have-ruled-that-new-owners-can-keep-using-it-instead-of-building-a-177000-alternative/articleshow/136927664.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-having-no-plans-for-the-weekend-can-make-some-people-anxious-instead-of-relaxed-why-an-empty-sunday-may-feel-harder-than-a-busy-one/articleshow/136915539.cms",
-   "https://timesofindia.indiatimes.com/world/uk/3-indian-origin-people-sentenced-in-uk-over-5-2-million-vat-fraud-claims/articleshow/136930846.cms",
-   "https://timesofindia.indiatimes.com/city/lucknow/hit-me-with-shoes-and-threatened-to-kill-up-woman-journalist-assaulted-by-fellow-social-media-worker-inside-siddharthnagar-tehsil/articleshow/136929964.cms"
+   "https://timesofindia.indiatimes.com/world/us/two-california-couples-bought-30-acres-together-in-1976-and-shared-an-old-farm-road-for-decades-50-years-later-appeals-judges-have-ruled-that-new-owners-can-keep-using-it-instead-of-building-a-177000-alternative/articleshow/136927664.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/nbfcs-may-delay-gold-loan-auctions-by-two-months/articleshow/136961265.cms",
+   "https://economictimes.indiatimes.com/mf/analysis/contra-funds-decoded-how-the-mf-strategy-works-its-risks-and-suitability/articleshow/136965281.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-fpi-norms-revamps-sme-listing-rules/articleshow/136965593.cms",
    "https://economictimes.indiatimes.com/industry/media/entertainment/filmmakers-cut-film-runtime-to-maximise-theatrical-shows/articleshow/136960306.cms",
    "https://economictimes.indiatimes.com/industry/auto/cars-uvs/new-launches-to-rev-up-hyundai-exports-could-boost-profitability/articleshow/136960812.cms",
    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-downgrades-nvidia-as-governance-failures-and-export-probes-raise-credit-risks/articleshow/136961748.cms",
@@ -3242,10 +3245,7 @@
    "https://economictimes.indiatimes.com/news/india/india-to-host-global-financial-intelligence-meet-in-delhi-in-february-2027/articleshow/136893470.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-oppose-bill-raising-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/136893328.cms",
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/psu-disinvestment-hits-8-year-high-at-rs-60262-crore-idbi-bank-sale-emerges-marquee-deal/articleshow/136889660.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/snow-never-melts-away-completely-at-jks-last-village-thanalla-lies-just-10-km-from-bhaderwah-before-himachal-border-fresh-snowfall-arrives-to-cover-rooftops-and-pine-forests/articleshow/136892687.cms",
-   "https://economictimes.indiatimes.com/industry/renewables/ownership-concerns-major-hurdle-for-faster-ev-adoption-honda-cars-india/articleshow/136893093.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-national-executive-committee-adopts-resolution-on-women-quota-legislation/articleshow/136892438.cms",
-   "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/forget-the-last-minute-facial-indias-party-season-shopping-list-now-includes-lip-and-chin-fillers/articleshow/136892364.cms"
+   "https://economictimes.indiatimes.com/news/new-updates/snow-never-melts-away-completely-at-jks-last-village-thanalla-lies-just-10-km-from-bhaderwah-before-himachal-border-fresh-snowfall-arrives-to-cover-rooftops-and-pine-forests/articleshow/136892687.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6331,6 +6331,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/hocco-raises-460-crore-from-sofina-targets-pan-india-presence-by-2028-126122201232_1.html",
    "https://www.business-standard.com/economy/news/electronics-production-rises-sevenfold-to-13-11-trn-in-fy26-meity-126122300019_1.html",
    "https://www.business-standard.com/industry/news/when-geopolitics-got-in-the-way-of-getting-away-from-it-all-in-2026-126122300010_1.html",
    "https://www.business-standard.com/finance/insurance/bima-sugam-to-offer-health-cover-by-january-end-term-life-from-march-126122201179_1.html",
@@ -6629,8 +6630,7 @@
    "https://www.business-standard.com/immigration/green-card-holders-must-now-reveal-relatives-phone-numbers-for-citizenship-126122100117_1.html",
    "https://www.business-standard.com/india-news/bengal-mine-blast-workers-families-clash-with-police-seek-answers-126122100280_1.html",
    "https://www.business-standard.com/technology/artificial-intelligence/what-is-artex-the-ai-hacking-tool-linked-to-global-surge-in-cyberattacks-126122100265_1.html",
-   "https://www.business-standard.com/politics/lok-sabha-proceedings-begin-amid-opposition-uproar-over-tribal-rights-sir-126122100252_1.html",
-   "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+   "https://www.business-standard.com/politics/lok-sabha-proceedings-begin-amid-opposition-uproar-over-tribal-rights-sir-126122100252_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053065",
@@ -6969,6 +6969,9 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-advance-booking-shah-rukh-khan-starrer-crosses-rs-55-crore-in-ticket-sales-ahead-of-christmas-weekend/articleshow/136965686.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/maatrubhumi-box-office-collections-day-19-salman-khan-starrer-reaches-rs-35-61-cr-net-in-india-apoorva-lakhias-war-dramas-worldwide-gross-touches-rs-55-13-cr/articleshow/136965925.cms",
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/love-bite-box-office-collection-day-5-santhanams-zombie-comedy-reaches-rs-12-25-cr-india-net-over-10-8-lakh-tickets-sold/articleshow/136966009.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-box-office-collection-day-19-naga-chaitanyas-film-earns-rs-36-lakh-film-sees-62-weekly-drop/articleshow/136965784.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/chris-hemsworth-celebrates-avengers-doomsday-box-office-success-says-playing-thor-has-been-an-absolute-honour-and-privilege-watch/articleshow/136963178.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-crosses-usd-1-billion-mark-at-worldwide-box-office-ties-with-spider-man-brand-new-day-as-second-fastest-film-to-hit-milestone/articleshow/136963220.cms",
@@ -7271,6 +7274,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 17
+  "https://www.hollywoodreporterindia.com/feed/": 18,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
