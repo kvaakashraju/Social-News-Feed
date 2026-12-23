@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797983230",
+   "https://www.aljazeera.com/?t=1797990407",
    "https://www.aljazeera.com/?t=1797987516",
    "https://www.aljazeera.com/?t=1797980685",
    "https://www.aljazeera.com/?t=1797986516",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797673941",
    "https://www.aljazeera.com/?t=1797656720",
    "https://www.aljazeera.com/?t=1797657658",
-   "https://www.aljazeera.com/?t=1797669525",
-   "https://www.aljazeera.com/?t=1797667321",
-   "https://www.aljazeera.com/?t=1797668765"
+   "https://www.aljazeera.com/?t=1797669525"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
@@ -1436,6 +1436,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "14829746-fe76-11f1-a9a8-73e0bf53d87d",
+   "e7f41498-fe75-11f1-9225-e7b7547218cb",
    "bd881562-fe73-11f1-835b-79713764bc9a",
    "d2b203b6-fe56-11f1-9e4d-4525cbdedfe1",
    "575a73a2-fe69-11f1-828b-9be53a658a01",
@@ -1733,11 +1735,10 @@
    "e0872ea0-f94f-11f1-9c66-63e75e483df9",
    "bad91d02-f955-11f1-90c0-65c40c170ac7",
    "90777d16-f94f-11f1-9662-5511bcec1c47",
-   "b59b6c10-f94f-11f1-ba9a-63e75e483df9",
-   "d209d7c8-f883-11f1-b591-87a15028c6f1",
-   "9d7fd46c-f94b-11f1-a7d3-ebf77af35370"
+   "b59b6c10-f94f-11f1-ba9a-63e75e483df9"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71846549",
    "article-71846008",
    "article-71846641",
    "article-71846431",
@@ -2036,8 +2037,7 @@
    "article-71842518",
    "article-71842730",
    "article-71841909",
-   "article-71841762",
-   "article-71841478"
+   "article-71841762"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/snowfall-draws-tourists-from-across-india-to-arunachals-mayodia-pass-12501676#publisher=newsstand",
@@ -2644,6 +2644,7 @@
    "https://www.hindustantimes.com/india-news/three-dead-two-critically-injured-as-car-crashes-on-dwarka-expressway-in-gurugram-101797747294171.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/mumbai/the-goons-have-won-again-says-kunal-kamra-calls-off-mumbai-stand-up-shows-in-january/articleshow/136959037.cms",
    "https://timesofindia.indiatimes.com/city/visakhapatnam/an-andhra-woman-gave-42-curtains-for-dry-cleaning-in-2023-found-18-returned-with-holes-along-stitching-consumer-commission-orders-company-to-pay-rs-1-lakh-including-rs-69745-for-damaged-curtains-rs-21000-for-mental-agony/articleshow/136966364.cms",
    "https://timesofindia.indiatimes.com/sports/nba/top-stories/stephen-curry-and-ayesha-currys-foundation-invests-25-million-to-provide-10000-oakland-students-with-tutoring-opportunities-by-2029/articleshow/136926879.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-shafali-verma-shine-with-centuries-as-india-sweep-south-africa-3-0/articleshow/136966253.cms",
@@ -2942,8 +2943,7 @@
    "https://timesofindia.indiatimes.com/world/australia/a-cheetah-cub-was-born-via-emergency-caesarean-section-at-an-australian-zoo-and-had-to-be-hand-raised-by-keepers-they-introduced-her-to-a-puppy-and-the-two-developed-an-unusual-bond-becoming-best-friends/articleshow/136914061.cms",
    "https://timesofindia.indiatimes.com/world/us/in-1807-thomas-jefferson-received-two-grizzly-bear-cubs-as-a-gift-kept-outside-the-white-house-the-animals-frightened-visitors-before-being-sent-to-a-museum/articleshow/136914344.cms",
    "https://timesofindia.indiatimes.com/world/us/manny-pacquiao-took-a-3-3-million-advance-from-his-managers-and-a-2023-jury-ordered-him-to-pay-them-5-1-million-an-appeals-court-now-says-the-deal-broke-california-boxing-law-so-he-owes-nothing/articleshow/136924994.cms",
-   "https://timesofindia.indiatimes.com/world/us/meet-kabir-nagrecha-the-22-year-old-indian-origin-entrepreneur-who-started-college-at-13-and-earned-a-phd-at-20-his-california-ai-startup-has-raised-60-million-and-he-is-on-the-forbes-30-under-30-list/articleshow/136911789.cms",
-   "https://timesofindia.indiatimes.com/world/australia/an-australian-prospector-discovered-a-7-ounce-gold-nugget-while-filming-a-tutorial-in-the-outback-a-find-worth-an-estimated-a3500045000-could-pay-off-his-caravan/articleshow/136918138.cms"
+   "https://timesofindia.indiatimes.com/world/us/meet-kabir-nagrecha-the-22-year-old-indian-origin-entrepreneur-who-started-college-at-13-and-earned-a-phd-at-20-his-california-ai-startup-has-raised-60-million-and-he-is-on-the-forbes-30-under-30-list/articleshow/136911789.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/finance/indias-rbi-consults-banks-on-rebuilding-fx-reserves-without-hurting-rupee-sources-say/articleshow/136944532.cms",
@@ -4171,6 +4171,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71847542",
    "article-71846396",
    "article-71846528",
    "article-71846537",
@@ -4469,8 +4470,7 @@
    "article-71828288",
    "article-71828281",
    "article-71827715",
-   "article-71828024",
-   "article-71827978"
+   "article-71828024"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6331,6 +6331,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/news/coal-ministry-mine-safety-expenditure-rise-35-per-cent-chinakuri-coal-mine-126122300082_1.html",
    "https://www.business-standard.com/companies/news/hocco-raises-460-crore-from-sofina-targets-pan-india-presence-by-2028-126122201232_1.html",
    "https://www.business-standard.com/economy/news/electronics-production-rises-sevenfold-to-13-11-trn-in-fy26-meity-126122300019_1.html",
    "https://www.business-standard.com/industry/news/when-geopolitics-got-in-the-way-of-getting-away-from-it-all-in-2026-126122300010_1.html",
@@ -6629,8 +6630,7 @@
    "https://www.business-standard.com/finance/personal-finance/wedding-invite-or-financial-trap-govt-warns-of-whatsapp-invitation-scam-126122100299_1.html",
    "https://www.business-standard.com/immigration/green-card-holders-must-now-reveal-relatives-phone-numbers-for-citizenship-126122100117_1.html",
    "https://www.business-standard.com/india-news/bengal-mine-blast-workers-families-clash-with-police-seek-answers-126122100280_1.html",
-   "https://www.business-standard.com/technology/artificial-intelligence/what-is-artex-the-ai-hacking-tool-linked-to-global-surge-in-cyberattacks-126122100265_1.html",
-   "https://www.business-standard.com/politics/lok-sabha-proceedings-begin-amid-opposition-uproar-over-tribal-rights-sir-126122100252_1.html"
+   "https://www.business-standard.com/technology/artificial-intelligence/what-is-artex-the-ai-hacking-tool-linked-to-global-surge-in-cyberattacks-126122100265_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053065",
@@ -6723,6 +6723,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/gurgaon-airline-employee-stabbed-to-death-after-resisting-robbery-bid/articleshow/136966820.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-dtc-bus-crash-driver-has-prior-case-claims-he-mistook-accelerator-for-brake/articleshow/136966324.cms",
    "https://timesofindia.indiatimes.com/city/delhi/ground-reporta-tale-of-two-rides-rushed-boarding-packed-buses-sudden-brakes/articleshow/136960001.cms",
    "https://timesofindia.indiatimes.com/city/delhi/hc-grants-more-time-to-aaps-jain-on-acb-plea-to-cancel-his-bail/articleshow/136960118.cms",
@@ -6808,6 +6809,19 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-father-broke-down-fell-to-his-knees-when-he-saw-his-son-101797965436243.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-bus-accident-questions-emerge-over-inadequate-training-of-e-bus-drivers-101797965318545.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhinext-48-hrs-critical-for-newborn-injured-mother-also-in-icu-101797965316181.html",
+   "https://www.hindustantimes.com/cities/delhi-news/centre-introduces-3-stage-safety-verification-system-for-buses-from-april-2027-101797965258911.html",
+   "https://www.hindustantimes.com/cities/delhi-news/my-home-is-destroyed-man-who-lost-his-wife-and-both-daughters-101797965210795.html",
+   "https://www.hindustantimes.com/cities/delhi-news/man-kills-wife-with-hammer-in-west-delhi-arrested-101797965198475.html",
+   "https://www.hindustantimes.com/cities/delhi-news/sir-519-electors-marked-asdd-on-draft-roll-reapply-in-delhi-101797965168093.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-lg-seeks-action-reports-on-revenue-inquiries-101797965139171.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-council-to-set-up-low-emission-zones-in-popular-lutyens-markets-101797965015814.html",
+   "https://www.hindustantimes.com/cities/delhi-news/iconic-dutch-19th-20th-century-art-including-van-gogh-to-be-displayed-at-delhi-s-ngma-101797965014911.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhiwale-our-elder-from-punjabi-bagh-extension-101797964787290.html",
+   "https://www.hindustantimes.com/cities/delhi-news/sc-to-delhi-govt-install-signal-grills-on-road-divider-near-hc-101797964774786.html",
+   "https://www.hindustantimes.com/cities/delhi-news/important-to-check-why-bus-kept-moving-after-crash-delhi-court-on-sangam-vihar-bus-crash-101797965438790.html",
    "https://www.hindustantimes.com/cities/delhi-news/brakes-fine-bus-driver-slow-down-cops-reveal-in-delhi-dtc-bus-crash-probe-101797986806411.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-assembly-university-bill-lets-govt-step-in-over-national-security-101797965075422.html",
    "https://www.hindustantimes.com/india-news/airline-employee-kills-wife-with-hammer-at-delhi-home-calls-police-to-confess-101797951922289.html",
@@ -6972,6 +6986,9 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwood-passes-away-at-96-at-his-california-home/articleshow/136966818.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/siddharth-anand-thanks-anirudh-ravichander-ahead-of-king-release-despite-composers-exit-after-recording-they-call-him-king-truly-enjoyed-our-session-in-chennai/articleshow/136966733.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/jackass-star-bam-margera-arrested-in-florida/articleshow/136966683.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-has-been-the-easiest-guest-to-work-with-samay-raina-slams-fake-news-about-love-war-stars-indias-got-latent-season-2-episode/articleshow/136966569.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/prabhas-stuns-with-lean-new-look-netizens-react-to-spirit-actors-latest-pics-pure-rebel-star-aura/articleshow/136966435.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/music/news/tragedy-khadafi-passes-away-at-55-tributes-pour-in-for-the-famed-rapper-one-of-the-most-talented-artists-/articleshow/136966284.cms",
@@ -7281,7 +7298,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 23,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.hollywoodreporterindia.com/feed/": 24,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
