@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798014646",
    "https://www.aljazeera.com/?t=1798019561",
    "https://www.aljazeera.com/?t=1798020399",
    "https://www.aljazeera.com/?t=1798012662",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797700712",
    "https://www.aljazeera.com/?t=1797700578",
    "https://www.aljazeera.com/?t=1797700512",
-   "https://www.aljazeera.com/?t=1797698477",
-   "https://www.aljazeera.com/?t=1797687553"
+   "https://www.aljazeera.com/?t=1797698477"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c8755641ylxeo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/afd-in-charge-what-will-change-in-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169060",
@@ -1742,6 +1742,9 @@
    "a03ca95e-f898-11f1-9269-0be623a2b2f6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71848207",
+   "article-71848522",
+   "article-71848466",
    "article-71848305",
    "article-71848617",
    "article-71848578",
@@ -2038,12 +2041,17 @@
    "article-71841939",
    "article-71844336",
    "article-71844286",
-   "article-71844371",
-   "article-71844335",
-   "article-71844333",
-   "article-71840155"
+   "article-71844371"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/as-lashkar-e-taiba-rebuilds-muridke-hq-26-11-masterminds-son-may-attend-gathering-12504325#publisher=newsstand",
+   "https://www.ndtv.com/world-news/donald-trumps-aide-natalie-harp-seen-spending-holidays-at-mar-a-lago-riding-with-him-in-limousine-12504316#publisher=newsstand",
+   "https://www.ndtv.com/india-news/i-was-promoting-indian-carpets-pm-responds-to-priyanka-gandhis-trump-jibe-12504156#publisher=newsstand",
+   "https://www.ndtv.com/india-news/delhi-metro-feeder-bus-hits-biker-in-nand-nagri-driver-detained-12503735#publisher=newsstand",
+   "https://www.ndtv.com/india-news/kuldeep-singh-sengar-gets-custody-parole-till-january-4-in-unnao-rape-case-12504015#publisher=newsstand",
+   "https://www.ndtv.com/opinion/who-pays-for-indias-trade-deals-numbers-tell-a-strange-story-12504099#publisher=newsstand",
+   "https://www.ndtv.com/business-news/your-bank-otps-and-sms-alerts-could-soon-look-different-heres-why-12504071#publisher=newsstand",
+   "https://www.ndtv.com/india-news/supreme-court-petition-seeks-cbi-probe-in-bengal-mine-blast-that-killed-42-12503240#publisher=newsstand",
    "https://www.ndtv.com/india-news/school-van-crushed-between-2-trucks-in-west-bengals-nadia-2-students-among-3-dead-12502541#publisher=newsstand",
    "https://www.ndtv.com/india-news/mohammed-shami-meets-pm-narendra-modi-at-up-rally-amid-buzz-over-joining-rld-12503825#publisher=newsstand",
    "https://www.ndtv.com/india-news/amit-shah-inaugurates-memorial-for-kar-sevaks-killed-in-ram-temple-movement-12503395#publisher=newsstand",
@@ -2335,15 +2343,7 @@
    "https://www.ndtv.com/india-news/lets-work-to-make-naraz-fufa-happy-pm-modi-ahead-of-winter-session-12492579#publisher=newsstand",
    "https://www.ndtv.com/business-news/bank-of-maharashtra-cyberfraud-bcci-money-transactions-92-crore-digital-banking-12492471#publisher=newsstand",
    "https://www.ndtv.com/world-news/meta-flags-shirtless-photo-of-amazon-defender-chief-raoni-metuktire-as-nudity-removes-tribute-12492446#publisher=newsstand",
-   "https://www.ndtv.com/india-news/telangana-woman-lover-murder-husband-for-insurance-a-phone-stuck-in-car-cracks-case-12492437#publisher=newsstand",
-   "https://www.ndtv.com/world-news/bangladeshi-actress-mahiya-mahi-arrested-amid-rising-political-tensions-12492330#publisher=newsstand",
-   "https://www.ndtv.com/world-news/telangana-man-joins-russian-army-family-finds-he-died-in-ukraine-attack-via-snapchat-12492334#publisher=newsstand",
-   "https://www.ndtv.com/world-news/chinas-mystery-jet-beijings-4th-new-stealth-fighter-in-two-years-12492238#publisher=newsstand",
-   "https://www.ndtv.com/delhi-news/murder-in-delhi-body-burnt-in-up-how-1-000-cctv-clips-cracked-case-12492283#publisher=newsstand",
-   "https://www.ndtv.com/tamil-nadu-news/bro-vijay-uncle-mk-stalins-swipe-over-tamil-nadus-changing-politics-12492287#publisher=newsstand",
-   "https://www.ndtv.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-gst-bills-national-anti-doping-amendment-bill-12492119#publisher=newsstand",
-   "https://www.ndtv.com/business-news/india-artificial-intelligence-ai-startups-raised-billions-in-2026-what-2027-may-bring-12492129#publisher=newsstand",
-   "https://www.ndtv.com/india-news/assam-woman-son-wrongfully-jailed-for-33-days-to-get-rs-2-lakh-compensation-12492234#publisher=newsstand"
+   "https://www.ndtv.com/india-news/telangana-woman-lover-murder-husband-for-insurance-a-phone-stuck-in-car-cracks-case-12492437#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/supreme-court-gives-up-village-head-2-more-weeks-to-surrender-in-murder-case-101798026110530.html",
@@ -2648,6 +2648,13 @@
    "https://www.hindustantimes.com/india-news/six-bills-on-the-agenda-on-the-first-day-of-parliament-s-winter-session-101797828253531.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/that-child-in-him-needs-to-stay-alive-former-world-cup-winners-big-warning-over-vaibhav-sooryavanshi/articleshow/136975018.cms",
+   "https://timesofindia.indiatimes.com/world/europe/utterly-asinine-evil-zelenskyy-slams-russia-over-massive-attack-ahead-of-christmas-ceasefire/articleshow/136982258.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/more-than-a-year-after-a-300-billion-deal-from-openai-made-founder-larry-ellison-worlds-richest-man-oracle-admits-it-has-an-problem-as-the-sam-altmans-company-needs-to-/articleshow/136975491.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-washington-man-salted-the-ground-beside-his-neighbours-60-foot-trees-after-they-blocked-his-sea-view-judges-say-a-one-page-1995-deal-protects-that-view-but-he-and-his-wife-must-still-pay-for-harming-the-trees/articleshow/136945250.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-7-year-old-indiana-boy-waited-1044-days-for-a-heart-transplant-and-spent-510-of-them-in-a-hospital-he-got-his-new-heart-on-november-1-and-is-heading-home-for-christmas-with-a-taco-stop-as-his-first-request/articleshow/136946690.cms",
+   "https://timesofindia.indiatimes.com/world/uk/a-500-year-old-gold-pomander-that-could-be-worth-more-than-50000-was-found-in-hampshire-field-once-used-by-henry-viii-for-hunting-by-3-metal-detectorists-in-3-pieces-lying-20-yards-apart/articleshow/136980022.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/they-pushed-me-to-independence-at-11-a-car-accident-put-sminu-jindal-in-a-wheelchair-today-she-is-working-to-make-indias-monuments-transport-and-public-spaces-accessible-to-all/articleshow/136977307.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/give-us-money-as-well-pakistan-pacer-urges-to-increase-pay-for-local-players-amid-psls-big-money-deals/articleshow/136979251.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/a-fish-market-established-in-1971-in-south-mumbai-becomes-a-symbol-of-koli-identity-and-survival-with-generations-of-livelihoods-now-pitted-against-a-bmc-drive-to-monetise-civic-assets/articleshow/136978210.cms",
    "https://timesofindia.indiatimes.com/education/news/cat-2026-result-2026-released-at-iimcat-ac-in-12-candidates-secure-100-percentile/articleshow/136978044.cms",
@@ -2940,16 +2947,13 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/mumbai-techie-uses-ai-to-create-fake-railone-app-generates-65-railway-tickets-heres-how-he-got-caught/articleshow/136941669.cms",
    "https://timesofindia.indiatimes.com/city/agra/a-rs-2-overcharge-on-a-water-bottle-costs-up-restaurant-rs-1-lakh-consumer-commission-also-orders-it-to-pay-rs-1000-compensation-and-rs-5000-legal-expenses-to-the-customer/articleshow/136936739.cms",
    "https://timesofindia.indiatimes.com/city/delhi/lawrence-bishnoi-gang-shooter-himanshu-goswami-arrested-in-assam-over-balaji-telefilms-attack-also-wanted-in-goa-casino-firing-case/articleshow/136940184.cms",
-   "https://timesofindia.indiatimes.com/world/us/meet-vignesh-rajendran-the-29-year-old-indian-origin-founder-who-began-studying-computational-biology-in-a-vermont-high-school-his-new-york-ai-startup-has-raised-250-million-in-less-than-two-years/articleshow/136918053.cms",
-   "https://timesofindia.indiatimes.com/city/noida/massive-fire-engulfs-printing-press-in-greater-noida-firefighting-teams-battle-flames/articleshow/136941318.cms",
-   "https://timesofindia.indiatimes.com/world/us/us-conducts-military-drills-near-cuba-as-tensions-with-havana-rise/articleshow/136941826.cms",
-   "https://timesofindia.indiatimes.com/science/archaeology/a-small-roman-statue-in-a-rome-museum-had-been-missing-its-head-since-at-least-1893-and-archaeologists-digging-at-a-sanctuary-in-rieti-province-have-found-it-the-head-now-sits-on-the-2000-year-old-figure-unsupported/articleshow/136917703.cms",
-   "https://timesofindia.indiatimes.com/science/archaeology/scientists-solve-a-70-year-mystery-inside-2500-year-old-bronze-jars-found-at-an-ancient-greek-shrine-in-italy-chemical-tests-reveal-traces-of-honey-and-royal-jelly-offering-clues-about-ancient-religious-offerings/articleshow/136921812.cms",
-   "https://timesofindia.indiatimes.com/world/uk/uzbek-couple-wait-10-years-for-asylum-in-the-uk-then-turn-a-1000-year-old-family-food-tradition-into-a-business-that-won-a-10000-grant-through-a-programme/articleshow/136923592.cms",
-   "https://timesofindia.indiatimes.com/india/rss-volunteer-mallikarjun-kharges-remark-on-rajya-sabha-chairman-cp-radhakrishnan-triggers-uproar/articleshow/136941627.cms",
-   "https://timesofindia.indiatimes.com/defence/news/ankur-joins-iaf-how-htt-40-will-train-indias-next-generation-of-fighter-pilots/articleshow/136941193.cms"
+   "https://timesofindia.indiatimes.com/world/us/meet-vignesh-rajendran-the-29-year-old-indian-origin-founder-who-began-studying-computational-biology-in-a-vermont-high-school-his-new-york-ai-startup-has-raised-250-million-in-less-than-two-years/articleshow/136918053.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/new-updates/from-rs-10-to-nearly-rs-1000-crore-business-wayanad-man-failed-class-6-and-worked-as-a-coolie-now-his-products-are-found-in-fridges-across-india/articleshow/136980149.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/clint-eastwood-was-enjoying-his-downtime-weeks-before-his-death-at-96-what-daughter-alison-revealed-about-his-health-and-final-days-at-california-home/articleshow/136981734.cms",
+   "https://economictimes.indiatimes.com/wealth/invest/epf-rules-changed-in-2026-9-major-updates-on-pf-withdrawals-contributions-and-retirement/articleshow/136981486.cms",
+   "https://economictimes.indiatimes.com/wealth/tax/rs-27-lakh-cash-deposit-rs-1-2-lakh-mobile-tower-rent-and-property-sale-triggered-income-tax-notice-after-taxpayer-fights-back-itat-chandigarh-quashes-notice-for-this-technical-reason/articleshow/136980542.cms",
    "https://economictimes.indiatimes.com/news/new-updates/oicl-ao-recruitment-2026-596-vacancies-announced-applications-open-december-29-check-eligibility-exam-dates-and-how-to-apply/articleshow/136979870.cms",
    "https://economictimes.indiatimes.com/news/new-updates/cat-result-2026-out-at-iimcat-ac-in-iim-indore-releases-scorecards-check-toppers-and-admission-details/articleshow/136979031.cms",
    "https://economictimes.indiatimes.com/industry/auto/auto-news/centre-approves-rs-25938-crore-pli-scheme-to-boost-indias-auto-and-auto-component-industry/articleshow/136973044.cms",
@@ -3245,11 +3249,7 @@
    "https://economictimes.indiatimes.com/news/india/treating-us-like-dogs-and-cats-anger-erupts-as-families-of-trapped-miners-confront-police-in-west-bengals-asansol/articleshow/136912488.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/durables/tvs-acs-refrigerators-to-get-costlier-in-2027-here-is-what-consumers-can-expect-as-prices-rise-5-8-godrej-enterprises-group-lg-electronics-india-daikin-india-blue-star-haier-appliances-india-counterpoint-research-kodak/articleshow/136910873.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/lcc-projects-shares-rally-9-after-bagging-rs-565-crore-orders-from-adani-cement-and-ambuja-cements/articleshow/136912310.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/belrise-industries-shares-surge-8-on-rs-898-crore-deal-to-acquire-spanish-aerostructures-manufacturer/articleshow/136911982.cms",
-   "https://economictimes.indiatimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigos-vc-arm-partners-with-an-agentic-ai-company-to-enhance-operational-efficiency/articleshow/136911975.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/equity-mutual-fund-outflows-in-november-why-investors-sold-after-waiting-27-months-for-the-market-to-recover/articleshow/136855453.cms",
-   "https://economictimes.indiatimes.com/markets/expert-view/godrej-capital-will-be-ready-to-list-by-2031-manish-shah-md-ceo-godrej-capital/articleshow/136907836.cms"
+   "https://economictimes.indiatimes.com/markets/stocks/news/belrise-industries-shares-surge-8-on-rs-898-crore-deal-to-acquire-spanish-aerostructures-manufacturer/articleshow/136911982.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4175,6 +4175,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71848649",
    "article-71848582",
    "article-71848549",
    "article-71848435",
@@ -4473,8 +4474,7 @@
    "article-71829962",
    "article-71829784",
    "article-71829752",
-   "article-71829736",
-   "article-71829717"
+   "article-71829736"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6335,6 +6335,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/content/specials/intakly-sales-and-service-training-platform-introduces-outcome-based-training-powered-by-agentic-ai-126122200977_1.html",
+   "https://www.business-standard.com/india-news/meta-takedowns-are-indian-it-rules-putting-online-free-speech-at-risk-126122300872_1.html",
    "https://www.business-standard.com/industry/news/oilseed-output-rises-but-import-dependence-persists-126122300852_1.html",
    "https://www.business-standard.com/education/news/tamil-nadu-winter-vacation-2026-check-school-holidays-reopening-date-nc-126122300833_1.html",
    "https://www.business-standard.com/finance/news/indian-bank-canara-bank-raise-9-000-crore-through-infra-tier-ii-bonds-126122300820_1.html",
@@ -6632,11 +6634,11 @@
    "https://www.business-standard.com/india-news/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38-126122101081_1.html",
    "https://www.business-standard.com/content/specials/inside-a-holistic-hair-care-kit-what-it-contains-what-it-treats-and-what-it-costs-126121800229_1.html",
    "https://www.business-standard.com/india-news/datanomics-lok-sabha-to-expand-amid-declining-parliamentary-performance-126122100722_1.html",
-   "https://www.business-standard.com/markets/news/cbi-books-suspended-sebi-official-two-others-over-multi-crore-bribery-126122100608_1.html",
-   "https://www.business-standard.com/markets/news/fmcg-sector-loses-its-defensive-edge-as-volumes-valuations-slide-126122101424_1.html",
-   "https://www.business-standard.com/industry/aviation/govt-yet-to-review-request-to-waive-airline-ownership-curbs-in-ppp-pacts-126122100963_1.html"
+   "https://www.business-standard.com/markets/news/cbi-books-suspended-sebi-official-two-others-over-multi-crore-bribery-126122100608_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053248",
+   "https://www.dawn.com/news/2052147",
    "https://www.dawn.com/news/2053244",
    "https://www.dawn.com/news/2053242",
    "https://www.dawn.com/news/2053238",
@@ -7335,6 +7337,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28477",
    "https://varietyindia.com/?p=28473",
    "https://varietyindia.com/?p=28460",
    "https://varietyindia.com/?p=28464",
