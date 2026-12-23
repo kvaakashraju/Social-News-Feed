@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798055883",
    "https://www.aljazeera.com/?t=1798047103",
    "https://www.aljazeera.com/?t=1798054223",
    "https://www.aljazeera.com/?t=1798050313",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797737785",
    "https://www.aljazeera.com/?t=1797747455",
    "https://www.aljazeera.com/?t=1797743299",
-   "https://www.aljazeera.com/?t=1796192612",
-   "https://www.aljazeera.com/?t=1797740991"
+   "https://www.aljazeera.com/?t=1796192612"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw200m0pekdro#0",
@@ -1021,6 +1021,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
    "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
    "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
    "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
@@ -1319,8 +1320,7 @@
    "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
    "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
    "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-   "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
-   "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk"
+   "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
@@ -1746,6 +1746,7 @@
    "3b686f08-f8a3-11f1-8cd9-7564c245930e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71849469",
    "article-71850153",
    "article-71849975",
    "article-71848922",
@@ -2044,10 +2045,10 @@
    "article-71845599",
    "article-71846094",
    "article-71844776",
-   "article-71846048",
-   "article-71845481"
+   "article-71846048"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/rajasthan-medical-student-falls-into-elevator-shaft-from-4th-floor-dies-12506172#publisher=newsstand",
    "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
    "https://www.ndtv.com/india-news/rights-panel-seeks-report-on-asansol-mine-blast-from-bengal-coal-ministry-12506117#publisher=newsstand",
    "https://www.ndtv.com/india-news/dense-fog-grounded-flights-trapped-smog-keeps-delhi-on-edge-12506042#publisher=newsstand",
@@ -2346,8 +2347,7 @@
    "https://www.ndtv.com/india-news/boy-9-killed-by-mothers-boyfriend-in-maharashtra-body-dumped-in-river-12494777#publisher=newsstand",
    "https://www.ndtv.com/world-news/two-polar-bears-shot-in-iceland-after-major-operation-media-12494322#publisher=newsstand",
    "https://www.ndtv.com/india-news/west-bengal-suvendu-adhikari-government-plans-a-historic-makeover-this-time-in-districts-12494755#publisher=newsstand",
-   "https://www.ndtv.com/india-news/friendly-fights-symbol-swap-likely-as-congress-samajwadi-alliance-may-revive-old-seat-formula-in-up-12494494#publisher=newsstand",
-   "https://www.ndtv.com/india-news/delhi-sangam-vihar-dtc-bus-accident-body-parts-stuck-to-tyres-organs-fell-off-eyewitness-on-delhi-bus-horror-12494314#publisher=newsstand"
+   "https://www.ndtv.com/india-news/friendly-fights-symbol-swap-likely-as-congress-samajwadi-alliance-may-revive-old-seat-formula-in-up-12494494#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/probe-in-dwarapalaka-idols-gold-loss-case-completed-draft-chargesheet-ready-sit-to-kerala-hc-101798052206906.html",
@@ -2652,6 +2652,7 @@
    "https://www.hindustantimes.com/india-news/over-500-families-stranded-in-up-villages-for-second-day-after-canal-breach-in-sultanpur-101797840550997.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/11-days-after-chinakuri-mine-blast-west-bengal-police-arrest-all-10-accused/articleshow/136993345.cms",
    "https://timesofindia.indiatimes.com/world/us/a-73-year-old-washington-man-with-no-heirs-has-donated-27-acres-of-forest-containing-a-roughly-500-year-old-fir-known-as-grandfather-he-will-continue-living-on-the-land-while-a-trust-protects-it/articleshow/136944687.cms",
    "https://timesofindia.indiatimes.com/world/us/a-toddler-survived-10-hour-open-heart-surgery-but-his-insurer-later-demanded-335206-after-months-of-denials-and-a-media-inquiry-it-agreed-to-cover-nearly-all-the-costs/articleshow/136993976.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/no-flights-sheikh-hasina-to-take-the-land-route-awami-league-supremo-asks-workers-to-gather-at-petrapole-border-by-december-26/articleshow/136995282.cms",
@@ -2950,8 +2951,7 @@
    "https://timesofindia.indiatimes.com/world/us/grand-funk-railroads-former-singer-mark-farner-owns-one-third-of-the-bands-company-but-received-10530-in-2022-while-it-earned-1-7-million-judges-have-revived-part-of-his-lawsuit-over-his-bandmates-pay/articleshow/136946668.cms",
    "https://timesofindia.indiatimes.com/science/earth/scientists-reveal-why-temperatures-crossed-100f-in-parts-of-the-us-in-march-2026-two-unusual-atmospheric-wave-patterns-helped-keep-summer-like-heat-in-place-for-more-than-10-days/articleshow/136947590.cms",
    "https://timesofindia.indiatimes.com/world/pakistan/we-were-once-ahead-of-india-shehbaz-sharifs-rare-admission-on-pakistans-economic-slide-then-a-no-ones-fault-defence/articleshow/136954189.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms",
-   "https://timesofindia.indiatimes.com/india/yusuf-pathan-files-rs-2-crore-defamation-suit-against-mahua-moitra-over-traitor-remark/articleshow/136952394.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/sebi-announces-key-reforms-for-smes-ipo-application-size-halved-to-rs-1-lakh-single-share-trading-allowed/articleshow/136953502.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms",
@@ -7102,6 +7102,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/abhishek-bachchan-and-aishwarya-rai-bachchan-arrive-hand-in-hand-and-twin-in-black-shah-rukh-khan-makes-a-rare-appearance-poses-for-the-media-at-anil-kapoors-70th-birthday-bash-pics-inside/articleshow/136995630.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/virat-kohli-had-a-massive-entourage-rahul-dravid-carried-his-own-kit-bag-shah-rukh-khan-was-approachable-writer-anuja-chauhan-recalls-ad-shoots-with-stars/articleshow/136995246.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-akshay-kumar-r-madhavan-kartik-aaryan-suniel-shetty-and-more-arrive-as-anil-kapoor-rings-in-his-70th-birthday-with-bollywood-friends-pics/articleshow/136994953.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-like-to-be-very-private-about-my-relationships-samay-raina-breaks-silence-on-medha-shankr-dating-rumours-on-koffee-with-karan-season-9/articleshow/136993138.cms",
@@ -7522,6 +7523,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
