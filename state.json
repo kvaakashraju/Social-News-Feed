@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nine-olympic-sports-fight-for-survival-ahead-of-brisbane/a-80240868?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169064",
@@ -2653,6 +2653,8 @@
    "https://www.hindustantimes.com/india-news/over-500-families-stranded-in-up-villages-for-second-day-after-canal-breach-in-sultanpur-101797840550997.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/2578-minor-drivers-killed-6101-hurt-in-crashes-last-year-government/articleshow/136996073.cms",
+   "https://timesofindia.indiatimes.com/india/1000-plus-died-in-sewers-septic-tanks-since-1993-government/articleshow/136996111.cms",
    "https://timesofindia.indiatimes.com/india/parliament-to-adjourn-early-today-to-let-mps-be-part-of-christmas-festivities/articleshow/136993602.cms",
    "https://timesofindia.indiatimes.com/india/cbi-brings-back-fugitive-from-philippines-in-rs-239cr-nafed-scam/articleshow/136996043.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-woman-bought-land-beneath-a-hungry-jacks-restaurant-for-2-million-in-2015-then-disputed-how-its-rent-should-be-calculated-appeal-judges-have-sided-with-her-in-a-case-involving-an-83000-annual-gap/articleshow/136969724.cms",
@@ -2950,9 +2952,7 @@
    "https://timesofindia.indiatimes.com/india/i-will-go-to-asansol-rahul-gandhi-reiterates-visit-plan-after-cm-adhikari-bars-entry-to-tragedy-site/articleshow/136955365.cms",
    "https://timesofindia.indiatimes.com/business/india-business/us-house-passes-chip-bill-331-0-what-trumps-china-crackdown-means-for-india/articleshow/136955373.cms",
    "https://timesofindia.indiatimes.com/india/mha-tells-parliament-10-wanted-terrorists-linked-to-26/11-attacks-have-active-red-corner-notices/articleshow/136954735.cms",
-   "https://timesofindia.indiatimes.com/city/kochi/punes-gym-sent-him-to-kochi-vyttilas-franchise-and-the-franchise-sent-him-back-to-pune-caught-between-two-gyms-one-member-never-trained-again-and-ernakulams-commission-has-now-told-both-to-repay-him/articleshow/136952411.cms",
-   "https://timesofindia.indiatimes.com/sports/more-sports/others/ms-dhoni-backs-indias-global-gaming-ambitions-whenever-it-comes-to-skill-indians-are-very-good/articleshow/136952251.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/us-immigration-authority-shares-10-day-home-address-deadline-says-to-receive-your-immigration-documents-make-sure-that-you-have-updated-your-/articleshow/136948910.cms"
+   "https://timesofindia.indiatimes.com/city/kochi/punes-gym-sent-him-to-kochi-vyttilas-franchise-and-the-franchise-sent-him-back-to-pune-caught-between-two-gyms-one-member-never-trained-again-and-ernakulams-commission-has-now-told-both-to-repay-him/articleshow/136952411.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms",
@@ -7525,6 +7525,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 5
+  "https://www.hollywoodreporterindia.com/feed/": 6,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
