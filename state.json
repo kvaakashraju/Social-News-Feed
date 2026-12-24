@@ -303,6 +303,7 @@
    "https://www.aljazeera.com/?t=1797822551"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#2",
    "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o#2",
    "https://www.bbc.co.uk/news/articles/c65yyrjn18vno#0",
    "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo#1",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo#0",
    "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro#1",
    "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko#1",
-   "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#2",
-   "https://www.bbc.co.uk/news/articles/ckj05l606jggo#1"
+   "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
@@ -1029,6 +1029,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
    "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
    "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
    "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
@@ -1327,8 +1328,7 @@
    "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
    "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
    "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
-   "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-   "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach"
+   "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
@@ -1462,6 +1462,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "f6bd6802-ffbb-11f1-9af5-7b88fee4e8ea",
    "023d8274-ffbd-11f1-a9c8-d5a64744b35b",
    "bcd29a32-ffba-11f1-981b-276f6df0008d",
    "d54b61e0-ffae-11f1-8ac2-c13ecfbb3894",
@@ -1760,10 +1761,11 @@
    "efd0fd84-fa01-11f1-9958-29a18d8b86b2",
    "58cf5438-fa03-11f1-8c39-8b33fc33b41f",
    "bc150262-fa04-11f1-889c-8f19f802f070",
-   "1bf343c0-f964-11f1-9546-ad3ad10d8865",
-   "a0d75e6e-fa04-11f1-99b4-c9e16cdc9eb6"
+   "1bf343c0-f964-11f1-9546-ad3ad10d8865"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71854359",
+   "article-71854028",
    "article-71852733",
    "article-71854327",
    "article-71853903",
@@ -2061,11 +2063,16 @@
    "article-71849675",
    "article-71849333",
    "article-71849705",
-   "article-71849831",
-   "article-71849772",
-   "article-71849540"
+   "article-71849831"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/manipurs-displaced-families-to-see-another-muted-christmas-in-relief-camps-12510360#publisher=newsstand",
+   "https://www.ndtv.com/india-news/dont-try-to-intimidate-me-i-am-a-self-made-person-says-anupam-kher-after-congress-workers-allegedly-vandalised-his-mumbai-office-12510323#publisher=newsstand",
+   "https://www.ndtv.com/india-news/hours-before-she-was-beheaded-coimbatore-techie-seen-with-suspect-boyfriend-12510327#publisher=newsstand",
+   "https://www.ndtv.com/india-news/probe-points-to-presence-of-pak-based-handlers-in-sangrur-bjp-office-attack-12510341#publisher=newsstand",
+   "https://www.ndtv.com/india-news/assam-court-sentences-76-year-old-man-to-10-year-jail-for-raping-a-minor-12510335#publisher=newsstand",
+   "https://www.ndtv.com/india-news/national-human-rights-commission-scraps-parents-consent-order-to-celebrate-christmas-vishwa-hindu-parishad-calls-it-bizarre-12510303#publisher=newsstand",
+   "https://www.ndtv.com/india-news/harsimrat-badal-pitches-a-digital-army-of-women-against-punjabs-drug-menace-12510306#publisher=newsstand",
    "https://www.ndtv.com/india-news/spicejet-crisis-deepens-airports-authority-asks-it-to-vacate-offices-sources-12510220#publisher=newsstand",
    "https://www.ndtv.com/india-news/four-mumbai-youth-congress-workers-arrested-after-protest-at-anupam-khers-office-12510214#publisher=newsstand",
    "https://www.ndtv.com/india-news/j-k-police-attach-property-of-terrorist-behind-beheading-of-2-indian-soldiers-12509735#publisher=newsstand",
@@ -2358,14 +2365,7 @@
    "https://www.ndtv.com/india-news/they-believed-poverty-would-disappear-on-its-own-pm-modi-hits-back-at-congress-12498249#publisher=newsstand",
    "https://www.ndtv.com/world-news/sheikh-hasinas-awami-league-party-leaders-plan-mass-homecoming-ex-bangladesh-home-minister-100-others-book-tickets-12498619#publisher=newsstand",
    "https://www.ndtv.com/india-news/meta-faces-antitrust-scrutiny-in-india-over-whatsapp-ban-on-rival-ai-agents-12498657#publisher=newsstand",
-   "https://www.ndtv.com/india-news/mallikarjun-kharge-call-rajya-sabha-chairman-volunteer-of-rss-he-responds-12498177#publisher=newsstand",
-   "https://www.ndtv.com/business-news/us-job-indian-techies-return-home-2026-h-1b-visa-career-opportunity-teamlease-12498510#publisher=newsstand",
-   "https://www.ndtv.com/india-news/christmas-celebration-row-sparks-tension-at-private-school-in-bengal-12498511#publisher=newsstand",
-   "https://www.ndtv.com/business-news/oracle-ai-investment-employee-layoffs-job-cuts-work-pressure-sleepless-nights-12498358#publisher=newsstand",
-   "https://www.ndtv.com/india-news/priyank-kharge-questions-use-of-iim-bangalore-email-for-gita-event-invite-12496161#publisher=newsstand",
-   "https://www.ndtv.com/india-news/pm-modi-praises-yogi-adityanath-for-healthcare-expansion-in-up-12498092#publisher=newsstand",
-   "https://www.ndtv.com/india-news/army-jawan-dies-in-avalanche-near-line-of-control-in-jammu-and-kashmir-12497759#publisher=newsstand",
-   "https://www.ndtv.com/india-news/basavaraju-kumaraswamy-brother-of-ex-telangana-minister-basavaraju-saraiah-killed-by-wife-sujatha-she-paid-rs-8-lakh-to-driver-sampath-12498351#publisher=newsstand"
+   "https://www.ndtv.com/india-news/mallikarjun-kharge-call-rajya-sabha-chairman-volunteer-of-rss-he-responds-12498177#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/48-magnitude-earthquake-hits-himachals-kangra-tremors-felt-in-chandigarh-lasted-for-several-seconds-101798133459673.html",
@@ -6357,6 +6357,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/opinion/columns/chatroom-drawback-on-exports-refunds-on-defective-imports-and-aros-126122401469_1.html",
+   "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
+   "https://www.business-standard.com/economy/news/india-s-6-6-trn-trade-gateway-turning-deals-into-domestic-resilience-126122401464_1.html",
    "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
    "https://www.business-standard.com/industry/aviation/11-airlines-shut-operations-in-10-years-civil-aviation-ministry-tells-ls-126122400694_1.html",
    "https://www.business-standard.com/industry/news/hospital-chains-look-beyond-metros-smaller-cities-may-get-40-of-new-beds-126122401456_1.html",
@@ -6653,10 +6656,7 @@
    "https://www.business-standard.com/india-news/pil-in-sc-seeks-cbi-probe-into-west-bengal-s-chinakuri-mine-blast-deaths-126122300545_1.html",
    "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html",
    "https://www.business-standard.com/finance/personal-finance/up-s-cm-kamal-yojana-for-women-terms-set-for-second-rs-10-000-instalment-126122300538_1.html",
-   "https://www.business-standard.com/india-news/india-imposes-5-year-anti-dumping-duty-on-chinese-refrigerant-imports-126122300537_1.html",
-   "https://www.business-standard.com/industry/news/tonino-lamborghini-raveshia-realty-branded-residences-mumbai-bandra-126122300527_1.html",
-   "https://www.business-standard.com/companies/news/govt-appoints-former-nokia-india-country-head-tarun-chhabra-as-new-bsnl-cmd-126122300364_1.html",
-   "https://www.business-standard.com/india-news/new-bus-safety-rules-three-stage-checks-video-proof-registration-april-2027-126122300494_1.html"
+   "https://www.business-standard.com/india-news/india-imposes-5-year-anti-dumping-duty-on-chinese-refrigerant-imports-126122300537_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053508",
@@ -6973,6 +6973,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/51-of-delhi-road-accident-victims-non-motorists-cag-report-101798137509439.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-traffic-advisory-for-christmas-diversions-near-churches-india-gate-saket-malls-101798122731051.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-restrains-8-entities-from-selling-maxo-mosquito-machines-fitted-with-spy-cameras-101798122010990.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-directs-preserving-record-of-ivf-treatment-after-couple-allege-use-of-donor-embryos-101798111479645.html",
@@ -7730,6 +7731,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
