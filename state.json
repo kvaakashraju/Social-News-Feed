@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798144068",
+   "https://www.aljazeera.com/?t=1798131444",
+   "https://www.aljazeera.com/?t=1798138869",
    "https://www.aljazeera.com/?t=1798141549",
    "https://www.aljazeera.com/?t=1798139106",
    "https://www.aljazeera.com/?t=1798140381",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797841009",
    "https://www.aljazeera.com/?t=1797758736",
    "https://www.aljazeera.com/?t=1797834351",
-   "https://www.aljazeera.com/?t=1797248039",
-   "https://www.aljazeera.com/?t=1797834735",
-   "https://www.aljazeera.com/?t=1797745262",
-   "https://www.aljazeera.com/?t=1797832868"
+   "https://www.aljazeera.com/?t=1797248039"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#2",
@@ -2670,6 +2670,7 @@
    "https://www.hindustantimes.com/india-news/supreme-court-reaches-full-strength-of-38-as-justices-ak-mishra-and-km-nataraj-take-oath-101797920670200.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/1-year-on-21-of-schools-ignore-sc-directive-on-sanitary-pads/articleshow/137027164.cms",
    "https://timesofindia.indiatimes.com/nri/us-canada-news/us-hikes-amount-for-investor-linked-green-cards-1-25m-required-for-non-priority-sector/articleshow/137026562.cms",
    "https://timesofindia.indiatimes.com/india/farooq-moves-hc-against-lgs-5-mla-nominations/articleshow/137026563.cms",
    "https://timesofindia.indiatimes.com/world/us/more-than-2000-former-students-of-the-university-of-southern-california-claimed-they-were-misled-about-the-ranking-of-their-online-education-degrees-a-jury-has-now-awarded-them-24-6-million-in-damages/articleshow/136974621.cms",
@@ -2968,8 +2969,7 @@
    "https://timesofindia.indiatimes.com/world/us/an-indian-origin-doctor-arrived-in-america-in-1975-and-opened-a-practice-in-los-angeles-in-1983-jasvant-modi-and-his-wife-went-on-to-acquire-four-healthcare-facilities-and-make-a-13-million-education-pledge/articleshow/136955362.cms",
    "https://timesofindia.indiatimes.com/india/she-remains-in-new-delhi-bangladesh-envoy-debunks-reports-of-sheikh-hasinas-kolkata-arrival/articleshow/136987779.cms",
    "https://timesofindia.indiatimes.com/india/our-alliance-is-over-bihar-congress-chief-says-rahul-gandhi-has-sent-clear-signal-on-rjd-ties/articleshow/136986057.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/australian-government-has-a-scam-alert-for-citizens-after-countrys-biggest-retail-store-remains-offline-since-10-plus-days-after-hacking-attack-says-do-not-open-any-email-that-says-or-asks-you-to-/articleshow/136970535.cms",
-   "https://timesofindia.indiatimes.com/world/us/peanuts-a-day-trump-defends-g20-stay-at-his-resort-as-democrat-seeks-earnings-details/articleshow/136987934.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/australian-government-has-a-scam-alert-for-citizens-after-countrys-biggest-retail-store-remains-offline-since-10-plus-days-after-hacking-attack-says-do-not-open-any-email-that-says-or-asks-you-to-/articleshow/136970535.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-india-detects-cyber-incident-suspends-online-fund-transfers-and-beneficiary-additions/articleshow/137019366.cms",
@@ -6835,6 +6835,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/behind-bars-beyond-capacity-cag-bares-grim-state-of-delhi-prisons/articleshow/137024606.cms",
    "https://timesofindia.indiatimes.com/city/delhi/firings-at-gym-builders-office-in-city-police-probe-angles/articleshow/137024172.cms",
    "https://timesofindia.indiatimes.com/city/delhi/mustafabad-najafgarh-shakur-basti-bjp-mlas-proposal-to-rename-3-delhi-constituencies-to-be-examined/articleshow/137022542.cms",
    "https://timesofindia.indiatimes.com/city/delhi/govt-names-gahlot-vice-chairperson-of-policy-advisory-body-diti/articleshow/137022389.cms",
@@ -7736,6 +7737,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 3
+  "https://www.hollywoodreporterindia.com/feed/": 4
  }
 }
