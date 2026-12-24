@@ -303,6 +303,7 @@
    "https://www.aljazeera.com/?t=1797808139"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o#2",
    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#0",
    "https://www.bbc.co.uk/news/articles/cw0779pndgngo#1",
    "https://www.bbc.co.uk/news/articles/cw0779pndgngo#0",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/ckj05l606jggo#1",
    "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#0",
    "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo#1",
-   "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0",
-   "https://www.bbc.co.uk/news/articles/cmpqrg33388yo#1"
+   "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
@@ -1459,6 +1459,10 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "48bd1948-ffaa-11f1-8e46-ef702172dde0",
+   "99e40918-ffa9-11f1-adb0-8f65aa47f257",
+   "7edeca8e-ffb0-11f1-bc63-5504c55fe7a3",
+   "849a5ada-ffae-11f1-8278-bd805fd4ae78",
    "262eadc0-ffa9-11f1-b68f-117ab05a1b36",
    "ffc9a008-ff9a-11f1-966a-9f1c7b7dec27",
    "9da263d4-ff94-11f1-8b02-5176ed006ac2",
@@ -1754,13 +1758,14 @@
    "a0d75e6e-fa04-11f1-99b4-c9e16cdc9eb6",
    "536b1430-fa05-11f1-96c8-15c900d72909",
    "79590680-fa04-11f1-b2e9-a1fc94a7d3e8",
-   "2583c96e-f9f0-11f1-a016-07800a2daf3c",
-   "588dd85a-f9ea-11f1-98d3-43581b4bdc7b",
-   "d299a54e-f99e-11f1-97ac-c37c70835be3",
-   "91038468-f9c3-11f1-aa9e-456e3e48a794",
-   "393d59f2-f9dc-11f1-926f-53a9f1db26ea"
+   "2583c96e-f9f0-11f1-a016-07800a2daf3c"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853848",
+   "article-71853751",
+   "article-71853800",
+   "article-71853600",
+   "article-71853196",
    "article-71853833",
    "article-71853742",
    "article-71853484",
@@ -2055,12 +2060,7 @@
    "article-71849607",
    "article-71849401",
    "article-71849517",
-   "article-71848905",
-   "article-71849464",
-   "article-71840531",
-   "article-71849530",
-   "article-71849420",
-   "article-71849202"
+   "article-71848905"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/tiger-mauls-85-year-old-man-to-death-in-karnataka-locals-demand-action-12509388#publisher=newsstand",
@@ -2667,6 +2667,7 @@
    "https://www.hindustantimes.com/india-news/goa-plans-7-258-crore-hospitality-investments-5-337-new-hotel-rooms-by-203031-101797917083798.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/6-years-after-jeff-bezos-started-a-nursery-chain-in-to-provide-montessori-education-in-deprived-areas-saying-it-would-operate-on-the-principle-that-child-will-be-the-customer-bezos-is-going-to-parents-again/articleshow/137017851.cms",
    "https://timesofindia.indiatimes.com/world/us/a-missouri-man-challenged-the-transfer-of-172-acres-of-farmland-tied-to-a-1972-will-and-initially-won-a-bank-intervened-and-appeals-judges-have-upheld-dismissal-because-the-trust-he-claimed-to-represent-never-existed/articleshow/137020437.cms",
    "https://timesofindia.indiatimes.com/world/us/a-70-year-old-wildlife-rehabilitator-nearly-shut-down-her-centre-when-it-had-just-300-ellen-kalish-kept-ravensbeard-alive-after-the-rockefeller-christmas-tree-owl-brought-her-rescue-work-national-attention/articleshow/136968866.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-scripts-history-surpasses-mohammad-rizwan-as-highest-t20i-run-scorer-in-a-calendar-year/articleshow/137019943.cms",
@@ -2965,10 +2966,12 @@
    "https://timesofindia.indiatimes.com/city/hyderabad/pollution-knows-no-borders-t-bears-south-indias-highest-cross-border-burden/articleshow/136961669.cms",
    "https://timesofindia.indiatimes.com/india/modi-govt-absorbed-west-asia-war-impact-shielded-farmers-sitharaman-on-fertiliser-subsidy/articleshow/136982159.cms",
    "https://timesofindia.indiatimes.com/sports/nhl/news/lenny-is-going-to-be-a-big-brother-connor-mcdavids-wife-lauren-kyle-announces-pregnancy-as-edmonton-oilers-captain-prepares-for-fatherhood-beyond-nhl/articleshow/136982069.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelce-and-patrick-mahomes-1587-prime-steakhouse-gets-brutally-compared-to-801-chophouse-after-refusing-entry-to-former-nfl-player/articleshow/136981601.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/that-child-in-him-needs-to-stay-alive-former-world-cup-winners-big-warning-over-vaibhav-sooryavanshi/articleshow/136975018.cms"
+   "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelce-and-patrick-mahomes-1587-prime-steakhouse-gets-brutally-compared-to-801-chophouse-after-refusing-entry-to-former-nfl-player/articleshow/136981601.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/world/business/oracles-300-billion-openai-deal-sent-its-stock-to-a-record-since-then-its-lost-two-thirds-heres-why-michael-burry-is-worried-as-co-ceo-reportedly-says-500-people-could-run-its-cloud-business-it-has-141000-employees/articleshow/137014458.cms",
+   "https://economictimes.indiatimes.com/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured/articleshow/137016740.cms",
+   "https://economictimes.indiatimes.com/nri/invest/india-approves-new-investment-treaty-model-with-shorter-local-dispute-resolution-period-source-says/articleshow/137020588.cms",
    "https://economictimes.indiatimes.com/world/money/an-anthropic-co-founder-plans-to-give-one-share-to-nearly-20-million-american-kids-which-children-qualify-and-what-parents-need-to-do/articleshow/137014211.cms",
    "https://economictimes.indiatimes.com/industry/services/retail/no-more-sneaky-discounts-new-e-commerce-rules-set-to-kick-in-from-january-1/articleshow/137012193.cms",
    "https://economictimes.indiatimes.com/news/economy/indicators/money-supply-growth-may-no-longer-fuel-inflation-as-strongly-as-before-rbi-bulletin/articleshow/137018442.cms",
@@ -3265,10 +3268,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/dont-visit-kashmir-himachal-or-uttarakhand-this-christmas-long-weekend-weatherman-warns-tourists-they-could-get-stranded/articleshow/136946971.cms",
    "https://economictimes.indiatimes.com/wealth/insure/health-insurance-premium-up-by-75-at-renewal-how-a-senior-citizen-fought-back-against-an-arbitrary-hike-by-insurer-and-won-the-case-in-hc-due-to-this-irda-rule/articleshow/136947194.cms",
    "https://economictimes.indiatimes.com/news/economy/finance/gst-evasion-cases-against-corporates-hit-5-year-high-in-fy26-infosys-among-top-10/articleshow/136947016.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/last-date-to-file-belated-itr-is-december-31-2026-know-who-needs-to-file-this/articleshow/136946972.cms",
-   "https://economictimes.indiatimes.com/news/economy/policy/pli-schemes-attract-rs-2-82-lakh-crore-investment-create-15-11-lakh-jobs/articleshow/136947271.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/piyush-goyal-in-lok-sabha-says-indias-trade-deals-will-benefit-those-last-in-the-line/articleshow/136946447.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkaris-new-system-will-automatically-deduct-your-challan-as-rs-638-crore-plan-will-have-ai-cameras-to-monitor-traffic-across-2477-km-of-rajasthan-highways/articleshow/136946063.cms"
+   "https://economictimes.indiatimes.com/wealth/tax/last-date-to-file-belated-itr-is-december-31-2026-know-who-needs-to-file-this/articleshow/136946972.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4194,6 +4194,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71853948",
+   "article-71853911",
    "article-71853825",
    "article-71853687",
    "article-71853718",
@@ -4491,9 +4493,7 @@
    "article-71834438",
    "article-71834214",
    "article-71834335",
-   "article-71834190",
-   "article-71834059",
-   "article-71798520"
+   "article-71834190"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6354,6 +6354,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/swan-defence-bags-750-crore-order-to-build-four-ships-for-wilson-asa-126122401285_1.html",
    "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/bonv-aero-s-heavy-lift-drone-delivers-30-kg-payload-at-tololing-peak-126122401252_1.html",
    "https://www.business-standard.com/economy/news/nri-deposits-attract-126-3-bn-in-net-inflows-during-april-october-fy27-126122401249_1.html",
@@ -6652,10 +6653,10 @@
    "https://www.business-standard.com/education/news/cgbse-revises-class-12th-board-exam-2027-timetable-to-avoid-jee-main-clash-nc-126122300332_1.html",
    "https://www.business-standard.com/markets/news/force-motors-zooms-35-in-one-month-stock-hits-new-high-in-tepid-market-126122300318_1.html",
    "https://www.business-standard.com/world-news/japan-takes-beer-brewing-to-space-with-experiment-aboard-the-iss-126122300323_1.html",
-   "https://www.business-standard.com/markets/news/india-s-corporate-bond-market-heads-for-record-december-quarter-sales-126122300310_1.html",
-   "https://www.business-standard.com/industry/news/india-s-steel-production-grows-5-in-november-despite-fall-in-global-output-126122300180_1.html"
+   "https://www.business-standard.com/markets/news/india-s-corporate-bond-market-heads-for-record-december-quarter-sales-126122300310_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2052145",
    "https://www.dawn.com/news/2053499",
    "https://www.dawn.com/news/2053487",
    "https://www.dawn.com/news/2053481",
@@ -7582,6 +7583,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28554",
    "https://varietyindia.com/?p=28539",
    "https://varietyindia.com/?p=28550",
    "https://varietyindia.com/?p=28543",
@@ -7717,6 +7719,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
