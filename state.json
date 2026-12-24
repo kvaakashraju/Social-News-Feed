@@ -303,6 +303,9 @@
    "https://www.aljazeera.com/?t=1797769453"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo#0",
+   "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo#1",
+   "https://www.bbc.co.uk/news/articles/cmeww1742pv7o#1",
    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#0",
    "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o#0",
    "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo#1",
@@ -599,12 +602,10 @@
    "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#0",
    "https://www.bbc.co.uk/news/articles/cqze74l94p3ko#1",
    "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo#3",
-   "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo#3",
-   "https://www.bbc.co.uk/news/articles/cq1436k00yvlo#0",
-   "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo#1",
-   "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o#1"
+   "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-cracks/a-80218710?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-s-andy-burnham-unveils-10-year-hope-for-britain-plan/a-80247438?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/mls-final-m\u00fcller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169066",
@@ -1449,6 +1449,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "7402c19e-ff4a-11f1-b97f-ffea998f5789",
    "8755a90c-ff34-11f1-8fc5-05012aa53e57",
    "ed2f09fe-ff29-11f1-baa7-a18370c449ca",
    "7627b466-ff13-11f1-b462-7ff1a28e8a33",
@@ -1747,10 +1748,11 @@
    "2e4a6784-f8b9-11f1-9c84-d3b64abf15d4",
    "d920a850-f8ad-11f1-a058-2936e86bc615",
    "385892ae-f8ba-11f1-8ac8-1d6c60436cea",
-   "5f9cfd60-f8b9-11f1-88f2-876457c3bd2f",
-   "2768429c-f972-11f1-967a-3950e99fdea8"
+   "5f9cfd60-f8b9-11f1-88f2-876457c3bd2f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71851388",
+   "article-71851372",
    "article-71851375",
    "article-71851324",
    "article-71851366",
@@ -2048,9 +2050,7 @@
    "article-71845717",
    "article-71846402",
    "article-71845765",
-   "article-71846238",
-   "article-71845923",
-   "article-71845429"
+   "article-71846238"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/up-exam-cheating-racket-using-bluetooth-devices-busted-4-arrested-12506632#publisher=newsstand",
@@ -2959,6 +2959,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-new-jersey-grandmother-says-she-signed-what-she-thought-was-a-30000-loan-note-but-actually-deeded-her-home-of-30-years-away-for-1-an-appeals-court-has-now-voided-the-466814-foreclosure-and-sheriffs-sale/articleshow/136918958.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/auto/auto-news/nissan-revives-merger-talks-with-honda-seeks-toyota-engine-partnership-report/articleshow/137001441.cms",
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/australian-miner-fortescue-looks-to-india-southeast-asia-to-diversify-iron-ore-sales-after-china-dispute/articleshow/137001102.cms",
    "https://economictimes.indiatimes.com/tech/technology/supply-chain-constraints-delay-some-chip-plans-startups-seek-taiwan-liaison-office/articleshow/136990328.cms",
    "https://economictimes.indiatimes.com/tech/technology/data-centre-capacity-tops-1800-mw-uses-just-under-1-power/articleshow/136993382.cms",
@@ -3257,8 +3258,7 @@
    "https://economictimes.indiatimes.com/markets/stocks/news/kamath-associates-backed-nazara-tech-promoters-sell-93-lakh-shares-worth-rs-350-crore-in-bulk-deals/articleshow/136927052.cms",
    "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms",
    "https://economictimes.indiatimes.com/world/business/why-is-palantir-stock-rising-today-alex-karps-comments-faa-contract-news-and-jpmorgans-pltr-price-target-explained/articleshow/136927674.cms",
-   "https://economictimes.indiatimes.com/world/us/asts-stock-jumps-25-today-after-att-verizon-and-t-mobile-pick-ast-spacemobile-how-the-satellite-stock-staged-a-53-rebound-from-december-lows/articleshow/136927292.cms",
-   "https://economictimes.indiatimes.com/world/us/why-are-nvda-shares-rising-today-nvidia-stock-rebounds-23-in-six-days-adds-700-billion-in-market-value-how-ai-chip-rentals-could-fuel-its-next-growth-phase/articleshow/136925317.cms"
+   "https://economictimes.indiatimes.com/world/us/asts-stock-jumps-25-today-after-att-verizon-and-t-mobile-pick-ast-spacemobile-how-the-satellite-stock-staged-a-53-rebound-from-december-lows/articleshow/136927292.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4184,6 +4184,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71851385",
+   "article-71851403",
    "article-71851371",
    "article-71850272",
    "article-71850256",
@@ -4481,9 +4483,7 @@
    "article-71831290",
    "article-71831248",
    "article-71831083",
-   "article-71831201",
-   "article-71831178",
-   "article-71831156"
+   "article-71831201"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6344,6 +6344,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
+   "https://www.business-standard.com/world-news/us-china-have-agreed-to-extend-their-trade-truce-for-6-months-trump-admin-126122400056_1.html",
    "https://www.business-standard.com/markets/ipo/carlsberg-india-set-for-debut-as-liquor-makers-prepare-to-tap-ipo-market-126122400112_1.html",
    "https://www.business-standard.com/world-news/spacex-acknowledges-slowing-starlink-in-ukraine-over-use-in-drone-strikes-126122400106_1.html",
    "https://www.business-standard.com/world-news/should-trump-invade-cuba-its-military-could-mount-guerrilla-resistance-126122400104_1.html",
@@ -6641,9 +6643,7 @@
    "https://www.business-standard.com/industry/news/whatsapp-hit-with-cci-scrutiny-over-its-blocking-of-rival-ai-agents-126122200554_1.html",
    "https://www.business-standard.com/india-news/passport-seva-digiyatra-esanjeevani-digital-public-platforms-nasscom-report-126122200698_1.html",
    "https://www.business-standard.com/industry/auto/jsw-group-ev-plant-singur-rs-45000-crore-investment-tata-nano-west-bengal-126122200684_1.html",
-   "https://www.business-standard.com/finance/personal-finance/motor-insurance-in-2027-new-rules-premium-rates-and-claims-explained-126122200675_1.html",
-   "https://www.business-standard.com/markets/news/shalimar-paints-hovers-near-20-lower-band-despite-denying-ed-raid-claims-126122200664_1.html",
-   "https://www.business-standard.com/finance/personal-finance/vishal-bhardwaj-leases-juhu-flat-to-nushrat-bharucha-for-4-3-lakh-month-126122200588_1.html"
+   "https://www.business-standard.com/finance/personal-finance/motor-insurance-in-2027-new-rules-premium-rates-and-claims-explained-126122200675_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053385",
@@ -7562,7 +7562,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 31,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
+  "https://www.hollywoodreporterindia.com/feed/": 32,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
