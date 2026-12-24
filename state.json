@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798082493",
    "https://www.aljazeera.com/?t=1798075093",
    "https://www.aljazeera.com/?t=1798066431",
    "https://www.aljazeera.com/?t=1798083728",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797775329",
    "https://www.aljazeera.com/?t=1797773491",
    "https://www.aljazeera.com/?t=1797710840",
-   "https://www.aljazeera.com/?t=1797746576",
-   "https://www.aljazeera.com/?t=1797765817"
+   "https://www.aljazeera.com/?t=1797746576"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo#0",
@@ -1751,6 +1751,8 @@
    "385892ae-f8ba-11f1-8ac8-1d6c60436cea"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71851564",
+   "article-71851531",
    "article-71849345",
    "article-71845452",
    "article-71835301",
@@ -2048,11 +2050,17 @@
    "article-71846443",
    "article-71846174",
    "article-71846538",
-   "article-71846522",
-   "article-71846487",
-   "article-71846579"
+   "article-71846522"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/thank-you-for-buying-trump-to-air-india-on-boeing-aircraft-deployment-12506799#publisher=newsstand",
+   "https://www.ndtv.com/delhi-news/2-injured-after-speeding-car-hits-pole-flips-near-india-gate-in-delhi-12506805#publisher=newsstand",
+   "https://www.ndtv.com/india-news/congress-seeks-data-on-foreign-nationals-identified-during-sir-in-telangana-12506940#publisher=newsstand",
+   "https://www.ndtv.com/world-news/11-000-indians-on-canadas-deportation-list-amid-immigration-crackdown-12506844#publisher=newsstand",
+   "https://www.ndtv.com/world-news/singapore-cops-shoot-indian-bus-driver-dead-for-injuring-21-on-expressways-12506553#publisher=newsstand",
+   "https://www.ndtv.com/business-news/nvidia-reveals-employee-salary-packages-software-engineers-researchers-earn-crores-12506831#publisher=newsstand",
+   "https://www.ndtv.com/india-news/in-rajasthan-piplantri-marble-belt-village-plants-111-trees-for-every-girl-born-12498812#publisher=newsstand",
+   "https://www.ndtv.com/india-news/parliament-winter-session-live-updates-2026-lok-sabha-rajya-sabha-banking-reforms-bill-gst-bills-nirmala-sitharaman-rahul-gandhi-adjourn-early-on-chri-12506803#publisher=newsstand",
    "https://www.ndtv.com/india-news/no-holiday-but-parliament-to-adjourn-early-today-on-christmas-eve-12503659#publisher=newsstand",
    "https://www.ndtv.com/business-news/move-out-of-us-or-quit-job-ibm-gives-workers-december-31-deadline-12506767#publisher=newsstand",
    "https://www.ndtv.com/world-news/south-korea-students-protest-against-chief-justice-jo-hee-de-removal-lee-jae-myung-12505037#publisher=newsstand",
@@ -2344,15 +2352,7 @@
    "https://www.ndtv.com/india-news/india-chatgpts-largest-market-by-weekly-users-openai-12496469#publisher=newsstand",
    "https://www.ndtv.com/india-news/pakistan-tries-to-shift-blame-over-reko-diq-mine-attack-india-shreds-its-propaganda-12496442#publisher=newsstand",
    "https://www.ndtv.com/india-news/after-20-years-rss-backed-student-body-returns-to-hyderabad-for-meet-12496435#publisher=newsstand",
-   "https://www.ndtv.com/india-news/class-12-student-killed-in-delhi-bus-tragedy-he-was-on-way-home-after-exam-12496355#publisher=newsstand",
-   "https://www.ndtv.com/india-news/assam-womans-post-reaches-himanta-sarma-opens-door-to-fathers-covid-compensation-12496413#publisher=newsstand",
-   "https://www.ndtv.com/india-news/stop-environmental-clearance-vijay-writes-to-pm-modi-on-mekedatu-dam-12496404#publisher=newsstand",
-   "https://www.ndtv.com/india-news/director-of-firm-operating-asansol-mine-arrested-in-gujarat-brought-to-bengal-12496406#publisher=newsstand",
-   "https://www.ndtv.com/india-news/list-of-protected-areas-for-foreigners-in-j-k-ladakh-uttarakhand-revised-12496394#publisher=newsstand",
-   "https://www.ndtv.com/india-news/driving-in-fog-keep-it-to-30-kmph-says-highway-authority-12496378#publisher=newsstand",
-   "https://www.ndtv.com/india-news/in-major-boost-digdol-khooni-nallah-tunnel-opens-on-j-k-highway-12496365#publisher=newsstand",
-   "https://www.ndtv.com/india-news/bigger-bjp-tougher-bargain-akalis-want-sukhbir-badal-to-prevent-ticket-war-12496340#publisher=newsstand",
-   "https://www.ndtv.com/india-news/surat-man-35-missing-in-russia-for-2-months-family-seeks-centres-help-12496345#publisher=newsstand"
+   "https://www.ndtv.com/india-news/class-12-student-killed-in-delhi-bus-tragedy-he-was-on-way-home-after-exam-12496355#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/two-injured-as-speeding-car-overturns-near-india-gate-in-delhi-101798088392013.html",
@@ -2657,6 +2657,7 @@
    "https://www.hindustantimes.com/india-news/new-parliament-building-cost-1-275-crore-against-original-estimate-of-971-crore-centre-tells-rajya-sabha-101797856303164.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/mumbai/bollywood-actor-sunny-leone-receives-rs-10-crore-extortion-threat-caller-claims-links-to-lawrence-bishnoi-gang/articleshow/137003387.cms",
    "https://timesofindia.indiatimes.com/sports/more-sports/shooting/from-shooting-balloons-at-village-fairs-to-winning-indias-first-la-2028-olympic-quota-meet-jaypal-malviya-the-mahakaal-devotee-mimicry-artist/articleshow/137001231.cms",
    "https://timesofindia.indiatimes.com/india/women-mps-felicitate-pm-modi-at-nda-meet-for-womens-quota-law-trade-deals/articleshow/137003097.cms",
    "https://timesofindia.indiatimes.com/world/us/a-minnesota-family-went-on-a-road-trip-after-losing-the-childrens-two-grandparents-seven-minutes-into-a-treasure-hunt-in-arkansas-they-found-a-3-82-carat-diamond-and-named-it-in-their-grandmothers-memory/articleshow/136981166.cms",
@@ -2955,8 +2956,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-huntsville-city-employee-stayed-late-to-return-lost-cash-and-ended-up-saving-a-man-trapped-in-a-car-in-a-creek-david-atwells-unexpected-rescue-has-now-been-recognised-as-an-everyday-act-of-heroism/articleshow/136937813.cms",
    "https://timesofindia.indiatimes.com/life-style/relationships/work/this-isnt-a-dating-or-matrimonial-site-hr-professional-receives-friendship-request-from-a-man-on-linkedin/articleshow/136944385.cms",
    "https://timesofindia.indiatimes.com/world/australia/australian-archaeologists-and-indigenous-rangers-excavated-stone-fireplaces-on-a-remote-island-dating-has-confirmed-that-indonesian-sailors-were-trading-sea-cucumbers-there-some-275-years-ago/articleshow/136924801.cms",
-   "https://timesofindia.indiatimes.com/world/us/trump-administration-agrees-to-sell-historic-red-cross-headquarters-to-presidents-own-library-foundation/articleshow/136962433.cms",
-   "https://timesofindia.indiatimes.com/defence/news/55-out-of-62-roads-along-india-china-border-completed-with-100-connectivity-pac-report/articleshow/136965442.cms"
+   "https://timesofindia.indiatimes.com/world/us/trump-administration-agrees-to-sell-historic-red-cross-headquarters-to-presidents-own-library-foundation/articleshow/136962433.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-motors-sajjan-jindal-china-chery-automobile-combat-suv-india-passenger-car-market-chinese-technology-dependence-localisation-plans/articleshow/137003308.cms",
@@ -4184,6 +4184,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71851613",
    "article-71851588",
    "article-71851482",
    "article-71851452",
@@ -4482,8 +4483,7 @@
    "article-71831361",
    "article-71831390",
    "article-71831385",
-   "article-71810415",
-   "article-71831256"
+   "article-71810415"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6344,6 +6344,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/traffic-advisory-road-diversions-in-south-delhi-for-christmas-from-2-pm-126122400207_1.html",
+   "https://www.business-standard.com/markets/news/liquor-stock-united-spirits-tanks-8-trades-near-52-week-low-here-s-why-126122400212_1.html",
    "https://www.business-standard.com/finance/personal-finance/puravankara-launches-rs-800-cr-bengaluru-project-homes-start-at-rs-2-99-cr-126122400214_1.html",
    "https://www.business-standard.com/finance/news/rupee-rises-8-paise-to-92-71-against-us-dollar-as-crude-oil-prices-fall-126122400186_1.html",
    "https://www.business-standard.com/markets/news/hotel-polo-towers-makes-weak-debut-lists-at-10-discount-to-ipo-price-126122400206_1.html",
@@ -6641,11 +6643,10 @@
    "https://www.business-standard.com/india-news/can-foreigners-and-oci-cardholders-protest-in-india-what-the-law-says-126122200900_1.html",
    "https://www.business-standard.com/finance/news/india-s-debt-structure-cushions-economy-against-global-shocks-mos-finance-126122200871_1.html",
    "https://www.business-standard.com/finance/news/rbi-extends-deadline-for-aifis-to-implement-control-norms-to-july-2027-126122200870_1.html",
-   "https://www.business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html",
-   "https://www.business-standard.com/education/news/icai-ca-may-2027-exam-dates-out-check-foundation-inter-final-schedule-nc-126122200841_1.html",
-   "https://www.business-standard.com/economy/news/origin-fraud-india-s-fta-boom-brings-a-new-customs-enforcement-challenge-126122200842_1.html"
+   "https://www.business-standard.com/technology/tech-news/ai-frontier-model-access-openai-voyager-anthropic-gatekeeping-126122200845_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053444",
    "https://www.dawn.com/news/2053331",
    "https://www.dawn.com/news/2053355",
    "https://www.dawn.com/news/2053250",
@@ -7144,6 +7145,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/christina-ricci-talks-about-insane-plastic-surgery-procedures-being-normalised-im-just-saying-its-crazy/articleshow/137003716.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/lily-collins-says-julia-roberts-cancelled-her-flight-to-shoot-scenes-for-mirror-mirror-you-show-up-for-your-co-stars/articleshow/137002991.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/jon-hamm-reveals-he-underwent-surgery-because-of-prop-cigarettes-from-mad-men-i-had-shredded-my-voice-from-all-the-smoking/articleshow/137002872.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/meghan-markle-shares-a-rare-video-of-daughter-lilibet-as-family-preps-to-spend-the-holidays-in-the-us-after-their-major-shift-back-to-the-uk/articleshow/137002693.cms",
@@ -7529,6 +7531,8 @@
    "https://varietyindia.com/?p=28150"
   ],
   "https://www.hollywoodreporterindia.com/feed/": [
+   "7f119a79-3ead-4527-b535-046a3f1134b4",
+   "d32e790a-992a-4fb4-8f81-120e286bb2de",
    "f8316818-18ad-4891-850f-5f3993585bcb",
    "e6374960-b009-4abf-af5a-528ac7f2d1bb",
    "4c8849b5-1743-41f6-be28-b3f66532301e",
