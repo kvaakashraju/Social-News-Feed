@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1797814058"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c65yyrjn18vno#0",
+   "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo#1",
    "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o#2",
    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#0",
    "https://www.bbc.co.uk/news/articles/cw0779pndgngo#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko#1",
    "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#2",
    "https://www.bbc.co.uk/news/articles/ckj05l606jggo#1",
-   "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#0",
-   "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo#1",
-   "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0"
+   "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
@@ -1459,6 +1459,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "023d8274-ffbd-11f1-a9c8-d5a64744b35b",
+   "bcd29a32-ffba-11f1-981b-276f6df0008d",
    "d54b61e0-ffae-11f1-8ac2-c13ecfbb3894",
    "48bd1948-ffaa-11f1-8e46-ef702172dde0",
    "99e40918-ffa9-11f1-adb0-8f65aa47f257",
@@ -1756,11 +1758,12 @@
    "58cf5438-fa03-11f1-8c39-8b33fc33b41f",
    "bc150262-fa04-11f1-889c-8f19f802f070",
    "1bf343c0-f964-11f1-9546-ad3ad10d8865",
-   "a0d75e6e-fa04-11f1-99b4-c9e16cdc9eb6",
-   "536b1430-fa05-11f1-96c8-15c900d72909",
-   "79590680-fa04-11f1-b2e9-a1fc94a7d3e8"
+   "a0d75e6e-fa04-11f1-99b4-c9e16cdc9eb6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853490",
+   "article-71853748",
+   "article-71853658",
    "article-71853889",
    "article-71853511",
    "article-71854041",
@@ -2057,10 +2060,7 @@
    "article-71849435",
    "article-71849026",
    "article-71849093",
-   "article-71849728",
-   "article-71849438",
-   "article-71849630",
-   "article-71849677"
+   "article-71849728"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/centre-floats-draft-paper-outlining-new-online-harms-seeks-public-feedback-12509775#publisher=newsstand",
@@ -2365,6 +2365,11 @@
    "https://www.ndtv.com/india-news/navi-mumbai-man-poses-as-doctor-on-matrimony-site-cheats-hyderabad-techie-of-rs-64-lakh-12497902#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/over-200-people-evacuated-by-iaf-jets-after-heavy-snowfall-along-zojila-pass-101798127364600.html",
+   "https://www.hindustantimes.com/india-news/sabarimala-temple-to-stop-spot-bookings-from-december-25-amid-heavy-pilgrim-rush-101798131041742.html",
+   "https://www.hindustantimes.com/india-news/delhi-cm-unveils-15-ft-statue-of-former-pm-vajpayee-renames-azadpur-roundabout-to-atal-chowk-101798126894959.html",
+   "https://www.hindustantimes.com/india-news/matter-of-grave-concern-india-condemns-attack-on-oman-bound-tanker-carrying-13-indians-2-missing-101798127501166.html",
+   "https://www.hindustantimes.com/india-news/elderly-man-killed-by-tiger-in-karnataka-s-kodagu-efforts-underway-to-capture-the-big-cat-101798130552507.html",
    "https://www.hindustantimes.com/india-news/headless-body-of-24-year-old-it-employee-found-in-coimbatore-police-form-teams-to-trace-missing-head-101798125791879.html",
    "https://www.hindustantimes.com/india-news/amit-shah-attacks-congress-over-2g-scam-targets-rahul-gandhi-on-women-s-reservation-101798123158280.html",
    "https://www.hindustantimes.com/india-news/akhilesh-yadav-cryptic-reply-to-rahul-gandhi-s-traitor-remark-no-villain-greater-than-circumstances-101798122380672.html",
@@ -2659,14 +2664,13 @@
    "https://www.hindustantimes.com/india-news/supreme-court-reaches-full-strength-of-38-as-justices-ak-mishra-and-km-nataraj-take-oath-101797920670200.html",
    "https://www.hindustantimes.com/india-news/shooter-himanshu-goswami-in-balaji-telefilms-office-firing-case-goa-casino-shooting-held-from-guwahati-ekta-kapoor-mumbai-police-101797919789148.html",
    "https://www.hindustantimes.com/india-news/drass-emerges-as-major-human-brown-bear-conflict-hotspot-with-145-reported-incidents-in-five-years-101797919726546.html",
-   "https://www.hindustantimes.com/india-news/kiren-rijiju-slams-opposition-s-chhattisgarh-assembly-like-protest-remark-such-things-shouldn-t-come-out-of-mps-mouths-101797918938962.html",
-   "https://www.hindustantimes.com/india-news/abhishek-banerjee-s-role-in-land-grab-case-under-probe-as-cid-files-2nd-supplementary-charge-sheet-101797919472554.html",
-   "https://www.hindustantimes.com/india-news/maharashtra-accounts-for-highest-cash-withdrawals-in-bank-of-maharashtra-cyber-attack-gujarat-follows-101797917870286.html",
-   "https://www.hindustantimes.com/india-news/digi-yatra-international-trial-ends-dec-31-phased-rollout-proposed-in-2027-govt-101797918750487.html",
-   "https://www.hindustantimes.com/india-news/regulate-sabarimala-pilgrimage-now-instead-of-accounting-for-loss-of-lives-later-kerala-hc-101797918492699.html",
-   "https://www.hindustantimes.com/india-news/goa-plans-7-258-crore-hospitality-investments-5-337-new-hotel-rooms-by-203031-101797917083798.html"
+   "https://www.hindustantimes.com/india-news/kiren-rijiju-slams-opposition-s-chhattisgarh-assembly-like-protest-remark-such-things-shouldn-t-come-out-of-mps-mouths-101797918938962.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/magnitude-4-8-earthquake-hits-himachal-pradeshs-kangra/articleshow/137022309.cms",
+   "https://timesofindia.indiatimes.com/india/government-begins-consultation-to-frame-ai-regulations-in-india-seeks-public-comments-by-january-31/articleshow/137022295.cms",
+   "https://timesofindia.indiatimes.com/sports/more-sports/others/sports-as-a-peoples-movement-mansukh-mandaviya-eyes-global-indian-diaspora-connect-through-world-girmitiya-games-2027/articleshow/137021143.cms",
+   "https://timesofindia.indiatimes.com/world/us/i-will-destroy-you-cia-chief-john-ratcliffe-clashes-with-trump-housing-official-in-heated-mar-a-lago-exchange/articleshow/137022585.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/linkedin-ceo-shares-his-secret-to-work-life-balance-leaving-the-office-at-around-5-pm-for-the-past-15-years-and-then-/articleshow/137001026.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-york-man-paid-the-first-half-of-the-2018-tax-on-three-pieces-of-land-but-missed-the-second-and-the-county-took-all-three-judges-have-now-ruled-the-old-law-that-let-it-keep-them-was-unconstitutional-in-his-case/articleshow/137020964.cms",
    "https://timesofindia.indiatimes.com/world/us/ohio-residents-opposed-a-2768-acre-solar-project-questioning-the-weight-given-to-local-officials-and-the-plan-for-emergency-services-the-state-supreme-court-has-upheld-approval-of-the-development/articleshow/137019833.cms",
@@ -2962,13 +2966,11 @@
    "https://timesofindia.indiatimes.com/india/aap-releases-final-list-of-candidates-for-2027-punjab-polls-bhagwant-manns-aide-gets-sangrur-ticket/articleshow/136984324.cms",
    "https://timesofindia.indiatimes.com/health/mers-without-a-camel-trail-urumqis-three-cases-pose-a-puzzle/articleshow/136984492.cms",
    "https://timesofindia.indiatimes.com/world/us/a-washington-man-agreed-to-keep-a-home-in-arlington-while-his-wife-took-properties-in-maine-and-ohio-then-died-without-a-will-before-their-divorce-was-finalised-she-claimed-a-widows-share-and-his-children-won-in-court/articleshow/136983394.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-ohio-man-sank-into-fine-material-inside-an-industrial-silo-until-only-his-head-and-a-hand-were-visible-rescuers-worked-for-nine-hours-to-free-him-while-he-remained-conscious-throughout-the-operation/articleshow/136962242.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-christmas-eve-fire-destroyed-over-3000-books-from-thomas-jeffersons-library-in-1851-as-its-175th-anniversary-approaches-experts-have-rebuilt-almost-the-entire-collection-with-help-from-a-1-million-gift/articleshow/136944379.cms",
-   "https://timesofindia.indiatimes.com/etimes/trending/clint-eastwood-was-a-man-with-a-fistful-of-contradictions/articleshow/136978645.cms",
-   "https://timesofindia.indiatimes.com/india/ed-chargesheets-azam-khan-in-money-laundering-case-linked-to-his-jauhar-university/articleshow/136983829.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/india-rule-icc-white-ball-rankings-gill-kohli-abhishek-lead-charts-as-sooryavanshi-makes-big-jump/articleshow/136980414.cms"
+   "https://timesofindia.indiatimes.com/world/us/an-ohio-man-sank-into-fine-material-inside-an-industrial-silo-until-only-his-head-and-a-hand-were-visible-rescuers-worked-for-nine-hours-to-free-him-while-he-remained-conscious-throughout-the-operation/articleshow/136962242.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/world/business/nvidia-stock-faces-a-new-test-beyond-ai-can-jensen-huang-restore-trust-after-his-apology-as-sps-downgrade-governance-concerns-and-china-chip-restrictions-threaten-investor-confidence-and-future-growth/articleshow/137016008.cms",
+   "https://economictimes.indiatimes.com/news/india/earthquake-of-magnitude-4-8-strikes-himachal-pradeshs-kangra/articleshow/137022211.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/trump-to-attack-cuba-pentagon-weighs-military-options-as-cuban-military-prepares-for-possible-us-strikes-amid-rising-tensions/articleshow/137021388.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/hal-shares-to-hit-rs-8000-jefferies-sees-4-big-triggers-for-defence-stock-over-next-6-months/articleshow/137007772.cms",
    "https://economictimes.indiatimes.com/world/business/oracles-300-billion-openai-deal-sent-its-stock-to-a-record-since-then-its-lost-two-thirds-heres-why-michael-burry-is-worried-as-co-ceo-reportedly-says-500-people-could-run-its-cloud-business-it-has-141000-employees/articleshow/137014458.cms",
@@ -3266,9 +3268,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/one-in-five-mumbai-buyers-buy-a-home-with-parent-while-six-cities-launched-as-many-homes-as-dubai-has-in-3-years-report-reveals-indias-homebuying-trends-of-2026/articleshow/136947258.cms",
    "https://economictimes.indiatimes.com/news/new-updates/south-africa-women-vs-india-women-live-streaming-when-and-where-to-watch-3rd-odi-live-in-india-check-playing-11-weather-forecast-and-pitch-report/articleshow/136947749.cms",
    "https://economictimes.indiatimes.com/wealth/tax/landlords-are-getting-income-tax-intimation-notices-for-rent-mismatch-between-ais-and-itr-know-what-to-do/articleshow/136946045.cms",
-   "https://economictimes.indiatimes.com/industry/cons-products/food/wow-momo-foods-enters-burger-market-with-a-new-chain-drip-burger-to-compete-with-mcdonalds-kfc/articleshow/136948271.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/dont-visit-kashmir-himachal-or-uttarakhand-this-christmas-long-weekend-weatherman-warns-tourists-they-could-get-stranded/articleshow/136946971.cms",
-   "https://economictimes.indiatimes.com/wealth/insure/health-insurance-premium-up-by-75-at-renewal-how-a-senior-citizen-fought-back-against-an-arbitrary-hike-by-insurer-and-won-the-case-in-hc-due-to-this-irda-rule/articleshow/136947194.cms"
+   "https://economictimes.indiatimes.com/industry/cons-products/food/wow-momo-foods-enters-burger-market-with-a-new-chain-drip-burger-to-compete-with-mcdonalds-kfc/articleshow/136948271.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6354,6 +6354,10 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/book/akhtarul-iman-s-memoir-traces-an-independent-voice-in-urdu-and-film-126122401398_1.html",
+   "https://www.business-standard.com/economy/news/panel-to-suggest-ways-to-protect-buyers-tax-credit-nirmala-sitharaman-126122401394_1.html",
+   "https://www.business-standard.com/opinion/columns/india-s-new-gdp-series-depends-on-reliable-accounts-at-every-level-126122401391_1.html",
+   "https://www.business-standard.com/opinion/columns/india-s-trade-policy-needs-to-move-from-facilitation-to-active-promotion-126122401382_1.html",
    "https://www.business-standard.com/opinion/editorial/india-s-access-to-us-ai-chips-must-spur-domestic-chip-development-126122401378_1.html",
    "https://www.business-standard.com/economy/news/centre-explores-patent-regime-changes-to-speed-up-approvals-and-protection-126122401375_1.html",
    "https://www.business-standard.com/opinion/editorial/the-fiscal-challenge-meeting-the-deficit-target-will-be-commendable-126122401369_1.html",
@@ -6649,11 +6653,7 @@
    "https://www.business-standard.com/markets/news/emkay-sees-15-upside-in-nifty-by-december-2027-sets-target-at-29-500-126122300467_1.html",
    "https://www.business-standard.com/companies/news/sat-franklin-templeton-sebi-refund-order-six-debt-schemes-penalty-126122300447_1.html",
    "https://www.business-standard.com/industry/banking/indian-bank-yet-to-restore-internet-baking-outage-impacts-12-mn-customers-126122300326_1.html",
-   "https://www.business-standard.com/markets/news/gold-faces-a-difficult-year-end-as-hawkish-fed-limits-upside-near-3-700-126122300451_1.html",
-   "https://www.business-standard.com/markets/news/voda-idea-down-4th-straight-month-bharti-airtel-tests-100-day-ema-what-changed-on-charts-126122300446_1.html",
-   "https://www.business-standard.com/economy/news/centre-opens-2027-import-authorisation-window-for-restricted-it-hardware-126122300435_1.html",
-   "https://www.business-standard.com/immigration/canada-immigration-crackdown-50-000-face-removal-one-in-five-is-indian-126122300433_1.html",
-   "https://www.business-standard.com/sports/business/ipl-ipl-2027-auction-dan-weston-interview-uncapped-players-126122300279_1.html"
+   "https://www.business-standard.com/markets/news/gold-faces-a-difficult-year-end-as-hawkish-fed-limits-upside-near-3-700-126122300451_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053508",
@@ -7726,6 +7726,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 8
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 9
  }
 }
