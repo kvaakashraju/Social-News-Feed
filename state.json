@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798148333",
+   "https://www.aljazeera.com/?t=1798154801",
    "https://www.aljazeera.com/?t=1798121921",
    "https://www.aljazeera.com/?t=1798147671",
    "https://www.aljazeera.com/?t=1798144068",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797829735",
    "https://www.aljazeera.com/?t=1797833380",
    "https://www.aljazeera.com/?t=1797830855",
-   "https://www.aljazeera.com/?t=1797840774",
-   "https://www.aljazeera.com/?t=1797841009",
-   "https://www.aljazeera.com/?t=1797758736"
+   "https://www.aljazeera.com/?t=1797840774"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo#0",
@@ -1029,6 +1029,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
    "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
    "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
    "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
@@ -1327,8 +1328,7 @@
    "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
    "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
    "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-   "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
-   "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
+   "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
@@ -7756,7 +7756,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 15,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 10
+  "https://www.hollywoodreporterindia.com/feed/": 16
  }
 }
