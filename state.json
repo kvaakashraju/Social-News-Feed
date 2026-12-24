@@ -1764,6 +1764,8 @@
    "58cf5438-fa03-11f1-8c39-8b33fc33b41f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71852961",
+   "article-71853084",
    "article-71854352",
    "article-71853882",
    "article-71853441",
@@ -2061,9 +2063,7 @@
    "article-71849978",
    "article-71849601",
    "article-71849851",
-   "article-71850014",
-   "article-71849973",
-   "article-71849564"
+   "article-71850014"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/donald-trump-wont-veto-us-chip-export-control-bill-report-12510449#publisher=newsstand",
@@ -2670,6 +2670,7 @@
    "https://www.hindustantimes.com/india-news/supreme-court-reaches-full-strength-of-38-as-justices-ak-mishra-and-km-nataraj-take-oath-101797920670200.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/rahul-rebuffs-akhileshs-advice-for-restraint-on-using-traitor-tag/articleshow/137027306.cms",
    "https://timesofindia.indiatimes.com/world/us/an-everglades-python-hunter-thought-he-had-spotted-a-fallen-tree-lying-across-a-levee-road-but-it-was-a-17-foot-3-inch-burmese-python-weighing-nearly-200-pounds-the-biggest-he-has-ever-caught/articleshow/136975792.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-want-every-part-of-a-task-to-be-perfect-may-put-off-starting-it-when-they-value-immediate-rewards-a-new-mathematical-model-explains-why-perfectionism-can-have-opposite-effects/articleshow/137006992.cms",
    "https://timesofindia.indiatimes.com/world/us/a-white-deer-roamed-the-suburbs-of-milwaukee-for-about-three-years-and-became-a-familiar-sight-to-residents-when-she-was-struck-by-a-car-the-community-gathered-to-bury-her-and-began-planning-a-memorial/articleshow/136983222.cms",
@@ -2968,8 +2969,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/arrested-handcuffed-but-no-ban-or-fine-how-brydon-carse-escaped-harsher-punishment-over-nightclub-incident/articleshow/136986269.cms",
    "https://timesofindia.indiatimes.com/india/persistent-series-of-heinous-acts-of-aggression-india-condemns-pakistan-airstrikes-on-afghan-territory/articleshow/136987924.cms",
    "https://timesofindia.indiatimes.com/world/us/a-georgia-mother-of-two-stopped-at-a-gas-station-for-a-slushie-in-january-and-got-talking-to-a-pregnant-cashier-who-planned-to-leave-her-baby-at-the-hospital-this-month-a-judge-made-the-boy-her-adopted-son/articleshow/136947548.cms",
-   "https://timesofindia.indiatimes.com/world/us/threats-up-there-why-nasa-wants-military-guards-for-astronauts-in-space/articleshow/136988038.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-california-woman-says-she-left-two-companion-peafowl-in-another-womans-care-in-2025-a-court-ordered-their-return-or-payment-of-2000-but-she-wanted-the-birds-alone-and-judges-have-now-revived-her-lawsuit/articleshow/136986296.cms"
+   "https://timesofindia.indiatimes.com/world/us/threats-up-there-why-nasa-wants-military-guards-for-astronauts-in-space/articleshow/136988038.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-india-detects-cyber-incident-suspends-online-fund-transfers-and-beneficiary-additions/articleshow/137019366.cms",
@@ -7739,6 +7739,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 5
+  "https://www.hollywoodreporterindia.com/feed/": 6,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
