@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798132772",
    "https://www.aljazeera.com/?t=1798128994",
    "https://www.aljazeera.com/?t=1798133009",
    "https://www.aljazeera.com/?t=1798121482",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797826064",
    "https://www.aljazeera.com/?t=1797828274",
    "https://www.aljazeera.com/?t=1797821155",
-   "https://www.aljazeera.com/?t=1797821465",
-   "https://www.aljazeera.com/?t=1797822551"
+   "https://www.aljazeera.com/?t=1797821465"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169073",
@@ -1462,6 +1462,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "e39f2746-ffc6-11f1-b7ed-176af685bf1e",
    "f6bd6802-ffbb-11f1-9af5-7b88fee4e8ea",
    "023d8274-ffbd-11f1-a9c8-d5a64744b35b",
    "bcd29a32-ffba-11f1-981b-276f6df0008d",
@@ -1760,10 +1761,12 @@
    "f403e232-fa05-11f1-89a2-73f98cf89b5a",
    "efd0fd84-fa01-11f1-9958-29a18d8b86b2",
    "58cf5438-fa03-11f1-8c39-8b33fc33b41f",
-   "bc150262-fa04-11f1-889c-8f19f802f070",
-   "1bf343c0-f964-11f1-9546-ad3ad10d8865"
+   "bc150262-fa04-11f1-889c-8f19f802f070"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71852887",
+   "article-71854378",
+   "article-71854324",
    "article-71854359",
    "article-71854028",
    "article-71852733",
@@ -2060,10 +2063,7 @@
    "article-71849404",
    "article-71849951",
    "article-71849295",
-   "article-71849675",
-   "article-71849333",
-   "article-71849705",
-   "article-71849831"
+   "article-71849675"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/manipurs-displaced-families-to-see-another-muted-christmas-in-relief-camps-12510360#publisher=newsstand",
@@ -2670,6 +2670,10 @@
    "https://www.hindustantimes.com/india-news/supreme-court-reaches-full-strength-of-38-as-justices-ak-mishra-and-km-nataraj-take-oath-101797920670200.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/uk/a-kent-tenant-paid-650-a-month-for-a-room-and-faced-pressure-from-his-landlord-to-stop-his-girlfriend-visiting-a-tribunal-found-the-shared-house-lacked-a-licence-and-ordered-the-landlord-to-repay-2900/articleshow/136975367.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/he-turned-earnings-from-his-homestay-into-school-supplies-for-children-living-inside-a-tiger-reserve-karnatakas-rahul-bavaji-has-supported-nearly-300-tribal-students-every-year/articleshow/136986144.cms",
+   "https://timesofindia.indiatimes.com/life-style/home-garden/how-to-grow-a-vertical-vegetable-garden-on-a-small-balcony-10-plants-that-need-very-little-floor-space-and-can-be-grown-in-december-january-/articleshow/136970899.cms",
+   "https://timesofindia.indiatimes.com/world/uk/in-1914-princess-marys-royal-appeal-raised-nearly-200000-the-money-was-used-to-send-2-5-million-christmas-gift-boxes-to-british-soldiers-during-world-war-i-containing-everything-from-tobacco-and-cigarettes-to-sweets-and-chocolates/articleshow/137017928.cms",
    "https://timesofindia.indiatimes.com/india/cabinet-clears-railways-act-changes-to-pave-way-for-bullet-train-operations/articleshow/137024381.cms",
    "https://timesofindia.indiatimes.com/world/us/a-florida-man-and-his-wife-received-more-than-1-17-million-from-the-sale-of-their-home-but-he-challenged-the-357433-awarded-to-his-creditors-appeals-judges-have-now-dismissed-his-case-because-he-accepted-the-money/articleshow/137021698.cms",
    "https://timesofindia.indiatimes.com/world/us/a-venomous-yellow-bellied-sea-snake-washed-up-on-a-california-beach-as-el-nino-brings-rare-marine-life-north-experts-warn-more-could-appear-along-southern-california-coast/articleshow/137023395.cms",
@@ -2965,11 +2969,7 @@
    "https://timesofindia.indiatimes.com/city/mumbai/mumbais-ev-charging-boom-hides-highway-gap-with-84-operational-wayside-amenities-against-52718-public-stations-73-of-chargers-below-30-kw-and-rs-2000-crore-pm-e-drive-push-yet-to-prove-itself/articleshow/136985739.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/dont-want-to-be-seen-as-someone-who-just-played-leagues-says-marco-jansen-weeks-after-ipl-retirement/articleshow/136981414.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/back-as-nvidia-ceo-jensen-huang-reveals-who-will-run-the-company-if-he-suddenly-cant-says-in-the-event-im-hit-by-a-bus-and-recently-it-felt-like-i-was-there-/articleshow/136981125.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/the-year-powerful-leaders-fell-countries-ending-2026-with-different-leaders-than-they-started-with/articleshow/136978838.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/weve-had-enough-andre-agassi-and-steffi-graf-on-why-they-never-wanted-their-children-to-experience-the-life-they-had/articleshow/136961775.cms",
-   "https://timesofindia.indiatimes.com/city/kolkata/watch-bjp-workers-perform-shuddhikaran-with-gangajal-of-route-taken-by-rahul-gandhi-to-bengal-mine-blast-site/articleshow/136981402.cms",
-   "https://timesofindia.indiatimes.com/india/2026-in-aviation-from-ajit-pawars-plane-crash-to-flydubai-hijack-bid-the-year-that-rattled-flyers/articleshow/136947782.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/kheti-kar-raha-hoon-arshdeep-singh-vaibhav-sooryavanshis-replies-leave-axar-amused-watch/articleshow/136983603.cms"
+   "https://timesofindia.indiatimes.com/world/rest-of-world/the-year-powerful-leaders-fell-countries-ending-2026-with-different-leaders-than-they-started-with/articleshow/136978838.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/money/anthropic-stock-has-more-than-doubled-since-its-nov-25-low-and-briefly-passed-spacex-if-you-own-a-nasdaq-fund-youre-along-for-the-ride/articleshow/137022086.cms",
@@ -6357,6 +6357,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/former-solicitor-general-mohan-parasaran-passes-away-after-cardiac-arrest-126122400690_1.html",
+   "https://www.business-standard.com/india-news/all-10-accused-arrested-in-wb-mine-blast-hc-tells-govt-to-retain-records-126122500009_1.html",
    "https://www.business-standard.com/opinion/columns/chatroom-drawback-on-exports-refunds-on-defective-imports-and-aros-126122401469_1.html",
    "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
    "https://www.business-standard.com/economy/news/india-s-6-6-trn-trade-gateway-turning-deals-into-domestic-resilience-126122401464_1.html",
@@ -6654,11 +6656,10 @@
    "https://www.business-standard.com/india-news/delhi-bus-accident-dtc-probe-says-driver-responsible-brakes-were-working-126122300512_1.html",
    "https://www.business-standard.com/companies/news/icici-bank-faces-17-16-crore-gst-demand-from-west-bengal-tax-authorities-126122300576_1.html",
    "https://www.business-standard.com/india-news/pil-in-sc-seeks-cbi-probe-into-west-bengal-s-chinakuri-mine-blast-deaths-126122300545_1.html",
-   "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html",
-   "https://www.business-standard.com/finance/personal-finance/up-s-cm-kamal-yojana-for-women-terms-set-for-second-rs-10-000-instalment-126122300538_1.html",
-   "https://www.business-standard.com/india-news/india-imposes-5-year-anti-dumping-duty-on-chinese-refrigerant-imports-126122300537_1.html"
+   "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053520",
    "https://www.dawn.com/news/2053508",
    "https://www.dawn.com/news/2053501",
    "https://www.dawn.com/news/2053500",
@@ -7731,7 +7732,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 1
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
