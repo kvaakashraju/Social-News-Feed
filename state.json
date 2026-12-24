@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797364456",
    "https://www.aljazeera.com/?t=1798131324",
    "https://www.aljazeera.com/?t=1798132772",
    "https://www.aljazeera.com/?t=1798128994",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797832868",
    "https://www.aljazeera.com/?t=1797831378",
    "https://www.aljazeera.com/?t=1797826064",
-   "https://www.aljazeera.com/?t=1797828274",
-   "https://www.aljazeera.com/?t=1797821155"
+   "https://www.aljazeera.com/?t=1797828274"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#2",
@@ -1764,6 +1764,9 @@
    "bc150262-fa04-11f1-889c-8f19f802f070"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853601",
+   "article-71853133",
+   "article-71853689",
    "article-71854258",
    "article-71853919",
    "article-71852477",
@@ -2060,10 +2063,7 @@
    "article-71849999",
    "article-71850027",
    "article-71848807",
-   "article-71849217",
-   "article-71849550",
-   "article-71849002",
-   "article-71849404"
+   "article-71849217"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/manipurs-displaced-families-to-see-another-muted-christmas-in-relief-camps-12510360#publisher=newsstand",
@@ -2972,6 +2972,8 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/back-as-nvidia-ceo-jensen-huang-reveals-who-will-run-the-company-if-he-suddenly-cant-says-in-the-event-im-hit-by-a-bus-and-recently-it-felt-like-i-was-there-/articleshow/136981125.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/ai/ai-insights/india-inc-finds-human-judgement-precious-as-ai-seeps-in/articleshow/137026257.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/govt-plans-to-shorten-pilot-notice-period/articleshow/137026071.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasinas-bangladesh-return-fraught-with-danger-rahman-govt-unlikely-to-issue-travel-papers-to-awami-leaders/articleshow/137025462.cms",
    "https://economictimes.indiatimes.com/news/defence/bangladesh-inks-20-j10ce-jet-deal-with-china-dhaka-to-spend-more-than-2-3-bn-to-acquire-fighters/articleshow/137025686.cms",
    "https://economictimes.indiatimes.com/world/money/anthropic-stock-has-more-than-doubled-since-its-nov-25-low-and-briefly-passed-spacex-if-you-own-a-nasdaq-fund-youre-along-for-the-ride/articleshow/137022086.cms",
@@ -3269,9 +3271,7 @@
    "https://economictimes.indiatimes.com/news/economy/finance/centre-collected-rs-3-33-lakh-crore-in-excise-on-fuel-in-fy26/articleshow/136948739.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-below-money-above-mumbai-plans-a-global-financial-hub-over-bkcs-underground-station/articleshow/136947918.cms",
    "https://economictimes.indiatimes.com/news/india/india-faces-above-normal-temperatures-as-el-nino-lingers-into-2027-wmo/articleshow/136948051.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-announce-q3-results-on-this-date-should-you-buy-the-stock-after-a-13-drop-in-2026/articleshow/136942097.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/can-my-son-living-abroad-with-pr-extend-his-ppf-account-for-another-5-years/articleshow/136948329.cms",
-   "https://economictimes.indiatimes.com/wealth/save/2027-long-weekends-for-central-government-employees-good-friday-mahavir-jayanti-pongal-and-other-long-holiday-opportunities-in-2027-for-central-government-employees/articleshow/136947023.cms"
+   "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-announce-q3-results-on-this-date-should-you-buy-the-stock-after-a-13-drop-in-2026/articleshow/136942097.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6357,6 +6357,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/large-real-estate-projects-may-soon-transform-kolkata-s-city-skyline-126122500021_1.html",
    "https://www.business-standard.com/industry/news/gwalior-telecom-hub-to-create-20-000-jobs-attract-5-000-crore-investment-126122500016_1.html",
    "https://www.business-standard.com/companies/news/former-bureaucrat-seeks-details-of-ril-s-16-371-cr-settlement-with-centre-126122500014_1.html",
    "https://www.business-standard.com/technology/tech-news/technology-2026-ai-breakthroughs-humanoid-robots-space-milestones-126122401319_1.html",
@@ -6655,8 +6656,7 @@
    "https://www.business-standard.com/india-news/around-10-700-cr-returned-to-over-4-8-million-sahara-depositors-govt-126122300531_1.html",
    "https://www.business-standard.com/budget/news/budget-2027-assocham-pitches-tax-customs-reforms-relief-for-msmes-126122300590_1.html",
    "https://www.business-standard.com/politics/jpc-examining-bill-to-remove-jailed-pm-cms-more-time-to-submit-report-126122300526_1.html",
-   "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html",
-   "https://www.business-standard.com/india-news/delhi-bus-accident-dtc-probe-says-driver-responsible-brakes-were-working-126122300512_1.html"
+   "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053525",
@@ -7734,6 +7734,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
