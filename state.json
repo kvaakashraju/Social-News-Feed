@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798109072",
+   "https://www.aljazeera.com/?t=1798098742",
+   "https://www.aljazeera.com/?t=1798105068",
    "https://www.aljazeera.com/?t=1798121836",
    "https://www.aljazeera.com/?t=1798113644",
    "https://www.aljazeera.com/?t=1798115126",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797809047",
    "https://www.aljazeera.com/?t=1797664110",
    "https://www.aljazeera.com/?t=1797808139",
-   "https://www.aljazeera.com/?t=1797808379",
-   "https://www.aljazeera.com/?t=1797809262",
-   "https://www.aljazeera.com/?t=1797804612",
-   "https://www.aljazeera.com/?t=1797797416"
+   "https://www.aljazeera.com/?t=1797808379"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw0779pndgngo#0",
@@ -1761,6 +1761,7 @@
    "8759cd28-f9c3-11f1-92dc-c53437a50f06"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853351",
    "article-71853606",
    "article-71852995",
    "article-71852102",
@@ -2059,8 +2060,7 @@
    "article-71849000",
    "article-71848699",
    "article-71849052",
-   "article-71849197",
-   "article-71849099"
+   "article-71849197"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/2-indian-sailors-missing-after-projectile-strike-on-tanker-in-gulf-of-oman-12509292#publisher=newsstand",
@@ -2365,6 +2365,7 @@
    "https://www.ndtv.com/business-news/health-insurance-companies-want-your-premiums-but-will-they-pay-when-you-need-them-12497650#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/amit-shah-attacks-congress-over-2g-scam-targets-rahul-gandhi-on-women-s-reservation-101798123158280.html",
    "https://www.hindustantimes.com/india-news/akhilesh-yadav-cryptic-reply-to-rahul-gandhi-s-traitor-remark-no-villain-greater-than-circumstances-101798122380672.html",
    "https://www.hindustantimes.com/india-news/delhi-court-dismisses-plea-seeking-fir-against-assam-cm-himanta-sarma-over-alleged-hate-speech-101798118007816.html",
    "https://www.hindustantimes.com/india-news/total-opacity-arbitrariness-delhi-hc-judge-girish-kathpalia-slams-collegium-system-101798120395142.html",
@@ -2663,8 +2664,7 @@
    "https://www.hindustantimes.com/india-news/digi-yatra-international-trial-ends-dec-31-phased-rollout-proposed-in-2027-govt-101797918750487.html",
    "https://www.hindustantimes.com/india-news/regulate-sabarimala-pilgrimage-now-instead-of-accounting-for-loss-of-lives-later-kerala-hc-101797918492699.html",
    "https://www.hindustantimes.com/india-news/goa-plans-7-258-crore-hospitality-investments-5-337-new-hotel-rooms-by-203031-101797917083798.html",
-   "https://www.hindustantimes.com/india-news/bmc-debris-portal-gets-lukewarm-response-as-deadline-nears-only-19-of-mumbai-s-construction-sites-register-101797916522101.html",
-   "https://www.hindustantimes.com/india-news/house-panel-asks-mea-to-set-up-formal-inter-ministerial-mechanism-on-technology-diplomacy-101797917010259.html"
+   "https://www.hindustantimes.com/india-news/bmc-debris-portal-gets-lukewarm-response-as-deadline-nears-only-19-of-mumbai-s-construction-sites-register-101797916522101.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/world/rest-of-world/peru-mudslides-kill-61-leave-60-missing-as-heavy-rains-trigger-emergency-rescue-operations-under-way/articleshow/137019218.cms",
@@ -7078,6 +7078,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/psl-owners-warned-against-comparing-their-league-with-ipl-as-mushtaq-ahmed-highlights-indian-cricket-101798120428456.html",
    "https://www.hindustantimes.com/cricket/sameer-rizvis-82-ball-159-helps-up-beat-assam-101798121664621.html",
    "https://www.hindustantimes.com/cricket/how-tennis-ball-cricket-paved-the-way-for-maharashtra-pacer-vivek-shelars-ipl-contract-101798118141735.html",
    "https://www.hindustantimes.com/cricket/australias-injury-crisis-deepens-as-matt-renshaw-ruled-out-of-boxing-day-test-sam-konstas-drafted-into-squad-101798113633939.html",
