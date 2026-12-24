@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798035857",
    "https://www.aljazeera.com/?t=1798068868",
    "https://www.aljazeera.com/?t=1798058457",
    "https://www.aljazeera.com/?t=1798072703",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797764503",
    "https://www.aljazeera.com/?t=1797761533",
    "https://www.aljazeera.com/?t=1797766039",
-   "https://www.aljazeera.com/?t=1797769453",
-   "https://www.aljazeera.com/?t=1797759130"
+   "https://www.aljazeera.com/?t=1797769453"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#0",
@@ -1751,6 +1751,8 @@
    "2768429c-f972-11f1-967a-3950e99fdea8"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71851341",
+   "article-71850279",
    "article-71849448",
    "article-71851281",
    "article-71851284",
@@ -2048,9 +2050,7 @@
    "article-71846358",
    "article-71846112",
    "article-71845886",
-   "article-71846230",
-   "article-71846351",
-   "article-71844705"
+   "article-71846230"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/balaji-telefilms-shooting-accused-arrested-for-firing-outside-ekta-kapoors-office-injured-in-encounter-12506539#publisher=newsstand",
@@ -2355,6 +2355,19 @@
    "https://www.ndtv.com/india-news/gurugram-fire-ild-grand-tower-after-gurugram-fire-neighbours-claim-safety-lapses-and-a-costly-delay-12495713#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/nimhans-a-bengaluru-state-of-mind-101798054495143.html",
+   "https://www.hindustantimes.com/india-news/sc-gives-up-police-one-week-to-find-child-missing-since-2024-101798054315562.html",
+   "https://www.hindustantimes.com/india-news/banking-bill-to-be-referred-to-house-panel-for-review-rijiju-101798053354393.html",
+   "https://www.hindustantimes.com/india-news/rlys-planning-to-launch-18-high-speed-trains-vaishnaw-tells-parl-101798053294830.html",
+   "https://www.hindustantimes.com/india-news/parl-panel-pulls-up-centre-over-air-pollution-safeguards-reiterates-demand-for-gst-cut-on-air-purifiers-101798053235562.html",
+   "https://www.hindustantimes.com/india-news/150-exam-leaks-in-12-yrs-khera-slams-govt-in-rs-101798053175010.html",
+   "https://www.hindustantimes.com/india-news/govtrejects-pac-suggestion-on-highway-toll-refunds-101798053054769.html",
+   "https://www.hindustantimes.com/india-news/normalcy-back-in-both-houses-oppn-shifts-stir-to-makar-dwar-101798052934770.html",
+   "https://www.hindustantimes.com/india-news/tamil-nadu-junked-12k-forest-rights-claims-in-5-yrs-centre-to-parl-101798052874944.html",
+   "https://www.hindustantimes.com/india-news/parl-sittings-may-wrap-up-early-on-christmas-eve-101798052815014.html",
+   "https://www.hindustantimes.com/india-news/tushar-khokhariya-accused-in-ekta-kapoor-balaji-telefilms-firing-case-injured-after-encounter-during-bid-to-flee-in-mumbai-101798078517725.html",
+   "https://www.hindustantimes.com/india-news/no-central-data-on-cases-pending-before-juvenile-justice-boards-govt-tells-rajya-sabha-101798077478588.html",
+   "https://www.hindustantimes.com/cities/lucknow-news/trade-pacts-will-benefit-farmers-modi-at-up-rally-101798056652622.html",
    "https://www.hindustantimes.com/india-news/gurugram-fire-water-lines-for-fire-extinguishing-system-in-ild-grand-society-sector-37-were-diverted-to-taps-overhead-tanks-101798076992560.html",
    "https://www.hindustantimes.com/india-news/four-of-delhi-family-returning-from-shimla-killed-in-ambala-pileup-101798050002729.html",
    "https://www.hindustantimes.com/india-news/delhi-fog-alert-imd-delhi-igi-airport-issues-advisory-airlines-warn-passengers-flight-ops-indigo-air-india-status-101798073944444.html",
@@ -2641,20 +2654,7 @@
    "https://www.hindustantimes.com/india-news/it-rammed-into-everything-in-its-way-eyewitnesses-recount-dtc-bus-crash-in-delhi-sangam-vihar-101797849085054.html",
    "https://www.hindustantimes.com/india-news/diljit-dosanjhs-shoutout-to-bjp-led-bengal-govt-after-successful-kolkata-concert-101797845444632.html",
    "https://www.hindustantimes.com/india-news/hc-expresses-concern-over-continued-disconnection-of-water-electricity-to-race-course-masjid-101797848956749.html",
-   "https://www.hindustantimes.com/india-news/2-skeletons-believed-to-be-3-000-years-old-unearthed-in-tamil-nadus-tenkasi-in-milestone-discovery-101797844817125.html",
-   "https://www.hindustantimes.com/india-news/interstate-cyber-fraud-using-apk-files-disguised-as-wedding-invites-busted-in-gujarat-101797848260536.html",
-   "https://www.hindustantimes.com/india-news/bank-of-maharashtra-cyber-fraud-6-detained-15-crore-frozen-101797848237005.html",
-   "https://www.hindustantimes.com/india-news/avalanche-strikes-sonamargs-sarbal-area-jammu-and-kashmir-amid-heavy-snowfall-video-101797844428863.html",
-   "https://www.hindustantimes.com/india-news/world-treats-india-differently-eam-jaishankar-on-pm-modis-4-nation-tour-trade-deals-101797846217318.html",
-   "https://www.hindustantimes.com/india-news/making-sule-state-s-first-woman-cm-is-partys-top-priority-says-ncp-sp-mp-targets-congress-maharashtra-101797844115219.html",
-   "https://www.hindustantimes.com/india-news/tn-govt-allows-mlas-to-draw-up-to-rs-2-lakh-per-month-from-constituency-fund-for-office-expenses-101797847175871.html",
-   "https://www.hindustantimes.com/india-news/80km-power-lines-to-go-underground-in-desert-national-park-to-protect-great-indian-bustards-101797846976843.html",
-   "https://www.hindustantimes.com/india-news/highlevel-committee-assessing-maharashtra-drought-situation-sitharaman-in-parliament-101797846136712.html",
-   "https://www.hindustantimes.com/india-news/justice-ashwani-kumar-mishra-asg-k-m-nataraj-to-take-oath-as-sc-judges-on-tuesday-101797845693361.html",
-   "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-families-clash-with-police-allege-mistreatment-as-rescue-enters-ninth-day-101797834914106.html",
-   "https://www.hindustantimes.com/india-news/raghav-chadha-raises-issue-of-subscription-traps-on-digital-platforms-in-parliament-101797844996714.html",
-   "https://www.hindustantimes.com/india-news/cjp-to-join-ongoing-stir-against-proposed-vadhvan-port-in-palghar-101797832971834.html",
-   "https://www.hindustantimes.com/india-news/spicejet-employees-protest-at-gurugram-headquarters-over-salary-delays-pf-dues-and-job-security-fears-101797843519367.html"
+   "https://www.hindustantimes.com/india-news/2-skeletons-believed-to-be-3-000-years-old-unearthed-in-tamil-nadus-tenkasi-in-milestone-discovery-101797844817125.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/city/noida/noida-workers-unrest-hc-gives-all-7-jailed-activists-bail/articleshow/136995276.cms",
@@ -6344,6 +6344,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/aviation/trump-hails-air-india-for-boeing-buy-as-mumbai-ny-route-gets-new-aircraft-126122400075_1.html",
+   "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html",
+   "https://www.business-standard.com/world-news/trump-hails-russia-ukraine-christmas-truce-till-dec-26-as-longest-pause-126122400072_1.html",
    "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
    "https://www.business-standard.com/markets/news/itc-exide-industries-hul-jatin-gedia-sees-upside-in-these-3-stocks-126122400082_1.html",
    "https://www.business-standard.com/world-news/chemical-plant-explosion-in-china-leaves-five-missing-two-reported-dead-126122400073_1.html",
@@ -6640,10 +6643,7 @@
    "https://www.business-standard.com/finance/personal-finance/epf-account-errors-correct-these-7-details-online-without-visiting-epfo-126122200602_1.html",
    "https://www.business-standard.com/world-news/jensen-huang-apologizes-to-nvidia-staff-over-personal-failings-in-note-126122200062_1.html",
    "https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html",
-   "https://www.business-standard.com/finance/personal-finance/actress-bhumi-pednekar-buys-5-cr-apartment-in-dlf-s-the-westpark-in-mumbai-126122200575_1.html",
-   "https://www.business-standard.com/industry/news/hiring-trends-2026-india-ai-manufacturing-services-sector-jobs-126122200540_1.html",
-   "https://www.business-standard.com/technology/artificial-intelligence/anthropic-expects-self-improving-ai-to-emerge-by-mid-2027-raising-concerns-126122200365_1.html",
-   "https://www.business-standard.com/markets/news/tonbo-imaging-surges-12-zooms-176-against-issue-price-in-two-months-126122200338_1.html"
+   "https://www.business-standard.com/finance/personal-finance/actress-bhumi-pednekar-buys-5-cr-apartment-in-dlf-s-the-westpark-in-mumbai-126122200575_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053412",
@@ -6906,6 +6906,9 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-court-jails-man-for-rest-of-his-life-for-kidnapping-sexually-assaulting-a-minor-101798078623024.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-assembly-passes-five-bills-tightens-public-safety-jail-rules-101798050603696.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-pulls-up-wcd-director-over-delay-in-observation-home-construction-101798050591332.html",
    "https://www.hindustantimes.com/cities/delhi-news/hc-mattoo-convict-s-letter-in-poor-taste-101798050037416.html",
    "https://www.hindustantimes.com/cities/delhi-news/parliament-panel-pulls-up-centre-over-failing-to-address-pollution-health-risks-in-delhincr-101798050027058.html",
    "https://www.hindustantimes.com/cities/delhi-news/three-minors-on-a-drive-kill-23-year-old-man-in-delhi-road-rage-2-apprehended-101798050016763.html",
@@ -7121,6 +7124,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-twitter-reviews-shah-rukh-khans-action-film-declared-a-blockbuster-fans-applaud-suhana-khan-abhisehk-bachchan-and-anil-kapoors-standout-performances/articleshow/137000586.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-movie-review-release-live-update-shah-rukh-khan-deepika-padukone-abhishek-bachchan-suhana_khan-king-review-and-box-office-collection/liveblog/137000354.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/abhinav-sundar-nayak-breaks-silence-on-mollywood-times-conspiracy-theories-i-hesitate-to-even-upload-a-picture-with-anyone/articleshow/137000429.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/love-bite-box-office-collection-day-6-vs-train-santhanams-film-earns-rs-1-85-cr-net-vijay-sethupathi-and-mysskins-train-stands-at-rs-12-59-cr-worldwide/articleshow/137000033.cms",
@@ -7551,7 +7555,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 27,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.hollywoodreporterindia.com/feed/": 28,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
