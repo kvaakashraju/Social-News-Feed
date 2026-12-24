@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798121707",
+   "https://www.aljazeera.com/?t=1798126975",
    "https://www.aljazeera.com/?t=1798122492",
    "https://www.aljazeera.com/?t=1798109072",
    "https://www.aljazeera.com/?t=1798098742",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797808672",
    "https://www.aljazeera.com/?t=1797813490",
    "https://www.aljazeera.com/?t=1797814058",
-   "https://www.aljazeera.com/?t=1797809047",
-   "https://www.aljazeera.com/?t=1797664110",
-   "https://www.aljazeera.com/?t=1797808139"
+   "https://www.aljazeera.com/?t=1797809047"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169070",
@@ -1761,6 +1761,7 @@
    "2583c96e-f9f0-11f1-a016-07800a2daf3c"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853571",
    "article-71853575",
    "article-71853577",
    "article-71853848",
@@ -2059,8 +2060,7 @@
    "article-71849092",
    "article-71849499",
    "article-71849182",
-   "article-71849607",
-   "article-71849401"
+   "article-71849607"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/centre-floats-draft-paper-outlining-new-online-harms-seeks-public-feedback-12509775#publisher=newsstand",
@@ -2667,6 +2667,8 @@
    "https://www.hindustantimes.com/india-news/goa-plans-7-258-crore-hospitality-investments-5-337-new-hotel-rooms-by-203031-101797917083798.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ind-vs-sl-2nd-t20i-why-is-ishan-kishan-not-keeping-wickets-in-the-second-innings/articleshow/137021295.cms",
+   "https://timesofindia.indiatimes.com/sports/international-sports/quite-a-burden-andre-agassi-on-the-pressure-of-being-americas-next-tennis-hope-before-his-wimbledon-breakthrough/articleshow/136995089.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/israel-after-netanyahu-a-new-prime-minister-and-what-it-means-for-the-middle-east/articleshow/136627078.cms",
    "https://timesofindia.indiatimes.com/india/lakshadweep-administration-counters-priyanka-gandhis-blockade-claim-what-the-row-is-all-about/articleshow/137019339.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/6-years-after-jeff-bezos-started-a-nursery-chain-in-to-provide-montessori-education-in-deprived-areas-saying-it-would-operate-on-the-principle-that-child-will-be-the-customer-bezos-is-going-to-parents-again/articleshow/137017851.cms",
@@ -2964,9 +2966,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/bank-of-america-ceo-brian-moynihan-has-a-200-million-reason-to-agree-with-jpmorgan-ceo-jamie-dimon-who-compared-ai-companies-like-openai-and-anthropic-to-arsonists/articleshow/136982319.cms",
    "https://timesofindia.indiatimes.com/city/chennai/chennai-parents-paid-rs-1-lakh-each-as-caution-deposits-for-a-two-year-engineering-entrance-course-fiitjee-stopped-coaching-in-the-final-phase-consumer-commission-directs-rs-92-lakh-refunds-with-12-interest/articleshow/136973913.cms",
    "https://timesofindia.indiatimes.com/india/promoting-made-in-india-worldwide-pm-modi-hits-back-at-oppn-over-trump-carpet-row/articleshow/136980968.cms",
-   "https://timesofindia.indiatimes.com/city/kolkata/2-pregnant-widows-head-back-home-with-coffins/articleshow/136960871.cms",
-   "https://timesofindia.indiatimes.com/city/hyderabad/pollution-knows-no-borders-t-bears-south-indias-highest-cross-border-burden/articleshow/136961669.cms",
-   "https://timesofindia.indiatimes.com/india/modi-govt-absorbed-west-asia-war-impact-shielded-farmers-sitharaman-on-fertiliser-subsidy/articleshow/136982159.cms"
+   "https://timesofindia.indiatimes.com/city/kolkata/2-pregnant-widows-head-back-home-with-coffins/articleshow/136960871.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/oracles-300-billion-openai-deal-sent-its-stock-to-a-record-since-then-its-lost-two-thirds-heres-why-michael-burry-is-worried-as-co-ceo-reportedly-says-500-people-could-run-its-cloud-business-it-has-141000-employees/articleshow/137014458.cms",
@@ -4194,6 +4194,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71854082",
    "article-71853968",
    "article-71854046",
    "article-71853896",
@@ -4492,8 +4493,7 @@
    "article-71834581",
    "article-71834570",
    "article-71834468",
-   "article-71834440",
-   "article-71834438"
+   "article-71834440"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6354,6 +6354,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/news/shanti-act-comes-into-force-private-entry-awaits-notification-of-rules-126122401336_1.html",
+   "https://www.business-standard.com/india-news/retiring-justice-kathpalia-flags-opacity-arbitrariness-in-collegium-system-126122401063_1.html",
    "https://www.business-standard.com/india-news/centre-okays-10-287-cr-hyderabad-vijayawada-highway-project-under-ppp-mode-126122401306_1.html",
    "https://www.business-standard.com/companies/news/swan-defence-bags-750-crore-order-to-build-four-ships-for-wilson-asa-126122401285_1.html",
    "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html",
@@ -6651,11 +6653,11 @@
    "https://www.business-standard.com/external-affairs-defence-security/news/india-china-ties-gain-momentum-in-2026-but-mistrust-and-trade-gap-linger-126122300269_1.html",
    "https://www.business-standard.com/markets/news/honasa-consumer-surges-over-129-in-2026-why-elara-still-sees-more-upside-126122300349_1.html",
    "https://www.business-standard.com/india-news/ongc-to-appeal-against-7-60-crore-gst-demand-from-tamil-nadu-for-fy23-126122300338_1.html",
-   "https://www.business-standard.com/education/news/cgbse-revises-class-12th-board-exam-2027-timetable-to-avoid-jee-main-clash-nc-126122300332_1.html",
-   "https://www.business-standard.com/markets/news/force-motors-zooms-35-in-one-month-stock-hits-new-high-in-tepid-market-126122300318_1.html",
-   "https://www.business-standard.com/world-news/japan-takes-beer-brewing-to-space-with-experiment-aboard-the-iss-126122300323_1.html"
+   "https://www.business-standard.com/education/news/cgbse-revises-class-12th-board-exam-2027-timetable-to-avoid-jee-main-clash-nc-126122300332_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053501",
+   "https://www.dawn.com/news/2053500",
    "https://www.dawn.com/news/2053493",
    "https://www.dawn.com/news/2052145",
    "https://www.dawn.com/news/2053499",
@@ -7720,6 +7722,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
  }
 }
