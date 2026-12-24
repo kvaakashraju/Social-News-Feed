@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798075093",
    "https://www.aljazeera.com/?t=1798066431",
    "https://www.aljazeera.com/?t=1798083728",
    "https://www.aljazeera.com/?t=1798082561",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797773491",
    "https://www.aljazeera.com/?t=1797710840",
    "https://www.aljazeera.com/?t=1797746576",
-   "https://www.aljazeera.com/?t=1797765817",
-   "https://www.aljazeera.com/?t=1797764503"
+   "https://www.aljazeera.com/?t=1797765817"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo#0",
@@ -1751,6 +1751,9 @@
    "385892ae-f8ba-11f1-8ac8-1d6c60436cea"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71849502",
+   "article-71851509",
+   "article-71849191",
    "article-71849413",
    "article-71848864",
    "article-71850317",
@@ -2047,10 +2050,7 @@
    "article-71846579",
    "article-71846134",
    "article-71845936",
-   "article-71846584",
-   "article-71846383",
-   "article-71846421",
-   "article-71845717"
+   "article-71846584"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/no-holiday-but-parliament-to-adjourn-early-today-on-christmas-eve-12503659#publisher=newsstand",
@@ -2355,6 +2355,10 @@
    "https://www.ndtv.com/india-news/surat-man-35-missing-in-russia-for-2-months-family-seeks-centres-help-12496345#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/supreme-court-lifts-curbs-on-ethanol-allocation-directs-omcs-to-follow-equitable-distribution-formula-101798086920660.html",
+   "https://www.hindustantimes.com/india-news/garbage-mess-persists-outside-delhi-aiims-despite-ngt-orders-dpcc-flags-mcd-violations-101798085991982.html",
+   "https://www.hindustantimes.com/india-news/pm-surya-ghar-scheme-covers-7-5-million-households-targets-10-million-by-marchend-101798086602500.html",
+   "https://www.hindustantimes.com/india-news/mumbaiahmedabad-bullet-train-project-completes-378-km-of-viaduct-work-19-bridges-and-4-tunnels-ready-101798085446607.html",
    "https://www.hindustantimes.com/india-news/50-students-injured-as-bus-overturns-falls-into-gorge-after-a-bat-attacks-driver-in-andhra-pradesh-s-annamayya-101798085149757.html",
    "https://www.hindustantimes.com/india-news/get-lump-sum-amount-from-centre-for-poor-prisoners-bail-kerala-hc-to-state-101798085805567.html",
    "https://www.hindustantimes.com/india-news/woman-trampled-to-death-by-elephant-in-jharkhands-garhwa-district-101798084919689.html",
@@ -2650,13 +2654,14 @@
    "https://www.hindustantimes.com/india-news/amit-shah-chairs-security-review-meeting-with-top-officials-amid-fresh-india-pak-border-tensions-101797858259456.html",
    "https://www.hindustantimes.com/india-news/new-parliament-building-cost-1-275-crore-against-original-estimate-of-971-crore-centre-tells-rajya-sabha-101797856303164.html",
    "https://www.hindustantimes.com/india-news/centre-clears-appointment-of-justice-ashwani-mishra-asg-km-nataraj-as-supreme-court-judges-101797856850144.html",
-   "https://www.hindustantimes.com/india-news/dtc-crash-puts-spotlight-on-delhis-deadly-bus-accidents-101797854141157.html",
-   "https://www.hindustantimes.com/india-news/karnataka-assembly-passes-bill-to-protect-state-flag-emblem-101797855798540.html",
-   "https://www.hindustantimes.com/india-news/abhishek-banerjee-sent-back-2-state-assigned-psos-bengal-govt-tells-calcutta-hc-101797855198076.html",
-   "https://www.hindustantimes.com/india-news/keralam-congress-mla-mathew-kuzhalnadan-says-will-surrender-jnu-phd-return-5-year-stipend-if-plagiarism-proved-amid-allegations-from-opposition-101797850831774.html",
-   "https://www.hindustantimes.com/india-news/air-india-crash-report-will-be-made-public-once-probe-is-complete-government-says-101797852506721.html"
+   "https://www.hindustantimes.com/india-news/dtc-crash-puts-spotlight-on-delhis-deadly-bus-accidents-101797854141157.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/south-asia/indian-woman-goes-missing-during-scuba-diving-excursion-off-thailands-pattaya-coast/articleshow/137002729.cms",
+   "https://timesofindia.indiatimes.com/city/chennai/a-design-dispute-between-tata-motors-and-foxconn-reaches-madras-hc-which-restrains-foxconns-a-car-model-from-being-manufactured-assembled-or-sold-after-finding-striking-similarity-with-tata-sierra/articleshow/137002612.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/india-adds-over-36000-km-of-railway-tracks-in-a-decade-while-uttar-pradesh-alone-gets-5700-km-in-12-years-says-ashwini-vaishnaw-the-minister-compares-the-states-expansion-to-switzerlands-entire-5500-km-railway-network/articleshow/136975219.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/godfather-of-ai-yann-lecun-and-elon-musk-who-frequently-clash-over-ai-may-have-agreed-on-silicon-valleys-new-breakup-line/articleshow/137000944.cms",
+   "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms",
    "https://timesofindia.indiatimes.com/legal/news/insurer-rejects-mans-rs-3-34-lakh-hospital-claim-citing-pre-existing-disease-but-amritsar-consumer-commission-finds-no-proof-of-prior-illness-and-orders-payment-with-6-percent-interest-rs-15000-compensation/articleshow/137002812.cms",
    "https://timesofindia.indiatimes.com/sports/more-sports/others/deepa-malik-on-10-years-of-rio-glory-that-medal-opened-doors-for-so-many-young-girls/articleshow/137001242.cms",
    "https://timesofindia.indiatimes.com/india/dense-fog-over-north-india-imd-issues-red-alert-several-flights-disrupted-airlines-issue-advisories-flights-cancelled-trains-delayed/articleshow/137000624.cms",
@@ -2951,12 +2956,7 @@
    "https://timesofindia.indiatimes.com/india/as-airlines-keep-going-under-mps-take-ministry-to-task/articleshow/136965318.cms",
    "https://timesofindia.indiatimes.com/india/congress-submits-list-of-90-100-seats-sp-to-assess-chance-of-winning/articleshow/136965367.cms",
    "https://timesofindia.indiatimes.com/world/us/a-north-carolina-woman-told-a-reporter-she-believed-a-paroled-man-had-a-role-in-her-fathers-1992-killing-he-sued-her-for-defamation-and-the-states-top-court-has-now-ruled-her-words-were-protected/articleshow/136925378.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-british-man-questioned-his-brothers-rent-free-stay-at-their-late-mothers-farmhouse-and-a-1500-charge-for-her-coffin-while-challenging-an-856000-estate-the-high-court-has-now-rejected-his-appeal/articleshow/136939732.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/12-year-old-abuzar-siddiqui-earns-the-nickname-human-calendar-for-recalling-100-years-of-dates-in-seconds-surprises-experts-with-his-extraordinary-memory-and-dreams-of-designing-aircraft-as-an-aeronautical-engineer/articleshow/136943026.cms",
-   "https://timesofindia.indiatimes.com/science/wildlife/old-tales-say-storks-bring-babies-and-barn-owls-bring-death-a-study-in-poland-found-a-grain-of-truth-in-both-beliefs-but-the-landscape-may-explain-why/articleshow/136950010.cms",
-   "https://timesofindia.indiatimes.com/india/325-indians-joined-russian-army-140-released-63-killed-says-mea/articleshow/136964005.cms",
-   "https://timesofindia.indiatimes.com/india/6-years-on-government-eases-e-visa-regime-for-chinese-business-travellers/articleshow/136963173.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-london-couple-ignored-a-court-order-to-fix-a-500-gutter-that-sent-rainwater-into-their-neighbours-home-and-now-face-about-60000-in-fines-and-costs-with-the-neighbours-seeking-to-force-a-sale-of-their-1-3m-house/articleshow/136917990.cms"
+   "https://timesofindia.indiatimes.com/world/uk/a-british-man-questioned-his-brothers-rent-free-stay-at-their-late-mothers-farmhouse-and-a-1500-charge-for-her-coffin-while-challenging-an-856000-estate-the-high-court-has-now-rejected-his-appeal/articleshow/136939732.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/invest/daughter-becomes-an-nri-what-happens-to-her-sukanya-samriddhi-account-interest-and-tax-benefits/articleshow/137002222.cms",
@@ -6344,6 +6344,10 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/carlsberg-india-shares-can-brew-up-to-41-returns-amid-slew-of-buy-calls-126122400203_1.html",
+   "https://www.business-standard.com/markets/news/appl-containers-shares-list-at-decent-6-premium-after-8-5x-bids-for-ipo-126122400197_1.html",
+   "https://www.business-standard.com/industry/news/gccs-flex-operators-drive-office-leasing-to-record-75-mn-sq-ft-in-2026-126122301023_1.html",
+   "https://www.business-standard.com/sports/business/ipl-2027-siddharth-joon-lsg-players-auction-retention-how-most-expensive-uncapped-buys-performed-in-ipl-history-126122400144_1.html",
    "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html",
    "https://www.business-standard.com/world-news/bangladesh-s-ousted-leader-sheikh-hasina-plans-to-return-home-by-dec-26-126122400170_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/bangladesh-suspends-indian-cargo-trains-till-dec-31-over-security-fears-126122400146_1.html",
@@ -6639,13 +6643,11 @@
    "https://www.business-standard.com/economy/news/origin-fraud-india-s-fta-boom-brings-a-new-customs-enforcement-challenge-126122200842_1.html",
    "https://www.business-standard.com/industry/banking/no-proposal-to-merge-or-divest-stakes-in-public-sector-banks-says-govt-126122200836_1.html",
    "https://www.business-standard.com/entertainment/avengers-doomsday-box-office-day-6-robert-downey-jr-s-film-crosses-460-cr-nc-126122200835_1.html",
-   "https://www.business-standard.com/technology/tech-news/cybersecurity-in-2026-how-ai-scams-and-cyberattacks-eroded-digital-trust-126122200829_1.html",
-   "https://www.business-standard.com/industry/banking/bank-of-india-launches-700-day-fd-offering-interest-rates-of-up-to-7-80-126122200819_1.html",
-   "https://www.business-standard.com/finance/news/infosys-nhai-gaming-firms-among-10-named-in-tax-irregularities-govt-data-126122200812_1.html",
-   "https://www.business-standard.com/finance/news/corporates-face-5-266-gst-evasion-cases-in-fy26-amount-involved-40-449-cr-126122200797_1.html",
-   "https://www.business-standard.com/finance/personal-finance/41-seek-critical-illness-cover-39-want-mental-health-benefits-report-126122200770_1.html"
+   "https://www.business-standard.com/technology/tech-news/cybersecurity-in-2026-how-ai-scams-and-cyberattacks-eroded-digital-trust-126122200829_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053331",
+   "https://www.dawn.com/news/2053355",
    "https://www.dawn.com/news/2053250",
    "https://www.dawn.com/news/2053351",
    "https://www.dawn.com/news/2053307",
@@ -7141,6 +7143,9 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/lily-collins-says-julia-roberts-cancelled-her-flight-to-shoot-scenes-for-mirror-mirror-you-show-up-for-your-co-stars/articleshow/137002991.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/jon-hamm-reveals-he-underwent-surgery-because-of-prop-cigarettes-from-mad-men-i-had-shredded-my-voice-from-all-the-smoking/articleshow/137002872.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/meghan-markle-shares-a-rare-video-of-daughter-lilibet-as-family-preps-to-spend-the-holidays-in-the-us-after-their-major-shift-back-to-the-uk/articleshow/137002693.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-twitter-review-nandamuri-balakrishnas-action-drama-draws-mixed-to-negative-reactions-viewers-criticize-outdated-template-and-weak-second-half/articleshow/137002133.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/amanda-bynes-and-zachary-khan-spotted-clearing-things-from-west-hollywood-home-days-after-the-stars-nitrous-oxide-pictures-went-viral/articleshow/137002220.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/its-absolutely-not-normal-vijay-deverakonda-reacts-to-rashmika-mandannas-underwater-shoot-for-mysaa/articleshow/137001234.cms",
