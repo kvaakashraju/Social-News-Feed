@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798141549",
    "https://www.aljazeera.com/?t=1798139106",
    "https://www.aljazeera.com/?t=1798140381",
    "https://www.aljazeera.com/?t=1797364456",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797248039",
    "https://www.aljazeera.com/?t=1797834735",
    "https://www.aljazeera.com/?t=1797745262",
-   "https://www.aljazeera.com/?t=1797832868",
-   "https://www.aljazeera.com/?t=1797831378"
+   "https://www.aljazeera.com/?t=1797832868"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#2",
@@ -1764,6 +1764,8 @@
    "58cf5438-fa03-11f1-8c39-8b33fc33b41f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853441",
+   "article-71854342",
    "article-71853150",
    "article-71853397",
    "article-71853601",
@@ -2061,9 +2063,7 @@
    "article-71849973",
    "article-71849564",
    "article-71849649",
-   "article-71850053",
-   "article-71849999",
-   "article-71850027"
+   "article-71850053"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/21-days-into-marriage-up-woman-found-hanging-at-in-laws-home-12510425#publisher=newsstand",
@@ -2972,6 +2972,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/gold-vs-silver-after-spectacular-crash-in-2026-which-precious-metal-has-a-better-future-in-2027/articleshow/136985705.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-india-detects-cyber-incident-suspends-online-fund-transfers-and-beneficiary-additions/articleshow/137019366.cms",
    "https://economictimes.indiatimes.com/ai/ai-insights/india-inc-finds-human-judgement-precious-as-ai-seeps-in/articleshow/137026257.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/govt-plans-to-shorten-pilot-notice-period/articleshow/137026071.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasinas-bangladesh-return-fraught-with-danger-rahman-govt-unlikely-to-issue-travel-papers-to-awami-leaders/articleshow/137025462.cms",
@@ -3270,8 +3271,7 @@
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain/articleshow/136944073.cms",
    "https://economictimes.indiatimes.com/news/economy/finance/centre-collected-rs-3-33-lakh-crore-in-excise-on-fuel-in-fy26/articleshow/136948739.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-below-money-above-mumbai-plans-a-global-financial-hub-over-bkcs-underground-station/articleshow/136947918.cms",
-   "https://economictimes.indiatimes.com/news/india/india-faces-above-normal-temperatures-as-el-nino-lingers-into-2027-wmo/articleshow/136948051.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-announce-q3-results-on-this-date-should-you-buy-the-stock-after-a-13-drop-in-2026/articleshow/136942097.cms"
+   "https://economictimes.indiatimes.com/news/india/india-faces-above-normal-temperatures-as-el-nino-lingers-into-2027-wmo/articleshow/136948051.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -7735,6 +7735,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3,
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
