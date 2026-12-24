@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/mls-final-m\u00fcller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/olympics-could-cut-9-sports-ahead-of-brisbane-2032-and-add-9-others/a-80240868?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169066",
@@ -1756,6 +1756,9 @@
    "32be06ae-f990-11f1-a3c5-8fac71835c13"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71852230",
+   "article-71852190",
+   "article-71852335",
    "article-71852343",
    "article-71790675",
    "article-71852227",
@@ -2052,10 +2055,7 @@
    "article-71848231",
    "article-71848131",
    "article-71835770",
-   "article-71826336",
-   "article-71848182",
-   "article-71848195",
-   "article-71848061"
+   "article-71826336"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/8th-pay-commission-could-push-housing-demand-up-20-heres-how-12508169#publisher=newsstand",
@@ -2662,6 +2662,11 @@
    "https://www.hindustantimes.com/india-news/asansol-mine-tragedy-one-of-four-absconding-accused-arrested-in-gujarat-101797907763719.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/taking-cooperation-to-new-heights-pm-modi-holds-talks-with-nepal-counterpart-balendra-shah-reviews-bilateral-ties/articleshow/137012064.cms",
+   "https://timesofindia.indiatimes.com/world/pakistan/frivolous-and-hilarious-pak-rejects-afghan-talibans-claim-of-retaliatory-strikes-in-khyber-pakhtunkhwa/articleshow/137011701.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/education-ministry-steps-in-after-accenture-withdraws-offers-to-over-80-iit-students-over-suspected-recruitment-test-malpractice-seeks-details-from-all-iits-as-concerns-grow-over-reputational-damage-to-premier-institutes-and-ai-tools-being-used-to-cheat-in-recruitment-tests/articleshow/137006795.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/we-are-under-rating-our-own-players-ex-pakistan-captain-questions-psls-mega-deals-takes-aim-at-pcb/articleshow/137008768.cms",
+   "https://timesofindia.indiatimes.com/india/mohan-parasaran-former-solicitor-general-of-india-dies-in-delhi/articleshow/137012030.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-on-the-brink-of-history-mohammad-rizwans-all-time-t20i-record-in-danger/articleshow/137009267.cms",
    "https://timesofindia.indiatimes.com/defence/news/india-successfully-test-fires-nuclear-capable-agni-prime-missile-from-rail-based-mobile-launcher/articleshow/137010760.cms",
    "https://timesofindia.indiatimes.com/world/europe/russia-says-ukraine-violated-us-brokered-christmas-ceasefire-346-times/articleshow/137010433.cms",
@@ -2956,12 +2961,7 @@
    "https://timesofindia.indiatimes.com/india/very-special-day-amit-shah-heads-to-ayodhya-for-ram-lalla-darshan-hutatma-smarak-inauguration/articleshow/136970335.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/as-starting-january-19-us-immigration-authority-changes-citizenship-form-for-green-card-holders-it-makes-a-no-rejection-promise-to-applicants-and-that-only-officers-who-have-completed-the-required-/articleshow/136969673.cms",
    "https://timesofindia.indiatimes.com/india/after-16-yrs-cbi-brings-back-fugitive-from-philippines-in-rs-239-crore-nafed-scam/articleshow/136969529.cms",
-   "https://timesofindia.indiatimes.com/city/hyderabad/73-stabs-a-wifes-murder-plot-and-rs-8-lakh-deal-inside-killing-of-ex-telangana-ministers-brother/articleshow/136969612.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/no-godfather-no-grandmaster-title-how-an-andhra-father-went-from-chess-novice-to-coaching-some-of-indias-sharpest-minds/articleshow/136967827.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/silicon-valley-based-chip-companys-ceo-pleads-guilty-in-5-2-million-h-1b-visa-scam-admits-doing-fraud-with-the-companys-hr-head/articleshow/136968166.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwood-passes-away-at-96-arnold-schwarzenegger-steven-spielberg-viola-davis-james-gunn-and-other-hollywood-celebrities-pay-tribute-to-the-screen-legend/articleshow/136968798.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-scientist-from-a-tamil-nadu-village-became-marylands-deputy-secretary-of-state-rajan-natarajan-later-founded-a-firm-that-added-60-staff-in-under-four-years-and-has-now-won-a-lifetime-award/articleshow/136942317.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/how-google-is-emerging-as-nvidias-closest-challenger-in-2027-ai-chip-memory-and-why-worlds-biggest-gpu-maker-may-not-be-worried/articleshow/136968279.cms"
+   "https://timesofindia.indiatimes.com/city/hyderabad/73-stabs-a-wifes-murder-plot-and-rs-8-lakh-deal-inside-killing-of-ex-telangana-ministers-brother/articleshow/136969612.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/roadways/cabinet-clears-rs-10287-crore-six-laning-of-hyderabad-vijayawada-highway/articleshow/137010556.cms",
@@ -6349,6 +6349,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/news/cabinet-odisha-railway-projects-ppp-model-budhapank-luburi-balaram-putagadia-126122400687_1.html",
+   "https://www.business-standard.com/technology/tech-news/sarvam-ai-loss-widens-to-366-cr-in-fy26-gpu-infra-spend-at-340-cr-126122400655_1.html",
+   "https://www.business-standard.com/world-news/ai-cyberattacks-driving-revival-paper-microfilm-companies-126122400677_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/india-japan-working-to-ease-mobility-of-skilled-indian-workers-jaishankar-126122400623_1.html",
    "https://www.business-standard.com/industry/aviation/dgca-issued-1-331-commercial-pilot-licences-in-first-half-of-2026-govt-126122400621_1.html",
    "https://www.business-standard.com/industry/auto/indian-auto-industry-logs-record-growth-in-2026-what-lies-ahead-in-2027-126122400494_1.html",
@@ -6645,10 +6648,7 @@
    "https://www.business-standard.com/economy/news/ckyc-registry-calls-off-shutdown-at-last-min-defers-new-platform-rollout-126122201604_1.html",
    "https://www.business-standard.com/specials/bs-events/trade-deals-better-connectivity-can-boost-up-s-agri-exports-singh-126122200905_1.html",
    "https://www.business-standard.com/specials/bs-events/infra-expansion-robust-law-order-prerequisites-for-development-126122201010_1.html",
-   "https://www.business-standard.com/markets/news/sebi-examining-mutual-fund-managers-investments-in-sagar-defence-ipo-126122201254_1.html",
-   "https://www.business-standard.com/specials/bs-events/ftas-will-open-up-new-global-mkts-for-msmes-deputy-cm-keshav-prasad-maurya-126122200824_1.html",
-   "https://www.business-standard.com/markets/ipo/fintech-funding-finds-a-new-route-the-public-markets-gain-traction-126122201262_1.html",
-   "https://www.business-standard.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-and-27-126122201037_1.html"
+   "https://www.business-standard.com/markets/news/sebi-examining-mutual-fund-managers-investments-in-sagar-defence-ipo-126122201254_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053467",
@@ -6810,6 +6810,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/sangam-vihar-bus-crash-delhi-court-sends-accused-dtc-driver-to-14-days-judicial-custody/articleshow/137011889.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-lg-sardar-taranjit-singh-sandhu-inspects-mcds-west-zone-directs-crackdown-on-illegal-waste-dumping/articleshow/137006150.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-ncr-continues-to-reel-under-dense-fog-airport-issues-advisory/articleshow/137000474.cms",
    "https://timesofindia.indiatimes.com/city/delhi/man-killed-by-minor-in-road-rage/articleshow/136992592.cms",
@@ -7170,6 +7171,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/chill-dude-hansal-mehta-calls-the-outrage-over-naseeruddin-shahs-dhurandhar-remarks-nothing-but-noise/articleshow/137011628.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-july-2026-the-hunting-wives-star-malin-akerman-relocated-from-la-to-connecticut-now-shes-ready-to-welcome-the-holiday-cheer-for-the-first-time/articleshow/137011230.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/brittany-snow-on-getting-fired-from-harrys-law-and-the-pressure-in-her-early-years-as-an-actress-i-was-not-ready-to-be-back-on-a-show/articleshow/137011381.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/sreenath-bhasi-tests-positive-for-cocaine-in-preliminary-drug-screening-after-kochi-road-accident-report/articleshow/137011073.cms",
    "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/kichcha-sudeeps-billa-ranga-baasha-eyes-2027-release-actor-nirup-bhandari-promises-one-of-a-kind-visual-experience/articleshow/137010413.cms",
@@ -7658,6 +7661,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
  }
 }
