@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1797743561"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#0",
+   "https://www.bbc.co.uk/news/articles/cw200m0pekdro#1",
    "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o#3",
    "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno#3",
    "https://www.bbc.co.uk/news/articles/crq8lngkyzndo#3",
@@ -600,11 +602,10 @@
    "https://www.bbc.co.uk/news/articles/cjkgke6146yyo#0",
    "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#1",
    "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko#1",
-   "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#0",
-   "https://www.bbc.co.uk/news/articles/cjkgke6146yyo#1",
-   "https://www.bbc.co.uk/news/articles/c6y80zv435k3o#3"
+   "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/uk-s-andy-burnham-unveils-10-year-hope-for-britain-plan/a-80247438?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/mls-final-m\u00fcller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/nine-olympic-sports-fight-for-survival-ahead-of-brisbane/a-80240868?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/why-german-cities-want-drivers-to-pay-more-for-parking/a-80242520?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169066",
@@ -1024,6 +1024,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
    "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
    "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
    "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
@@ -1322,8 +1323,7 @@
    "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
    "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
    "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
-   "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
-   "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis"
+   "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/23/nx-s1-6089957/russia-unleashed-strikes-on-ukraine-ahead-of-a-christmas-ceasefire",
@@ -2657,6 +2657,7 @@
    "https://www.hindustantimes.com/india-news/over-500-families-stranded-in-up-villages-for-second-day-after-canal-breach-in-sultanpur-101797840550997.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-strikes-pakistani-facility-claims-60-killed-or-wounded-in-retaliation-for-attacks/articleshow/136998862.cms",
    "https://timesofindia.indiatimes.com/india/congress-cites-news-report-on-sonia-name-deletion-bjp-calls-it-a-lie/articleshow/136998916.cms",
    "https://timesofindia.indiatimes.com/world/us/a-maryland-nurse-lived-in-america-for-nearly-30-years-before-ice-deported-her-to-ghana-she-ended-up-in-sierra-leone-where-a-judge-had-barred-her-removal-and-is-now-suing-donald-trumps-administration/articleshow/136994994.cms",
    "https://timesofindia.indiatimes.com/world/us/a-los-angeles-man-owned-a-1971-lamborghini-for-nearly-four-decades-before-a-neighbour-hit-it-in-their-apartment-garage-repairs-cost-18254-and-judges-have-now-allowed-him-to-pursue-its-lost-collectible-value/articleshow/136971215.cms",
@@ -2955,8 +2956,7 @@
    "https://timesofindia.indiatimes.com/world/us/green-card-uscis-hb1/articleshow/136958614.cms",
    "https://timesofindia.indiatimes.com/india/lakshadweep-cargo-row-why-congress-is-protesting-and-whats-at-stake/articleshow/136955319.cms",
    "https://timesofindia.indiatimes.com/sports/football/top-stories/diego-had-been-killed-six-members-of-maradonas-medical-team-convicted-over-his-death-neurosurgeon-sentenced-to-10-years-in-prison/articleshow/136957631.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-california-couple-sued-their-neighbours-over-landscaping-floodlights-and-tennis-noise-judges-kept-a-ban-on-tennis-after-sundown-and-about-1-4-million-in-compensatory-damages-but-reversed-another-1-4-million-award/articleshow/136955949.cms",
-   "https://timesofindia.indiatimes.com/city/bhubaneswar/scooter-marked-delivered-but-never-received-odisha-consumer-commission-orders-ola-electric-to-pay-rs-50000-compensation-and-rs-10000-litigation-cost-and-deliver-the-vehicle-within-a-month-or-refund-rs-96246-with-16-45-interest/articleshow/136954961.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-california-couple-sued-their-neighbours-over-landscaping-floodlights-and-tennis-noise-judges-kept-a-ban-on-tennis-after-sundown-and-about-1-4-million-in-compensatory-damages-but-reversed-another-1-4-million-award/articleshow/136955949.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms",
@@ -7532,6 +7532,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 16
+  "https://www.hollywoodreporterindia.com/feed/": 17
  }
 }
