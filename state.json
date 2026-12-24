@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798112163",
+   "https://www.aljazeera.com/?t=1798109888",
+   "https://www.aljazeera.com/?t=1798106527",
    "https://www.aljazeera.com/?t=1798110425",
    "https://www.aljazeera.com/?t=1798092842",
    "https://www.aljazeera.com/?t=1798089200",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797775868",
    "https://www.aljazeera.com/?t=1797785581",
    "https://www.aljazeera.com/?t=1797795031",
-   "https://www.aljazeera.com/?t=1797785898",
-   "https://www.aljazeera.com/?t=1797788452",
-   "https://www.aljazeera.com/?t=1797790866",
-   "https://www.aljazeera.com/?t=1797789991"
+   "https://www.aljazeera.com/?t=1797785898"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo#0",
@@ -1024,6 +1024,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
    "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
    "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
    "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
@@ -1322,8 +1323,7 @@
    "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
    "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
    "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-   "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-   "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time"
+   "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
@@ -4191,6 +4191,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71852682",
    "article-71852591",
    "article-71852632",
    "article-71851790",
@@ -4489,8 +4490,7 @@
    "article-71832557",
    "article-71832422",
    "article-71832446",
-   "article-71832439",
-   "article-71832395"
+   "article-71832439"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6351,6 +6351,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/personal-finance/bitcoin-s-slide-should-investors-hold-buy-more-or-stay-away-now-126122400831_1.html",
    "https://www.business-standard.com/companies/news/indian-artists-raza-bendre-hore-among-eight-to-set-new-auction-records-126122301148_1.html",
    "https://www.business-standard.com/companies/news/indmoney-fy26-revenue-rises-42-to-rs-302-crore-operating-loss-narrows-126122400782_1.html",
    "https://www.business-standard.com/finance/personal-finance/india-biennale-2026-delhi-art-heritage-exhibitions-venues-tickets-budget-travel-guide-126122400780_1.html",
@@ -6649,10 +6650,10 @@
    "https://www.business-standard.com/world-news/eu-netherlands-push-back-on-new-us-chip-curbs-in-latest-trade-dispute-126122300068_1.html",
    "https://www.business-standard.com/markets/news/25-820-key-resistance-for-nifty-says-vinay-rajani-shares-2-stock-ideas-126122300087_1.html",
    "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html",
-   "https://www.business-standard.com/world-news/nvidia-ceo-vows-tighter-chip-tracking-amid-china-smuggling-concerns-126122201612_1.html",
-   "https://www.business-standard.com/industry/news/coal-ministry-mine-safety-expenditure-rise-35-per-cent-chinakuri-coal-mine-126122300082_1.html"
+   "https://www.business-standard.com/world-news/nvidia-ceo-vows-tighter-chip-tracking-amid-china-smuggling-concerns-126122201612_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053483",
    "https://www.dawn.com/news/2053472",
    "https://www.dawn.com/news/2053473",
    "https://www.dawn.com/news/2053468",
@@ -7181,6 +7182,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/sivakarthikeyan-trusted-my-creative-process-completely-director-sivakumar-murugesan-praises-actors-trust-in-his-vision-in-seyon/articleshow/137013886.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchan-pens-cryptic-note-about-peoples-true-colours-jab-kaam-nikla-dost-banaa-liya-aukaat-badalna-mumkin-nahi/articleshow/137012185.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/chill-dude-hansal-mehta-calls-the-outrage-over-naseeruddin-shahs-dhurandhar-remarks-nothing-but-noise/articleshow/137011628.cms",
@@ -7678,6 +7680,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
