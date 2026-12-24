@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1797808139"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#0",
+   "https://www.bbc.co.uk/news/articles/cw0779pndgngo#1",
    "https://www.bbc.co.uk/news/articles/cw0779pndgngo#0",
    "https://www.bbc.co.uk/news/articles/cr200g58l81yo#0",
    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#0",
    "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo#1",
    "https://www.bbc.co.uk/news/articles/c6205rz9np0ro#0",
-   "https://www.bbc.co.uk/news/articles/cmpqrg33388yo#1",
-   "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo#3",
-   "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo#1"
+   "https://www.bbc.co.uk/news/articles/cmpqrg33388yo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
@@ -1761,6 +1761,15 @@
    "393d59f2-f9dc-11f1-926f-53a9f1db26ea"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853833",
+   "article-71853742",
+   "article-71853484",
+   "article-71853402",
+   "article-71853831",
+   "article-71852684",
+   "article-71853773",
+   "article-71853589",
+   "article-71853322",
    "article-71853467",
    "article-71853635",
    "article-71853536",
@@ -2051,16 +2060,7 @@
    "article-71840531",
    "article-71849530",
    "article-71849420",
-   "article-71849202",
-   "article-71848785",
-   "article-71849196",
-   "article-71845981",
-   "article-71848938",
-   "article-71848628",
-   "article-71848996",
-   "article-71849255",
-   "article-71849533",
-   "article-71849171"
+   "article-71849202"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/tiger-mauls-85-year-old-man-to-death-in-karnataka-locals-demand-action-12509388#publisher=newsstand",
@@ -2365,6 +2365,7 @@
    "https://www.ndtv.com/world-news/openai-offers-select-partners-advanced-ai-models-voyager-not-available-to-public-12497925#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/headless-body-of-24-year-old-it-employee-found-in-coimbatore-police-form-teams-to-trace-missing-head-101798125791879.html",
    "https://www.hindustantimes.com/india-news/amit-shah-attacks-congress-over-2g-scam-targets-rahul-gandhi-on-women-s-reservation-101798123158280.html",
    "https://www.hindustantimes.com/india-news/akhilesh-yadav-cryptic-reply-to-rahul-gandhi-s-traitor-remark-no-villain-greater-than-circumstances-101798122380672.html",
    "https://www.hindustantimes.com/india-news/delhi-court-dismisses-plea-seeking-fir-against-assam-cm-himanta-sarma-over-alleged-hate-speech-101798118007816.html",
@@ -2663,10 +2664,11 @@
    "https://www.hindustantimes.com/india-news/maharashtra-accounts-for-highest-cash-withdrawals-in-bank-of-maharashtra-cyber-attack-gujarat-follows-101797917870286.html",
    "https://www.hindustantimes.com/india-news/digi-yatra-international-trial-ends-dec-31-phased-rollout-proposed-in-2027-govt-101797918750487.html",
    "https://www.hindustantimes.com/india-news/regulate-sabarimala-pilgrimage-now-instead-of-accounting-for-loss-of-lives-later-kerala-hc-101797918492699.html",
-   "https://www.hindustantimes.com/india-news/goa-plans-7-258-crore-hospitality-investments-5-337-new-hotel-rooms-by-203031-101797917083798.html",
-   "https://www.hindustantimes.com/india-news/bmc-debris-portal-gets-lukewarm-response-as-deadline-nears-only-19-of-mumbai-s-construction-sites-register-101797916522101.html"
+   "https://www.hindustantimes.com/india-news/goa-plans-7-258-crore-hospitality-investments-5-337-new-hotel-rooms-by-203031-101797917083798.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-missouri-man-challenged-the-transfer-of-172-acres-of-farmland-tied-to-a-1972-will-and-initially-won-a-bank-intervened-and-appeals-judges-have-upheld-dismissal-because-the-trust-he-claimed-to-represent-never-existed/articleshow/137020437.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-70-year-old-wildlife-rehabilitator-nearly-shut-down-her-centre-when-it-had-just-300-ellen-kalish-kept-ravensbeard-alive-after-the-rockefeller-christmas-tree-owl-brought-her-rescue-work-national-attention/articleshow/136968866.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-scripts-history-surpasses-mohammad-rizwan-as-highest-t20i-run-scorer-in-a-calendar-year/articleshow/137019943.cms",
    "https://timesofindia.indiatimes.com/city/delhi/that-mosquito-repellent-in-your-room-could-be-hiding-a-spy-camera-on-jyothy-labs-plea-delhi-high-court-orders-sellers-of-rigged-maxo-devices-to-pull-listings-photos-videos-within-36-hours/articleshow/137018971.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/outrageous-money-travis-kelces-potential-tv-career-could-come-with-a-massive-price-tag-as-espn-eyes-him-after-retirement/articleshow/137009643.cms",
@@ -2964,9 +2966,7 @@
    "https://timesofindia.indiatimes.com/india/modi-govt-absorbed-west-asia-war-impact-shielded-farmers-sitharaman-on-fertiliser-subsidy/articleshow/136982159.cms",
    "https://timesofindia.indiatimes.com/sports/nhl/news/lenny-is-going-to-be-a-big-brother-connor-mcdavids-wife-lauren-kyle-announces-pregnancy-as-edmonton-oilers-captain-prepares-for-fatherhood-beyond-nhl/articleshow/136982069.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelce-and-patrick-mahomes-1587-prime-steakhouse-gets-brutally-compared-to-801-chophouse-after-refusing-entry-to-former-nfl-player/articleshow/136981601.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/that-child-in-him-needs-to-stay-alive-former-world-cup-winners-big-warning-over-vaibhav-sooryavanshi/articleshow/136975018.cms",
-   "https://timesofindia.indiatimes.com/world/europe/utterly-asinine-evil-zelenskyy-slams-russia-over-massive-attack-ahead-of-christmas-ceasefire/articleshow/136982258.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/more-than-a-year-after-a-300-billion-deal-from-openai-made-founder-larry-ellison-worlds-richest-man-oracle-admits-it-has-an-problem-as-the-sam-altmans-company-needs-to-/articleshow/136975491.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/that-child-in-him-needs-to-stay-alive-former-world-cup-winners-big-warning-over-vaibhav-sooryavanshi/articleshow/136975018.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/money/an-anthropic-co-founder-plans-to-give-one-share-to-nearly-20-million-american-kids-which-children-qualify-and-what-parents-need-to-do/articleshow/137014211.cms",
@@ -4194,6 +4194,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71853825",
    "article-71853687",
    "article-71853718",
    "article-71853501",
@@ -4492,8 +4493,7 @@
    "article-71834335",
    "article-71834190",
    "article-71834059",
-   "article-71798520",
-   "article-71834005"
+   "article-71798520"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6354,6 +6354,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html",
+   "https://www.business-standard.com/external-affairs-defence-security/news/bonv-aero-s-heavy-lift-drone-delivers-30-kg-payload-at-tololing-peak-126122401252_1.html",
+   "https://www.business-standard.com/economy/news/nri-deposits-attract-126-3-bn-in-net-inflows-during-april-october-fy27-126122401249_1.html",
    "https://www.business-standard.com/economy/news/bank-of-maharashtra-contributes-11-crore-to-cm-s-drought-relief-fund-126122401242_1.html",
    "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html",
    "https://www.business-standard.com/economy/news/omcs-incur-88-153-cr-loss-on-petrol-diesel-sales-in-april-november-126122401235_1.html",
@@ -6650,10 +6653,7 @@
    "https://www.business-standard.com/markets/news/force-motors-zooms-35-in-one-month-stock-hits-new-high-in-tepid-market-126122300318_1.html",
    "https://www.business-standard.com/world-news/japan-takes-beer-brewing-to-space-with-experiment-aboard-the-iss-126122300323_1.html",
    "https://www.business-standard.com/markets/news/india-s-corporate-bond-market-heads-for-record-december-quarter-sales-126122300310_1.html",
-   "https://www.business-standard.com/industry/news/india-s-steel-production-grows-5-in-november-despite-fall-in-global-output-126122300180_1.html",
-   "https://www.business-standard.com/companies/news/paytm-parent-one-97-communications-new-financial-services-subsidiary-investment-126122300307_1.html",
-   "https://www.business-standard.com/india-news/haryana-ncr-cities-pollution-pm25-sonipat-bahadurgarh-126122300291_1.html",
-   "https://www.business-standard.com/india-news/durgapur-steel-plant-gas-leak-four-workers-dead-chinakuri-blast-126122300292_1.html"
+   "https://www.business-standard.com/industry/news/india-s-steel-production-grows-5-in-november-despite-fall-in-global-output-126122300180_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053499",
@@ -7717,6 +7717,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
