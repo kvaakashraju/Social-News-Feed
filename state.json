@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798131324",
    "https://www.aljazeera.com/?t=1798132772",
    "https://www.aljazeera.com/?t=1798128994",
    "https://www.aljazeera.com/?t=1798133009",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797831378",
    "https://www.aljazeera.com/?t=1797826064",
    "https://www.aljazeera.com/?t=1797828274",
-   "https://www.aljazeera.com/?t=1797821155",
-   "https://www.aljazeera.com/?t=1797821465"
+   "https://www.aljazeera.com/?t=1797821155"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169073",
@@ -1029,6 +1029,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
+   "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
    "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
    "https://www.theguardian.com/uk-news/2026/dec/24/planned-strike-tube-workers-new-years-eve-called-off",
    "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
@@ -1326,9 +1328,7 @@
    "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
    "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
    "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
-   "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
-   "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned"
+   "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
@@ -1764,6 +1764,9 @@
    "bc150262-fa04-11f1-889c-8f19f802f070"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71854258",
+   "article-71853919",
+   "article-71852477",
    "article-71852887",
    "article-71854378",
    "article-71854324",
@@ -2060,10 +2063,7 @@
    "article-71849217",
    "article-71849550",
    "article-71849002",
-   "article-71849404",
-   "article-71849951",
-   "article-71849295",
-   "article-71849675"
+   "article-71849404"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/manipurs-displaced-families-to-see-another-muted-christmas-in-relief-camps-12510360#publisher=newsstand",
@@ -2670,6 +2670,7 @@
    "https://www.hindustantimes.com/india-news/supreme-court-reaches-full-strength-of-38-as-justices-ak-mishra-and-km-nataraj-take-oath-101797920670200.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/pm-asks-ministers-to-list-10-key-reforms-achievements-of-their-ministries/articleshow/137026089.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-kent-tenant-paid-650-a-month-for-a-room-and-faced-pressure-from-his-landlord-to-stop-his-girlfriend-visiting-a-tribunal-found-the-shared-house-lacked-a-licence-and-ordered-the-landlord-to-repay-2900/articleshow/136975367.cms",
    "https://timesofindia.indiatimes.com/life-style/people/he-turned-earnings-from-his-homestay-into-school-supplies-for-children-living-inside-a-tiger-reserve-karnatakas-rahul-bavaji-has-supported-nearly-300-tribal-students-every-year/articleshow/136986144.cms",
    "https://timesofindia.indiatimes.com/life-style/home-garden/how-to-grow-a-vertical-vegetable-garden-on-a-small-balcony-10-plants-that-need-very-little-floor-space-and-can-be-grown-in-december-january-/articleshow/136970899.cms",
@@ -2968,10 +2969,11 @@
    "https://timesofindia.indiatimes.com/india/after-terrorism-punjab-losing-another-generation-to-drugs-raghav-chadha-in-rajya-sabha/articleshow/136986196.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/mumbais-ev-charging-boom-hides-highway-gap-with-84-operational-wayside-amenities-against-52718-public-stations-73-of-chargers-below-30-kw-and-rs-2000-crore-pm-e-drive-push-yet-to-prove-itself/articleshow/136985739.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/dont-want-to-be-seen-as-someone-who-just-played-leagues-says-marco-jansen-weeks-after-ipl-retirement/articleshow/136981414.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/back-as-nvidia-ceo-jensen-huang-reveals-who-will-run-the-company-if-he-suddenly-cant-says-in-the-event-im-hit-by-a-bus-and-recently-it-felt-like-i-was-there-/articleshow/136981125.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/the-year-powerful-leaders-fell-countries-ending-2026-with-different-leaders-than-they-started-with/articleshow/136978838.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/back-as-nvidia-ceo-jensen-huang-reveals-who-will-run-the-company-if-he-suddenly-cant-says-in-the-event-im-hit-by-a-bus-and-recently-it-felt-like-i-was-there-/articleshow/136981125.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasinas-bangladesh-return-fraught-with-danger-rahman-govt-unlikely-to-issue-travel-papers-to-awami-leaders/articleshow/137025462.cms",
+   "https://economictimes.indiatimes.com/news/defence/bangladesh-inks-20-j10ce-jet-deal-with-china-dhaka-to-spend-more-than-2-3-bn-to-acquire-fighters/articleshow/137025686.cms",
    "https://economictimes.indiatimes.com/world/money/anthropic-stock-has-more-than-doubled-since-its-nov-25-low-and-briefly-passed-spacex-if-you-own-a-nasdaq-fund-youre-along-for-the-ride/articleshow/137022086.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/articleshow/137024591.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/ishan-kishans-82-indias-bowling-blitz-sink-sri-lanka-as-hosts-win-by-30-runs-to-seal-series-2-0/articleshow/137023394.cms",
@@ -3269,9 +3271,7 @@
    "https://economictimes.indiatimes.com/news/india/india-faces-above-normal-temperatures-as-el-nino-lingers-into-2027-wmo/articleshow/136948051.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-announce-q3-results-on-this-date-should-you-buy-the-stock-after-a-13-drop-in-2026/articleshow/136942097.cms",
    "https://economictimes.indiatimes.com/wealth/invest/can-my-son-living-abroad-with-pr-extend-his-ppf-account-for-another-5-years/articleshow/136948329.cms",
-   "https://economictimes.indiatimes.com/wealth/save/2027-long-weekends-for-central-government-employees-good-friday-mahavir-jayanti-pongal-and-other-long-holiday-opportunities-in-2027-for-central-government-employees/articleshow/136947023.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/indian-temples-were-investment-banks-like-jp-morgan-chase-sanjeev-sanyal-says-somnath-puri-temples-used-to-fund-indias-global-trade-before-islamic-invasions/articleshow/136946534.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/one-in-five-mumbai-buyers-buy-a-home-with-parent-while-six-cities-launched-as-many-homes-as-dubai-has-in-3-years-report-reveals-indias-homebuying-trends-of-2026/articleshow/136947258.cms"
+   "https://economictimes.indiatimes.com/wealth/save/2027-long-weekends-for-central-government-employees-good-friday-mahavir-jayanti-pongal-and-other-long-holiday-opportunities-in-2027-for-central-government-employees/articleshow/136947023.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6357,6 +6357,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/news/gwalior-telecom-hub-to-create-20-000-jobs-attract-5-000-crore-investment-126122500016_1.html",
+   "https://www.business-standard.com/companies/news/former-bureaucrat-seeks-details-of-ril-s-16-371-cr-settlement-with-centre-126122500014_1.html",
+   "https://www.business-standard.com/technology/tech-news/technology-2026-ai-breakthroughs-humanoid-robots-space-milestones-126122401319_1.html",
    "https://www.business-standard.com/india-news/former-solicitor-general-mohan-parasaran-passes-away-after-cardiac-arrest-126122400690_1.html",
    "https://www.business-standard.com/india-news/all-10-accused-arrested-in-wb-mine-blast-hc-tells-govt-to-retain-records-126122500009_1.html",
    "https://www.business-standard.com/opinion/columns/chatroom-drawback-on-exports-refunds-on-defective-imports-and-aros-126122401469_1.html",
@@ -6653,12 +6656,10 @@
    "https://www.business-standard.com/budget/news/budget-2027-assocham-pitches-tax-customs-reforms-relief-for-msmes-126122300590_1.html",
    "https://www.business-standard.com/politics/jpc-examining-bill-to-remove-jailed-pm-cms-more-time-to-submit-report-126122300526_1.html",
    "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html",
-   "https://www.business-standard.com/india-news/delhi-bus-accident-dtc-probe-says-driver-responsible-brakes-were-working-126122300512_1.html",
-   "https://www.business-standard.com/companies/news/icici-bank-faces-17-16-crore-gst-demand-from-west-bengal-tax-authorities-126122300576_1.html",
-   "https://www.business-standard.com/india-news/pil-in-sc-seeks-cbi-probe-into-west-bengal-s-chinakuri-mine-blast-deaths-126122300545_1.html",
-   "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html"
+   "https://www.business-standard.com/india-news/delhi-bus-accident-dtc-probe-says-driver-responsible-brakes-were-working-126122300512_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053525",
    "https://www.dawn.com/news/2053520",
    "https://www.dawn.com/news/2053508",
    "https://www.dawn.com/news/2053501",
@@ -7732,6 +7733,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
