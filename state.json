@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798224161",
+   "https://www.aljazeera.com/?t=1798222653",
+   "https://www.aljazeera.com/?t=1798209925",
    "https://www.aljazeera.com/?t=1798215394",
    "https://www.aljazeera.com/?t=1798215861",
    "https://www.aljazeera.com/?t=1798207285",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797852906",
    "https://www.aljazeera.com/?t=1797894829",
    "https://www.aljazeera.com/?t=1797902815",
-   "https://www.aljazeera.com/?t=1797897548",
-   "https://www.aljazeera.com/?t=1797898586",
-   "https://www.aljazeera.com/?t=1797894891",
-   "https://www.aljazeera.com/?t=1797888030"
+   "https://www.aljazeera.com/?t=1797897548"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c8wy599yl94no#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-news-states-weigh-legal-grounds-for-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169056",
@@ -1769,6 +1769,7 @@
    "ac0fe1a4-fa2a-11f1-ac75-cb2c4a7eaf99"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856673",
    "article-71857401",
    "article-71856717",
    "article-71857362",
@@ -2067,8 +2068,7 @@
    "article-71853077",
    "article-71853089",
    "article-71852782",
-   "article-71848271",
-   "article-71852985"
+   "article-71848271"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/pakistan-revokes-al-jazeera-office-permits-over-coverage-of-balochistan-mine-attack-12513387#publisher=newsstand",
@@ -2675,6 +2675,11 @@
    "https://www.hindustantimes.com/india-news/the-long-march-for-womens-quota-in-parliament-and-state-assemblies-101797988321674.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/india-seeks-bangladesh-nod-to-move-8-stranded-freight-trains-further-loading-suspended/articleshow/137048342.cms",
+   "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-bought-eight-c195-vip-tickets-to-a-new-years-eve-party-promising-a-gift-bag-of-luxurious-surprises-she-got-a-chocolate-and-four-coupons-but-a-tribunal-has-refused-to-give-her-money-back/articleshow/137038825.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-american-collector-pulled-a-honus-wagner-baseball-card-out-of-a-cigarette-pack-around-1909-and-framed-it-with-his-other-cards-more-than-a-century-later-his-two-grandsons-sold-it-for-5-124-million/articleshow/137009245.cms",
+   "https://timesofindia.indiatimes.com/real-estate/news/a-new-york-townhouse-that-served-as-billionaire-ron-perelmans-business-headquarters-for-decades-has-sold-for-12-75-million-the-buyer-paid-46-75-million-for-the-mansion-next-door-and-reportedly-plans-to-join-them/articleshow/137009821.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/linkedin-ceo-daniel-shapero-has-followed-the-same-work-routine-for-15-years-he-explains-his-unusual-schedule-where-he-works-around-55-hours-a-week-but-rarely-misses-family-dinner/articleshow/137008470.cms",
    "https://timesofindia.indiatimes.com/world/us/woman-blinded-another-assaulted-at-new-york-subway-after-bleach-powder-attack-video/articleshow/137043914.cms",
    "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms",
    "https://timesofindia.indiatimes.com/world/us/bing-crosbys-family-collection-sold-at-sothebys-for-6-7-million-led-by-a-1-2-million-hunting-painting-while-the-coat-his-wife-kathryn-wore-on-his-1966-christmas-tv-show-went-for-nearly-double-its-estimate/articleshow/137010464.cms",
@@ -2969,12 +2974,7 @@
    "https://timesofindia.indiatimes.com/india/oh-siya-what-a-killer-year-the-crimes-that-read-like-fiction-in-2026/articleshow/137008614.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/uscis-publishes-new-visa-dates-for-filing-chart-for-both-family-and-job-categories-check-full-rules-here-and-exceptions-you-need-to-know/articleshow/137014372.cms",
    "https://timesofindia.indiatimes.com/city/delhi/sangam-vihar-crash-fresh-cctv-video-shows-man-caught-between-dtc-buss-front-wheels-child-and-other-victims-on-roadside-crushed-auto-overturned-e-rickshaw-paint-grim-picture/articleshow/137014053.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/from-wimbledon-glory-to-backing-a-wellness-brand-with-nearly-200-million-in-annual-sales-how-tennis-legends-andre-agassi-and-steffi-graf-made-an-unexpected-investment/articleshow/137010940.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/in-2019-nfl-star-joe-burrow-spoke-about-childhood-hunger-in-his-hometown-seven-years-later-his-foundation-is-transforming-childrens-lives-across-10-states-through-food-assistance-and-mental-health-support/articleshow/137011801.cms",
-   "https://timesofindia.indiatimes.com/india/my-way-or-highway-wont-work-pm-modis-sharp-message-on-rahul-gandhi-branding-allies-as-gaddars/articleshow/137013198.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/paychecks-in-bengaluru-pink-slips-in-nashville-donald-trump-takes-aim-at-indias-gcc-boom/articleshow/137013662.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-picks-hardik-pandya-for-death-overs-chase-targets-virat-kohlis-odi-record/articleshow/137013932.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/intel-ceo-lip-bu-tan-has-seemingly-learnt-from-nvidia-ceo-jensen-huangs-affair-with-alice-huang-when-asked-if-his-new-company-salience-capital-will-invest-in-chinese-companies-lip-bu-tan-replied-/articleshow/137013152.cms"
+   "https://timesofindia.indiatimes.com/sports/international-sports/from-wimbledon-glory-to-backing-a-wellness-brand-with-nearly-200-million-in-annual-sales-how-tennis-legends-andre-agassi-and-steffi-graf-made-an-unexpected-investment/articleshow/137010940.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/dont-get-involved-let-us-companies-defend-indian-gccs-gtri/articleshow/137047909.cms",
@@ -6362,6 +6362,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/news/lenders-look-to-boost-cyber-cover-amid-rising-attacks-premiums-stay-soft-126122500784_1.html",
+   "https://www.business-standard.com/industry/news/unannounced-inspections-of-indian-pharma-plants-by-us-fda-hit-87-126122600004_1.html",
    "https://www.business-standard.com/technology/tech-news/dangerous-phase-ahead-for-cybersecurity-as-threats-multiply-vaishnaw-126122600002_1.html",
    "https://www.business-standard.com/technology/tech-news/onus-on-platforms-to-create-redress-system-for-online-harm-vaishnaw-126122500872_1.html",
    "https://www.business-standard.com/industry/news/bis-bars-bpa-pvc-in-new-standard-for-children-plastic-tableware-126122500726_1.html",
@@ -6659,11 +6661,11 @@
    "https://www.business-standard.com/india-news/331-sanitation-workers-died-cleaning-sewers-septic-tanks-in-5-yrs-govt-126122301531_1.html",
    "https://www.business-standard.com/technology/tech-news/openai-resumes-use-of-experimental-ai-model-under-stronger-controls-126122400136_1.html",
    "https://www.business-standard.com/lifestyle/christmas-gift-ideas-on-this-holiday-season-and-upcoming-christmas-eve-nc-126122300848_1.html",
-   "https://www.business-standard.com/finance/news/govt-imposes-anti-dumping-duties-on-mobile-covers-pcb-tools-from-china-126122400128_1.html",
-   "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
-   "https://www.business-standard.com/world-news/us-china-have-agreed-to-extend-their-trade-truce-for-6-months-trump-admin-126122400056_1.html"
+   "https://www.business-standard.com/finance/news/govt-imposes-anti-dumping-duties-on-mobile-covers-pcb-tools-from-china-126122400128_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053741",
+   "https://www.dawn.com/news/2053746",
    "https://www.dawn.com/news/2053739",
    "https://www.dawn.com/news/2053736",
    "https://www.dawn.com/news/2053734",
@@ -6882,6 +6884,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/travel-time-between-delhi-haridwar-cut-to-2-5-hrs-with-opening-of-new-link-road/articleshow/137046963.cms",
    "https://timesofindia.indiatimes.com/city/delhi/traders-oppose-ndmcs-plan-to-place-street-vendors-in-congested-markets/articleshow/137044235.cms",
    "https://timesofindia.indiatimes.com/city/delhi/under-pm-e-bus-sewa-one-platform-to-track-10000-e-buses-across-100-plus-cities/articleshow/137043864.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhis-pollution-tracking-network-raises-questions-as-monitors-report-identical-readings-for-days-near-zero-pm2-5-levels-and-sharp-hourly-fluctuations-crea-study-finds/articleshow/137037055.cms",
@@ -7912,6 +7915,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 7
+  "https://www.hollywoodreporterindia.com/feed/": 8
  }
 }
