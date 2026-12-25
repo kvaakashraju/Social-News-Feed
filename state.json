@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798195100",
+   "https://www.aljazeera.com/?t=1798178309",
    "https://www.aljazeera.com/?t=1798180613",
    "https://www.aljazeera.com/?t=1798188975",
    "https://www.aljazeera.com/?t=1798187003",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797882073",
    "https://www.aljazeera.com/?t=1797886095",
    "https://www.aljazeera.com/?t=1797871312",
-   "https://www.aljazeera.com/?t=1797872738",
-   "https://www.aljazeera.com/?t=1797854811",
-   "https://www.aljazeera.com/?t=1797875847"
+   "https://www.aljazeera.com/?t=1797872738"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
@@ -1465,6 +1465,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "7e69c648-0056-11f2-b575-8f97a9cbccb8",
+   "06944abc-0056-11f2-a328-4126fffaea2d",
    "52ae3624-004c-11f2-864d-4db76739a41c",
    "63050c18-004d-11f2-9cbe-5d78f45222d7",
    "9695aefe-0046-11f2-833e-ad96016b30c2",
@@ -1762,11 +1764,11 @@
    "2aabfad8-fa22-11f1-8bc7-4b0add1710ac",
    "80c57716-fa16-11f1-a771-4ded51a52333",
    "bcb5c218-fa0b-11f1-9ff4-35adf3ee76ba",
-   "4509a27a-fa15-11f1-8900-7f9b701eb835",
-   "c760d188-fa1c-11f1-a0ac-db21afae7db0",
-   "767529e2-fa15-11f1-a805-59d96dbea5fb"
+   "4509a27a-fa15-11f1-8900-7f9b701eb835"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856148",
+   "article-71856249",
    "article-71856142",
    "article-71855881",
    "article-71854116",
@@ -2064,9 +2066,7 @@
    "article-71851953",
    "article-71851260",
    "article-71851896",
-   "article-71851915",
-   "article-71851901",
-   "article-71851823"
+   "article-71851915"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/indian-origin-ceo-charged-in-5-9-million-h-1b-visa-loan-fraud-namrata-patnaik-perfectvips-visa-fraud-12511790#publisher=newsstand",
@@ -2371,6 +2371,7 @@
    "https://www.ndtv.com/world-news/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack-12501564#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/forced-to-eat-sleep-in-toilet-51-year-old-woman-rescued-after-two-years-of-confinement-in-tamil-nadu-s-ariyalur-101798195420562.html",
    "https://www.hindustantimes.com/india-news/bjp-launches-regional-yatras-in-poll-bound-uttar-pradesh-from-ayodhya-varanasi-mathura-101798197695509.html",
    "https://www.hindustantimes.com/india-news/tn-singappen-special-force-handles-658-complaints-rescues-22-missing-people-in-a-week-101798196940512.html",
    "https://www.hindustantimes.com/india-news/ajmer-court-murders-haryana-gangster-arrested-in-rajasthan-s-hanumangarh-101798196613989.html",
@@ -2669,10 +2670,12 @@
    "https://www.hindustantimes.com/india-news/high-taxi-fares-draw-flak-in-goa-tourism-minister-calls-criticism-scripted-narrative-101797950196181.html",
    "https://www.hindustantimes.com/india-news/cong-mps-protest-on-lakshadweep-cargo-restrictions-issue-priyanka-says-mp-not-being-allowed-to-raise-issues-101797949457497.html",
    "https://www.hindustantimes.com/india-news/govt-ignoring-tribals-not-doing-anything-to-provide-basic-facilities-cjp-abhijeet-dipke-101797942211472.html",
-   "https://www.hindustantimes.com/india-news/new-cctv-footage-video-captures-moments-before-dtc-bus-driver-lost-control-ran-over-people-in-delhi-sangam-vihar-101797946522237.html",
-   "https://www.hindustantimes.com/india-news/congress-seeks-bjp-govt-s-dismissal-in-chhattisgarh-over-assembly-protest-101797947616083.html"
+   "https://www.hindustantimes.com/india-news/new-cctv-footage-video-captures-moments-before-dtc-bus-driver-lost-control-ran-over-people-in-delhi-sangam-vihar-101797946522237.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/testament-to-peace-amit-shah-says-no-crpf-jawan-killed-in-2026-first-in-nearly-40-years/articleshow/137038817.cms",
+   "https://timesofindia.indiatimes.com/india/by-2047-india-should-be-reservation-free-says-up-bjp-leader-udaybhan-karwariya-congress-hits-out/articleshow/137039464.cms",
+   "https://timesofindia.indiatimes.com/world/us/us-judge-orders-ice-to-reveal-locations-of-thousands-of-detained-immigrants/articleshow/137039463.cms",
    "https://timesofindia.indiatimes.com/world/europe/object-downed-by-finland-likely-a-russian-cruise-missile-president/articleshow/137039024.cms",
    "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/australias-biggest-banks-have-cancelled-christmas-holidays-for-some-of-their-employees-as-they-continue-to-fear-big-/articleshow/137036520.cms",
@@ -2969,10 +2972,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-pittsburgh-couple-made-their-fortune-in-real-estate-and-are-now-giving-47-5-million-to-a-zoo-and-botanical-garden-the-gifts-are-the-largest-in-the-history-of-both-and-will-help-bring-orangutans-back-to-the-city/articleshow/137001626.cms",
    "https://timesofindia.indiatimes.com/world/us/elon-musks-spacex-sued-by-mother-of-24-year-old-employee-who-died-by-suicide-he-allegedly-worked-80-hour-weeks-missed-doctors-appointments-despite-chronic-arthritis/articleshow/137004535.cms",
    "https://timesofindia.indiatimes.com/legal/news/doctors-were-negligent-but-insurer-must-still-pay-punjab-consumer-court-backs-rs-10-lakh-claim-in-gallbladder-surgery-case/articleshow/137005417.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/a-shirt-wholesale-trader-deposited-rs-73-19-lakh-cash-in-his-bank-accounts-during-demonetisation-and-faced-rs-1-38-crore-unexplained-cash-addition-and-another-rs-22-26-lakh-tax-addition-itat-ranchi-deletes-both-after-finding-the-officer-failed-to-reconcile-the-figures-with-books-of-account/articleshow/136989954.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/world-rapid-and-blitz-chess-can-india-find-medal-hopefuls-beyond-koneru-humpy-harika-dronavalli-vaishali/articleshow/137003772.cms",
-   "https://timesofindia.indiatimes.com/city/coimbatore/headless-body-of-woman-suspected-to-be-it-employee-found-in-coimbatore-50-cops-search-for-missing-head/articleshow/137003496.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/sunil-gavaskar-was-a-dictator-ex-india-cricketer-comes-out-in-support-of-gautam-gambhir/articleshow/137002658.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/a-shirt-wholesale-trader-deposited-rs-73-19-lakh-cash-in-his-bank-accounts-during-demonetisation-and-faced-rs-1-38-crore-unexplained-cash-addition-and-another-rs-22-26-lakh-tax-addition-itat-ranchi-deletes-both-after-finding-the-officer-failed-to-reconcile-the-figures-with-books-of-account/articleshow/136989954.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
@@ -6360,6 +6360,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/technology/artificial-intelligence/domain-expertise-key-to-ai-led-business-transformation-anand-mahindra-126122500504_1.html",
+   "https://www.business-standard.com/blueprint-defence-magazine/reports/bangladesh-signs-deal-for-20-chinese-j-10ce-fighters-126122500484_1.html",
    "https://www.business-standard.com/finance/personal-finance/cyber-fraud-in-2026-new-tricks-rising-losses-and-lessons-for-2027-126122500468_1.html",
    "https://www.business-standard.com/technology/tech-reviews/plaud-notepin-s-review-a-capable-ai-note-taker-but-with-some-caveats-126122500450_1.html",
    "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html",
@@ -6657,9 +6659,7 @@
    "https://www.business-standard.com/opinion/editorial/shrinking-forests-heighten-human-wildlife-conflict-endanger-biodiversity-126122301425_1.html",
    "https://www.business-standard.com/opinion/editorial/sim-binding-rules-risk-disruption-without-clear-safeguards-or-consultation-126122301411_1.html",
    "https://www.business-standard.com/companies/news/reliance-consolidates-network18-holding-through-1-779-crore-stake-deal-126122301406_1.html",
-   "https://www.business-standard.com/companies/news/csm-technologies-bags-250-000-zambia-deal-for-electronic-auction-platform-126122301404_1.html",
-   "https://www.business-standard.com/companies/news/france-s-vinci-highways-enters-india-with-1-5-bn-macquarie-highway-deal-126122301386_1.html",
-   "https://www.business-standard.com/politics/pm-modi-cites-trade-agreements-benefits-to-woo-uttar-pradesh-farmers-126122301261_1.html"
+   "https://www.business-standard.com/companies/news/csm-technologies-bags-250-000-zambia-deal-for-electronic-auction-platform-126122301404_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053718",
@@ -7881,7 +7881,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
