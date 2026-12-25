@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798179896",
+   "https://www.aljazeera.com/?t=1798177721",
+   "https://www.aljazeera.com/?t=1798179279",
    "https://www.aljazeera.com/?t=1798175718",
    "https://www.aljazeera.com/?t=1798177417",
    "https://www.aljazeera.com/?t=1798134012",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797853910",
    "https://www.aljazeera.com/?t=1797861452",
    "https://www.aljazeera.com/?t=1797848328",
-   "https://www.aljazeera.com/?t=1797850853",
-   "https://www.aljazeera.com/?t=1797595652",
-   "https://www.aljazeera.com/?t=1797594818",
-   "https://www.aljazeera.com/?t=1797855065"
+   "https://www.aljazeera.com/?t=1797850853"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
@@ -1463,6 +1463,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "de8bb160-0012-11f2-84fa-0b6ad35f4121",
    "fcefb4f4-002a-11f2-8b68-29841e8abed3",
    "0cd2d9ae-ff19-11f1-8772-935a8f9edc59",
    "20c2c8ac-ffe1-11f1-acbd-7d7104fecd5f",
@@ -1761,10 +1762,11 @@
    "0c899c74-f96c-11f1-ae99-4d1246f976ea",
    "cfdc0646-f9fb-11f1-80ea-894c271294b6",
    "cb47f372-fa0c-11f1-b943-ff573c7b819c",
-   "6fbdfa44-f9ec-11f1-a6a3-8b882098b8d6",
-   "996fc146-fa06-11f1-b95d-4f774d4438cc"
+   "6fbdfa44-f9ec-11f1-a6a3-8b882098b8d6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71855776",
+   "article-71855777",
    "article-71855763",
    "article-71855760",
    "article-71853614",
@@ -2062,9 +2064,7 @@
    "article-71850064",
    "article-71850020",
    "article-71844568",
-   "article-71850148",
-   "article-71849996",
-   "article-71849111"
+   "article-71850148"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/video-massive-fire-at-srinagars-dal-lake-several-houseboats-destroyed-12511199#publisher=newsstand",
@@ -2671,6 +2671,14 @@
    "https://www.hindustantimes.com/india-news/serious-adverse-events-linked-to-medical-devices-rose-from-808-in-2020-to-2-176-in-2025-govt-101797935879850.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/abhishek-sharma-creates-history-equals-world-record-in-cuttack-despite-two-run-outing/articleshow/137032045.cms",
+   "https://timesofindia.indiatimes.com/defence/news/bangladeshs-j-10-jet-deal-with-china-puts-indias-eastern-flank-in-focus-how-prepared-is-the-iaf/articleshow/137034489.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-virginia-couple-signed-an-18-page-ivf-agreement-in-2016-to-donate-unused-embryos-if-they-ever-divorced-the-husband-later-wanted-the-nine-left-destroyed-but-judges-have-held-him-to-the-deal/articleshow/137004654.cms",
+   "https://timesofindia.indiatimes.com/legal/news/in-2012-a-woman-agreed-to-buy-a-kolkata-flat-and-garage-for-rs-23-lakh-14-years-later-with-no-possession-the-national-consumer-court-has-upheld-her-rs-12-lakh-refund-along-with-rs-60000-compensation/articleshow/137034254.cms",
+   "https://timesofindia.indiatimes.com/world/middle-east/do-you-even-have-a-treasury-iran-mocks-us-over-41tn-debt-questions-superpower-status/articleshow/137034351.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-moved-to-new-york-in-1973-worked-in-banking-and-raised-three-daughters-purnima-desai-started-a-cultural-school-at-her-queens-home-in-1988-and-it-has-now-completed-38-years/articleshow/136994682.cms",
+   "https://timesofindia.indiatimes.com/life-style/parenting/psychology-says-children-who-are-repeatedly-told-to-stop-crying-stop-being-sensitive-or-stop-making-a-fuss-may-grow-up-finding-it-difficult-to-express-what-they-really-feel/articleshow/137014982.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/excuse-me-main-itna-aap-logon-se-request-kar-raha-hoon-govinda-loses-his-cool-as-paparazzi-keep-filming-him-video/articleshow/137033234.cms",
    "https://timesofindia.indiatimes.com/india/cbi-brings-back-key-mahadev-app-betting-accused-anil-agrawal-from-dubai/articleshow/137034102.cms",
    "https://timesofindia.indiatimes.com/defence/news/lessons-from-op-sindoor-switzerland-buys-air-defence-guns-to-counter-growing-drone-threat/articleshow/137033965.cms",
    "https://timesofindia.indiatimes.com/city/kolkata/snatched-a-service-revolver-bengal-school-van-accident-accused-killed-in-police-firing-while-trying-to-flee/articleshow/137032412.cms",
@@ -2962,15 +2970,7 @@
    "https://timesofindia.indiatimes.com/city/noida/noida-workers-unrest-hc-gives-all-7-jailed-activists-bail/articleshow/136995276.cms",
    "https://timesofindia.indiatimes.com/world/us/trump-praises-air-india-for-buying-boeing-aircraft-as-airline-upgrades-mumbai-new-york-flights/articleshow/137000540.cms",
    "https://timesofindia.indiatimes.com/business/international-business/oil-prices-continue-to-fall-as-trump-rules-out-immediate-military-action-against-iran/articleshow/137000594.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/delhi-ncr-continues-to-reel-under-dense-fog-airport-issues-advisory/articleshow/137000474.cms",
-   "https://timesofindia.indiatimes.com/city/guwahati/foreigners-tribunals-have-made-adjudication-of-citizenship-cases-farcical-gauhati-hc/articleshow/136993931.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/new-world-record-for-india-keralas-sajana-sajeevan-creates-cricket-history-with-nine-maiden-overs/articleshow/137000174.cms",
-   "https://timesofindia.indiatimes.com/world/us/california-construction-workers-helped-build-a-palm-springs-hotel-on-a-redevelopment-project-that-received-over-51-million-in-public-funding-a-nine-year-wage-dispute-has-now-recovered-nearly-4-1-million-for-86-workers/articleshow/136970164.cms",
-   "https://timesofindia.indiatimes.com/world/us/twelve-california-households-paid-about-1000-each-for-barriers-and-built-their-own-floodwall-with-tarps-and-sandbags-it-kept-their-living-spaces-dry-at-thanksgiving-and-the-next-high-tides-peak-this-week/articleshow/136995504.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/rajasthan-researcher-lal-bahadur-claims-to-have-turned-mercury-into-gold-after-30-years-of-experiments-with-mnit-jaipurs-laboratory-report-identifying-gold-in-the-resulting-sample/articleshow/136979026.cms",
-   "https://timesofindia.indiatimes.com/world/uk/in-2005-a-uk-man-joined-his-in-laws-pig-farm-and-spent-20-years-building-up-its-haulage-side-in-2025-his-own-son-sacked-him-in-a-row-over-a-lorry-and-a-tribunal-has-now-awarded-the-father-more-than-18000/articleshow/136995548.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/if-we-demand-something-we-will-be-sidelined-pakistani-cricketers-unhappy-as-overseas-players-land-multi-million-dollar-psl-deals/articleshow/136991341.cms",
-   "https://timesofindia.indiatimes.com/world/us/severe-weather-disrupts-busiest-travel-day-of-us-holiday-season-delaying-thousands-of-flights/articleshow/136999875.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-ncr-continues-to-reel-under-dense-fog-airport-issues-advisory/articleshow/137000474.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/ibja-seeks-gst-refund-clarity-on-electronic-gold-receipts-to-unlock-indias-25000-tonnes-of-household-gold/articleshow/137026449.cms",
@@ -4198,6 +4198,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71855785",
    "article-71855748",
    "article-71855724",
    "article-71855669",
@@ -4496,8 +4497,7 @@
    "article-71835484",
    "article-71835399",
    "article-71835384",
-   "article-71835342",
-   "article-71835303"
+   "article-71835342"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6358,6 +6358,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/personal-finance/is-your-mutual-fund-portfolio-drifting-review-these-5-factors-before-2027-126122500231_1.html",
    "https://www.business-standard.com/world-news/can-trump-stop-american-companies-from-moving-white-collar-jobs-abroad-126122500218_1.html",
    "https://www.business-standard.com/economy/news/wpi-inflation-of-non-coking-coal-power-paper-high-but-prices-lag-base-yr-126122500216_1.html",
    "https://www.business-standard.com/industry/news/fuel-retailers-face-1-4-trillion-funding-needs-in-fy27-as-costs-rise-126122500161_1.html",
@@ -6656,10 +6657,10 @@
    "https://www.business-standard.com/companies/start-ups/small-niche-vc-firms-fundraising-challenges-lps-established-fund-managers-india-126122301062_1.html",
    "https://www.business-standard.com/world-news/kremlin-says-russia-will-stick-to-holiday-ceasefire-if-kyiv-does-too-126122301052_1.html",
    "https://www.business-standard.com/content/specials/meril-unveils-mizzo-orion-taking-a-bold-step-towards-democratizing-robotic-assisted-surgery-in-india-126122300894_1.html",
-   "https://www.business-standard.com/industry/banking/indian-bank-restores-internet-banking-services-after-a-prolonged-outage-126122301014_1.html",
-   "https://www.business-standard.com/education/news/centre-s-free-coaching-portal-gets-229-000-registrations-in-just-18-days-126122300998_1.html"
+   "https://www.business-standard.com/industry/banking/indian-bank-restores-internet-banking-services-after-a-prolonged-outage-126122301014_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053702",
    "https://www.dawn.com/news/2053698",
    "https://www.dawn.com/news/2053697",
    "https://www.dawn.com/news/2053479",
@@ -7291,6 +7292,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jiiva-leaves-seat-for-his-late-father-rb-choudary-at-thagappan-screening-gets-emotional-after-watching-the-film/articleshow/137034397.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/an-attack-on-culture-shah-rukh-khans-durga-puja-fight-scene-in-king-leaves-social-media-sharply-divided/articleshow/137033652.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/asareeri-trailer-fahadh-faasil-faces-strange-orders-and-dangerous-situations-in-c-prem-kumars-thriller/articleshow/137033947.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/chevy-chase-is-recovering-from-heart-issue-the-wife-shares-an-update-about-the-actors-health-after-his-treatment/articleshow/137033900.cms",
@@ -7833,6 +7835,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7
  }
 }
