@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798163038",
    "https://www.aljazeera.com/?t=1798166142",
    "https://www.aljazeera.com/?t=1798165760",
    "https://www.aljazeera.com/?t=1798124617",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797841348",
    "https://www.aljazeera.com/?t=1797833818",
    "https://www.aljazeera.com/?t=1797839546",
-   "https://www.aljazeera.com/?t=1797839566",
-   "https://www.aljazeera.com/?t=1797833906"
+   "https://www.aljazeera.com/?t=1797839566"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo#0",
@@ -1765,6 +1765,8 @@
    "efd0fd84-fa01-11f1-9958-29a18d8b86b2"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853418",
+   "article-71855511",
    "article-71852679",
    "article-71855478",
    "article-71854283",
@@ -2062,11 +2064,15 @@
    "article-71849654",
    "article-71849887",
    "article-71850171",
-   "article-71850158",
-   "article-71849949",
-   "article-71848911"
+   "article-71850158"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/business-news/bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-auto-driver-account-under-scanner-12510780#publisher=newsstand",
+   "https://www.ndtv.com/india-news/thought-of-killing-self-retiring-delhi-judge-justice-girish-kathpalia-alleges-insult-by-high-court-supreme-court-collegium-12510764#publisher=newsstand",
+   "https://www.ndtv.com/india-news/suspended-gujarat-cop-arrested-in-bihar-for-threatening-3-maharashtra-mlas-12509710#publisher=newsstand",
+   "https://www.ndtv.com/india-news/army-jawan-27-stabbed-to-death-brother-injured-in-bihar-road-rage-bhojpur-12510743#publisher=newsstand",
+   "https://www.ndtv.com/india-news/coimbatore-techie-murder-coimbatore-techie-found-beheaded-on-birthday-eve-wanted-to-end-relationship-12510718#publisher=newsstand",
+   "https://www.ndtv.com/business-news/your-sip-kept-running-but-did-your-money-grow-what-2026-taught-investors-12510710#publisher=newsstand",
    "https://www.ndtv.com/world-news/indian-bus-driver-shot-dead-by-cops-in-singapore-wanted-to-see-aliens-12510691#publisher=newsstand",
    "https://www.ndtv.com/world-news/can-deport-canada-warns-citizens-against-joining-anti-government-protests-in-india-12510555#publisher=newsstand",
    "https://www.ndtv.com/world-news/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa-12510547#publisher=newsstand",
@@ -2360,13 +2366,7 @@
    "https://www.ndtv.com/india-news/35-wards-big-stakes-chandigarh-civic-polls-set-stage-for-punjab-elections-12500514#publisher=newsstand",
    "https://www.ndtv.com/india-news/will-win-all-182-seats-gujarats-new-bjp-chief-ajaybhai-brahmbhatt-sets-big-target-for-2027-polls-12500500#publisher=newsstand",
    "https://www.ndtv.com/india-news/bombay-high-court-pulls-up-civic-body-over-mumbai-fish-market-row-mayor-ritu-tawde-steps-in-12500116#publisher=newsstand",
-   "https://www.ndtv.com/india-news/years-after-tata-pullout-singur-to-get-new-ev-project-integrated-township-12500206#publisher=newsstand",
-   "https://www.ndtv.com/india-news/karnataka-mlas-tamil-nadu-territory-demand-draws-k-annamalais-anger-12500102#publisher=newsstand",
-   "https://www.ndtv.com/india-news/omar-abdullah-reacts-to-party-leader-citing-religion-for-qazi-touqeers-bigg-boss-loss-12500166#publisher=newsstand",
-   "https://www.ndtv.com/india-news/stop-pointing-fingers-india-hits-back-at-pakistan-over-reko-diq-mine-attack-claims-12499602#publisher=newsstand",
-   "https://www.ndtv.com/india-news/3-aap-linked-men-set-party-mlas-office-on-fire-to-frame-suspended-leader-in-gujarat-12500011#publisher=newsstand",
-   "https://www.ndtv.com/india-news/modi-is-your-ambassador-pm-praises-trade-deals-woos-artisans-in-varanasi-12498793#publisher=newsstand",
-   "https://www.ndtv.com/opinion/india-is-trading-away-tarriffs-but-what-is-it-getting-back-12499899#publisher=newsstand"
+   "https://www.ndtv.com/india-news/years-after-tata-pullout-singur-to-get-new-ev-project-integrated-township-12500206#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/man-stabbed-three-times-robbed-of-600-and-mobile-in-delhis-wazirpur-four-apprehended-101798166061702.html",
@@ -2671,6 +2671,7 @@
    "https://www.hindustantimes.com/india-news/rahul-likely-to-visit-bengal-tomorrow-to-meet-kin-of-miners-killed-in-mine-blast-congress-leader-101797929192761.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/pakistan/suicide-bombing-kills-27-in-pakistans-khyber-pakhtunkhwa/articleshow/137030728.cms",
    "https://timesofindia.indiatimes.com/india/takle-pe-traitor-youth-congress-defaces-anupam-khers-acting-school-office-walls-over-rahul-remark-actor-reacts/articleshow/137031148.cms",
    "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-check-if-nse-bse-are-open-or-shut-for-christmas-december-25/articleshow/137031123.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/turkey-set-to-transfer-russian-s-400-missile-systems-to-indonesia-report/articleshow/137031389.cms",
@@ -2969,8 +2970,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-67-year-old-ohio-retiree-who-uses-a-walker-kept-delivering-food-alone-when-his-wife-became-too-ill-to-work-a-restaurant-owner-who-learnt-he-was-doing-it-to-pay-rent-has-now-raised-over-44000-for-them/articleshow/136945301.cms",
    "https://timesofindia.indiatimes.com/india/2578-minor-drivers-killed-6101-hurt-in-crashes-last-year-government/articleshow/136996073.cms",
    "https://timesofindia.indiatimes.com/india/1000-plus-died-in-sewers-septic-tanks-since-1993-government/articleshow/136996111.cms",
-   "https://timesofindia.indiatimes.com/india/parliament-to-adjourn-early-today-to-let-mps-be-part-of-christmas-festivities/articleshow/136993602.cms",
-   "https://timesofindia.indiatimes.com/india/cbi-brings-back-fugitive-from-philippines-in-rs-239cr-nafed-scam/articleshow/136996043.cms"
+   "https://timesofindia.indiatimes.com/india/parliament-to-adjourn-early-today-to-let-mps-be-part-of-christmas-festivities/articleshow/136993602.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/nri/latest-updates/gujaratis-take-reverse-donkey-route-via-mexico-to-escape-us-deportation-scrutiny/articleshow/137031294.cms",
@@ -4198,6 +4198,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71855522",
    "article-71855469",
    "article-71855457",
    "article-71854298",
@@ -4496,8 +4497,7 @@
    "article-71835031",
    "article-71834799",
    "article-71834845",
-   "article-71834558",
-   "article-71834757"
+   "article-71834558"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6660,6 +6660,10 @@
    "https://www.business-standard.com/industry/news/7-5-mn-households-install-rooftop-solar-panels-under-pm-surya-ghar-joshi-126122300697_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053619",
+   "https://www.dawn.com/news/2053615",
+   "https://www.dawn.com/news/2053614",
+   "https://www.dawn.com/news/2053665",
    "https://www.dawn.com/news/2053613",
    "https://www.dawn.com/news/2053668",
    "https://www.dawn.com/news/2053611",
@@ -7269,6 +7273,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/a-walking-nightmare-anurag-kashyaps-sports-a-menacing-look-with-gold-teeth-as-anwar-malik-in-chiranjeevis-kaaka/articleshow/137031662.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/are-george-and-amal-clooney-facing-issues-with-their-marriage-heres-what-we-know/articleshow/137031368.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kangana-ranaut-praises-shraddha-kapoors-eetha-act-says-she-has-gained-character-and-depth-with-time/articleshow/137031388.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/dune-part-three-box-office-collection-day-7-timothe-chalamet-starrer-fails-to-cross-rs-40-crore-mark-in-its-first-week-run/articleshow/137030990.cms",
@@ -7796,7 +7801,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 31,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.hollywoodreporterindia.com/feed/": 32,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
