@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798203372",
+   "https://www.aljazeera.com/?t=1798208700",
    "https://www.aljazeera.com/?t=1798207007",
    "https://www.aljazeera.com/?t=1798200158",
    "https://www.aljazeera.com/?t=1798193097",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797890544",
    "https://www.aljazeera.com/?t=1797890729",
    "https://www.aljazeera.com/?t=1797884482",
-   "https://www.aljazeera.com/?t=1797889182",
-   "https://www.aljazeera.com/?t=1797888139",
-   "https://www.aljazeera.com/?t=1797888295"
+   "https://www.aljazeera.com/?t=1797889182"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0",
@@ -1768,6 +1768,14 @@
    "c4f9f636-fa21-11f1-aabe-45e8a38806d6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856881",
+   "article-71856363",
+   "article-71856612",
+   "article-71856296",
+   "article-71856619",
+   "article-71856081",
+   "article-71856733",
+   "article-71856615",
    "article-71856596",
    "article-71856780",
    "article-71856505",
@@ -2059,15 +2067,7 @@
    "article-71852501",
    "article-71852523",
    "article-71852565",
-   "article-71852529",
-   "article-71852481",
-   "article-71852465",
-   "article-71852412",
-   "article-71852408",
-   "article-71852321",
-   "article-71851864",
-   "article-71852230",
-   "article-71852190"
+   "article-71852529"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/boyfriend-accused-of-beheading-coimbatore-techie-arrested-in-goa-12512657#publisher=newsstand",
@@ -2372,6 +2372,7 @@
    "https://www.ndtv.com/telangana-news/telanganas-warangal-police-burn-238-kg-of-cannabis-worth-rs-1-crore-12501874#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/my-political-inspiration-and-mentor-rajnath-singh-presents-chaudhary-charan-singh-awards-2026-101798206811924.html",
    "https://www.hindustantimes.com/india-news/chhattisgarh-tribal-outfit-in-favour-of-probe-strict-action-over-assembly-vandalism-cm-vishnu-deo-sai-101798208093920.html",
    "https://www.hindustantimes.com/india-news/coimbatore-techie-s-boyfriend-arrested-hours-after-woman-s-headless-body-found-101798207345839.html",
    "https://www.hindustantimes.com/india-news/rahul-gandhi-targets-bjp-after-former-up-mla-seeks-reservation-free-india-101798205427470.html",
@@ -2670,10 +2671,13 @@
    "https://www.hindustantimes.com/india-news/akhilesh-meets-priyanka-gandhi-as-sp-congress-up-seat-sharing-talks-gain-momentum-says-everything-is-closed-in-file-101797960833549.html",
    "https://www.hindustantimes.com/india-news/viral-videos-of-quarrel-outside-mukherjee-nagar-cafe-prompt-delhi-police-action-owner-apprehended-101797958553799.html",
    "https://www.hindustantimes.com/india-news/no-decision-on-construction-of-siang-dam-without-consultations-with-affected-communities-in-arunachal-says-centre-101797957215957.html",
-   "https://www.hindustantimes.com/india-news/bhupender-yadav-chairs-meeting-of-standing-committee-of-national-board-for-wildlife-101797958717192.html",
-   "https://www.hindustantimes.com/india-news/chhattisgarh-reconstitutes-25-member-panel-to-address-tribal-demands-after-assembly-violence-101797956365673.html"
+   "https://www.hindustantimes.com/india-news/bhupender-yadav-chairs-meeting-of-standing-committee-of-national-board-for-wildlife-101797958717192.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-new-york-woman-wanted-her-land-kept-wild-so-26-acres-were-given-to-a-conservation-group-with-strict-limits-after-she-died-a-man-bought-the-plot-for-150000-and-judges-have-now-ruled-that-he-must-keep-to-them/articleshow/137042430.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-colorado-couple-married-in-1983-divorced-in-2003-and-moved-back-in-together-six-months-later-in-2025-she-filed-for-divorce-a-second-time-but-judges-have-now-ruled-that-there-was-no-second-marriage-to-end/articleshow/137042933.cms",
+   "https://timesofindia.indiatimes.com/life-style/parenting/psychology-says-parents-who-repeatedly-remind-children-about-unfinished-tasks-may-unknowingly-make-them-less-independent-how-constant-supervision-affects-a-childs-sense-of-responsibility/articleshow/137014954.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/a-louisiana-scientist-began-tracking-a-swallow-tailed-kite-in-2023-three-years-later-the-birds-journey-between-the-us-and-brazil-is-revealing-the-migration-routes-conservationists-need-to-protect/articleshow/137008067.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/22-year-old-injured-as-motorcycle-borne-assailants-open-fire-at-bjp-leader-rajesh-pradhans-office-in-haryana/articleshow/137042242.cms",
    "https://timesofindia.indiatimes.com/life-style/travel/news/we-want-our-india-to-be-like-switzerland-but-act-like-this-traveller-shares-video-of-gutkha-stained-snow-in-kashmirs-gulmarg-questions-tourists-civic-sense/articleshow/137018933.cms",
@@ -2969,11 +2973,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-california-woman-closed-her-photography-business-at-her-husbands-request-in-their-divorce-his-expert-said-she-could-earn-60000-a-year-but-judges-upheld-2500-a-month-plus-15-of-his-income-over-20350-a-month/articleshow/136973865.cms",
    "https://timesofindia.indiatimes.com/world/us/a-north-carolina-landowner-began-working-to-protect-his-14-acre-farm-before-he-died-the-family-who-bought-it-carried-out-his-wishes-joining-it-with-52-acres-of-neighbouring-protected-farmland/articleshow/136983153.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-man-bought-a-holiday-home-in-2001-and-enjoyed-its-beach-views-for-years-but-his-neighbours-tropical-garden-grew-and-blocked-part-of-the-outlook-a-court-has-refused-to-order-the-trees-cut-back/articleshow/136977123.cms",
-   "https://timesofindia.indiatimes.com/india/proud-to-be-considered-dirty-rahul-hits-back-at-bjp-rss-over-asansol-purification-ritual/articleshow/137005997.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-set-to-script-history-against-sri-lanka-become-only-the-third-nation-to-reach-this-milestone/articleshow/137003512.cms",
-   "https://timesofindia.indiatimes.com/india/christmas-miracle-congress-leader-says-up-seat-sharing-deal-with-sp-expected-soon/articleshow/137007649.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
-   "https://timesofindia.indiatimes.com/city/mumbai/mns-workers-pelt-stones-at-ameet-satams-andheri-office-after-his-remarks-against-raj-thackeray/articleshow/137005851.cms"
+   "https://timesofindia.indiatimes.com/india/proud-to-be-considered-dirty-rahul-hits-back-at-bjp-rss-over-asansol-purification-ritual/articleshow/137005997.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/utah-woman-heading-home-for-christmas-fatally-shot-by-oregon-police-officer-family-says-they-are-kept-in-the-dark-as-investigation-raises-questions-about-deadly-encounter/articleshow/137042020.cms",
