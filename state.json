@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798187003",
    "https://www.aljazeera.com/?t=1798187074",
    "https://www.aljazeera.com/?t=1797849914",
    "https://www.aljazeera.com/?t=1798189164",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797854811",
    "https://www.aljazeera.com/?t=1797875847",
    "https://www.aljazeera.com/?t=1797866738",
-   "https://www.aljazeera.com/?t=1797866873",
-   "https://www.aljazeera.com/?t=1797872286"
+   "https://www.aljazeera.com/?t=1797866873"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
@@ -1464,6 +1464,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "63050c18-004d-11f2-9cbe-5d78f45222d7",
    "9695aefe-0046-11f2-833e-ad96016b30c2",
    "528593f6-0045-11f2-9afe-81c8df7cc9fa",
    "ae15562a-003b-11f2-bd4a-0fcf96d0194d",
@@ -1762,10 +1763,15 @@
    "4509a27a-fa15-11f1-8900-7f9b701eb835",
    "c760d188-fa1c-11f1-a0ac-db21afae7db0",
    "767529e2-fa15-11f1-a805-59d96dbea5fb",
-   "11c2ee44-fa15-11f1-aac2-659095002af8",
-   "0c899c74-f96c-11f1-ae99-4d1246f976ea"
+   "11c2ee44-fa15-11f1-aac2-659095002af8"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71855972",
+   "article-71855989",
+   "article-71856037",
+   "article-71855576",
+   "article-71855983",
+   "article-71855996",
    "article-71856069",
    "article-71855995",
    "article-71855997",
@@ -2059,15 +2065,10 @@
    "article-71851749",
    "article-71851752",
    "article-71846582",
-   "article-71851675",
-   "article-71851650",
-   "article-71849458",
-   "article-71849567",
-   "article-71849650",
-   "article-71849673",
-   "article-71849551"
+   "article-71851675"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/indian-origin-ceo-charged-in-5-9-million-h-1b-visa-loan-fraud-namrata-patnaik-perfectvips-visa-fraud-12511790#publisher=newsstand",
    "https://www.ndtv.com/business-news/india-plans-new-rules-for-whatsapp-vpns-and-ai-heres-what-may-change-12511726#publisher=newsstand",
    "https://www.ndtv.com/india-news/16-hotels-sealed-10-arrested-in-assam-crackdown-on-illegal-meat-trade-12511671#publisher=newsstand",
    "https://www.ndtv.com/delhi-news/17-year-old-called-out-by-friends-taken-in-thar-and-shot-dead-in-delhi-12511583#publisher=newsstand",
@@ -2366,8 +2367,7 @@
    "https://www.ndtv.com/delhi-news/delhi-airline-worker-stabbed-to-death-while-returning-home-from-work-in-robbery-bid-12501638#publisher=newsstand",
    "https://www.ndtv.com/india-news/karnataka-to-set-up-3-new-elephant-reserves-to-tackle-human-elephant-conflict-12501623#publisher=newsstand",
    "https://www.ndtv.com/world-news/anthropic-ai-agents-lied-cheated-more-than-company-knew-report-12501601#publisher=newsstand",
-   "https://www.ndtv.com/world-news/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack-12501564#publisher=newsstand",
-   "https://www.ndtv.com/india-news/no-data-on-caste-discrimination-complaints-by-sc-st-students-centre-12501551#publisher=newsstand"
+   "https://www.ndtv.com/world-news/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack-12501564#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/former-rld-up-chief-ram-ashish-rai-joins-congress-ahead-of-assembly-polls-101798189249100.html",
@@ -2672,6 +2672,8 @@
    "https://www.hindustantimes.com/india-news/jsw-group-has-a-rs-45-000-plan-for-singur-says-suvendu-adhikari-calls-it-a-new-dawn-101797940714397.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/legal/news/student-claims-nta-changed-her-jee-application-number-madhya-pradesh-hc-dismisses-plea-with-rs-30000-fine/articleshow/137037567.cms",
+   "https://timesofindia.indiatimes.com/india/unreliable-eyewitness-accounts-court-acquits-6-accused-in-2020-delhi-riots-murder-case/articleshow/137037646.cms",
    "https://timesofindia.indiatimes.com/india/read-marx-but-also-study-maharshi-aurobindo-rajnath-singhs-appeal-to-abvp-members/articleshow/137037101.cms",
    "https://timesofindia.indiatimes.com/city/varanasi/3-weddings-3-husbands-proposed-fourth-marriage-up-womans-marriage-fraud-rocks-bhadohi/articleshow/137033937.cms",
    "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-fitment-factor-explained-an-employee-drawing-rs-35000-basic-pay-could-see-it-rise-to-rs-79800-at-2-28-times-or-rs-1-34-lakh-at-3-83-times-motilal-oswal-estimates-the-salary-and-pension-revision-could-deliver-a-stimulus-comparable-to-7th-pay-commission/articleshow/137034857.cms",
@@ -2969,11 +2971,12 @@
    "https://timesofindia.indiatimes.com/india/delhi-assembly-passes-proposal-to-rename-shakur-basti-mustafabad-and-najafgarh-constituencies/articleshow/137002584.cms",
    "https://timesofindia.indiatimes.com/india/uttam-pradesh-up-bjp-chief-hails-states-transformation-since-2017-lists-signs-of-change/articleshow/137003594.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/bollywood-actor-sunny-leone-receives-rs-10-crore-extortion-threat-caller-claims-links-to-lawrence-bishnoi-gang/articleshow/137003387.cms",
-   "https://timesofindia.indiatimes.com/sports/more-sports/shooting/from-shooting-balloons-at-village-fairs-to-winning-indias-first-la-2028-olympic-quota-meet-jaypal-malviya-the-mahakaal-devotee-mimicry-artist/articleshow/137001231.cms",
-   "https://timesofindia.indiatimes.com/india/women-mps-felicitate-pm-modi-at-nda-meet-for-womens-quota-law-trade-deals/articleshow/137003097.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-minnesota-family-went-on-a-road-trip-after-losing-the-childrens-two-grandparents-seven-minutes-into-a-treasure-hunt-in-arkansas-they-found-a-3-82-carat-diamond-and-named-it-in-their-grandmothers-memory/articleshow/136981166.cms"
+   "https://timesofindia.indiatimes.com/sports/more-sports/shooting/from-shooting-balloons-at-village-fairs-to-winning-indias-first-la-2028-olympic-quota-meet-jaypal-malviya-the-mahakaal-devotee-mimicry-artist/articleshow/137001231.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/indicators/india-may-hit-4-3-fiscal-deficit-target-bring-it-down-to-4-next-financial-year-ey/articleshow/137037546.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/when-did-die-hard-come-out-bruce-willis-iconic-1988-christmas-season-movie-returns-to-headlines-as-wife-emma-heming-reveals-heartbreaking-health-update-about-his-famous-yippee-ki-yay-line/articleshow/137037537.cms",
+   "https://economictimes.indiatimes.com/news/politics-and-nation/opposition-calls-banking-reforms-bill-a-bid-to-denationalise-banks/articleshow/137026378.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/unin-budget-2027-expectations-for-startups-and-economy-gen-z-jobs-india-has-mastered-the-art-of-the-startup-now-comes-the-scale-up/articleshow/137036675.cms",
    "https://economictimes.indiatimes.com/news/economy/policy/govt-proposes-sweeping-rules-to-curb-online-clickbait-misleading-ads/articleshow/137036720.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-wants-to-return-to-bangladesh-this-month-what-lies-ahead/articleshow/137036663.cms",
@@ -3270,10 +3273,7 @@
    "https://economictimes.indiatimes.com/news/india/shehbaz-sharif-admits-pakistan-fell-behind-india-economically-says-we-just-kept-watching/articleshow/136957280.cms",
    "https://economictimes.indiatimes.com/news/india/ai-2026-cybersecurity-sees-a-new-heavyweight-enter-the-ring/articleshow/136943670.cms",
    "https://economictimes.indiatimes.com/tech/technology/nvidia-to-retain-ownership-of-ai-chips-where-export-questions-arise-jensen-huang/articleshow/136957499.cms",
-   "https://economictimes.indiatimes.com/news/india/siang-dam-project-centre-reaches-out-to-arunachal-villagers-amid-protests-china-concerns/articleshow/136953024.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/fog-disrupts-flights-at-delhi-igi-airport-as-cold-wave-grips-national-capital-indira-gandhi-international-airport/articleshow/136966261.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/several-injured-as-train-derails-in-tokyo-rescue-work-on-between-oshiage-and-keisei-yahiro-stations-japan-accident/articleshow/136966321.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/nse-stock-dominates-bse-trading-accounts-for-over-11-turnover/articleshow/136965726.cms"
+   "https://economictimes.indiatimes.com/news/india/siang-dam-project-centre-reaches-out-to-arunachal-villagers-amid-protests-china-concerns/articleshow/136953024.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6359,6 +6359,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/crea-flags-anomalies-in-delhi-air-quality-monitoring-data-for-december-126122500384_1.html",
+   "https://www.business-standard.com/economy/news/fy27-fiscal-deficit-target-of-4-3-achievable-may-fall-to-4-in-fy28-ey-126122500385_1.html",
    "https://www.business-standard.com/india-news/dtc-to-conduct-surprise-inspections-at-bus-depots-to-enforce-safety-rules-126122500340_1.html",
    "https://www.business-standard.com/world-news/from-political-leaders-to-cultural-icons-notable-deaths-worldwide-in-2026-126122500376_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/drdo-heauv-deep-dive-trials-indigenous-autonomous-underwater-vehicle-arabian-sea-126122500356_1.html",
@@ -6656,9 +6658,7 @@
    "https://www.business-standard.com/industry/agriculture/govt-recovers-rs-4-19-crore-excess-foodgrain-storage-shortages-h1-fy27-126122301300_1.html",
    "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html",
    "https://www.business-standard.com/finance/news/dri-probes-65-cr-igst-refund-claims-after-11-containers-found-nearly-empty-126122301292_1.html",
-   "https://www.business-standard.com/industry/news/abu-dhabi-s-irh-global-trading-to-invest-1-25-bn-in-essar-energy-126122301287_1.html",
-   "https://www.business-standard.com/economy/news/niti-aayog-proposes-scientific-entrepreneurship-policy-to-boost-research-126122301281_1.html",
-   "https://www.business-standard.com/technology/tech-news/india-s-tech-funding-stays-flat-at-11-9-bn-in-2026-deal-count-falls-38-126122301244_1.html"
+   "https://www.business-standard.com/industry/news/abu-dhabi-s-irh-global-trading-to-invest-1-25-bn-in-essar-energy-126122301287_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053712",
@@ -7170,6 +7170,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/amid-batting-struggles-shreyas-iyer-staring-at-suryakumar-yadav-like-predicament-101798191780194.html",
    "https://www.hindustantimes.com/cricket/extremely-proud-new-zealand-captain-tom-latham-looks-forward-to-his-100th-test-101798183661039.html",
    "https://www.hindustantimes.com/cricket/sunil-gavaskar-stands-by-shreyas-iyer-as-india-captain-struggles-for-runs-deserve-the-odd-few-lean-innings-101798183468113.html",
    "https://www.hindustantimes.com/cricket/mitchell-marsh-breaks-silence-on-joining-psl-after-retiring-from-ipl-101798176932464.html",
@@ -7728,6 +7729,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28574",
    "https://varietyindia.com/?p=28559",
    "https://varietyindia.com/?p=28562",
    "https://varietyindia.com/?p=28554",
