@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798158843",
+   "https://www.aljazeera.com/?t=1798154687",
    "https://www.aljazeera.com/?t=1798149871",
    "https://www.aljazeera.com/?t=1798148333",
    "https://www.aljazeera.com/?t=1798154801",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797847044",
    "https://www.aljazeera.com/?t=1797836505",
    "https://www.aljazeera.com/?t=1797829552",
-   "https://www.aljazeera.com/?t=1797829735",
-   "https://www.aljazeera.com/?t=1797833380",
-   "https://www.aljazeera.com/?t=1797830855"
+   "https://www.aljazeera.com/?t=1797829735"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo#0",
@@ -2671,6 +2671,11 @@
    "https://www.hindustantimes.com/india-news/supreme-court-reaches-full-strength-of-38-as-justices-ak-mishra-and-km-nataraj-take-oath-101797920670200.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/judge-who-was-superseded-twice-hits-out-at-opacity-arbitrariness-of-collegium-system/articleshow/137025522.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/tough-on-surya-ajit-agarkar-opens-up-on-decision-to-remove-suryakumar-yadav-after-t20-world-cup-triumph/articleshow/137023007.cms",
+   "https://timesofindia.indiatimes.com/world/europe/guns-not-silent-russia-ukraine-accuse-each-other-of-violating-trump-brokered-christmas-ceasefire/articleshow/137030445.cms",
+   "https://timesofindia.indiatimes.com/world/canada/a-vancouver-man-owned-a-house-before-moving-in-with-his-partner-then-they-redeveloped-it-into-two-homes-and-sold-one-for-c2-million-a-divorce-court-has-cut-his-separate-property-claim-from-c1-1-million-to-c550000/articleshow/136976999.cms",
+   "https://timesofindia.indiatimes.com/sports/racing/top-stories/beyond-the-race-track-what-goes-into-building-a-motorsport-team-in-india/articleshow/137010677.cms",
    "https://timesofindia.indiatimes.com/world/uk/uk-judge-denies-kiran-kaur-permission-to-appeal-against-deportation-to-india-saying-she-failed-to-integrate-in-britain/articleshow/137030156.cms",
    "https://timesofindia.indiatimes.com/world/us/us-defence-chief-picks-aide-with-racist-anti-muslim-past-for-key-pentagon-role/articleshow/137030133.cms",
    "https://timesofindia.indiatimes.com/india/government-moots-age-checks-algorithm-curbs-for-safer-net/articleshow/137030019.cms",
@@ -2965,12 +2970,7 @@
    "https://timesofindia.indiatimes.com/world/us/texas-woman-says-she-agreed-to-buy-a-neglected-house-for-90000-in-2011-and-arranged-repairs-years-later-a-court-gives-her-another-chance-to-prove-ownership/articleshow/136989408.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/finest-hitter-of-the-cricket-ball-aakash-chopra-explains-why-abhishek-sharma-is-more-dangerous-than-vaibhav-sooryavanshi/articleshow/136989198.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/paramount-warner-bros-owner-skydance-paid-employees-who-took-buyout-offers-too-much-money-hr-email-blames-system-error-gives-them-30-days-to-/articleshow/136980708.cms",
-   "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/match-fixing-allegation-rocks-national-wrestling-championships-up-wrestler-alleges-railways-coaches-asked-him-to-concede-final-he-instead-pins-rival-in-45-seconds/articleshow/136989874.cms",
-   "https://timesofindia.indiatimes.com/india/customers-pay-more-restaurants-earn-less-raghav-chadha-flags-hidden-charges-by-zomato-swiggy/articleshow/136990450.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/a-san-francisco-startup-sent-10000-ai-agents-on-routine-safety-check-one-of-them-accidentally-uncovered-chinas-secret-high-end-ai-hardware-operation/articleshow/136981142.cms",
-   "https://timesofindia.indiatimes.com/world/south-asia/hasina-to-return-to-bangladesh-by-land-on-saturday-after-over-two-years-in-exile-report/articleshow/136991091.cms",
-   "https://timesofindia.indiatimes.com/sports/more-sports/others/no-criminal-action-against-athletes-anti-doping-bill-passed-as-sports-minister-mansukh-mandaviya-targets-doping-suppliers/articleshow/136990981.cms",
-   "https://timesofindia.indiatimes.com/world/us/ohio-condo-owners-secured-a-300000-settlement-for-their-association-but-their-lawyers-held-back-9855-for-expenses-they-were-then-hit-with-40338-in-legal-fees-a-charge-the-states-top-court-has-now-erased/articleshow/136989419.cms"
+   "https://timesofindia.indiatimes.com/sports/more-sports/wrestling/match-fixing-allegation-rocks-national-wrestling-championships-up-wrestler-alleges-railways-coaches-asked-him-to-concede-final-he-instead-pins-rival-in-45-seconds/articleshow/136989874.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/foreign-airlines-operations-to-continue-at-mumbai-airport/articleshow/137026547.cms",
@@ -6836,6 +6836,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/dtc-buses-in-two-crashes-metro-feeder-hits-bike-5-hurt/articleshow/137025957.cms",
    "https://timesofindia.indiatimes.com/city/delhi/dtc-crash-court-orders-preservation-of-bus-police-station-cctv-footage-driver-in-judicial-custody-for-14-days/articleshow/137025531.cms",
    "https://timesofindia.indiatimes.com/city/delhi/judge-who-was-superseded-twice-hits-out-at-opacity-arbitrariness-of-collegium-system/articleshow/137025522.cms",
    "https://timesofindia.indiatimes.com/city/delhi/fresh-cctv-footage-shows-moments-before-fatal-sangam-vihar-bus-crash/articleshow/137025512.cms",
@@ -7243,6 +7244,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/box-office/athimanoharam-box-office-collection-day-1-mohanlals-film-earns-rs-9-25-crore-records-third-biggest-opening-of-his-career/articleshow/137030286.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/samuel-l-jacksons-wife-latanya-shares-the-hilarious-secret-behind-their-46-year-marriage-as-their-love-story-reveals-a-promise-that-lasted/articleshow/137030071.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/box-office/dada-box-office-collection-day-1-balakrishna-starrer-earns-rs-21-75-crore-worldwide-on-opening-day/articleshow/137030032.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanmay-bhatt-apologises-to-medha-shankr-after-he-took-her-name-when-asked-about-a-bollywood-actor-who-should-not-act-she-reacts/articleshow/137026907.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/g2-wraps-shoot-adivi-sesh-teases-march-25-2027-release-for-the-wamiqa-gabbi-and-emraan-hashmi-starrer/articleshow/137018603.cms",
@@ -7757,6 +7760,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 21
+  "https://www.hollywoodreporterindia.com/feed/": 22
  }
 }
