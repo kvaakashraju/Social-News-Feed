@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798176243",
    "https://www.aljazeera.com/?t=1798179827",
    "https://www.aljazeera.com/?t=1798178580",
    "https://www.aljazeera.com/?t=1798103332",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797863504",
    "https://www.aljazeera.com/?t=1797860822",
    "https://www.aljazeera.com/?t=1797857545",
-   "https://www.aljazeera.com/?t=1797867959",
-   "https://www.aljazeera.com/?t=1797853910"
+   "https://www.aljazeera.com/?t=1797867959"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
@@ -1765,6 +1765,8 @@
    "6fbdfa44-f9ec-11f1-a6a3-8b882098b8d6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71855867",
+   "article-71855849",
    "article-71855758",
    "article-71855855",
    "article-71855834",
@@ -2062,11 +2064,10 @@
    "article-71851375",
    "article-71851324",
    "article-71851366",
-   "article-71851352",
-   "article-71851341",
-   "article-71850279"
+   "article-71851352"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/delhi-celebrates-warm-christmas-weather-body-warns-of-change-soon-imd-12511485#publisher=newsstand",
    "https://www.ndtv.com/india-news/beyond-the-smartphones-how-indias-electronics-exports-are-rising-12511375#publisher=newsstand",
    "https://www.ndtv.com/india-news/samajwadi-congress-face-off-over-mohabbat-ki-dukaan-on-up-seat-sharing-12511360#publisher=newsstand",
    "https://www.ndtv.com/india-news/air-india-employee-nitin-agarwal-who-killed-wife-with-hammer-wanted-son-dowry-12511365#publisher=newsstand",
@@ -2365,10 +2366,10 @@
    "https://www.ndtv.com/world-news/spacex-successfully-catches-booster-after-starship-flight-16-launch-12501391#publisher=newsstand",
    "https://www.ndtv.com/world-news/thousands-of-journalists-personal-data-stolen-in-cyberattack-in-france-12501378#publisher=newsstand",
    "https://www.ndtv.com/india-news/up-polls-cricketer-mohammed-shami-to-share-stage-with-pm-modi-in-hapur-today-12501373#publisher=newsstand",
-   "https://www.ndtv.com/india-news/4-workers-die-of-carbon-monoxide-poisoning-at-steel-plant-in-west-bengal-12501344#publisher=newsstand",
-   "https://www.ndtv.com/india-news/will-be-both-mother-father-to-the-girls-delhi-crash-leaves-family-shattered-12501327#publisher=newsstand"
+   "https://www.ndtv.com/india-news/4-workers-die-of-carbon-monoxide-poisoning-at-steel-plant-in-west-bengal-12501344#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/bank-of-india-cyberattack-threat-digital-banking-services-transactions-customers-compromised-sbi-cbs-bank-latest-news-101798181925796.html",
    "https://www.hindustantimes.com/india-news/punjab-elections-2027-bjp-akali-will-pay-heavy-price-arvind-kejriwal-after-hc-pauses-punjab-s-cash-scheme-for-women-101798182913091.html",
    "https://www.hindustantimes.com/india-news/only-the-poor-suffer-high-court-moots-full-village-consent-for-uttarakhand-stone-crushers-101798180672721.html",
    "https://www.hindustantimes.com/india-news/true-friend-points-out-flaws-akhilesh-yadav-amid-rahul-gandhi-gaddar-remark-row-101798182397944.html",
@@ -2667,10 +2668,14 @@
    "https://www.hindustantimes.com/india-news/trade-pacts-with-us-eu-canada-among-india-s-most-consequential-decisions-jaishankar-101797938314112.html",
    "https://www.hindustantimes.com/india-news/only-188-special-ndps-courts-468-required-for-over-400-000-pending-cases-govt-tells-supreme-court-101797938193857.html",
    "https://www.hindustantimes.com/india-news/modi-reacts-to-samajwadi-party-congress-memes-on-his-us-visit-says-jibes-mocked-india-s-artisans-not-him-101797936806980.html",
-   "https://www.hindustantimes.com/india-news/atmanirbharta-does-not-end-with-delivery-air-chief-dixit-at-htt-40-induction-101797937774466.html",
-   "https://www.hindustantimes.com/india-news/over-1-lakh-analysed-food-samples-found-non-compliant-with-safety-standards-govt-in-rs-101797937585632.html"
+   "https://www.hindustantimes.com/india-news/atmanirbharta-does-not-end-with-delivery-air-chief-dixit-at-htt-40-induction-101797937774466.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-and-tilak-varma-achieve-major-milestone-join-rohit-sharma-and-virat-kohli-in-elite-t20i-club/articleshow/137032646.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-california-man-married-the-same-woman-twice-but-she-was-still-legally-married-to-someone-else-both-times-after-his-death-judges-have-upheld-a-50-50-split-of-his-house-between-her-and-his-daughter/articleshow/137000572.cms",
+   "https://timesofindia.indiatimes.com/world/uk/a-passenger-told-heathrow-officers-a-stone-head-in-their-luggage-had-come-from-a-market-stall-british-museum-experts-dated-it-to-between-800-and-500-bc-and-it-is-believed-to-be-worth-at-least-100000/articleshow/136995546.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-teenager-turned-two-near-drownings-into-a-community-water-safety-movement-mudra-machewad-has-reached-5000-people-placed-50-loaner-life-jackets-and-secured-a-30000-commitment-for-free-swimming-lessons/articleshow/136976329.cms",
+   "https://timesofindia.indiatimes.com/real-estate/news/a-500-acre-napa-valley-estate-co-owned-by-chef-thomas-keller-has-been-listed-for-39-million-bought-for-15-million-in-2023-it-now-appears-in-a-film-about-openai-set-to-release-on-christmas/articleshow/136975447.cms",
    "https://timesofindia.indiatimes.com/world/pakistan/operation-sindoor-still-ongoing-bilawal-bhutto-warns-pakistan-against-divisions/articleshow/137034779.cms",
    "https://timesofindia.indiatimes.com/india/true-friend-points-out-your-shortcomings-akhilesh-yadavs-veiled-message-to-rahul-gandhi-amid-traitor-row/articleshow/137034915.cms",
    "https://timesofindia.indiatimes.com/defence/news/j-10ce-gains-ground-in-export-market-as-bangladesh-signs-deal-with-china/articleshow/137034781.cms",
@@ -2965,12 +2970,7 @@
    "https://timesofindia.indiatimes.com/world/south-asia/in-spirit-of-good-neighbourly-relations-un-urges-india-bangladesh-to-resolve-hasinas-return/articleshow/137001784.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/a-karnataka-man-neglected-his-btech-student-daughter-for-16-years-after-her-mothers-death-failed-to-honour-rs-8-lakh-fd-commitment-hc-says-retirement-cannot-excuse-him-from-paying-rs-25000-monthly-maintenance-to-her/articleshow/137001157.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/public-safety-comes-first-indian-bus-driver-injures-21-in-singapore-shot-dead-by-police/articleshow/137001135.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/this-man-wont-change-woman-told-mom-an-hour-before-being-killed-by-husband/articleshow/136991775.cms",
-   "https://timesofindia.indiatimes.com/city/mumbai/balaji-telefilms-firing-case-accused-attacks-cop-during-crime-scene-visit-shot-in-both-legs/articleshow/137001014.cms",
-   "https://timesofindia.indiatimes.com/india/dense-fog-over-north-india-imd-issues-red-alert-several-flights-disrupted-airlines-issue-advisories-top-developments/articleshow/137000624.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/i-dont-know-where-psl-money-is-coming-from-nasser-hussain-raises-concerns-calls-for-investment-in-domestic-cricket/articleshow/137000621.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mamdanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-chimpanzee-rescued-from-an-oregon-zoo-last-year-became-the-first-to-get-past-both-electric-fences-at-his-washington-sanctuary-since-2011-he-crossed-a-highway-and-walked-home-with-a-caregiver-unharmed/articleshow/136968678.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/this-man-wont-change-woman-told-mom-an-hour-before-being-killed-by-husband/articleshow/136991775.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/energy/power/govt-extends-order-for-tata-powers-mundra-plant-to-run-at-full-capacity-till-may-2027/articleshow/137034939.cms",
@@ -6358,6 +6358,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/personal-finance/are-credit-card-rewards-making-you-spend-more-than-you-should-126122500277_1.html",
+   "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html",
    "https://www.business-standard.com/world-news/japan-plans-record-44-jump-in-defence-spending-to-78-5-billion-in-fy27-126122500265_1.html",
    "https://www.business-standard.com/industry/news/govt-extends-tata-power-s-mundra-plant-full-capacity-order-until-may-2027-126122500257_1.html",
    "https://www.business-standard.com/india-news/repeat-traffic-offenders-may-lose-dl-under-revised-motor-vehicles-act-126122500248_1.html",
@@ -6655,9 +6657,7 @@
    "https://www.business-standard.com/finance/news/rbi-rejects-bids-for-two-t-bills-as-liquidity-crunch-pushes-yields-higher-126122301119_1.html",
    "https://www.business-standard.com/companies/news/former-nokia-india-head-tarun-chhabra-appointed-as-chairman-md-of-bsnl-126122301106_1.html",
    "https://www.business-standard.com/industry/news/housing-emis-account-for-nearly-70-of-household-income-in-delhi-ncr-mmr-126122301095_1.html",
-   "https://www.business-standard.com/companies/news/hyundai-motor-india-cfo-wangdo-hur-resigns-ilsun-yoon-to-take-over-126122301013_1.html",
-   "https://www.business-standard.com/economy/news/pm-surya-ghar-scheme-covers-7-5-mn-households-with-6-4-mn-installations-126122301089_1.html",
-   "https://www.business-standard.com/technology/tech-news/international-patent-applications-filed-in-india-decline-14-in-fy26-126122300990_1.html"
+   "https://www.business-standard.com/companies/news/hyundai-motor-india-cfo-wangdo-hur-resigns-ilsun-yoon-to-take-over-126122301013_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053704",
@@ -7293,6 +7293,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-film-mein-mujhe-mauka-mil-raha-hai-gaana-gaane-ka-qazi-touqeer-reveals-he-has-a-song-in-salman-khans-next/articleshow/137034990.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/remember-dj-frankie-from-kal-ho-naa-ho-hes-back-with-shah-rukh-khan-in-king-with-suhana-khan-in-scene/articleshow/137035341.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-twitter-review-fans-call-vishnu-vishal-and-mamitha-baijus-romantic-drama-the-best-film-of-2026/articleshow/137035088.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/sri-sri-new-poster-dulquer-salmaan-and-pooja-hegde-share-romantic-bicycle-ride-in-christmas-update-makers-tease-release-date-announcement-soon/articleshow/137034992.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-eyes-bakrid-2027-release-salman-khan-and-nayanthara-actioner-pushed-by-two-months-may-arrive-before-akshay-kumars-samuk-reports/articleshow/137034557.cms",
@@ -7839,6 +7841,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
