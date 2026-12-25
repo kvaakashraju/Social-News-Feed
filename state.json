@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798149871",
    "https://www.aljazeera.com/?t=1798148333",
    "https://www.aljazeera.com/?t=1798154801",
    "https://www.aljazeera.com/?t=1798121921",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797829552",
    "https://www.aljazeera.com/?t=1797829735",
    "https://www.aljazeera.com/?t=1797833380",
-   "https://www.aljazeera.com/?t=1797830855",
-   "https://www.aljazeera.com/?t=1797840774"
+   "https://www.aljazeera.com/?t=1797830855"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo#0",
@@ -2671,6 +2671,9 @@
    "https://www.hindustantimes.com/india-news/supreme-court-reaches-full-strength-of-38-as-justices-ak-mishra-and-km-nataraj-take-oath-101797920670200.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/government-moots-age-checks-algorithm-curbs-for-safer-net/articleshow/137030019.cms",
+   "https://timesofindia.indiatimes.com/world/middle-east/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/articleshow/137030016.cms",
+   "https://timesofindia.indiatimes.com/sports/international-sports/caitlin-clark-joined-a-100-million-nwsl-expansion-pursuit-as-the-indiana-fever-star-explored-a-future-beyond-the-basketball-court/articleshow/136957945.cms",
    "https://timesofindia.indiatimes.com/india/amid-us-crackdown-gujaratis-hit-reverse-donkey-route/articleshow/137029974.cms",
    "https://timesofindia.indiatimes.com/life-style/people/a-man-separated-from-his-family-was-spotted-near-a-school-in-mangaluru-by-an-auto-driver-in-april-with-help-from-two-charities-he-returned-to-his-andhra-pradesh-village-and-reunited-with-relatives-after-nearly-17-years/articleshow/137007510.cms",
    "https://timesofindia.indiatimes.com/world/us/a-damaged-teapot-estimated-at-60-to-100-sold-for-18200-after-its-rare-no-stamp-act-slogan-was-discovered-making-it-one-of-the-biggest-auction-surprises-of-2026/articleshow/136991953.cms",
@@ -2967,10 +2970,7 @@
    "https://timesofindia.indiatimes.com/sports/more-sports/others/no-criminal-action-against-athletes-anti-doping-bill-passed-as-sports-minister-mansukh-mandaviya-targets-doping-suppliers/articleshow/136990981.cms",
    "https://timesofindia.indiatimes.com/world/us/ohio-condo-owners-secured-a-300000-settlement-for-their-association-but-their-lawyers-held-back-9855-for-expenses-they-were-then-hit-with-40338-in-legal-fees-a-charge-the-states-top-court-has-now-erased/articleshow/136989419.cms",
    "https://timesofindia.indiatimes.com/world/us/a-washington-couple-bought-a-new-motorhome-in-2022-that-spent-104-days-out-of-service-signed-a-4843-agreement-with-the-maker-and-later-won-386582-64-in-damages-appeals-judges-have-now-overturned-the-award/articleshow/136989483.cms",
-   "https://timesofindia.indiatimes.com/science/archaeology/a-66-million-year-old-bird-bone-sat-in-yales-museum-collections-for-nearly-120-years-a-princeton-researcher-has-helped-link-it-and-other-north-american-fossils-to-a-mysterious-bird-from-mongolia/articleshow/136989074.cms",
-   "https://timesofindia.indiatimes.com/world/us/us-shoppers-were-told-that-buying-through-klarna-came-with-buyer-protection-but-regulators-say-thousands-could-not-get-refunds-the-company-has-agreed-to-a-16-million-settlement-over-the-claims/articleshow/136988629.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/one-day-cricket-has-shown-me-a-lot-of-lows-shafali-verma-on-maiden-odi-ton-after-scripting-womens-cricket-history/articleshow/136987348.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/dont-act-like-my-mother-in-law-delhi-cm-rekha-gupta-hits-back-at-aap-over-saree-jibe/articleshow/136989790.cms"
+   "https://timesofindia.indiatimes.com/science/archaeology/a-66-million-year-old-bird-bone-sat-in-yales-museum-collections-for-nearly-120-years-a-princeton-researcher-has-helped-link-it-and-other-north-american-fossils-to-a-mysterious-bird-from-mongolia/articleshow/136989074.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/foreign-airlines-operations-to-continue-at-mumbai-airport/articleshow/137026547.cms",
@@ -7756,8 +7756,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 18,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2,
-  "https://www.dawn.com/feeds/home": 1
+  "https://www.hollywoodreporterindia.com/feed/": 19
  }
 }
