@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798177417",
    "https://www.aljazeera.com/?t=1798134012",
    "https://www.aljazeera.com/?t=1798157861",
    "https://www.aljazeera.com/?t=1798169276",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797595652",
    "https://www.aljazeera.com/?t=1797594818",
    "https://www.aljazeera.com/?t=1797855065",
-   "https://www.aljazeera.com/?t=1797848409",
-   "https://www.aljazeera.com/?t=1797845676"
+   "https://www.aljazeera.com/?t=1797848409"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/two-indian-sailors-missing-after-projectile-hits-vessel-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/us-congress-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/can-flying-ever-be-green/a-79876959?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169073",
@@ -1765,6 +1765,8 @@
    "f403e232-fa05-11f1-89a2-73f98cf89b5a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71852698",
+   "article-71852771",
    "article-71855680",
    "article-71853204",
    "article-71855673",
@@ -2062,9 +2064,7 @@
    "article-71850057",
    "article-71849778",
    "article-71849469",
-   "article-71850153",
-   "article-71849975",
-   "article-71848922"
+   "article-71850153"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/trumps-offshoring-review-rings-alarm-bells-for-indias-100-billion-global-capability-centre-gcc-industry-12510987#publisher=newsstand",
@@ -2671,6 +2671,11 @@
    "https://www.hindustantimes.com/india-news/army-chief-gen-seth-embarks-on-official-visit-to-morocco-101797934569778.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/all-flights-at-srinagar-airport-cancelled-due-to-heavy-snowfall/articleshow/137033300.cms",
+   "https://timesofindia.indiatimes.com/world/middle-east/ex-mossad-chief-reveals-secrets-behind-hamas-chief-killing-hezbollah-pager-operation/articleshow/137033541.cms",
+   "https://timesofindia.indiatimes.com/world/us/coyote-mating-season-starts-in-late-january-and-wildlife-officials-in-massachusetts-warn-that-dog-owners-should-keep-pets-leashed-and-close-because-coyotes-see-medium-and-large-dogs-as-rivals/articleshow/137002068.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/martha-gavit-struggled-to-manage-farmland-in-two-states-more-than-30-km-apart-so-17-women-began-exchanging-work-across-the-maharashtra-gujarat-border-saving-each-farmer-up-to-rs-10000-a-year/articleshow/137032058.cms",
+   "https://timesofindia.indiatimes.com/world/middle-east/passenger-travelling-to-dubai-found-carrying-2000-year-old-demon-head-linked-to-the-exorcist-in-heathrow-suitcase-british-museum-experts-reveal-its-100000-estimated-value/articleshow/137006108.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/fires-stone-pelting-attacks-on-journalists-violent-anti-govt-protests-rock-israel-190-arrested-video/articleshow/137032944.cms",
    "https://timesofindia.indiatimes.com/science/discovery/indian-origin-nasa-astronaut-anil-menon-worked-as-an-emergency-doctor-before-going-into-space-on-christmas-eve-he-stepped-outside-the-iss-on-a-seven-hour-mission-to-help-restore-its-failed-cooling-system/articleshow/137031994.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/one-of-americas-biggest-cable-company-with-over-a-million-users-is-staring-at-bankruptcy-as-stock-value-plunged-98-in-2026-failed-acquisition-netflix-and-more-hurting-the-company/articleshow/137032950.cms",
@@ -2965,12 +2970,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-hawaii-woman-added-her-son-and-grandson-to-the-title-of-her-property-in-2019-then-transferred-her-own-share-to-her-second-husband-in-2022-a-court-has-now-upheld-a-400000-family-settlement/articleshow/136970893.cms",
    "https://timesofindia.indiatimes.com/life-style/parenting/moments/saif-ali-khans-moon-gazing-evening-with-sons-ibrahim-taimur-and-jeh-offers-a-heartwarming-glimpse-into-his-parenting-style-family-bonding-and-the-importance-of-creating-childhood-memories/articleshow/136973468.cms",
    "https://timesofindia.indiatimes.com/world/us/us-military-used-thousands-of-animals-in-1946-atomic-bomb-tests-at-bikini-atoll-one-pig-survived-a-sinking-warship-underwent-years-of-medical-observation-and-eventually-became-a-national-zoo-resident/articleshow/136983562.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/new-zealand-farming-company-won-right-to-add-a-gate-on-neighbours-tree-lined-driveway-and-remove-a-native-tree-court-awarded-15000-in-damages/articleshow/136982960.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/customer-loyalty-cannot-be-taken-for-granted-tata-chairman-chandrasekaran/articleshow/136999770.cms",
-   "https://timesofindia.indiatimes.com/nri/us-canada-news/11000-indians-put-on-exit-list-as-canada-targets-overstayers/articleshow/136999246.cms",
-   "https://timesofindia.indiatimes.com/india/rahuls-repeat-attack-a-hint-to-ncp-sp-rjd/articleshow/136999383.cms",
-   "https://timesofindia.indiatimes.com/world/south-asia/afghanistan-strikes-pakistani-facility-claims-60-killed-or-wounded-in-retaliation-for-attacks/articleshow/136998862.cms",
-   "https://timesofindia.indiatimes.com/india/congress-cites-news-report-on-sonia-name-deletion-bjp-calls-it-a-lie/articleshow/136998916.cms"
+   "https://timesofindia.indiatimes.com/world/rest-of-world/new-zealand-farming-company-won-right-to-add-a-gate-on-neighbours-tree-lined-driveway-and-remove-a-native-tree-court-awarded-15000-in-damages/articleshow/136982960.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/markets/stocks/news/are-bse-and-nse-closed-today-for-christmas-see-full-stock-market-holiday-list-for-2027/articleshow/137030932.cms",
@@ -4198,6 +4198,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71855724",
    "article-71855669",
    "article-71855636",
    "article-71855597",
@@ -4496,8 +4497,7 @@
    "article-71835384",
    "article-71835342",
    "article-71835303",
-   "article-71835196",
-   "article-71835136"
+   "article-71835196"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6358,6 +6358,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/technology/tech-news/openai-drops-intel-mac-support-for-chatgpt-codex-from-jan-15-what-changes-126122500179_1.html",
+   "https://www.business-standard.com/industry/aviation/spicejet-faces-fresh-trouble-as-aai-asks-airline-to-vacate-airport-offices-126122500177_1.html",
    "https://www.business-standard.com/industry/news/indian-retail-sector-eyes-10-growth-in-2027-as-smaller-cities-drive-demand-126122500120_1.html",
    "https://www.business-standard.com/world-news/rubio-speaking-to-cuba-country-in-a-very-weakened-state-says-trump-126122500140_1.html",
    "https://www.business-standard.com/economy/news/trump-s-offshoring-review-puts-india-s-fast-growing-gcc-industry-in-focus-126122500135_1.html",
@@ -6655,11 +6657,10 @@
    "https://www.business-standard.com/markets/news/sebi-bars-12-over-alleged-stock-tips-in-algo-guise-impounds-47-59-crore-126122300923_1.html",
    "https://www.business-standard.com/companies/news/royal-enfield-parent-eicher-backs-ev-startup-bounce-in-27-million-round-126122300914_1.html",
    "https://www.business-standard.com/content/specials/intakly-sales-and-service-training-platform-introduces-outcome-based-training-powered-by-agentic-ai-126122200977_1.html",
-   "https://www.business-standard.com/india-news/meta-takedowns-are-indian-it-rules-putting-online-free-speech-at-risk-126122300872_1.html",
-   "https://www.business-standard.com/industry/news/oilseed-output-rises-but-import-dependence-persists-126122300852_1.html",
-   "https://www.business-standard.com/education/news/tamil-nadu-winter-vacation-2026-check-school-holidays-reopening-date-nc-126122300833_1.html"
+   "https://www.business-standard.com/india-news/meta-takedowns-are-indian-it-rules-putting-online-free-speech-at-risk-126122300872_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053698",
    "https://www.dawn.com/news/2053697",
    "https://www.dawn.com/news/2053479",
    "https://www.dawn.com/news/2053557",
@@ -7156,6 +7157,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/tamim-iqbal-signals-thaw-in-bcci-bcb-ties-hints-at-big-surprises-in-new-ftp-101798174742470.html",
    "https://www.hindustantimes.com/htcity/cinema/exclusive-shikhar-dhawan-sophie-dhawan-on-first-x-mas-after-marriage-we-will-watch-a-lot-of-christmas-movies-with-our-families-101798116743418.html",
    "https://www.hindustantimes.com/cricket/exceptional-performance-by-ishan-kishan-shreyas-iyer-praises-the-left-hander-after-a-circumspect-match-winning-82-101798168771423.html",
    "https://www.hindustantimes.com/cricket/from-sandpapergate-flare-up-to-gambhirs-outburst-to-ipl-retirements-2026-abounds-in-controversies-101798095012595.html",
@@ -7287,6 +7289,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/excuse-me-main-itna-aap-logon-se-request-kar-raha-hoon-govinda-loses-his-cool-as-paparazzi-keep-filming-him-video/articleshow/137033234.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/when-ram-charan-and-upasana-celebrated-christmas-with-allu-arjun-varun-tej-and-the-mega-family/articleshow/137033144.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/thagappan-twitter-review-jiiva-gets-praises-for-his-emotional-performance-fans-call-the-film-beautiful-father-son-drama/articleshow/137033064.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emma-heming-willis-shares-a-heartbreaking-update-about-bruce-willis-can-no-longer-say-the-line-that-made-him-globally-famous-/articleshow/137032579.cms",
@@ -7684,6 +7687,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28559",
    "https://varietyindia.com/?p=28562",
    "https://varietyindia.com/?p=28554",
    "https://varietyindia.com/?p=28539",
@@ -7751,6 +7755,7 @@
    "https://varietyindia.com/?p=28150"
   ],
   "https://www.hollywoodreporterindia.com/feed/": [
+   "23965414-551b-4fe7-baff-3a488635948a",
    "fdd419c3-b494-4b67-9cbe-dafc5a5d5e73",
    "35d10fb2-697f-4381-9817-a82cb606a482",
    "4f119d07-76ae-42b9-98f5-6df34f589bf5",
@@ -7821,7 +7826,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 41,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
