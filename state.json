@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798208142",
    "https://www.aljazeera.com/?t=1798203372",
    "https://www.aljazeera.com/?t=1798208700",
    "https://www.aljazeera.com/?t=1798207007",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1797895706",
    "https://www.aljazeera.com/?t=1797890544",
    "https://www.aljazeera.com/?t=1797890729",
-   "https://www.aljazeera.com/?t=1797884482",
-   "https://www.aljazeera.com/?t=1797889182"
+   "https://www.aljazeera.com/?t=1797884482"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0",
+   "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#1",
    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0",
    "https://www.bbc.co.uk/news/articles/ck055pjm7gyno#0",
    "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cqvg200n0877o#1",
    "https://www.bbc.co.uk/news/videos/cqe877nn938no#2",
    "https://www.bbc.co.uk/news/articles/cq98xz602kepo#0",
-   "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o#3",
-   "https://www.bbc.co.uk/news/articles/c6gm304ey2yko#3",
-   "https://www.bbc.co.uk/news/articles/ck86824g8351o#3"
+   "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf",
@@ -1030,6 +1030,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
    "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
    "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
    "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
@@ -1328,8 +1329,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
    "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
    "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-   "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-   "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb"
+   "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
@@ -1769,6 +1769,11 @@
    "c4f9f636-fa21-11f1-aabe-45e8a38806d6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856899",
+   "article-71857042",
+   "article-71856843",
+   "article-71856860",
+   "article-71856400",
    "article-71857005",
    "article-71856769",
    "article-71856980",
@@ -2063,14 +2068,10 @@
    "article-71852778",
    "article-71852725",
    "article-71852397",
-   "article-71852797",
-   "article-71851966",
-   "article-71852262",
-   "article-71852646",
-   "article-71852448",
-   "article-71852479"
+   "article-71852797"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/no-spot-bookings-at-sabarimala-virtual-queue-pass-now-mandatory-12511953#publisher=newsstand",
    "https://www.ndtv.com/india-news/boyfriend-accused-of-beheading-coimbatore-techie-arrested-in-goa-12512657#publisher=newsstand",
    "https://www.ndtv.com/world-news/sheikh-hasinas-new-homecoming-plan-bangladesh-despite-death-sentence-awami-league-plans-mass-welcome-12512619#publisher=newsstand",
    "https://www.ndtv.com/india-news/up-bjp-leader-calls-for-reservation-free-india-gets-a-rahul-gandhi-warning-12512528#publisher=newsstand",
@@ -2369,10 +2370,11 @@
    "https://www.ndtv.com/delhi-news/airline-employee-23-stabbed-to-death-after-resisting-attempt-to-robbery-in-delhi-12501871#publisher=newsstand",
    "https://www.ndtv.com/tech/you-buy-the-game-but-can-you-play-it-xbox-outage-sparks-fears-12502128#publisher=newsstand",
    "https://www.ndtv.com/india-news/meghalaya-gets-new-assembly-26-years-after-it-lost-last-one-in-fire-12502058#publisher=newsstand",
-   "https://www.ndtv.com/india-news/cable-blast-at-jharkhands-dhanbad-bharat-coking-coal-limited-mine-leaves-15-injured-west-bengal-chinakuri-mine-explosion-12501888#publisher=newsstand",
-   "https://www.ndtv.com/telangana-news/telanganas-warangal-police-burn-238-kg-of-cannabis-worth-rs-1-crore-12501874#publisher=newsstand"
+   "https://www.ndtv.com/india-news/cable-blast-at-jharkhands-dhanbad-bharat-coking-coal-limited-mine-leaves-15-injured-west-bengal-chinakuri-mine-explosion-12501888#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/shots-fired-outside-bjp-leader-rajesh-pradhans-rohtak-office-22-year-old-injured-101798210170965.html",
+   "https://www.hindustantimes.com/india-news/odisha-govt-warns-forest-staff-on-strike-after-colleague-killed-in-elephant-attack-101798210432830.html",
    "https://www.hindustantimes.com/india-news/my-political-inspiration-and-mentor-rajnath-singh-presents-chaudhary-charan-singh-awards-2026-101798206811924.html",
    "https://www.hindustantimes.com/india-news/chhattisgarh-tribal-outfit-in-favour-of-probe-strict-action-over-assembly-vandalism-cm-vishnu-deo-sai-101798208093920.html",
    "https://www.hindustantimes.com/india-news/coimbatore-techie-s-boyfriend-arrested-hours-after-woman-s-headless-body-found-101798207345839.html",
@@ -2670,11 +2672,11 @@
    "https://www.hindustantimes.com/india-news/gas-leak-at-private-steel-plant-in-west-bengals-durgapur-kills-4-workers-101797967029585.html",
    "https://www.hindustantimes.com/india-news/par-panel-recommends-govt-to-consider-corporatising-bro-on-lines-of-other-dpsus-101797965618105.html",
    "https://www.hindustantimes.com/india-news/akhilesh-meets-priyanka-gandhi-as-sp-congress-up-seat-sharing-talks-gain-momentum-says-everything-is-closed-in-file-101797960833549.html",
-   "https://www.hindustantimes.com/india-news/viral-videos-of-quarrel-outside-mukherjee-nagar-cafe-prompt-delhi-police-action-owner-apprehended-101797958553799.html",
-   "https://www.hindustantimes.com/india-news/no-decision-on-construction-of-siang-dam-without-consultations-with-affected-communities-in-arunachal-says-centre-101797957215957.html",
-   "https://www.hindustantimes.com/india-news/bhupender-yadav-chairs-meeting-of-standing-committee-of-national-board-for-wildlife-101797958717192.html"
+   "https://www.hindustantimes.com/india-news/viral-videos-of-quarrel-outside-mukherjee-nagar-cafe-prompt-delhi-police-action-owner-apprehended-101797958553799.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-murder-in-coimbatore-boyfriend-arrested-in-goa-police-intensify-searches-for-her-missing-head-in-valankulam-lake/articleshow/137042755.cms",
+   "https://timesofindia.indiatimes.com/world/us/nri-family-tragedy-21-year-old-indian-origin-woman-neha-thakur-shoots-brother-sister-and-father-in-kansas-apartment-brother-dies/articleshow/137040650.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/after-30-wickets-in-three-odis-india-coach-has-a-new-demand-from-bowlers/articleshow/137040346.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-york-woman-wanted-her-land-kept-wild-so-26-acres-were-given-to-a-conservation-group-with-strict-limits-after-she-died-a-man-bought-the-plot-for-150000-and-judges-have-now-ruled-that-he-must-keep-to-them/articleshow/137042430.cms",
    "https://timesofindia.indiatimes.com/world/us/a-colorado-couple-married-in-1983-divorced-in-2003-and-moved-back-in-together-six-months-later-in-2025-she-filed-for-divorce-a-second-time-but-judges-have-now-ruled-that-there-was-no-second-marriage-to-end/articleshow/137042933.cms",
@@ -2972,11 +2974,10 @@
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-on-the-brink-of-history-mohammad-rizwans-all-time-t20i-record-in-danger/articleshow/137009267.cms",
    "https://timesofindia.indiatimes.com/defence/news/india-successfully-test-fires-nuclear-capable-agni-prime-missile-from-rail-based-mobile-launcher/articleshow/137010760.cms",
    "https://timesofindia.indiatimes.com/world/europe/russia-says-ukraine-violated-us-brokered-christmas-ceasefire-346-times/articleshow/137010433.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-california-woman-closed-her-photography-business-at-her-husbands-request-in-their-divorce-his-expert-said-she-could-earn-60000-a-year-but-judges-upheld-2500-a-month-plus-15-of-his-income-over-20350-a-month/articleshow/136973865.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-north-carolina-landowner-began-working-to-protect-his-14-acre-farm-before-he-died-the-family-who-bought-it-carried-out-his-wishes-joining-it-with-52-acres-of-neighbouring-protected-farmland/articleshow/136983153.cms",
-   "https://timesofindia.indiatimes.com/world/australia/an-australian-man-bought-a-holiday-home-in-2001-and-enjoyed-its-beach-views-for-years-but-his-neighbours-tropical-garden-grew-and-blocked-part-of-the-outlook-a-court-has-refused-to-order-the-trees-cut-back/articleshow/136977123.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-california-woman-closed-her-photography-business-at-her-husbands-request-in-their-divorce-his-expert-said-she-could-earn-60000-a-year-but-judges-upheld-2500-a-month-plus-15-of-his-income-over-20350-a-month/articleshow/136973865.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/meet-the-12-year-old-london-boy-who-started-coding-at-6-and-built-an-ai-stock-analyst-for-imessage-on-a-budget-of-less-than-130/articleshow/137043960.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/utah-woman-heading-home-for-christmas-fatally-shot-by-oregon-police-officer-family-says-they-are-kept-in-the-dark-as-investigation-raises-questions-about-deadly-encounter/articleshow/137042020.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/uk-warns-british-citizens-of-arrest-risk-in-pakistan-over-past-social-media-posts/articleshow/137042308.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/chicago-weather-on-christmas-will-snow-return-to-the-city-latest-forecast-reveals-temperatures-wind-conditions-and-what-residents-can-expect-on-december-25/articleshow/137040630.cms",
@@ -3275,8 +3276,7 @@
    "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/rs-23-lakh-cr-boom-faces-a-critical-test-as-gilded-trap-springs-open-gold-loan-gold-prices-muthoot-finance-manappuram-finance-iifl-finance/articleshow/136947861.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/rs-3400-crore-buyback-vedanta-aluminium-metal-shares-in-focus-as-firm-plans-to-repurchase-8-crore-shares/articleshow/136968113.cms",
    "https://economictimes.indiatimes.com/news/defence/pakistani-airstrike-in-afghanistan-kills-12-taliban-government-says/articleshow/136968160.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/singaporeplaces-banks-on-heightened-alert-as-cyber-hacks-rise/articleshow/136968007.cms",
-   "https://economictimes.indiatimes.com/news/international/business/anthropic-ai-agents-hid-evidence-of-cheating-during-safety-tests-report/articleshow/136967740.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/singaporeplaces-banks-on-heightened-alert-as-cyber-hacks-rise/articleshow/136968007.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6664,6 +6664,7 @@
    "https://www.business-standard.com/economy/news/glp-1-drug-sales-up-over-3-times-volume-growth-shows-signs-of-easing-126122301498_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053733",
    "https://www.dawn.com/news/2053731",
    "https://www.dawn.com/news/2053729",
    "https://www.dawn.com/news/2053726",
@@ -6878,6 +6879,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/traders-oppose-ndmcs-plan-to-place-street-vendors-in-congested-markets/articleshow/137044235.cms",
    "https://timesofindia.indiatimes.com/city/delhi/under-pm-e-bus-sewa-one-platform-to-track-10000-e-buses-across-100-plus-cities/articleshow/137043864.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhis-pollution-tracking-network-raises-questions-as-monitors-report-identical-readings-for-days-near-zero-pm2-5-levels-and-sharp-hourly-fluctuations-crea-study-finds/articleshow/137037055.cms",
    "https://timesofindia.indiatimes.com/city/delhi/dtc-buses-in-two-crashes-metro-feeder-hits-bike-5-hurt/articleshow/137025957.cms",
@@ -7903,6 +7905,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://www.france24.com/en/rss": 1
  }
 }
