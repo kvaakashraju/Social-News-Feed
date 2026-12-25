@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798205656",
    "https://www.aljazeera.com/?t=1798179732",
    "https://www.aljazeera.com/?t=1798208142",
    "https://www.aljazeera.com/?t=1798203372",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1797888030",
    "https://www.aljazeera.com/?t=1797867273",
    "https://www.aljazeera.com/?t=1797895706",
-   "https://www.aljazeera.com/?t=1797890544",
-   "https://www.aljazeera.com/?t=1797890729"
+   "https://www.aljazeera.com/?t=1797890544"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/crp331wp7gnlo#0",
+   "https://www.bbc.co.uk/news/articles/c65yyrjn18vno#1",
    "https://www.bbc.co.uk/news/articles/c6vggln8l99do#3",
    "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0",
    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o#0",
    "https://www.bbc.co.uk/news/articles/c8wy599yl94no#1",
    "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o#0",
-   "https://www.bbc.co.uk/news/articles/cqvg200n0877o#1",
-   "https://www.bbc.co.uk/news/videos/cqe877nn938no#2",
-   "https://www.bbc.co.uk/news/articles/cq98xz602kepo#0"
+   "https://www.bbc.co.uk/news/articles/cqvg200n0877o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf",
@@ -1769,6 +1769,8 @@
    "84c34518-fa03-11f1-bd0e-bf08516472bc"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856818",
+   "article-71857067",
    "article-71856807",
    "article-71857029",
    "article-71856838",
@@ -2066,9 +2068,7 @@
    "article-71852789",
    "article-71852952",
    "article-71852533",
-   "article-71851885",
-   "article-71852609",
-   "article-71852865"
+   "article-71851885"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/no-spot-bookings-at-sabarimala-virtual-queue-pass-now-mandatory-12511953#publisher=newsstand",
@@ -2373,6 +2373,7 @@
    "https://www.ndtv.com/india-news/cable-blast-at-jharkhands-dhanbad-bharat-coking-coal-limited-mine-leaves-15-injured-west-bengal-chinakuri-mine-explosion-12501888#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/congress-announces-first-list-of-51-candidates-for-punjab-assembly-election-2027-101798212826694.html",
    "https://www.hindustantimes.com/india-news/shots-fired-outside-bjp-leader-rajesh-pradhans-rohtak-office-22-year-old-injured-101798210170965.html",
    "https://www.hindustantimes.com/india-news/odisha-govt-warns-forest-staff-on-strike-after-colleague-killed-in-elephant-attack-101798210432830.html",
    "https://www.hindustantimes.com/india-news/my-political-inspiration-and-mentor-rajnath-singh-presents-chaudhary-charan-singh-awards-2026-101798206811924.html",
@@ -2671,8 +2672,7 @@
    "https://www.hindustantimes.com/india-news/former-mea-spokesperson-arindam-bagchi-appointed-indias-next-high-commissioner-to-sri-lanka-to-succeed-santosh-jha-101797987631832.html",
    "https://www.hindustantimes.com/india-news/gas-leak-at-private-steel-plant-in-west-bengals-durgapur-kills-4-workers-101797967029585.html",
    "https://www.hindustantimes.com/india-news/par-panel-recommends-govt-to-consider-corporatising-bro-on-lines-of-other-dpsus-101797965618105.html",
-   "https://www.hindustantimes.com/india-news/akhilesh-meets-priyanka-gandhi-as-sp-congress-up-seat-sharing-talks-gain-momentum-says-everything-is-closed-in-file-101797960833549.html",
-   "https://www.hindustantimes.com/india-news/viral-videos-of-quarrel-outside-mukherjee-nagar-cafe-prompt-delhi-police-action-owner-apprehended-101797958553799.html"
+   "https://www.hindustantimes.com/india-news/akhilesh-meets-priyanka-gandhi-as-sp-congress-up-seat-sharing-talks-gain-momentum-says-everything-is-closed-in-file-101797960833549.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/india/punjab-polls-congress-releases-first-list-of-51-candidates/articleshow/137044408.cms",
@@ -2977,6 +2977,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/we-are-under-rating-our-own-players-ex-pakistan-captain-questions-psls-mega-deals-takes-aim-at-pcb/articleshow/137008768.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/elections/assembly-elections/punjab/punjab-elections-2027-congress-releases-first-list-of-candidates-sukhpal-singh-khaira-malvika-sood-among-51-nominees/articleshow/137044416.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/meet-the-12-year-old-london-boy-who-started-coding-at-6-and-built-an-ai-stock-analyst-for-imessage-on-a-budget-of-less-than-130/articleshow/137043960.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/utah-woman-heading-home-for-christmas-fatally-shot-by-oregon-police-officer-family-says-they-are-kept-in-the-dark-as-investigation-raises-questions-about-deadly-encounter/articleshow/137042020.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/uk-warns-british-citizens-of-arrest-risk-in-pakistan-over-past-social-media-posts/articleshow/137042308.cms",
@@ -3275,8 +3276,7 @@
    "https://economictimes.indiatimes.com/industry/media/entertainment/clint-eastwood-dies-at-96-obituary-dirty-harry-man-with-no-name-a-fistful-of-dollars-unforgiven-million-dollar-baby-hollywood-oscar-winning-director/articleshow/136968344.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/rs-23-lakh-cr-boom-faces-a-critical-test-as-gilded-trap-springs-open-gold-loan-gold-prices-muthoot-finance-manappuram-finance-iifl-finance/articleshow/136947861.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/rs-3400-crore-buyback-vedanta-aluminium-metal-shares-in-focus-as-firm-plans-to-repurchase-8-crore-shares/articleshow/136968113.cms",
-   "https://economictimes.indiatimes.com/news/defence/pakistani-airstrike-in-afghanistan-kills-12-taliban-government-says/articleshow/136968160.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/singaporeplaces-banks-on-heightened-alert-as-cyber-hacks-rise/articleshow/136968007.cms"
+   "https://economictimes.indiatimes.com/news/defence/pakistani-airstrike-in-afghanistan-kills-12-taliban-government-says/articleshow/136968160.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -3598,6 +3598,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568323.html",
    "https://www.cricinfo.com/ci/content/story/1568301.html",
    "https://www.cricinfo.com/ci/content/story/1568299.html",
    "https://www.cricinfo.com/ci/content/story/1568247.html",
@@ -3896,8 +3897,7 @@
    "https://www.cricinfo.com/ci/content/story/1565713.html",
    "https://www.cricinfo.com/ci/content/story/1565710.html",
    "https://www.cricinfo.com/ci/content/story/1565649.html",
-   "https://www.cricinfo.com/ci/content/story/1565689.html",
-   "https://www.cricinfo.com/ci/content/story/1565645.html"
+   "https://www.cricinfo.com/ci/content/story/1565689.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -6362,6 +6362,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/finnish-president-says-downed-object-was-likely-russian-cruise-missile-126122500481_1.html",
+   "https://www.business-standard.com/india-news/canada-warns-citizens-oci-holders-against-anti-govt-protests-in-india-126122500768_1.html",
    "https://www.business-standard.com/economy/news/cea-pitches-outcome-based-scheme-assessment-ai-safeguards-in-governance-126122500713_1.html",
    "https://www.business-standard.com/industry/banking/bank-credit-growth-slows-to-19-5-in-dec-15-fortnight-deposits-rise-16-2-126122500712_1.html",
    "https://www.business-standard.com/india-news/two-ecl-officials-suspended-over-chinakuri-blast-rescue-at-crucial-stage-126122500669_1.html",
@@ -6659,9 +6661,7 @@
    "https://www.business-standard.com/companies/news/extremely-confident-that-no-penalty-is-leviable-iifl-finance-md-jain-126122301198_1.html",
    "https://www.business-standard.com/economy/news/govt-eases-fdi-norms-for-investors-linked-to-land-border-countries-126122301326_1.html",
    "https://www.business-standard.com/companies/news/itc-targets-a-bigger-plate-for-fresh-food-with-multichannel-expansion-126122301525_1.html",
-   "https://www.business-standard.com/economy/news/only-60-of-4-344-cr-funds-authorised-under-mplads-for-fy26-spent-126122301269_1.html",
-   "https://www.business-standard.com/companies/people/big-opportunity-in-engine-maintenance-repair-work-in-india-ge-aerospace-126122301258_1.html",
-   "https://www.business-standard.com/economy/news/glp-1-drug-sales-up-over-3-times-volume-growth-shows-signs-of-easing-126122301498_1.html"
+   "https://www.business-standard.com/economy/news/only-60-of-4-344-cr-funds-authorised-under-mplads-for-fy26-spent-126122301269_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053734",
@@ -7906,7 +7906,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 1
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
