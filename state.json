@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798172523",
    "https://www.aljazeera.com/?t=1798168156",
    "https://www.aljazeera.com/?t=1798169933",
    "https://www.aljazeera.com/?t=1798170259",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797845676",
    "https://www.aljazeera.com/?t=1797847951",
    "https://www.aljazeera.com/?t=1797853117",
-   "https://www.aljazeera.com/?t=1797845652",
-   "https://www.aljazeera.com/?t=1797843958"
+   "https://www.aljazeera.com/?t=1797845652"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
@@ -1765,6 +1765,8 @@
    "efd0fd84-fa01-11f1-9958-29a18d8b86b2"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71853523",
+   "article-71855599",
    "article-71855611",
    "article-71855535",
    "article-71847813",
@@ -2062,9 +2064,7 @@
    "article-71850259",
    "article-71849544",
    "article-71849621",
-   "article-71848722",
-   "article-71848907",
-   "article-71850083"
+   "article-71848722"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/major-fire-destroys-several-houseboats-huts-on-dal-lake-in-jammu-and-kashmir-12510696#publisher=newsstand",
@@ -2369,6 +2369,8 @@
    "https://www.ndtv.com/world-news/death-count-of-indians-killed-in-road-accident-in-uaes-sharjah-rises-to-11-12500657#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/maharashtra-cm-fadnavis-rebukes-bureaucracy-over-passive-approach-insists-on-a-proactive-approach-101798172482066.html",
+   "https://www.hindustantimes.com/india-news/srinagar-airport-operations-suspended-after-heavy-snowfall-akasa-air-flight-diverted-to-mumbai-101798171264622.html",
    "https://www.hindustantimes.com/india-news/court-rejects-cbi-closure-report-in-neet-aspirant-s-death-case-in-patna-101798171779142.html",
    "https://www.hindustantimes.com/india-news/bjp-banks-on-yogi-adityanath-s-clean-image-and-policies-for-a-third-term-in-uttar-pradesh-101798171242410.html",
    "https://www.hindustantimes.com/india-news/delhi-sees-blanket-of-fog-on-christmas-morning-aqi-remains-very-poor-weather-aqi-imd-101798170842642.html",
@@ -2666,11 +2668,14 @@
    "https://www.hindustantimes.com/india-news/scanned-not-read-just-260-of-indias-13-5-lakh-digitised-manuscripts-are-machine-readable-centre-says-101797931239282.html",
    "https://www.hindustantimes.com/india-news/rekha-gupta-announces-10-point-road-safety-action-plan-after-dtc-bus-crash-that-killed-8-101797932732617.html",
    "https://www.hindustantimes.com/india-news/did-nothing-for-women-when-in-power-pm-modi-launches-salvo-against-sp-samajwadi-party-at-varanasi-rally-101797931049397.html",
-   "https://www.hindustantimes.com/india-news/keralam-govt-approves-new-liquor-policy-advocating-responsible-drinking-101797931106555.html",
-   "https://www.hindustantimes.com/india-news/fake-cng-dealership-racket-busted-1-held-from-bengal-delhi-police-101797930972558.html",
-   "https://www.hindustantimes.com/india-news/imd-website-facing-cyberattack-for-nearly-a-week-101797930935284.html"
+   "https://www.hindustantimes.com/india-news/keralam-govt-approves-new-liquor-policy-advocating-responsible-drinking-101797931106555.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/shaheen-afridi-to-get-rs-78-crore-like-mitchell-marsh-psl-team-owner-responds/articleshow/137032287.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/woman-sells-property-for-rs-2-25-crore-but-says-sons-death-changed-plans-to-sell-it-furnished-inadvertently-claims-improvement-costs-keeps-capital-gains-in-bank-account-and-later-buys-rs-1-6-crore-house-but-taxman-denies-section-54f-relief-and-adds-rs-1-57-crore-before-itat-delhi-gives-relief/articleshow/137031609.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-washington-man-added-his-wife-to-deeds-for-the-surface-rights-of-inherited-texas-land-in-2020-because-he-feared-dying-of-covid-when-their-40-year-marriage-ended-judges-upheld-his-separate-ownership/articleshow/137000475.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/her-father-had-twice-failed-to-join-the-police-and-she-was-rejected-by-the-air-force-on-medical-grounds-now-engineer-shruti-shukla-from-sehore-has-cleared-navy-selection-on-her-tenth-attempt-across-the-armed-forces/articleshow/137031746.cms",
+   "https://timesofindia.indiatimes.com/science/discovery/harvard-researchers-followed-131821-people-for-up-to-43-years-and-found-those-who-drank-2-to-3-cups-of-coffee-a-day-developed-dementia-at-less-than-half-the-rate-of-people-who-rarely-drank-it/articleshow/137019561.cms",
    "https://timesofindia.indiatimes.com/world/europe/who-pays-you-musk-calls-us-congressman-jimmy-panetta-traitor-over-ukraine-row/articleshow/137032124.cms",
    "https://timesofindia.indiatimes.com/legal/news/man-loses-rs-59000-in-four-unauthorised-bank-transactions-consumer-court-orders-tripura-gramin-bank-to-refund-money-with-9-interest-pay-rs-30000-compensation/articleshow/137032229.cms",
    "https://timesofindia.indiatimes.com/city/bhopal/a-madhya-pradesh-man-whose-truck-was-stolen-in-2014-wins-rs-9-92-lakh-insurance-claim-consumer-commission-directs-new-india-assurance-to-pay-sbi-instead-of-him-citing-banks-first-right-as-vehicle-financier/articleshow/137031232.cms",
@@ -2965,12 +2970,7 @@
    "https://timesofindia.indiatimes.com/world/us/a-los-angeles-man-owned-a-1971-lamborghini-for-nearly-four-decades-before-a-neighbour-hit-it-in-their-apartment-garage-repairs-cost-18254-and-judges-have-now-allowed-him-to-pursue-its-lost-collectible-value/articleshow/136971215.cms",
    "https://timesofindia.indiatimes.com/life-style/people/three-girls-in-odisha-sought-help-when-their-families-planned-marriages-for-them-after-stopping-their-weddings-one-pursued-vocational-training-another-continued-school-and-all-three-campaign-against-child-marriage/articleshow/136971935.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-struggle-to-throw-away-gifts-from-people-they-no-longer-speak-to-may-be-holding-on-to-the-memories-attached-to-them-research-explains-why-letting-go-can-feel-difficult/articleshow/136982225.cms",
-   "https://timesofindia.indiatimes.com/india/rechristen-all-roads-buildings-named-after-mughals-bjp-mp/articleshow/136998782.cms",
-   "https://timesofindia.indiatimes.com/india/ugc-nod-given-to-21-proposals-for-foreign-university-campuses/articleshow/136998739.cms",
-   "https://timesofindia.indiatimes.com/world/us/us-china-extend-trade-truce-by-six-months-as-trump-seeks-to-avoid-fresh-tariff-war/articleshow/136998672.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/pregnancy/psychology-says-parents-who-find-it-difficult-to-accept-that-their-children-have-different-interests-may-be-holding-on-to-their-own-expectations-how-parental-identity-and-unfulfilled-ambitions-can-influence-a-childs-choices/articleshow/136978383.cms",
-   "https://timesofindia.indiatimes.com/world/australia/a-sydney-woman-widowed-at-26-transferred-more-than-507000-from-her-late-partners-superannuation-to-his-brother-to-help-buy-a-home-11-years-later-a-judge-has-ruled-the-loan-deed-and-mortgages-unjust/articleshow/136956046.cms",
-   "https://timesofindia.indiatimes.com/science/discovery/tamiflu-is-one-of-the-worlds-most-used-flu-drugs-but-in-a-trial-of-flu-patients-sick-enough-for-intensive-care-it-did-not-improve-survival-and-20-of-those-who-got-it-died-within-90-days-against-14-who-did-not/articleshow/136949843.cms"
+   "https://timesofindia.indiatimes.com/india/rechristen-all-roads-buildings-named-after-mughals-bjp-mp/articleshow/136998782.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-praises-a-new-model-of-protest-where-bank-employees-shaved-their-heads-against-central-banks-relocation-from-capital-suggests-protesters-need-less-destruction-more-symbolism/articleshow/137031745.cms",
@@ -3594,6 +3594,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568276.html",
    "https://www.cricinfo.com/ci/content/story/1568204.html",
    "https://www.cricinfo.com/ci/content/story/1568269.html",
    "https://www.cricinfo.com/ci/content/story/1568258.html",
@@ -3892,8 +3893,7 @@
    "https://www.cricinfo.com/ci/content/story/1565674.html",
    "https://www.cricinfo.com/ci/content/story/1565682.html",
    "https://www.cricinfo.com/ci/content/story/1565677.html",
-   "https://www.cricinfo.com/ci/content/story/1565639.html",
-   "https://www.cricinfo.com/ci/content/story/1565678.html"
+   "https://www.cricinfo.com/ci/content/story/1565639.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -4198,6 +4198,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71855636",
    "article-71855597",
    "article-71855546",
    "article-71855522",
@@ -4496,8 +4497,7 @@
    "article-71835303",
    "article-71835196",
    "article-71835136",
-   "article-71835031",
-   "article-71834799"
+   "article-71835031"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7284,6 +7284,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emma-heming-willis-shares-a-heartbreaking-update-about-bruce-willis-can-no-longer-say-the-line-that-made-him-globally-famous-/articleshow/137032579.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dalip-tahil-breaks-silence-on-naseeruddin-shahs-statement-about-aditya-dhars-film-dhurandhar-this-is-a-passing-phase-we-hope/articleshow/137032280.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/music/news/singer-keke-wyatts-4-year-old-son-kezyah-passes-away-she-expressed-gratitude-towards-people-who-supported-the-artist-and-her-family-during-this-difficult-time/articleshow/137031714.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/a-walking-nightmare-anurag-kashyaps-sports-a-menacing-look-with-gold-teeth-as-anwar-malik-in-chiranjeevis-kaaka/articleshow/137031662.cms",
@@ -7678,6 +7679,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28562",
    "https://varietyindia.com/?p=28554",
    "https://varietyindia.com/?p=28539",
    "https://varietyindia.com/?p=28550",
@@ -7814,6 +7816,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 37
+  "https://www.hollywoodreporterindia.com/feed/": 38
  }
 }
