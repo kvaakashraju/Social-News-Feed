@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/sudan-s-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169074",
@@ -1468,6 +1468,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "61b2b0e0-0093-11f2-9e56-210df3103040",
    "3095d0ac-00a0-11f2-9d22-716314923ebe",
    "92d3e232-007c-11f2-8487-8d61b3394b4c",
    "e7d0b5a8-0081-11f2-8298-c7ef30572927",
@@ -1766,8 +1767,7 @@
    "ce075bf8-fa29-11f1-98ed-ad6698837db8",
    "232f9580-fa31-11f1-a23c-5fb0400ddc29",
    "98402b2e-fa30-11f1-8aeb-975070a2e499",
-   "dcfd12d2-fa2a-11f1-b877-fb348ec1d7a0",
-   "4d611344-fa11-11f1-ab93-2932f8fd1b0f"
+   "dcfd12d2-fa2a-11f1-b877-fb348ec1d7a0"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
    "article-71856671",
@@ -6885,6 +6885,13 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/under-bridge-new-civic-buzz-ito-flyover-space-set-for-rs-16cr-makeover/articleshow/137047939.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/as-schools-shut-for-winter-238-teams-to-look-for-kids-left-out-of-classrooms/articleshow/137047935.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/elevated-road-to-be-part-of-360cr-delhi-cantt-station-revamp/articleshow/137047932.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/no-proof-of-concealed-illness-lic-told-to-pay-widow-rs-5l/articleshow/137047937.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/lakshmi-yojana-66k-of-7-5l-applicants-receiving-benefits/articleshow/137047912.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/mcd-installs-multi-lane-toll-facility-at-nine-points/articleshow/137047925.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-riots-case-court-acquits-six-says-eyewitness-lying-through-his-teeth/articleshow/137047923.cms",
    "https://timesofindia.indiatimes.com/city/delhi/four-minors-held-for-stabbing-gardener-in-robbery-bid/articleshow/137047194.cms",
    "https://timesofindia.indiatimes.com/city/delhi/one-arrested-for-firing-outside-gk-ii-gym/articleshow/137047237.cms",
    "https://timesofindia.indiatimes.com/city/delhi/235-of-345-streetlights-on-barapullah-phase-iii-non-functional-system-to-be-restored-in-15-days-verma/articleshow/137047191.cms",
@@ -7782,6 +7789,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28586",
    "https://varietyindia.com/?p=28582",
    "https://varietyindia.com/?p=28567",
    "https://varietyindia.com/?p=28578",
@@ -7929,6 +7937,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 16
+  "https://www.hollywoodreporterindia.com/feed/": 17
  }
 }
