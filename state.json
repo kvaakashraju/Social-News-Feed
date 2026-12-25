@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798215394",
+   "https://www.aljazeera.com/?t=1798215861",
    "https://www.aljazeera.com/?t=1798207285",
    "https://www.aljazeera.com/?t=1798205656",
    "https://www.aljazeera.com/?t=1798179732",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797897548",
    "https://www.aljazeera.com/?t=1797898586",
    "https://www.aljazeera.com/?t=1797894891",
-   "https://www.aljazeera.com/?t=1797888030",
-   "https://www.aljazeera.com/?t=1797867273",
-   "https://www.aljazeera.com/?t=1797895706"
+   "https://www.aljazeera.com/?t=1797888030"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko#0",
@@ -6362,6 +6362,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/sikkim-tops-st-human-development-index-ranks-first-in-livelihood-category-126122500556_1.html",
+   "https://www.business-standard.com/elections/punjab-elections/congress-announces-first-list-of-candidates-for-2027-punjab-elections-126122500786_1.html",
+   "https://www.business-standard.com/economy/news/gujarat-offers-up-to-6-000-to-households-switching-from-lpg-to-png-126122500704_1.html",
    "https://www.business-standard.com/opinion/columns/the-case-against-listing-of-tata-sons-in-the-interest-of-india-s-future-126122500859_1.html",
    "https://www.business-standard.com/india-news/west-bengal-launches-atal-krishak-scheme-with-1-610-cr-farmer-aid-126122500331_1.html",
    "https://www.business-standard.com/opinion/columns/ai-s-growing-power-why-humanity-has-no-precedent-for-what-comes-next-126122500856_1.html",
@@ -6658,10 +6661,7 @@
    "https://www.business-standard.com/world-news/spacex-acknowledges-slowing-starlink-in-ukraine-over-use-in-drone-strikes-126122400106_1.html",
    "https://www.business-standard.com/world-news/should-trump-invade-cuba-its-military-could-mount-guerrilla-resistance-126122400104_1.html",
    "https://www.business-standard.com/immigration/uk-immigration-crackdown-over-100-scientists-warn-of-talent-exodus-126122300439_1.html",
-   "https://www.business-standard.com/india-news/bengal-mine-blast-all-10-accused-arrested-mining-firm-director-gm-held-126122400018_1.html",
-   "https://www.business-standard.com/world-news/china-warns-of-retaliation-against-us-over-latest-chip-export-curbs-126122400094_1.html",
-   "https://www.business-standard.com/markets/news/bse-m-m-hindalco-ajit-mishra-bullish-on-2-stocks-turns-bearish-on-1-126122400091_1.html",
-   "https://www.business-standard.com/industry/aviation/trump-hails-air-india-for-boeing-buy-as-mumbai-ny-route-gets-new-aircraft-126122400075_1.html"
+   "https://www.business-standard.com/india-news/bengal-mine-blast-all-10-accused-arrested-mining-firm-director-gm-held-126122400018_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053739",
@@ -7911,6 +7911,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 4
+  "https://www.hollywoodreporterindia.com/feed/": 5
  }
 }
