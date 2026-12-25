@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798175718",
    "https://www.aljazeera.com/?t=1798177417",
    "https://www.aljazeera.com/?t=1798134012",
    "https://www.aljazeera.com/?t=1798157861",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797850853",
    "https://www.aljazeera.com/?t=1797595652",
    "https://www.aljazeera.com/?t=1797594818",
-   "https://www.aljazeera.com/?t=1797855065",
-   "https://www.aljazeera.com/?t=1797848409"
+   "https://www.aljazeera.com/?t=1797855065"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/two-indian-sailors-missing-after-projectile-hits-vessel-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-congress-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169073",
@@ -1463,6 +1463,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "fcefb4f4-002a-11f2-8b68-29841e8abed3",
    "0cd2d9ae-ff19-11f1-8772-935a8f9edc59",
    "20c2c8ac-ffe1-11f1-acbd-7d7104fecd5f",
    "7d390f54-ffcf-11f1-8a41-8527cd958290",
@@ -1761,10 +1762,12 @@
    "cfdc0646-f9fb-11f1-80ea-894c271294b6",
    "cb47f372-fa0c-11f1-b943-ff573c7b819c",
    "6fbdfa44-f9ec-11f1-a6a3-8b882098b8d6",
-   "996fc146-fa06-11f1-b95d-4f774d4438cc",
-   "f403e232-fa05-11f1-89a2-73f98cf89b5a"
+   "996fc146-fa06-11f1-b95d-4f774d4438cc"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71855752",
+   "article-71852638",
+   "article-71853507",
    "article-71853218",
    "article-71855733",
    "article-71852698",
@@ -2061,10 +2064,7 @@
    "article-71849111",
    "article-71849063",
    "article-71849058",
-   "article-71848738",
-   "article-71850380",
-   "article-71850057",
-   "article-71849778"
+   "article-71848738"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/video-massive-fire-at-srinagars-dal-lake-several-houseboats-destroyed-12511199#publisher=newsstand",
@@ -2369,6 +2369,7 @@
    "https://www.ndtv.com/india-news/families-of-6-asansol-mine-blast-victims-accept-bodies-after-job-assurance-12500669#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/pm-modi-president-murmu-lead-tributes-on-atal-bihari-vajpayees-birth-anniversary-good-governance-day-indian-democracy-101798176525959.html",
    "https://www.hindustantimes.com/india-news/coimbatore-techie-was-seen-on-cctv-footage-with-boyfriend-before-death-police-say-she-wanted-to-end-ties-with-him-tamil-nadu-news-101798168462446.html",
    "https://www.hindustantimes.com/india-news/repeat-offenders-risk-licence-suspension-under-proposed-points-system-graded-speed-fines-101798176511825.html",
    "https://www.hindustantimes.com/india-news/tourism-india-to-host-wttc-global-summit-in-2027-after-22-yrs-dekho-apna-desh-2-0-launched-in-2026-101798175782450.html",
@@ -2667,8 +2668,7 @@
    "https://www.hindustantimes.com/india-news/serious-adverse-events-linked-to-medical-devices-rose-from-808-in-2020-to-2-176-in-2025-govt-101797935879850.html",
    "https://www.hindustantimes.com/india-news/arunachal-deputy-cm-stresses-railway-connectivity-tourism-push-in-eastern-region-101797935751247.html",
    "https://www.hindustantimes.com/india-news/meity-summons-meta-officials-over-takedowns-blocking-of-posts-on-instagram-facebook-101797935451859.html",
-   "https://www.hindustantimes.com/india-news/eknath-shinde-says-will-move-supreme-court-against-bombay-hcs-verdict-in-2016-kopardi-rape-case-101797933552499.html",
-   "https://www.hindustantimes.com/india-news/army-chief-gen-seth-embarks-on-official-visit-to-morocco-101797934569778.html"
+   "https://www.hindustantimes.com/india-news/eknath-shinde-says-will-move-supreme-court-against-bombay-hcs-verdict-in-2016-kopardi-rape-case-101797933552499.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/city/kolkata/snatched-a-service-revolver-bengal-school-van-accident-accused-killed-in-police-firing-while-trying-to-flee/articleshow/137032412.cms",
@@ -4198,6 +4198,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71855748",
    "article-71855724",
    "article-71855669",
    "article-71855636",
@@ -4496,8 +4497,7 @@
    "article-71835399",
    "article-71835384",
    "article-71835342",
-   "article-71835303",
-   "article-71835196"
+   "article-71835303"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6358,6 +6358,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/news/fuel-retailers-face-1-4-trillion-funding-needs-in-fy27-as-costs-rise-126122500161_1.html",
+   "https://www.business-standard.com/industry/news/delhi-4th-globally-in-prime-home-price-growth-mumbai-5th-knight-frank-126122500175_1.html",
    "https://www.business-standard.com/industry/news/india-needs-2-5-trn-annual-investment-in-renewables-to-meet-500-gw-target-126122500159_1.html",
    "https://www.business-standard.com/india-news/bengal-mine-blast-families-receive-remains-of-34-workers-after-dna-tests-126122500099_1.html",
    "https://www.business-standard.com/technology/tech-news/nothing-phone-4c-teased-ahead-of-december-28-india-launch-what-to-expect-126122500193_1.html",
@@ -6655,9 +6657,7 @@
    "https://www.business-standard.com/industry/banking/indian-bank-restores-internet-banking-services-after-a-prolonged-outage-126122301014_1.html",
    "https://www.business-standard.com/education/news/centre-s-free-coaching-portal-gets-229-000-registrations-in-just-18-days-126122300998_1.html",
    "https://www.business-standard.com/industry/news/bis-denies-goldsense-gold-purity-certification-company-clarifies-claim-126122300991_1.html",
-   "https://www.business-standard.com/markets/news/short-selling-should-be-easier-and-fully-transparent-sebi-chief-pandey-126122300970_1.html",
-   "https://www.business-standard.com/education/news/higher-education-funding-under-pm-usha-rises-state-wise-releases-uneven-126122300969_1.html",
-   "https://www.business-standard.com/world-news/amex-ceo-sued-by-bodyguard-over-alleged-racist-antisemitic-remarks-126122300961_1.html"
+   "https://www.business-standard.com/markets/news/short-selling-should-be-easier-and-fully-transparent-sebi-chief-pandey-126122300970_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053698",
@@ -7157,6 +7157,8 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/mitchell-marsh-breaks-silence-on-joining-psl-after-retiring-from-ipl-101798176932464.html",
+   "https://www.hindustantimes.com/cricket/australia-recall-todd-murphy-and-jake-weatherald-for-boxing-day-test-pat-cummins-josh-hazlewood-back-too-101798175839911.html",
    "https://www.hindustantimes.com/cricket/tamim-iqbal-signals-thaw-in-bcci-bcb-ties-hints-at-big-surprises-in-new-ftp-101798174742470.html",
    "https://www.hindustantimes.com/htcity/cinema/exclusive-shikhar-dhawan-sophie-dhawan-on-first-x-mas-after-marriage-we-will-watch-a-lot-of-christmas-movies-with-our-families-101798116743418.html",
    "https://www.hindustantimes.com/cricket/exceptional-performance-by-ishan-kishan-shreyas-iyer-praises-the-left-hander-after-a-circumspect-match-winning-82-101798168771423.html",
@@ -7289,6 +7291,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/an-attack-on-culture-shah-rukh-khans-durga-puja-fight-scene-in-king-leaves-social-media-sharply-divided/articleshow/137033652.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/asareeri-trailer-fahadh-faasil-faces-strange-orders-and-dangerous-situations-in-c-prem-kumars-thriller/articleshow/137033947.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/chevy-chase-is-recovering-from-heart-issue-the-wife-shares-an-update-about-the-actors-health-after-his-treatment/articleshow/137033900.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/is-jr-ntr-playing-elder-and-younger-characters-in-anil-ravipudis-comedy-entertainer-heres-what-we-know/articleshow/137033143.cms",
@@ -7829,7 +7832,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4,
-  "https://www.hollywoodreporterindia.com/feed/": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
  }
 }
