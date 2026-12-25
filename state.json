@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798226037",
+   "https://www.aljazeera.com/?t=1798220759",
    "https://www.aljazeera.com/?t=1798224161",
    "https://www.aljazeera.com/?t=1798222653",
    "https://www.aljazeera.com/?t=1798209925",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797906693",
    "https://www.aljazeera.com/?t=1797906079",
    "https://www.aljazeera.com/?t=1797852906",
-   "https://www.aljazeera.com/?t=1797894829",
-   "https://www.aljazeera.com/?t=1797902815",
-   "https://www.aljazeera.com/?t=1797897548"
+   "https://www.aljazeera.com/?t=1797894829"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko#0",
@@ -1030,6 +1030,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
    "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
    "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
    "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
@@ -1328,8 +1329,7 @@
    "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
    "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
    "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
-   "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
-   "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb"
+   "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
@@ -1769,6 +1769,10 @@
    "ac0fe1a4-fa2a-11f1-ac75-cb2c4a7eaf99"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856237",
+   "article-71856526",
+   "article-71856945",
+   "article-71857215",
    "article-71857188",
    "article-71856819",
    "article-71857121",
@@ -2064,13 +2068,14 @@
    "article-71852895",
    "article-71852906",
    "article-71853205",
-   "article-71853090",
-   "article-71852992",
-   "article-71849256",
-   "article-71852675",
-   "article-71853077"
+   "article-71853090"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423#publisher=newsstand",
+   "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
+   "https://www.ndtv.com/india-news/in-bengal-mine-blast-workers-who-survive-face-another-existential-threat-12501096#publisher=newsstand",
+   "https://www.ndtv.com/world-news/dangerous-escalation-kuwait-condemns-drone-attack-from-iraqi-territory-12513394#publisher=newsstand",
+   "https://www.ndtv.com/india-news/old-guard-rules-turncoats-cash-in-political-dynasties-get-a-boost-big-guns-left-waiting-12513388#publisher=newsstand",
    "https://www.ndtv.com/world-news/pakistan-revokes-al-jazeera-office-permits-over-coverage-of-balochistan-mine-attack-12513387#publisher=newsstand",
    "https://www.ndtv.com/world-news/pakistan-revokes-al-jazeera-office-permits-over-coverage-of-balochistan-mine-attack-12513387#publisher=newsstand",
    "https://www.ndtv.com/india-news/4-charred-to-death-as-rajasthan-roadways-bus-drags-car-hits-transformer-12513384#publisher=newsstand",
@@ -2365,12 +2370,7 @@
    "https://www.ndtv.com/karnataka-news/in-karnataka-assembly-mla-seeks-action-against-it-firms-not-hiring-locals-12502870#publisher=newsstand",
    "https://www.ndtv.com/business-news/cyberattack-fears-grip-australia-multiple-online-portals-suspended-12502833#publisher=newsstand",
    "https://www.ndtv.com/mumbai-news/no-more-tree-cutting-at-mumbais-nana-nani-park-orders-bombay-high-court-12502745#publisher=newsstand",
-   "https://www.ndtv.com/india-news/iit-engineer-arrested-for-magic-mushroom-drug-farming-in-bengaluru-12502756#publisher=newsstand",
-   "https://www.ndtv.com/india-news/gujarat-man-holds-asiatic-lion-cubs-in-hands-sparks-outrage-12502761#publisher=newsstand",
-   "https://www.ndtv.com/business-news/delhi-ncr-5-most-expensive-residential-luxury-property-deals-in-2026-who-paid-how-much-12502607#publisher=newsstand",
-   "https://www.ndtv.com/india-news/9-workers-suffocate-to-death-after-generator-smoke-fills-odisha-house-12502585#publisher=newsstand",
-   "https://www.ndtv.com/india-news/rs-1-to-rs-15-raghav-chadha-flags-hidden-fees-by-food-delivery-apps-12499850#publisher=newsstand",
-   "https://www.ndtv.com/india-news/punjabi-singer-actor-gippy-grewals-home-being-searched-by-probe-agency-ed-12502446#publisher=newsstand"
+   "https://www.ndtv.com/india-news/iit-engineer-arrested-for-magic-mushroom-drug-farming-in-bengaluru-12502756#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/bsf-on-high-alert-ahead-of-sheikh-hasina-s-proposed-return-to-bangladesh-101798217744047.html",
@@ -2977,6 +2977,10 @@
    "https://timesofindia.indiatimes.com/sports/international-sports/from-wimbledon-glory-to-backing-a-wellness-brand-with-nearly-200-million-in-annual-sales-how-tennis-legends-andre-agassi-and-steffi-graf-made-an-unexpected-investment/articleshow/137010940.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/defence/russian-cruise-missile-shot-down-over-nato-member-finland-alliance-warns-of-dangerous-escalation/articleshow/137048440.cms",
+   "https://economictimes.indiatimes.com/news/india/bis-bans-bpa-and-pvc-in-new-standard-for-childrens-plastic-feeding-products/articleshow/137048731.cms",
+   "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-invests-1-lakh-crore-in-offshore-energy-and-compressed-biogas-to-boost-energy-security/articleshow/137048423.cms",
+   "https://economictimes.indiatimes.com/news/defence/bharat-forge-led-consortium-selected-as-l1-bidder-for-indias-amca-fifth-generation-fighter-programme/articleshow/137039395.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/dont-get-involved-let-us-companies-defend-indian-gccs-gtri/articleshow/137047909.cms",
    "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-cea-v-anantha-nageswaran-calls-for-reforms-based-on-outcome-simpler-digital-services/articleshow/137047702.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/pakistan-revokes-al-jazeeras-islamabad-office-permits-after-dispute-over-balochistan-attack-coverage/articleshow/137045403.cms",
@@ -3272,11 +3276,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/bengaluru-techie-earning-rs-8-lakh-per-month-opens-up-about-12-hour-workdays-sleepless-nights-and-burnout-im-exhausted/articleshow/136969470.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfin-ipo-listing-today-shares-of-ananya-birlas-microfinance-lender-to-make-d-street-debut-after-2-3x-subscription/articleshow/136967079.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/clint-eastwood-dies-at-96-hollywood-loses-one-of-its-most-enduring-stars/articleshow/136966565.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/france-cyberattack-exposes-personal-data-of-35000-registered-journalists-including-home-addresses-and-phone-numbers/articleshow/136969081.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/railways/indias-land-of-the-rising-sun-gets-its-first-toy-train-lohit-express-will-take-you-through-a-botanical-garden-home-to-golden-jackals-medicinal-plants/articleshow/136969074.cms",
-   "https://economictimes.indiatimes.com/news/international/business/australias-securities-regulator-suspends-online-registers-and-portals-until-january-4-amid-digital-attacks/articleshow/136966238.cms",
-   "https://economictimes.indiatimes.com/wealth/borrow/easy-loan-or-debt-trap-how-to-identify-fake-apps-offering-instant-digital-loans-and-save-yourself-from-hidden-charges/articleshow/136968789.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/pakistan-pm-shahbaz-sharif-praises-indias-growth-says-their-economy-moved-far-ahead-while-we-kept-watching-helplessly/articleshow/136968342.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/france-cyberattack-exposes-personal-data-of-35000-registered-journalists-including-home-addresses-and-phone-numbers/articleshow/136969081.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6362,6 +6362,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/technology/tech-news/criminal-mastermind-or-maths-whizz-how-ai-confounded-us-all-in-2026-126122600011_1.html",
    "https://www.business-standard.com/entertainment/lights-camera-comeback-and-the-great-attention-scramble-of-2026-126122500706_1.html",
    "https://www.business-standard.com/economy/news/gtri-says-india-should-stay-out-of-us-debate-on-offshoring-of-jobs-126122500509_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/rahman-eyes-delhi-visit-to-mend-ties-hasina-plans-return-to-bangladesh-126122500723_1.html",
@@ -6660,8 +6661,7 @@
    "https://www.business-standard.com/india-news/delhi-aqi-at-370-23-stations-record-severe-air-quality-amid-dense-fog-126122400156_1.html",
    "https://www.business-standard.com/india-news/bengal-mine-blast-dewatering-to-begin-today-no-bodies-recovered-overnight-126122400107_1.html",
    "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html",
-   "https://www.business-standard.com/world-news/russian-sabotage-suspected-behind-deadly-blasts-at-serbian-explosives-plant-126122400068_1.html",
-   "https://www.business-standard.com/india-news/331-sanitation-workers-died-cleaning-sewers-septic-tanks-in-5-yrs-govt-126122301531_1.html"
+   "https://www.business-standard.com/world-news/russian-sabotage-suspected-behind-deadly-blasts-at-serbian-explosives-plant-126122400068_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053741",
@@ -6884,6 +6884,16 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/one-arrested-for-firing-outside-gk-ii-gym/articleshow/137047237.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/235-of-345-streetlights-on-barapullah-phase-iii-non-functional-system-to-be-restored-in-15-days-verma/articleshow/137047191.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/sports-complexes-sanctity-must-be-preserved-events-should-not-obstruct-sports-activities-hc/articleshow/137047181.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/govt-takeover-brings-gymkhana-club-under-writ-jurisdiction-hc/articleshow/137047174.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/sit-formed-to-probe-gang-that-allegedly-exploited-300-minors-for-crime/articleshow/137047140.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/family-feud-monetary-dispute-lead-to-2-murders-in-city-5-minors-held-among-6/articleshow/137047054.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/lg-asks-dda-to-seek-police-help-to-strengthen-security-in-parks/articleshow/137047075.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/green-mat-of-neglect-tughlaq-era-lake-slips-back-into-decay-after-revival/articleshow/137047070.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/50-quick-response-vehicles-20-bikes-deployed-for-firefighting/articleshow/137047093.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-tax-revenue-crosses-rs-62350-crore-in-fy25-26-gst-highest-contributor/articleshow/137047061.cms",
    "https://timesofindia.indiatimes.com/city/delhi/travel-time-between-delhi-haridwar-cut-to-2-5-hrs-with-opening-of-new-link-road/articleshow/137046963.cms",
    "https://timesofindia.indiatimes.com/city/delhi/traders-oppose-ndmcs-plan-to-place-street-vendors-in-congested-markets/articleshow/137044235.cms",
    "https://timesofindia.indiatimes.com/city/delhi/under-pm-e-bus-sewa-one-platform-to-track-10000-e-buses-across-100-plus-cities/articleshow/137043864.cms",
@@ -7915,7 +7925,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 9,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.hollywoodreporterindia.com/feed/": 10,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
