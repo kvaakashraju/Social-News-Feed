@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798187074",
+   "https://www.aljazeera.com/?t=1797849914",
    "https://www.aljazeera.com/?t=1798189164",
    "https://www.aljazeera.com/?t=1798184003",
    "https://www.aljazeera.com/?t=1798185817",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797875847",
    "https://www.aljazeera.com/?t=1797866738",
    "https://www.aljazeera.com/?t=1797866873",
-   "https://www.aljazeera.com/?t=1797872286",
-   "https://www.aljazeera.com/?t=1797852992",
-   "https://www.aljazeera.com/?t=1797871731"
+   "https://www.aljazeera.com/?t=1797872286"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-christmas-marked-around-the-country/live-80290454?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-house-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-congress-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169073",
@@ -1766,6 +1766,8 @@
    "0c899c74-f96c-11f1-ae99-4d1246f976ea"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856069",
+   "article-71855995",
    "article-71855997",
    "article-71854200",
    "article-71856009",
@@ -2063,9 +2065,7 @@
    "article-71849567",
    "article-71849650",
    "article-71849673",
-   "article-71849551",
-   "article-71849341",
-   "article-71851564"
+   "article-71849551"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/india-plans-new-rules-for-whatsapp-vpns-and-ai-heres-what-may-change-12511726#publisher=newsstand",
@@ -6661,6 +6661,7 @@
    "https://www.business-standard.com/technology/tech-news/india-s-tech-funding-stays-flat-at-11-9-bn-in-2026-deal-count-falls-38-126122301244_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053712",
    "https://www.dawn.com/news/2053713",
    "https://www.dawn.com/news/2053708",
    "https://www.dawn.com/news/2053707",
@@ -7030,6 +7031,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-pollution-analysis-flags-data-quality-concerns-over-declining-share-of-traffic-gas-101798193064107.html",
    "https://www.hindustantimes.com/cities/delhi-news/2020-delhi-riots-court-acquits-six-accused-of-murdering-man-101798192387329.html",
    "https://www.hindustantimes.com/cities/delhi-news/greater-kailash-ii-gym-firing-delhi-police-arrest-man-as-probe-continues-101798190008063.html",
    "https://www.hindustantimes.com/cities/delhi-news/dtc-to-conduct-surprise-inspections-at-bus-depots-to-enforce-safety-rules-101798188969568.html",
@@ -7594,6 +7596,8 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collections-day-17-vs-gunmaaster-g9-day-23-shraddha-kapoor-starrer-crosses-rs-160-89-cr-globally-emraan-hashmi-thriller-stands-at-rs-28-99-cr-worldwide/articleshow/136907757.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71856063",
+   "article-71855920",
    "article-71855884",
    "article-71852045",
    "article-71840271",
