@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798170259",
    "https://www.aljazeera.com/?t=1798159527",
    "https://www.aljazeera.com/?t=1798163038",
    "https://www.aljazeera.com/?t=1798166142",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1797845652",
    "https://www.aljazeera.com/?t=1797843958",
    "https://www.aljazeera.com/?t=1797841348",
-   "https://www.aljazeera.com/?t=1797833818",
-   "https://www.aljazeera.com/?t=1797839546"
+   "https://www.aljazeera.com/?t=1797833818"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
+   "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#1",
    "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo#0",
    "https://www.bbc.co.uk/news/videos/c37004k7zk2ro#2",
    "https://www.bbc.co.uk/news/articles/cmd77n2q87qno#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cmg46747990qo#1",
    "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o#2",
    "https://www.bbc.co.uk/news/articles/c8wy599yl94no#0",
-   "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#1",
-   "https://www.bbc.co.uk/news/articles/cqvg200n0877o#0",
-   "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po#1"
+   "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
@@ -1765,6 +1765,8 @@
    "efd0fd84-fa01-11f1-9958-29a18d8b86b2"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71847813",
+   "article-71855572",
    "article-71855525",
    "article-71855545",
    "article-71853418",
@@ -2062,9 +2064,7 @@
    "article-71848907",
    "article-71850083",
    "article-71849590",
-   "article-71850150",
-   "article-71849654",
-   "article-71849887"
+   "article-71850150"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-auto-driver-account-under-scanner-12510780#publisher=newsstand",
@@ -2671,6 +2671,7 @@
    "https://www.hindustantimes.com/india-news/nia-raids-13-tamil-nadu-locations-over-propagation-of-ltte-tnla-ideologies-101797930213117.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/bank-holiday-from-december-25-27-check-state-wise-if-branches-are-open-or-shut-for-christmas-and-weekend/articleshow/137031743.cms",
    "https://timesofindia.indiatimes.com/city/coimbatore/birthday-cake-cctv-footage-and-headless-body-mystery-shrouds-murder-of-coimbatore-techie-swathi/articleshow/137031645.cms",
    "https://timesofindia.indiatimes.com/india/merry-christmas-pm-modi-celebrates-christs-teachings-greets-nation/articleshow/137031803.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/a-mysterious-black-disease-was-found-on-catfish-in-a-lake-bordering-vermont-and-quebec-scientists-have-now-discovered-it-is-a-cancer-that-can-spread-from-one-fish-to-another/articleshow/137010715.cms",
@@ -2969,8 +2970,7 @@
    "https://timesofindia.indiatimes.com/science/discovery/tamiflu-is-one-of-the-worlds-most-used-flu-drugs-but-in-a-trial-of-flu-patients-sick-enough-for-intensive-care-it-did-not-improve-survival-and-20-of-those-who-got-it-died-within-90-days-against-14-who-did-not/articleshow/136949843.cms",
    "https://timesofindia.indiatimes.com/life-style/people/sreeleela-wanted-to-become-a-doctor-like-her-mother-but-also-pursued-films-studied-for-exams-between-movie-shoots-how-the-actor-managed-both-ambitions-and-completed-mbbs/articleshow/136950858.cms",
    "https://timesofindia.indiatimes.com/india/lakshadweep-cargo-crisis-priyanka-asks-centre-to-intervene/articleshow/136998524.cms",
-   "https://timesofindia.indiatimes.com/india/chinakuri-blast-puts-spotlight-on-safety-gaps-in-coal-mines/articleshow/136997153.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-compare-their-homes-holidays-and-lifestyles-with-what-they-see-on-instagram-may-be-experiencing-a-hidden-psychological-cost-of-social-media/articleshow/136970671.cms"
+   "https://timesofindia.indiatimes.com/india/chinakuri-blast-puts-spotlight-on-safety-gaps-in-coal-mines/articleshow/136997153.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/nri/work/trumps-offshoring-alarm-rings-for-indias-100-billion-gcc-industry/articleshow/137031828.cms",
@@ -4198,6 +4198,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71855597",
    "article-71855546",
    "article-71855522",
    "article-71855469",
@@ -4496,8 +4497,7 @@
    "article-71835196",
    "article-71835136",
    "article-71835031",
-   "article-71834799",
-   "article-71834845"
+   "article-71834799"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6358,6 +6358,10 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/pm-modi-extends-christmas-greetings-wishes-happiness-and-joy-for-all-126122500096_1.html",
+   "https://www.business-standard.com/world-news/netherlands-orders-meta-to-halt-smart-glasses-sales-over-privacy-risks-126122500101_1.html",
+   "https://www.business-standard.com/technology/artificial-intelligence/employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-openai-126122500103_1.html",
+   "https://www.business-standard.com/industry/news/dri-summons-samsung-swa-ceo-in-probe-into-alleged-tv-parts-tax-evasion-126122500102_1.html",
    "https://www.business-standard.com/entertainment/ott-releases-this-week-5-movies-and-shows-to-watch-this-christmas-weekend-nc-126122400739_1.html",
    "https://www.business-standard.com/companies/news/boi-halts-fund-transfers-after-cyber-scare-sbi-life-flags-security-event-126122500091_1.html",
    "https://www.business-standard.com/india-news/flydubai-pilot-smit-machchhar-returns-to-mumbai-says-happy-to-be-home-126122500067_1.html",
@@ -6653,13 +6657,13 @@
    "https://www.business-standard.com/technology/artificial-intelligence/how-ai-is-changing-game-development-and-why-gamers-are-pushing-back-126122300812_1.html",
    "https://www.business-standard.com/india-news/bombay-high-court-bmc-civic-failures-state-tukaram-mundhe-deputation-126122300793_1.html",
    "https://www.business-standard.com/india-news/rahul-gandhi-meets-chinakuri-victims-families-demands-probe-into-blast-126122300773_1.html",
-   "https://www.business-standard.com/technology/tech-news/as-ai-answers-take-over-search-results-what-happens-to-website-traffic-126122300749_1.html",
-   "https://www.business-standard.com/india-news/traffic-restrictions-in-central-delhi-over-law-and-order-arrangements-126122300688_1.html",
-   "https://www.business-standard.com/companies/news/shriram-food-industry-to-launch-150-crore-ipo-sets-price-band-at-52-57-126122300648_1.html",
-   "https://www.business-standard.com/education/news/cat-2026-result-out-here-s-how-to-download-scorecard-nc-126122200736_1.html",
-   "https://www.business-standard.com/industry/news/ai-investor-discovery-indian-startups-venture-capital-visibility-report-2026-126122300718_1.html"
+   "https://www.business-standard.com/technology/tech-news/as-ai-answers-take-over-search-results-what-happens-to-website-traffic-126122300749_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053557",
+   "https://www.dawn.com/news/2053554",
+   "https://www.dawn.com/news/2053595",
+   "https://www.dawn.com/news/2053604",
    "https://www.dawn.com/news/2053605",
    "https://www.dawn.com/news/2053643",
    "https://www.dawn.com/news/2053644",
@@ -7015,6 +7019,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-sees-blanket-of-fog-on-christmas-morning-aqi-remains-very-poor-weather-aqi-imd-101798170842642.html",
    "https://www.hindustantimes.com/india-news/man-stabbed-three-times-robbed-of-600-and-mobile-in-delhis-wazirpur-four-apprehended-101798166061702.html",
    "https://www.hindustantimes.com/india-news/delhi-police-nabs-seven-from-four-states-in-2024-4-2-crore-online-stock-ipo-fraud-101798163799966.html",
    "https://www.hindustantimes.com/cities/delhi-news/at-delhi-bakeries-christmas-cakes-come-with-a-family-recipe-101798137498808.html",
@@ -7149,6 +7154,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/exceptional-performance-by-ishan-kishan-shreyas-iyer-praises-the-left-hander-after-a-circumspect-match-winning-82-101798168771423.html",
    "https://www.hindustantimes.com/cricket/from-sandpapergate-flare-up-to-gambhirs-outburst-to-ipl-retirements-2026-abounds-in-controversies-101798095012595.html",
    "https://www.hindustantimes.com/cricket/ishan-kishan-arshdeep-singh-hand-india-series-win-101798134324020.html",
    "https://www.hindustantimes.com/cricket/ollie-pope-retained-in-england-squad-for-remainder-of-south-africa-test-series-after-late-callup-101798132206038.html",
@@ -7807,7 +7813,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 34,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.hollywoodreporterindia.com/feed/": 35,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
