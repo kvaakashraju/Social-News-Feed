@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798230811",
+   "https://www.aljazeera.com/?t=1798231757",
    "https://www.aljazeera.com/?t=1798229092",
    "https://www.aljazeera.com/?t=1798198722",
    "https://www.aljazeera.com/?t=1798227669",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797906461",
    "https://www.aljazeera.com/?t=1797911788",
    "https://www.aljazeera.com/?t=1797902601",
-   "https://www.aljazeera.com/?t=1797908005",
-   "https://www.aljazeera.com/?t=1797899714",
-   "https://www.aljazeera.com/?t=1797906693"
+   "https://www.aljazeera.com/?t=1797908005"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o#3",
@@ -1770,6 +1770,7 @@
    "dcfd12d2-fa2a-11f1-b877-fb348ec1d7a0"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856544",
    "article-71856671",
    "article-71856237",
    "article-71856526",
@@ -2068,10 +2069,10 @@
    "article-71853279",
    "article-71853210",
    "article-71852895",
-   "article-71852906",
-   "article-71853205"
+   "article-71852906"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471#publisher=newsstand",
    "https://www.ndtv.com/world-news/al-jazeera-slams-pakistan-ban-as-serious-escalation-12513446#publisher=newsstand",
    "https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423#publisher=newsstand",
    "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
@@ -2370,8 +2371,7 @@
    "https://www.ndtv.com/kerala-news/didnt-see-it-coming-kerala-chief-minister-vd-satheesan-admits-sabarimala-temple-crowd-miscalculation-12502892#publisher=newsstand",
    "https://www.ndtv.com/world-news/employees-as-managers-ceos-use-ai-blindly-say-our-boss-is-chatgpt-12502880#publisher=newsstand",
    "https://www.ndtv.com/karnataka-news/in-karnataka-assembly-mla-seeks-action-against-it-firms-not-hiring-locals-12502870#publisher=newsstand",
-   "https://www.ndtv.com/business-news/cyberattack-fears-grip-australia-multiple-online-portals-suspended-12502833#publisher=newsstand",
-   "https://www.ndtv.com/mumbai-news/no-more-tree-cutting-at-mumbais-nana-nani-park-orders-bombay-high-court-12502745#publisher=newsstand"
+   "https://www.ndtv.com/business-news/cyberattack-fears-grip-australia-multiple-online-portals-suspended-12502833#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/bsf-on-high-alert-ahead-of-sheikh-hasina-s-proposed-return-to-bangladesh-101798217744047.html",
@@ -7937,6 +7937,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 17
+  "https://www.hollywoodreporterindia.com/feed/": 18
  }
 }
