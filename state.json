@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169073",
@@ -1768,6 +1768,13 @@
    "80c57716-fa16-11f1-a771-4ded51a52333"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856383",
+   "article-71853295",
+   "article-71856552",
+   "article-71856530",
+   "article-71853252",
+   "article-71856613",
+   "article-71856346",
    "article-71856497",
    "article-71856472",
    "article-71852909",
@@ -2060,14 +2067,7 @@
    "article-71852161",
    "article-71852041",
    "article-71851840",
-   "article-71852024",
-   "article-71852168",
-   "article-71852135",
-   "article-71851955",
-   "article-71852076",
-   "article-71852124",
-   "article-71852106",
-   "article-71852104"
+   "article-71852024"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/manali-flocked-by-tourists-this-year-1-lakh-arrive-for-white-christmas-12512003#publisher=newsstand",
@@ -2674,6 +2674,10 @@
    "https://www.hindustantimes.com/india-news/govt-revises-protected-areas-in-j-k-ladakh-uttarakhand-lists-trekking-routes-for-foreigners-101797953617533.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/fresh-snowfall-disrupts-connectivity-in-kashmir-himachal-high-alert-avalanche-warning-in-jks-ganderbal-kupwara/articleshow/137039514.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/approved-h-1b-visa-petitions-and-denial-rates-for-new-hirings-by-amazon-google-tcs-infosys-tesla-and-20-other-companies/articleshow/137041139.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-florida-girl-was-separated-from-her-family-for-three-months-in-hospital-and-her-family-later-won-a-213-5-million-judgment-it-was-overturned-and-the-dispute-behind-netflixs-take-care-of-maya-has-been-resolved/articleshow/137003021.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-keep-checking-the-fridge-even-when-they-are-not-hungry-may-be-responding-to-boredom-stress-or-emotional-cues/articleshow/137035620.cms",
    "https://timesofindia.indiatimes.com/world/us/us-doubles-eb-1-green-card-processing-time-why-indian-professionals-may-face-longer-waits/articleshow/137040768.cms",
    "https://timesofindia.indiatimes.com/science/space/nasa-engineers-turned-to-records-of-a-problem-from-45-years-ago-when-voyager-1-stopped-sending-data-in-november-the-spacecraft-launched-in-1977-is-once-again-transmitting-scientific-measurements-to-earth/articleshow/137019107.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-some-people-return-to-check-a-locked-door-even-when-they-clearly-remember-locking-it-why-does-the-mind-keep-asking-for-confirmation/articleshow/137039155.cms",
@@ -2969,11 +2973,7 @@
    "https://timesofindia.indiatimes.com/city/mumbai/mns-workers-pelt-stones-at-ameet-satams-andheri-office-after-his-remarks-against-raj-thackeray/articleshow/137005851.cms",
    "https://timesofindia.indiatimes.com/world/us/an-indiana-woman-paid-90000-for-a-house-before-marrying-in-2019-her-husband-later-cited-a-211700-zillow-estimate-during-their-divorce-but-judges-kept-the-156200-valuation-and-ordered-a-payment-recalculation/articleshow/137006010.cms",
    "https://timesofindia.indiatimes.com/world/us/a-johnnie-walker-diamond-jubilee-decanter-numbered-52-kept-in-bonded-storage-by-its-first-owner-for-14-years-has-sold-at-sothebys-for-129178-the-highest-hammer-price-ever-paid-for-a-blended-whisky-at-auction/articleshow/137006120.cms",
-   "https://timesofindia.indiatimes.com/science/wildlife/conservationists-reshaped-more-than-40000-cubic-metres-of-sand-on-an-australian-island-to-give-green-turtles-more-room-to-nest-12-years-on-an-estimated-six-million-extra-hatchlings-have-reached-the-ocean/articleshow/137001587.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/a-himachal-architect-earning-rs-15000-a-month-turned-down-a-career-in-germany-to-build-a-rs-4-crore-campus-in-kullu-his-business-now-earns-rs-3-crore-annually-and-pays-him-rs-1-5-lakh-monthly/articleshow/136998654.cms",
-   "https://timesofindia.indiatimes.com/india/who-are-you-to-comment-on-us-chandrashekhar-azad-flays-rahul-gandhi-over-gaddar-remark/articleshow/137008828.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/air-india-to-more-than-double-international-flights-from-mumbai-on-newly-bought-boeing-jets/articleshow/137006780.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/government-money-funding-psls-big-money-deals-ex-england-cricketer-raises-questions/articleshow/137004678.cms"
+   "https://timesofindia.indiatimes.com/science/wildlife/conservationists-reshaped-more-than-40000-cubic-metres-of-sand-on-an-australian-island-to-give-green-turtles-more-room-to-nest-12-years-on-an-estimated-six-million-extra-hatchlings-have-reached-the-ocean/articleshow/137001587.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/chicago-weather-on-christmas-will-snow-return-to-the-city-latest-forecast-reveals-temperatures-wind-conditions-and-what-residents-can-expect-on-december-25/articleshow/137040630.cms",
@@ -6361,6 +6361,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html",
    "https://www.business-standard.com/finance/news/rbi-sounds-out-gold-loan-nbfcs-on-regulatory-relief-amid-price-correction-126122500609_1.html",
    "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html",
    "https://www.business-standard.com/finance/news/india-s-forex-reserves-fall-1-17-billion-to-700-87-billion-rbi-data-126122500570_1.html",
@@ -6659,10 +6660,10 @@
    "https://www.business-standard.com/economy/news/glp-1-drug-sales-up-over-3-times-volume-growth-shows-signs-of-easing-126122301498_1.html",
    "https://www.business-standard.com/finance/personal-finance/can-smallcap-funds-sustain-their-lead-in-2027-after-outpacing-peers-126122301490_1.html",
    "https://www.business-standard.com/industry/news/business-2026-looking-back-at-a-year-of-deals-debuts-and-disputes-126122301142_1.html",
-   "https://www.business-standard.com/finance/news/states-spent-just-32-6-of-budgeted-capital-expenditure-in-apr-oct-126122301392_1.html",
-   "https://www.business-standard.com/world-news/china-weighs-broader-rare-earth-export-restrictions-amid-us-chip-curbs-126122301465_1.html"
+   "https://www.business-standard.com/finance/news/states-spent-just-32-6-of-budgeted-capital-expenditure-in-apr-oct-126122301392_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053726",
    "https://www.dawn.com/news/2053638",
    "https://www.dawn.com/news/2053720",
    "https://www.dawn.com/news/2053718",
