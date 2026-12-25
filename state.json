@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798179732",
    "https://www.aljazeera.com/?t=1798208142",
    "https://www.aljazeera.com/?t=1798203372",
    "https://www.aljazeera.com/?t=1798208700",
@@ -299,10 +300,10 @@
    "https://www.aljazeera.com/?t=1797867273",
    "https://www.aljazeera.com/?t=1797895706",
    "https://www.aljazeera.com/?t=1797890544",
-   "https://www.aljazeera.com/?t=1797890729",
-   "https://www.aljazeera.com/?t=1797884482"
+   "https://www.aljazeera.com/?t=1797890729"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c6vggln8l99do#3",
    "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0",
    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#1",
    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o#0",
    "https://www.bbc.co.uk/news/articles/cqvg200n0877o#1",
    "https://www.bbc.co.uk/news/videos/cqe877nn938no#2",
-   "https://www.bbc.co.uk/news/articles/cq98xz602kepo#0",
-   "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o#3"
+   "https://www.bbc.co.uk/news/articles/cq98xz602kepo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf",
@@ -1467,6 +1467,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "3742b5f6-0072-11f2-99c5-dba97af86529",
+   "4c7a47bc-004b-11f2-867f-6134ab13106b",
    "9b8c76f4-0069-11f2-b0a0-219aa913e225",
    "cf67ff42-0065-11f2-987f-7f2c5529e26f",
    "0582f8e6-fe1f-11f1-9093-51f3d3218c29",
@@ -1764,11 +1766,12 @@
    "4d611344-fa11-11f1-ab93-2932f8fd1b0f",
    "ac0fe1a4-fa2a-11f1-ac75-cb2c4a7eaf99",
    "11b31798-fa25-11f1-bd82-5b31e1461bfe",
-   "84c34518-fa03-11f1-bd0e-bf08516472bc",
-   "ed5f9718-fa24-11f1-ada3-5b31e1461bfe",
-   "c4f9f636-fa21-11f1-aabe-45e8a38806d6"
+   "84c34518-fa03-11f1-bd0e-bf08516472bc"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71857029",
+   "article-71856838",
+   "article-71857063",
    "article-71856899",
    "article-71857042",
    "article-71856843",
@@ -2065,10 +2068,7 @@
    "article-71851885",
    "article-71852609",
    "article-71852865",
-   "article-71852778",
-   "article-71852725",
-   "article-71852397",
-   "article-71852797"
+   "article-71852778"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/no-spot-bookings-at-sabarimala-virtual-queue-pass-now-mandatory-12511953#publisher=newsstand",
@@ -2675,6 +2675,10 @@
    "https://www.hindustantimes.com/india-news/viral-videos-of-quarrel-outside-mukherjee-nagar-cafe-prompt-delhi-police-action-owner-apprehended-101797958553799.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/rcb-batter-scripts-history-smashes-list-a-world-record-with-five-sixes-in-five-balls/articleshow/137043768.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-illinois-woman-was-promised-16300-a-month-after-a-nearly-38-year-marriage-but-a-judge-cut-it-to-1909-and-told-her-to-repay-86343-appeals-judges-have-now-ordered-the-sums-to-be-reworked/articleshow/137006886.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/australias-mornington-peninsula-recorded-white-footed-dunnarts-at-just-1-of-survey-sites-in-2019-rangers-removed-22-feral-cats-and-many-foxes-and-the-tiny-native-mammals-are-now-found-at-most-surveyed-camera-sites/articleshow/137033956.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/a-maharashtra-boy-watched-milkha-singhs-biopic-at-seven-and-dreamed-of-running-his-mother-left-teaching-and-moved-with-him-to-nashik-and-he-has-now-won-110m-hurdles-gold-in-a-khelo-india-record-of-13-29-seconds/articleshow/137007837.cms",
    "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-murder-in-coimbatore-boyfriend-arrested-in-goa-police-intensify-searches-for-her-missing-head-in-valankulam-lake/articleshow/137042755.cms",
    "https://timesofindia.indiatimes.com/world/us/nri-family-tragedy-21-year-old-indian-origin-woman-neha-thakur-shoots-brother-sister-and-father-in-kansas-apartment-brother-dies/articleshow/137040650.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/after-30-wickets-in-three-odis-india-coach-has-a-new-demand-from-bowlers/articleshow/137040346.cms",
@@ -2970,11 +2974,7 @@
    "https://timesofindia.indiatimes.com/world/pakistan/frivolous-and-hilarious-pak-rejects-afghan-talibans-claim-of-retaliatory-strikes-in-khyber-pakhtunkhwa/articleshow/137011701.cms",
    "https://timesofindia.indiatimes.com/business/india-business/education-ministry-steps-in-after-accenture-withdraws-offers-to-over-80-iit-students-over-suspected-recruitment-test-malpractice-seeks-details-from-all-iits-as-concerns-grow-over-reputational-damage-to-premier-institutes-and-ai-tools-being-used-to-cheat-in-recruitment-tests/articleshow/137006795.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/we-are-under-rating-our-own-players-ex-pakistan-captain-questions-psls-mega-deals-takes-aim-at-pcb/articleshow/137008768.cms",
-   "https://timesofindia.indiatimes.com/india/mohan-parasaran-former-solicitor-general-of-india-dies-in-delhi/articleshow/137012030.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-on-the-brink-of-history-mohammad-rizwans-all-time-t20i-record-in-danger/articleshow/137009267.cms",
-   "https://timesofindia.indiatimes.com/defence/news/india-successfully-test-fires-nuclear-capable-agni-prime-missile-from-rail-based-mobile-launcher/articleshow/137010760.cms",
-   "https://timesofindia.indiatimes.com/world/europe/russia-says-ukraine-violated-us-brokered-christmas-ceasefire-346-times/articleshow/137010433.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-california-woman-closed-her-photography-business-at-her-husbands-request-in-their-divorce-his-expert-said-she-could-earn-60000-a-year-but-judges-upheld-2500-a-month-plus-15-of-his-income-over-20350-a-month/articleshow/136973865.cms"
+   "https://timesofindia.indiatimes.com/india/mohan-parasaran-former-solicitor-general-of-india-dies-in-delhi/articleshow/137012030.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/meet-the-12-year-old-london-boy-who-started-coding-at-6-and-built-an-ai-stock-analyst-for-imessage-on-a-budget-of-less-than-130/articleshow/137043960.cms",
@@ -4202,6 +4202,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71856997",
    "article-71856628",
    "article-71856653",
    "article-71856511",
@@ -4500,8 +4501,7 @@
    "article-71836241",
    "article-71836228",
    "article-71836217",
-   "article-71836183",
-   "article-71836181"
+   "article-71836183"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7905,7 +7905,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://www.france24.com/en/rss": 1
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
