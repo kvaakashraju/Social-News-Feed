@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798242809",
    "https://www.aljazeera.com/?t=1798244227",
    "https://www.aljazeera.com/?t=1798234944",
    "https://www.aljazeera.com/?t=1798237758",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797875864",
    "https://www.aljazeera.com/?t=1797860246",
    "https://www.aljazeera.com/?t=1797919069",
-   "https://www.aljazeera.com/?t=1797886823",
-   "https://www.aljazeera.com/?t=1797916026"
+   "https://www.aljazeera.com/?t=1797886823"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
@@ -2676,6 +2676,8 @@
    "https://www.hindustantimes.com/india-news/the-long-march-for-womens-quota-in-parliament-and-state-assemblies-101797988321674.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/europe/russia-resumes-strikes-on-ukraine-within-an-hour-of-christmas-ceasefire-ending/articleshow/137051169.cms",
+   "https://timesofindia.indiatimes.com/india/its-time-to-regulate-ai-to-ensure-safety-it-minister-ashwini-vaishnaw/articleshow/137050974.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-wicketkeeper-who-abandoned-team-fled-to-london-mid-series-due-to-alleged-death-threats-now-retires-from-cricket/articleshow/137042467.cms",
    "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
    "https://timesofindia.indiatimes.com/life-style/parenting/moments/parenting-coach-shares-4-habits-every-parent-of-children-aged-7-12-should-follow-for-better-academic-and-sports-performance-they-need-more-than-tuition-to-perform-better/articleshow/137013846.cms",
@@ -2973,9 +2975,7 @@
    "https://timesofindia.indiatimes.com/world/us/billionaire-leona-helmsley-left-her-dog-12-million-and-cut-two-grandchildren-out-of-her-will-a-judge-later-reduced-the-pets-fortune-to-2-million-and-awarded-the-pair-6-million/articleshow/137009419.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-book-about-paul-mccartney-sat-unnoticed-on-an-oxfam-shop-shelf-for-months-after-being-donated-with-1970s-memorabilia-staff-later-spotted-his-handwritten-message-and-it-sold-for-nearly-1000/articleshow/137018294.cms",
    "https://timesofindia.indiatimes.com/science/archaeology/a-forgotten-school-in-greece-may-reveal-where-alexander-the-great-studied-under-aristotle-archaeologists-uncover-nearly-2400-year-old-classrooms-and-a-sprawling-complex-built-under-his-fathers-reign/articleshow/137008373.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/cyberattacks-that-have-ceos-panicking-may-be-the-best-thing-to-happen-to-this-120-year-old-american-photocopy-machine-company-in-2026/articleshow/137014045.cms",
-   "https://timesofindia.indiatimes.com/world/uk/major-breakthrough-for-indian-doctors-in-uk-as-govt-agrees-to-review-nhs-training-rules/articleshow/137018251.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/accenture-withdrew-iit-job-offers-over-suspected-malpractice-ai-assisted-cheating-the-new-hiring-threat/articleshow/137017695.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/cyberattacks-that-have-ceos-panicking-may-be-the-best-thing-to-happen-to-this-120-year-old-american-photocopy-machine-company-in-2026/articleshow/137014045.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/auto/cars-uvs/auto-companies-riding-high-set-to-cross-new-milestones-in-2026/articleshow/137048239.cms",
@@ -7937,7 +7937,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 33,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://www.hollywoodreporterindia.com/feed/": 34,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
