@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798320456",
+   "https://www.aljazeera.com/?t=1798323695",
    "https://www.aljazeera.com/?t=1798319013",
    "https://www.aljazeera.com/?t=1798312788",
    "https://www.aljazeera.com/?t=1798320799",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797978899",
    "https://www.aljazeera.com/?t=1797955768",
    "https://www.aljazeera.com/?t=1797977695",
-   "https://www.aljazeera.com/?t=1797977506",
-   "https://www.aljazeera.com/?t=1797969778",
-   "https://www.aljazeera.com/?t=1797974360"
+   "https://www.aljazeera.com/?t=1797977506"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/luigi-mangione-gets-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169068",
@@ -1032,6 +1032,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
    "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
    "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
    "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
@@ -1330,8 +1331,7 @@
    "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
    "https://www.theguardian.com/us-news/2026/dec/21/ohio-man-rescued-silo",
    "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-   "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
+   "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
@@ -2682,6 +2682,7 @@
    "https://www.hindustantimes.com/india-news/dmk-aiadmk-mps-oppose-mekedatu-dam-seek-centre-s-intervention-bjd-flags-declining-funds-to-odisha-101798022838749.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/middle-east/may-your-village-burn-anti-government-protests-turn-violent-in-israel-videos-capture-chaos/articleshow/137073046.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/lebanon-on-edge-as-hezbollah-intensifies-protests-army-threatens-military-intervention/articleshow/137072969.cms",
    "https://timesofindia.indiatimes.com/world/us/a-texas-widower-was-ordered-to-repay-299710-63-to-his-late-wifes-estate-after-her-daughter-found-a-spreadsheet-of-loans-on-her-computer-judges-have-now-upheld-only-4000-the-sum-on-a-note-he-signed/articleshow/137034979.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/meet-milagra-the-california-condor-rescued-as-an-egg-in-2023-after-her-mother-died-of-bird-flu-and-her-father-incubated-it-alone-now-three-years-old-she-has-returned-to-the-wild-after-treatment-for-lead-exposure/articleshow/137037213.cms",
@@ -2980,8 +2981,7 @@
    "https://timesofindia.indiatimes.com/india/testament-to-peace-amit-shah-says-no-crpf-jawan-killed-in-2026-first-in-nearly-40-years/articleshow/137038817.cms",
    "https://timesofindia.indiatimes.com/india/by-2047-india-should-be-reservation-free-says-up-bjp-leader-udaybhan-karwariya-congress-hits-out/articleshow/137039464.cms",
    "https://timesofindia.indiatimes.com/world/us/us-judge-orders-ice-to-reveal-locations-of-thousands-of-detained-immigrants/articleshow/137039463.cms",
-   "https://timesofindia.indiatimes.com/world/europe/object-downed-by-finland-likely-a-russian-cruise-missile-president/articleshow/137039024.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms"
+   "https://timesofindia.indiatimes.com/world/europe/object-downed-by-finland-likely-a-russian-cruise-missile-president/articleshow/137039024.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/defence/russia-hits-kyiv-after-christmas-truce-ends-as-finland-probes-suspected-russian-airspace-breach/articleshow/137062393.cms",
@@ -7462,6 +7462,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khans-birthday-police-deployed-outside-galaxy-apartments-as-actor-celebrates-his-61st-birthday-with-family-watch/articleshow/137072963.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-box-office-collection-day-11-robert-downey-jr-starrer-crosses-rs-550-crore-mark-in-india-maintains-grip-despite-king-clash/articleshow/137072745.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-salman-khans-first-look-unveiled-on-his-birthday-ahead-of-teaser-launch-of-vamshi-paidipally-directorial/articleshow/137070972.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tiku-talsania-recalls-rishi-kapoors-wild-casino-night-he-fell-asleep-on-the-table-won-and-bought-watches-for-every-member-of-the-unit/articleshow/137069579.cms",
@@ -7760,8 +7761,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shankar-mahadevans-son-siddharth-gets-engaged-to-longtime-girlfriend-aahana-khanna-well-played-universe-/articleshow/136926620.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/rajinikanth-unveils-kamal-sridevi-glimpse-prabhu-deva-and-simran-revisit-their-romantic-charm-after-27-years/articleshow/136926409.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/lance-james-henriksen-actor-of-aliens-the-terminator-passes-away-at-86/articleshow/136926318.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/titanic-ott-release-date-when-and-where-to-watch-kalaiyarasan-and-anandhis-romantic-comedy/articleshow/136926378.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/anirudh-ravichander-says-ms-subbulakshmi-biopic-will-fulfil-his-long-standing-request-for-a-carnatic-music-based-film-we-want-to-be-true-to-her/articleshow/136925043.cms"
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/titanic-ott-release-date-when-and-where-to-watch-kalaiyarasan-and-anandhis-romantic-comedy/articleshow/136926378.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71858789",
@@ -8058,7 +8058,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 128,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7
+  "https://www.hollywoodreporterindia.com/feed/": 129,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
