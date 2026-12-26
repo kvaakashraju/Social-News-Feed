@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798265565",
+   "https://www.aljazeera.com/?t=1798115792",
    "https://www.aljazeera.com/?t=1798261500",
    "https://www.aljazeera.com/?t=1798258183",
    "https://www.aljazeera.com/?t=1798262130",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797930765",
    "https://www.aljazeera.com/?t=1797934839",
    "https://www.aljazeera.com/?t=1797932826",
-   "https://www.aljazeera.com/?t=1797934898",
-   "https://www.aljazeera.com/?t=1797929817",
-   "https://www.aljazeera.com/?t=1797931865"
+   "https://www.aljazeera.com/?t=1797934898"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo#0",
@@ -1770,6 +1770,10 @@
    "232f9580-fa31-11f1-a23c-5fb0400ddc29"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71858490",
+   "article-71856864",
+   "article-71858478",
+   "article-71858493",
    "article-71858473",
    "article-71858377",
    "article-71858445",
@@ -2065,11 +2069,7 @@
    "article-71852962",
    "article-71853261",
    "article-71853757",
-   "article-71853680",
-   "article-71853266",
-   "article-71852291",
-   "article-71852947",
-   "article-71852889"
+   "article-71853680"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-pm-tarique-rahmans-aide-on-awami-league-chiefs-new-return-date-political-bluff-12514077#publisher=newsstand",
@@ -2374,6 +2374,7 @@
    "https://www.ndtv.com/india-news/on-camera-speeding-car-hits-2-schoolchildren-crashes-into-wall-in-punjabs-moga-12503736#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/farmer-dies-by-suicide-in-karnatakas-belagavi-kin-allege-bank-pressure-to-recover-loan-of-over-rs-10-lakh-101798264978737.html",
    "https://www.hindustantimes.com/india-news/andhra-records-progress-in-irrigation-industry-technology-and-welfare-in-2026-101798263519892.html",
    "https://www.hindustantimes.com/india-news/woman-alleges-rape-by-bus-conductor-on-delhi-hardoi-journey-accused-arrested-101798260846319.html",
    "https://www.hindustantimes.com/india-news/jjm-extension-ganga-projects-water-sharing-pacts-mark-jal-shakti-ministry-s-2026-101798259845054.html",
@@ -2672,10 +2673,11 @@
    "https://www.hindustantimes.com/india-news/26-miners-injured-in-explosion-at-underground-colliery-in-jharkhand-s-dhanbad-101797998446679.html",
    "https://www.hindustantimes.com/cities/pune-news/we-want-to-see-them-hanged-kopardi-victim-s-parents-to-hc-verdict-101797963096385.html",
    "https://www.hindustantimes.com/india-news/cricketer-mohammed-shami-to-share-stage-with-pm-modi-today-december-23-amid-rld-joining-buzz-report-101797998156051.html",
-   "https://www.hindustantimes.com/india-news/delhi-airport-operations-hit-as-dense-fog-engulfs-capital-airlines-issue-advisory-air-india-indigo-igi-airport-101797997721743.html",
-   "https://www.hindustantimes.com/india-news/delhi-high-court-orders-aap-to-remove-four-ai-posts-defaming-cm-rekha-gupta-101797995338751.html"
+   "https://www.hindustantimes.com/india-news/delhi-airport-operations-hit-as-dense-fog-engulfs-capital-airlines-issue-advisory-air-india-indigo-igi-airport-101797997721743.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/from-the-up-playbook-west-bengal-sees-8th-police-encounter-since-july/articleshow/137055047.cms",
+   "https://timesofindia.indiatimes.com/defence/international/china-makes-its-own-aerial-tankers-so-why-is-it-still-buying-russian-ones/articleshow/137054968.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/apne-ghar-ki-murgi-daal-barabar-ex-pakistan-cricketers-blunt-take-on-babar-azams-psl-treatment/articleshow/137054583.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/brisbane-reserve-without-a-koala-for-over-20-years-now-has-more-than-25-and-rescued-animals-and-their-baby-joeys-are-driving-the-remarkable-comeback/articleshow/137036214.cms",
    "https://timesofindia.indiatimes.com/city/coimbatore/mothers-phone-call-murder-confession-and-a-lake-search-boyfriend-reveals-where-he-dumped-coimbatore-techies-head/articleshow/137054058.cms",
@@ -2973,9 +2975,7 @@
    "https://timesofindia.indiatimes.com/india/omcs-lost-rs-88k-crore-between-april-november-due-to-iran-crisis-government/articleshow/137027660.cms",
    "https://timesofindia.indiatimes.com/life-style/people/at-64-indian-bts-fan-meena-went-viral-for-leading-a-chant-on-a-singapore-bound-flight-then-attended-her-first-bts-concert-wearing-a-custom-saree-featuring-all-seven-members-with-her-daughter-by-her-side/articleshow/136940149.cms",
    "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-siblings-who-stop-speaking-after-a-disagreement-may-be-using-silence-as-a-way-to-deal-with-resentment-what-emotional-withdrawal-reveals-about-unresolved-family-conflicts/articleshow/136992493.cms",
-   "https://timesofindia.indiatimes.com/world/uk/oxfam-volunteer-spotted-a-signed-first-edition-of-virginia-woolfs-the-waves-among-donated-books-a-1931-inscription-helped-authenticate-it-before-it-sold-for-25600/articleshow/137012743.cms",
-   "https://timesofindia.indiatimes.com/india/congress-does-my-way-or-highway-politics-pm-modi/articleshow/137027369.cms",
-   "https://timesofindia.indiatimes.com/india/rahul-rebuffs-akhileshs-advice-for-restraint-on-using-traitor-tag/articleshow/137027306.cms"
+   "https://timesofindia.indiatimes.com/world/uk/oxfam-volunteer-spotted-a-signed-first-edition-of-virginia-woolfs-the-waves-among-donated-books-a-1931-inscription-helped-authenticate-it-before-it-sold-for-25600/articleshow/137012743.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/invest/multiple-banks-report-cyberattack-incidents-in-december-2026-know-your-rights-and-what-you-can-do-in-emergency-cases/articleshow/137054274.cms",
@@ -6363,6 +6363,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/chandigarh-civic-polls-bjp-wins-6-wards-congress-2-as-counting-continues-126122600152_1.html",
+   "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html",
    "https://www.business-standard.com/india-news/meghalaya-illegal-coal-mine-blast-kills-8-workers-several-feared-trapped-126122500816_1.html",
    "https://www.business-standard.com/world-news/us-warns-travellers-after-maldives-imposes-ban-on-christmas-activities-126122600094_1.html",
    "https://www.business-standard.com/india-news/delhi-air-very-poor-as-aqi-tops-400-at-many-stations-rain-likely-today-126122600110_1.html",
@@ -6660,9 +6662,7 @@
    "https://www.business-standard.com/world-news/uae-investors-exit-trump-linked-crypto-stake-ahead-of-democrat-takeover-126122400255_1.html",
    "https://www.business-standard.com/education/news/xat-2027-admit-card-likely-to-be-out-today-how-to-check-and-download-nc-126122400243_1.html",
    "https://www.business-standard.com/india-news/bihar-politics-in-2026-nitish-retires-bjp-gets-first-cm-oppn-in-disarray-126122400217_1.html",
-   "https://www.business-standard.com/india-news/delhi-airport-fog-flight-delays-air-india-indigo-refunds-126122400235_1.html",
-   "https://www.business-standard.com/india-news/traffic-advisory-road-diversions-in-south-delhi-for-christmas-from-2-pm-126122400207_1.html",
-   "https://www.business-standard.com/markets/news/liquor-stock-united-spirits-tanks-8-trades-near-52-week-low-here-s-why-126122400212_1.html"
+   "https://www.business-standard.com/india-news/delhi-airport-fog-flight-delays-air-india-indigo-refunds-126122400235_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053899",
@@ -7385,6 +7385,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-katrina-kaifs-low-key-christmas-celebration-without-vicky-kaushal-love-war-preps-for-mahavatar-see-pics/articleshow/137054854.cms",
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/my-farewell-to-tollywood-mickey-j-meyer-announces-retirement-from-telugu-cinema-says-he-has-fulfilled-his-purpose-as-composer/articleshow/137055019.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/mamitha-baiju-eyes-antagonist-roles-irandu-vaanam-actress-says-pay-takes-a-back-seat-for-good-scripts-i-focused-more-on-enjoying-the-journey/articleshow/137054169.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mysaa-will-surprise-audiences-rashmika-mandanna-says-she-wants-to-take-on-characters-she-never-thought-she-could-play/articleshow/137054155.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-faces-legal-notice-over-this-scene-supreme-court-advocate-amita-sachdeva-demands-removal-shah-rukh-khan-and-siddharth-anand-given-seven-days/articleshow/137053993.cms",
@@ -7682,9 +7684,7 @@
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/sillunu-oru-kaadhal-child-actress-shriya-sharma-shares-wedding-video-after-tying-the-knot-in-goa-honeymoon-pictures-follow/articleshow/136915584.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/nagarjuna-asks-tabu-to-choose-between-him-and-salman-khan-as-bigg-boss-host-drishyam-actress-says-you-are-the-two-people-i-love-so-much/articleshow/136915389.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-wins-hearts-with-forehead-kisses-for-young-fans-at-dubai-mall-greets-massive-crowd-as-king-trailer-lights-up-burj-khalifa/articleshow/136914793.cms",
-   "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/kantara-star-rishab-shetty-visits-balaji-temple-with-wife-pragathi-ahead-of-new-year-couple-seeks-blessings-and-offers-prayers/articleshow/136914259.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/aliens-and-falling-fame-lance-henriksen-passes-away-at-the-age-of-86/articleshow/136913805.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/music/news/cj-vanston-passes-away-at-70-following-brief-illness-he-had-a-compassionate-and-empathetic-heart/articleshow/136912982.cms"
+   "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/kantara-star-rishab-shetty-visits-balaji-temple-with-wife-pragathi-ahead-of-new-year-couple-seeks-blessings-and-offers-prayers/articleshow/136914259.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71856278",
@@ -7971,6 +7971,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 56
+  "https://www.hollywoodreporterindia.com/feed/": 57,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
