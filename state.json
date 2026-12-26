@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798108463",
+   "https://www.aljazeera.com/?t=1798274432",
+   "https://www.aljazeera.com/?t=1798280235",
    "https://www.aljazeera.com/?t=1798272737",
    "https://www.aljazeera.com/?t=1798269559",
    "https://www.aljazeera.com/?t=1798267956",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1797945935",
    "https://www.aljazeera.com/?t=1797951424",
    "https://www.aljazeera.com/?t=1797945488",
-   "https://www.aljazeera.com/?t=1797950476",
-   "https://www.aljazeera.com/?t=1797942355",
-   "https://www.aljazeera.com/?t=1797939383",
-   "https://www.aljazeera.com/?t=1797944702"
+   "https://www.aljazeera.com/?t=1797950476"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#0",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/articles/cqlykk99401eo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-your-parking-spot-could-soon-cost-more-in-germany/a-80242520?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/sara-duterte-s-ouster-what-it-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/fda-clears-cancer-blood-test-but-survival-proof-is-missing/a-80255380?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169074",
@@ -1771,6 +1771,11 @@
    "de7215b0-fa2d-11f1-ac01-11a53d034f72"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71858507",
+   "article-71858879",
+   "article-71858892",
+   "article-71858887",
+   "article-71858687",
    "article-71858753",
    "article-71858800",
    "article-71858751",
@@ -2065,12 +2070,7 @@
    "article-71854327",
    "article-71853903",
    "article-71848628",
-   "article-71853797",
-   "article-71853738",
-   "article-71854085",
-   "article-71853234",
-   "article-71853653",
-   "article-71853983"
+   "article-71853797"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/opinion/sheikh-hasinas-return-puts-bangladeshs-political-future-on-a-knife-edge-12514810#publisher=newsstand",
@@ -2375,6 +2375,7 @@
    "https://www.ndtv.com/india-news/all-religions-are-great-true-ajit-doval-calls-for-focus-on-humanity-12504591#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/they-chose-coal-mafia-over-workers-lives-rahul-gandhi-as-7-workers-killed-in-meghalaya-rat-hole-mine-101798280568842.html",
    "https://www.hindustantimes.com/india-news/woman-killed-14-injured-after-bus-rams-into-sleeper-coach-on-mumbai-pune-expressway-101798279615110.html",
    "https://www.hindustantimes.com/india-news/ghaziabad-man-22-dies-after-allegedly-consuming-counterfeit-supplements-to-build-muscles-shopkeeper-booked-101798278371414.html",
    "https://www.hindustantimes.com/india-news/indianorigin-man-missing-in-canada-police-seek-publics-help-to-find-him-101798277382702.html",
@@ -2673,10 +2674,12 @@
    "https://www.hindustantimes.com/india-news/delhi-high-court-refers-yusuf-pathans-defamation-suit-against-mahua-moitra-to-mediation-101798008127530.html",
    "https://www.hindustantimes.com/india-news/certin-flags-high-risk-vulnerabilities-in-apple-urges-users-to-update-software-101798008107022.html",
    "https://www.hindustantimes.com/india-news/union-education-ministry-asks-iits-for-details-on-accenture-s-withdrawal-of-campus-selections-101798007927016.html",
-   "https://www.hindustantimes.com/india-news/udhayanidhi-stalin-sparks-row-over-allegedly-double-meaning-remark-on-congress-mla-101798005293751.html",
-   "https://www.hindustantimes.com/india-news/security-forces-launch-search-operation-in-jammu-and-kashmir-kathua-following-suspicious-movement-101798005601191.html"
+   "https://www.hindustantimes.com/india-news/udhayanidhi-stalin-sparks-row-over-allegedly-double-meaning-remark-on-congress-mla-101798005293751.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/new-york-governor-kathy-hochul-signs-bill-to-require-ai-data-centers-to-cover-their-own-electricity-costs-but-environmental-group-claim-that-the-bill-ignores-demands-contained-in-a-letter-signed-by-122-environmental-faith-labor-and-community-organisations/articleshow/137058280.cms",
+   "https://timesofindia.indiatimes.com/science/wildlife/thousands-of-brown-pelicans-that-usually-leave-washington-for-warmer-waters-are-still-on-its-shores-in-december-at-least-100-have-been-found-dead-since-thanksgiving-and-about-20-are-now-in-wildlife-care/articleshow/136994688.cms",
+   "https://timesofindia.indiatimes.com/life-style/travel/news/dutch-woman-living-in-mumbai-says-people-always-ask-her-if-india-is-backward-or-modern-and-her-answer-will-surprise-you/articleshow/137021341.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/cannot-remain-apart-from-you-sheikh-hasinas-message-ahead-of-planned-return/articleshow/137059426.cms",
    "https://timesofindia.indiatimes.com/india/from-punch-to-tiger-kumar-the-10-animals-that-lived-rent-free-in-our-heads-in-2026/articleshow/137059110.cms",
    "https://timesofindia.indiatimes.com/business/india-business/beware-of-tax-notices-on-family-gifts-and-loans-as-income-tax-department-questions-transfers-from-relatives-as-unexplained-credits-with-section-68-potentially-triggering-an-effective-tax-rate-of-84-and-interest-pushing-the-demand-close-to-the-amount-received/articleshow/137053314.cms",
@@ -2973,10 +2976,7 @@
    "https://timesofindia.indiatimes.com/world/uk/a-belfast-man-and-his-father-spent-almost-20-years-searching-for-his-brothers-unmarked-grave-a-chance-encounter-on-a-walk-inspired-him-to-try-again-and-cemetery-staff-found-it-within-24-hours/articleshow/137010408.cms",
    "https://timesofindia.indiatimes.com/life-style/people/a-polish-traveller-spent-months-in-india-but-back-home-he-found-three-ordinary-parts-of-life-felt-different-quiet-morning-walks-fewer-chats-with-strangers-and-drinking-a-cup-of-chai-without-company/articleshow/137011780.cms",
    "https://timesofindia.indiatimes.com/business/india-business/boi-csb-latest-to-report-cyber-incidents/articleshow/137020234.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/he-assessed-the-wicket-shreyas-iyer-explains-how-ishan-kishan-turned-the-game-around-against-sri-lanka/articleshow/137030509.cms",
-   "https://timesofindia.indiatimes.com/world/us/hackers-claim-theft-of-1-1-million-us-student-loan-records-finance-firm-navient-launches-probe/articleshow/137030724.cms",
-   "https://timesofindia.indiatimes.com/city/ghaziabad/a-ghaziabad-man-who-paid-27-emis-for-his-bajaj-platina-but-defaulted-on-three-instalments-gets-rs-15000-compensation-consumer-commission-holds-bajaj-finance-deficient-for-selling-his-motorcycle-without-giving-him-adequate-notice/articleshow/137030802.cms",
-   "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-man-held-for-murdering-wife-in-massachusetts-home/articleshow/137026001.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/he-assessed-the-wicket-shreyas-iyer-explains-how-ishan-kishan-turned-the-game-around-against-sri-lanka/articleshow/137030509.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/invest/cm-kamal-yojana-application-status-check-how-to-check-application-status-online-for-second-instalment-of-rs-10000/articleshow/137059217.cms",
@@ -4204,6 +4204,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71858927",
+   "article-71858537",
    "article-71858759",
    "article-71858703",
    "article-71858691",
@@ -4501,9 +4503,7 @@
    "article-71837606",
    "article-71837600",
    "article-71837483",
-   "article-71837466",
-   "article-71837450",
-   "article-71837440"
+   "article-71837466"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6364,6 +6364,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/sheikh-hasina-vows-to-return-to-bangladesh-awami-league-126122600463_1.html",
    "https://www.business-standard.com/world-news/nepal-imposes-2-month-protest-restrictions-in-sensitive-areas-of-kathmandu-126122600410_1.html",
    "https://www.business-standard.com/industry/news/coworking-firms-lease-record-17-9-mn-sq-ft-office-space-in-2026-colliers-126122600417_1.html",
    "https://www.business-standard.com/world-news/over-10-000-awami-league-activists-block-route-to-21-bangladesh-districts-126122600370_1.html",
@@ -6662,8 +6663,7 @@
    "https://www.business-standard.com/industry/aviation/govt-weighs-easing-pilot-fleet-rules-for-new-airlines-as-adani-eyes-entry-126122400282_1.html",
    "https://www.business-standard.com/technology/tech-news/in-2026-ai-went-from-doing-chores-to-draining-wallets-then-threw-a-wedding-126122400148_1.html",
    "https://www.business-standard.com/technology/tech-news/where-is-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-126122400361_1.html",
-   "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html",
-   "https://www.business-standard.com/immigration/stem-opt-probe-ice-finds-students-unable-to-identify-projects-at-us-firms-126122400237_1.html"
+   "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2053917",
@@ -7095,6 +7095,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/tillu-tajpuriya-gang-module-busted-five-held-after-firing-at-delhi-businessman-s-house-101798282002519.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-junks-father-s-plea-to-meet-minor-son-living-with-estranged-wife-cites-misconduct-101798281203065.html",
    "https://www.hindustantimes.com/cities/delhi-news/four-held-for-firing-at-delhi-gym-over-grudge-against-owner-infatuation-for-female-staffer-101798280835533.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhis-gk-2-gym-shooting-accused-was-attracted-to-receptionist-plotted-attack-to-intimidate-owner-police-101798270029644.html",
@@ -7998,6 +7999,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 74
+  "https://www.hollywoodreporterindia.com/feed/": 75
  }
 }
