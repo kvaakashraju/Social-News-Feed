@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798297743",
    "https://www.aljazeera.com/?t=1798297397",
    "https://www.aljazeera.com/?t=1798296579",
    "https://www.aljazeera.com/?t=1798295240",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797932320",
    "https://www.aljazeera.com/?t=1797946747",
    "https://www.aljazeera.com/?t=1797951587",
-   "https://www.aljazeera.com/?t=1797930656",
-   "https://www.aljazeera.com/?t=1797958290"
+   "https://www.aljazeera.com/?t=1797930656"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#0",
@@ -1773,6 +1773,12 @@
    "910780e0-fa4a-11f1-a8db-6126cafc82fe"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71859652",
+   "article-71859467",
+   "article-71859849",
+   "article-71859643",
+   "article-71859554",
+   "article-71859574",
    "article-71859405",
    "article-71859711",
    "article-71859496",
@@ -2066,13 +2072,7 @@
    "article-71856177",
    "article-71856025",
    "article-71855808",
-   "article-71855972",
-   "article-71855989",
-   "article-71856037",
-   "article-71855576",
-   "article-71855983",
-   "article-71855996",
-   "article-71856069"
+   "article-71855972"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/shes-a-minor-forcibly-married-husband-of-viral-kumbh-mela-girl-arrested-12515745#publisher=newsstand",
@@ -2377,6 +2377,9 @@
    "https://www.ndtv.com/india-news/tamil-nadu-govt-to-move-supreme-court-against-scrapping-of-christian-quota-cm-vijay-12505765#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-hc-declines-to-order-takedown-of-netflix-documentary-on-sukesh-chandrashekhar-101798298222390.html",
+   "https://www.hindustantimes.com/india-news/seat-sharing-talks-with-sp-moving-in-right-direction-picture-to-become-clear-next-week-congress-up-in-charge-rajendra-pal-gautam-101798296727194.html",
+   "https://www.hindustantimes.com/india-news/mp-man-angry-at-being-booked-for-drunk-driving-sets-himself-on-fire-near-sp-office-hospitalised-101798297497164.html",
    "https://www.hindustantimes.com/india-news/congress-names-11-candidates-for-goa-polls-retains-3-sitting-mlas-101798297079942.html",
    "https://www.hindustantimes.com/india-news/cm-omar-abdullah-urges-people-to-avoid-unnecessary-travel-amid-heavy-snowfall-rain-in-jk-101798291679009.html",
    "https://www.hindustantimes.com/india-news/two-injured-after-car-runs-over-students-following-clash-during-exam-at-gorakhpur-university-101798290818069.html",
@@ -2673,12 +2676,11 @@
    "https://www.hindustantimes.com/india-news/odisha-vigilance-arrests-engineer-contractor-in-disproportionate-assets-case-101798019300869.html",
    "https://www.hindustantimes.com/india-news/he-wanted-a-son-delhi-woman-allegedly-hammered-to-death-by-husband-over-10-diaper-101798017779074.html",
    "https://www.hindustantimes.com/india-news/amit-shah-inaugurates-memorial-in-ayodhya-says-kar-sevaks-sacrifices-will-inspire-generations-101798018909349.html",
-   "https://www.hindustantimes.com/india-news/odisha-to-finalise-pesa-rules-soon-draft-to-go-before-state-cabinet-cm-majhi-101798018429322.html",
-   "https://www.hindustantimes.com/india-news/man-kills-former-partner-before-dying-by-suicide-in-lucknow-police-101798017589461.html",
-   "https://www.hindustantimes.com/india-news/deposit-100-crore-or-no-hearing-supreme-court-to-ozone-group-101798017170146.html",
-   "https://www.hindustantimes.com/india-news/review-rural-jobs-funds-under-vb-g-ram-g-every-quarter-parliamentary-panel-101798016629090.html"
+   "https://www.hindustantimes.com/india-news/odisha-to-finalise-pesa-rules-soon-draft-to-go-before-state-cabinet-cm-majhi-101798018429322.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/google-ceo-sundar-pichai-on-advice-he-takes-from-gemini-before-he-meets-other-ceos-that-he-says-makes-for-a-more-human-connection/articleshow/137065055.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-louisiana-woman-was-given-a-house-in-2015-but-lost-it-over-unpaid-tax-a-clerk-quoted-her-530-17-to-get-it-back-and-she-never-paid-the-towns-bill-yet-judges-have-now-given-her-another-chance-in-court/articleshow/137065650.cms",
    "https://timesofindia.indiatimes.com/city/goa/congress-announces-first-11-candidates-for-goa-assembly-polls-retains-3-sitting-mlas/articleshow/137064522.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/recovering-well-tilak-varma-gives-ishan-kishan-fitness-update-says-winning-games-matters-more-than-strike-rate/articleshow/137063530.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/bat-markram-at-no-5-kevin-pietersen-calls-for-south-africas-opening-shake-up-after-four-ball-duck/articleshow/137063758.cms",
@@ -2976,11 +2978,10 @@
    "https://timesofindia.indiatimes.com/legal/news/in-2012-a-woman-agreed-to-buy-a-kolkata-flat-and-garage-for-rs-23-lakh-14-years-later-with-no-possession-the-national-consumer-court-has-upheld-her-rs-12-lakh-refund-along-with-rs-60000-compensation/articleshow/137034254.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/do-you-even-have-a-treasury-iran-mocks-us-over-41tn-debt-questions-superpower-status/articleshow/137034351.cms",
    "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-moved-to-new-york-in-1973-worked-in-banking-and-raised-three-daughters-purnima-desai-started-a-cultural-school-at-her-queens-home-in-1988-and-it-has-now-completed-38-years/articleshow/136994682.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/psychology-says-children-who-are-repeatedly-told-to-stop-crying-stop-being-sensitive-or-stop-making-a-fuss-may-grow-up-finding-it-difficult-to-express-what-they-really-feel/articleshow/137014982.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/excuse-me-main-itna-aap-logon-se-request-kar-raha-hoon-govinda-loses-his-cool-as-paparazzi-keep-filming-him-video/articleshow/137033234.cms",
-   "https://timesofindia.indiatimes.com/india/cbi-brings-back-key-mahadev-app-betting-accused-anil-agrawal-from-dubai/articleshow/137034102.cms"
+   "https://timesofindia.indiatimes.com/life-style/parenting/psychology-says-children-who-are-repeatedly-told-to-stop-crying-stop-being-sensitive-or-stop-making-a-fuss-may-grow-up-finding-it-difficult-to-express-what-they-really-feel/articleshow/137014982.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-bangladesh-return-december-28-death-warrant-does-not-frighten-me-yunus-india-exile-death-sentence/articleshow/137059469.cms",
    "https://economictimes.indiatimes.com/news/india/assam-workers-toll-in-meghalaya-coal-mine-blast-rises-to-10-more-feared-trapped/articleshow/137065094.cms",
    "https://economictimes.indiatimes.com/news/defence/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/articleshow/137065238.cms",
    "https://economictimes.indiatimes.com/news/new-updates/japanese-photographer-in-andhra-pradesh-gets-invited-to-lunch-by-strangers-says-meal-reminded-him-of-rice-balls-his-mother-used-to-pack-for-him/articleshow/137064844.cms",
@@ -3279,8 +3280,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/trump-warns-against-china-chip-curbs-says-it-could-send-us-stocks-down-very-substantially/articleshow/136976944.cms",
    "https://economictimes.indiatimes.com/news/new-updates/10-kg-lpg-cylinder-booking-how-to-book-through-indane-bharatgas-and-hp-gas-check-refill-prices-application-process-kyc-and-security-deposit/articleshow/136984569.cms",
    "https://economictimes.indiatimes.com/news/new-updates/planning-a-christmas-long-weekend-in-himachal-imd-forecasts-heavy-rain-and-snowfall-across-the-hill-state-manali-kufri-and-narkanda-may-get-a-white-christmas/articleshow/136983457.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/worried-about-gold-purity-due-to-rhenium-adulteration-what-bis-said-about-gold-purity-testing-device-and-how-igm-responded/articleshow/136984711.cms",
-   "https://economictimes.indiatimes.com/news/india/parliament-extends-protection-for-delhis-unauthorised-structures-and-encroachments-until-2030/articleshow/136984523.cms"
+   "https://economictimes.indiatimes.com/wealth/invest/worried-about-gold-purity-due-to-rhenium-adulteration-what-bis-said-about-gold-purity-testing-device-and-how-igm-responded/articleshow/136984711.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -8024,6 +8024,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 94
+  "https://www.hollywoodreporterindia.com/feed/": 95
  }
 }
