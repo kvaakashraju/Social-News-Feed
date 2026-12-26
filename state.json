@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1797937816"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#0",
+   "https://www.bbc.co.uk/news/articles/crp331wp7gnlo#1",
    "https://www.bbc.co.uk/news/articles/cqz00rxr929lo#1",
    "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo#0",
    "https://www.bbc.co.uk/news/articles/cmy5530nvexxo#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cqlykk99401eo#1",
    "https://www.bbc.co.uk/news/articles/c61wrrqwve1do#0",
    "https://www.bbc.co.uk/news/articles/cq98xz602kepo#1",
-   "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o#1",
-   "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#1",
-   "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo#0"
+   "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
@@ -1770,6 +1770,8 @@
    "c29fd526-fa27-11f1-ad24-77bbbd2cb590"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71858662",
+   "article-71858357",
    "article-71856610",
    "article-71858621",
    "article-71856480",
@@ -2067,11 +2069,15 @@
    "article-71853576",
    "article-71853502",
    "article-71852626",
-   "article-71853803",
-   "article-71853571",
-   "article-71853575"
+   "article-71853803"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/hyderabad-news/hyderabad-man-snatches-gold-chain-for-daughters-wedding-cops-let-him-attend-12514343#publisher=newsstand",
+   "https://www.ndtv.com/business-news/coffee-conversations-and-work-inside-indias-growing-cafe-culture-12502973#publisher=newsstand",
+   "https://www.ndtv.com/world-news/indonesia-rejects-plans-to-buy-russian-made-s-400-from-turkey-12514207#publisher=newsstand",
+   "https://www.ndtv.com/india-news/cop-uses-official-intel-for-robbery-arrested-for-rs-17-lakh-andhra-heist-12514455#publisher=newsstand",
+   "https://www.ndtv.com/delhi-news/chala-chala-darr-mat-delhi-teen-shoots-self-while-making-video-dies-12514429#publisher=newsstand",
+   "https://www.ndtv.com/india-news/2-dead-6-missing-in-avalanche-on-srinagar-kargirl-road-in-ladakhs-dras-many-vehicles-buried-under-snow-12514328#publisher=newsstand",
    "https://www.ndtv.com/india-news/russian-woman-indian-fiance-harassed-at-ghaziabad-hotel-are-you-a-sex-worker-12514298#publisher=newsstand",
    "https://www.ndtv.com/business-news/7-8-million-workers-3-sectors-how-flexi-jobs-are-changing-indias-workforce-12514272#publisher=newsstand",
    "https://www.ndtv.com/hyderabad-news/fake-appliance-service-centre-racket-using-google-maps-uncovered-in-hyderabad-12514281#publisher=newsstand",
@@ -2365,13 +2371,7 @@
    "https://www.ndtv.com/india-news/deliberate-misinterpretation-udhayanidhi-stalin-on-vulgar-remark-on-vijay-mla-12504446#publisher=newsstand",
    "https://www.ndtv.com/india-news/bombay-high-court-dismisses-plea-to-save-dawood-ibrahim-linked-building-12504428#publisher=newsstand",
    "https://www.ndtv.com/india-news/punjab-polls-bhagwant-manns-aide-facing-central-agency-probe-part-of-aaps-final-list-12504569#publisher=newsstand",
-   "https://www.ndtv.com/world-news/china-considers-rare-earths-export-ban-in-response-to-us-chip-restrictions-12504697#publisher=newsstand",
-   "https://www.ndtv.com/world-news/nasa-chief-says-space-is-no-longer-a-peaceful-domain-here-s-why-12504417#publisher=newsstand",
-   "https://www.ndtv.com/world-news/us-imam-delivers-friday-sermon-with-rifle-after-mosque-attacks-watch-12504334#publisher=newsstand",
-   "https://www.ndtv.com/world-news/as-lashkar-e-taiba-rebuilds-muridke-hq-26-11-masterminds-son-may-attend-gathering-12504325#publisher=newsstand",
-   "https://www.ndtv.com/world-news/donald-trumps-aide-natalie-harp-seen-spending-holidays-at-mar-a-lago-riding-with-him-in-limousine-12504316#publisher=newsstand",
-   "https://www.ndtv.com/india-news/i-was-promoting-indian-carpets-pm-responds-to-priyanka-gandhis-trump-jibe-12504156#publisher=newsstand",
-   "https://www.ndtv.com/india-news/delhi-metro-feeder-bus-hits-biker-in-nand-nagri-driver-detained-12503735#publisher=newsstand"
+   "https://www.ndtv.com/world-news/china-considers-rare-earths-export-ban-in-response-to-us-chip-restrictions-12504697#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/bangladeshs-j-10ce-deal-with-china-puts-renewed-focus-on-indias-eastern-border-101798264265983.html",
@@ -2676,6 +2676,13 @@
    "https://www.hindustantimes.com/india-news/airline-employee-stabbed-to-death-over-road-passage-in-delhis-mahavir-enclave-101797999690752.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/bus-rams-into-people-standing-outside-delhis-lotus-temple/articleshow/137057229.cms",
+   "https://timesofindia.indiatimes.com/city/chennai/american-national-escapes-from-police-custody-near-ulundurpet/articleshow/137056228.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/may-you-score-at-least-78-why-javed-akhtar-wants-smriti-mandhana-to-achieve-this-special-feat-against-south-africa/articleshow/137055872.cms",
+   "https://timesofindia.indiatimes.com/world/uk/relatives-of-an-elderly-owner-asked-a-valuer-to-look-over-a-terraced-house-in-wales-in-an-ordinary-plastic-box-he-found-gold-coins-that-have-now-sold-at-auction-for-69340-money-that-will-help-pay-for-the-owners-care/articleshow/136994795.cms",
+   "https://timesofindia.indiatimes.com/world/us/meet-persy-arcement-the-new-jersey-girl-who-invented-an-ice-cream-themed-board-game-at-the-age-of-8-during-the-pandemic-at-15-her-creation-is-being-rolled-out-to-2100-target-stores-across-the-us/articleshow/137034620.cms",
+   "https://timesofindia.indiatimes.com/science/discovery/in-a-study-of-1730-americans-a-five-minute-conversation-with-an-ai-chatbot-made-29-of-people-abandon-a-false-belief-they-held-and-the-same-chatbot-was-even-more-persuasive-when-people-were-told-it-was-a-human-expert/articleshow/137054588.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/nigerian-billionaire-adebayo-ogunlesi-is-still-searching-for-the-harvard-employee-who-accepted-his-late-application-50-years-ago-he-went-on-to-build-a-billion-dollar-career-and-co-found-a-firm-bought-for-12-5-billion/articleshow/137054214.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/mumbai-man-kills-wife-at-pathology-lab-flees-across-2-states-before-being-caught-at-relatives-pune-house/articleshow/137056374.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/warnie-chants-floppy-hats-and-gold-chains-mcg-turns-into-shane-warne-tribute-watch/articleshow/137055274.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/amazon-ceo-andy-jassy-told-mgm-studios-head-mike-hopkins-to-drop-the-film-he-was-making-on-sam-altman-since-over-a-year-and-hopkins-agreed-telling-everyone-that-it-is-not-a-bad-call/articleshow/137056133.cms",
@@ -2968,16 +2975,10 @@
    "https://timesofindia.indiatimes.com/sports/racing/top-stories/beyond-the-race-track-what-goes-into-building-a-motorsport-team-in-india/articleshow/137010677.cms",
    "https://timesofindia.indiatimes.com/world/uk/uk-judge-denies-kiran-kaur-permission-to-appeal-against-deportation-to-india-saying-she-failed-to-integrate-in-britain/articleshow/137030156.cms",
    "https://timesofindia.indiatimes.com/world/us/us-defence-chief-picks-aide-with-racist-anti-muslim-past-for-key-pentagon-role/articleshow/137030133.cms",
-   "https://timesofindia.indiatimes.com/india/government-moots-age-checks-algorithm-curbs-for-safer-net/articleshow/137030019.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/articleshow/137030016.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/caitlin-clark-joined-a-100-million-nwsl-expansion-pursuit-as-the-indiana-fever-star-explored-a-future-beyond-the-basketball-court/articleshow/136957945.cms",
-   "https://timesofindia.indiatimes.com/india/amid-us-crackdown-gujaratis-hit-reverse-donkey-route/articleshow/137029974.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/a-man-separated-from-his-family-was-spotted-near-a-school-in-mangaluru-by-an-auto-driver-in-april-with-help-from-two-charities-he-returned-to-his-andhra-pradesh-village-and-reunited-with-relatives-after-nearly-17-years/articleshow/137007510.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-damaged-teapot-estimated-at-60-to-100-sold-for-18200-after-its-rare-no-stamp-act-slogan-was-discovered-making-it-one-of-the-biggest-auction-surprises-of-2026/articleshow/136991953.cms",
-   "https://timesofindia.indiatimes.com/science/archaeology/a-45000-year-old-neanderthal-womans-genome-reveals-no-signs-of-inbreeding-ancient-communities-may-have-been-more-connected-than-previously-thought/articleshow/137008343.cms",
-   "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-hired-lawyers-in-2022-to-protect-her-share-of-her-late-fathers-estate-but-they-billed-her-before-she-received-her-inheritance-a-court-has-now-reduced-their-fees-from-c14508-to-c2864/articleshow/136977264.cms"
+   "https://timesofindia.indiatimes.com/india/government-moots-age-checks-algorithm-curbs-for-safer-net/articleshow/137030019.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/nri/visit/dubai-hotels-see-festive-revival-but-full-recovery-remains-elusive/articleshow/137057074.cms",
    "https://economictimes.indiatimes.com/news/india/govt-proposes-cross-platform-messaging-user-verification-and-portability-for-whatsapp-other-messaging-apps/articleshow/137044881.cms",
    "https://economictimes.indiatimes.com/mf/analysis/icici-prudential-large-cap-among-5-largecap-funds-with-highest-cash-holding-in-november-2026/cash-holding-in-november/slideshow/137056650.cms",
    "https://economictimes.indiatimes.com/mf/analysis/this-21-year-old-targets-rs-50-lakh-in-10-years-through-mutual-fund-sips-gold-silver-etfs-and-stocks-is-the-portfolio-on-track/investment-aligned-with-goals/slideshow/137056414.cms",
@@ -3276,8 +3277,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/shocking-deaths-of-2026-from-asha-bhosle-and-ajit-pawar-to-nana-patekar-indian-personalities-we-lost-this-year/articleshow/136973898.cms",
    "https://economictimes.indiatimes.com/wealth/invest/bank-of-india-canara-bank-customers-check-new-changes-and-banking-rules-from-january-2027/articleshow/136973496.cms",
    "https://economictimes.indiatimes.com/wealth/tax/cash-rent-above-rs-20000-can-landlords-accept-it-without-attracting-an-income-tax-notice-check-these-rules/articleshow/136972620.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/ai-is-hungry-for-power-can-indias-power-and-electrical-equipment-stocks-deliver-big-returns-in-2027/articleshow/136969802.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/iit-chennai-graduates-mushroom-business-goes-from-losses-to-5x-returns-after-changing-the-product-spends-rs-10000-to-grow-magic-mushrooms-worth-rs-50000-police-arrest-24-year-old/articleshow/136972425.cms"
+   "https://economictimes.indiatimes.com/markets/stocks/news/ai-is-hungry-for-power-can-indias-power-and-electrical-equipment-stocks-deliver-big-returns-in-2027/articleshow/136969802.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6363,6 +6363,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/2-dead-following-avalanche-in-ladakh-19-rescued-near-srinagar-leh-highway-126122600258_1.html",
+   "https://www.business-standard.com/world-news/bnp-awani-league-cadre-clash-in-bangladesh-over-hasina-s-planned-return-126122600247_1.html",
    "https://www.business-standard.com/india-news/vaishno-devi-yatra-temporarily-suspended-due-to-inclement-weather-126122600166_1.html",
    "https://www.business-standard.com/world-news/hasina-to-return-to-bangladesh-via-petrapole-benapole-border-on-dec-28-126122600190_1.html",
    "https://www.business-standard.com/industry/news/iit-nit-campus-placements-semiconductor-hiring-chip-design-vlsi-engineering-jobs-india-126122600193_1.html",
@@ -6660,11 +6662,10 @@
    "https://www.business-standard.com/markets/news/laurus-labs-sai-life-hit-new-highs-in-weak-market-zoom-up-to-163-ytd-126122400270_1.html",
    "https://www.business-standard.com/world-news/inside-elon-musk-s-decade-long-relationship-with-nvidia-ceo-jensen-huang-126122400278_1.html",
    "https://www.business-standard.com/markets/news/swara-baby-products-shares-rally-nearly-10-after-q2-profit-rises-35-yoy-126122400277_1.html",
-   "https://www.business-standard.com/technology/tech-news/google-pixel-11-price-hike-india-january-2027-126122400258_1.html",
-   "https://www.business-standard.com/industry/news/puravankara-launches-housing-project-in-bengaluru-targets-800-cr-revenue-126122400220_1.html",
-   "https://www.business-standard.com/world-news/uae-investors-exit-trump-linked-crypto-stake-ahead-of-democrat-takeover-126122400255_1.html"
+   "https://www.business-standard.com/technology/tech-news/google-pixel-11-price-hike-india-january-2027-126122400258_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053913",
    "https://www.dawn.com/news/2053905",
    "https://www.dawn.com/news/2053899",
    "https://www.dawn.com/news/2053796",
@@ -7392,6 +7393,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/2026-gave-me-more-than-i-ever-dreamed-of-samantha-ruth-prabhu-shares-precious-moments-with-newborn-son-dev-as-she-celebrates-his-first-christmas/articleshow/137057202.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/naseeruddin-shah-says-jaane-bhi-do-yaaro-mahabharat-scene-could-get-you-lynched-today-reveals-why-sequel-never-happened/articleshow/137056350.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/after-o-m-operation-mole-dhanush-and-sai-pallavi-may-reunite-for-third-time-in-aanand-l-rais-upcoming-film-report/articleshow/137056372.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-rise-of-a-legend-announces-japan-release-ranbir-kapoor-and-yashs-epic-arrives-on-this-date/articleshow/137056346.cms",
@@ -7690,10 +7692,10 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/anil-kapoor-remembers-nana-patekar-on-19-years-of-welcome-says-wish-you-were-here-to-celebrate-this-love-with-us-miss-you-every-day/articleshow/136916648.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/anirudh-ravichander-to-get-multi-crore-recording-studio-from-father-in-law-kalanithi-maran-after-marrying-kavya-maran-deets-inside/articleshow/136916616.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-advance-box-office-collection-shah-rukh-khans-film-expected-to-have-a-strong-start-crosses-rs-25-crore-sells-nearly-7-lakh-tickets-ahead-of-its-christmas-release/articleshow/136916445.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-rakul-preet-singh-admits-she-hesitated-over-playing-surpanakha-was-apprehensive-earlier/articleshow/136916090.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/after-saiyaara-ahaan-panday-and-aneet-padda-reunite-for-mohit-suris-satranga-romantic-drama-set-to-release-on-december-24-2027/articleshow/136915547.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-rakul-preet-singh-admits-she-hesitated-over-playing-surpanakha-was-apprehensive-earlier/articleshow/136916090.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71858466",
    "article-71856278",
    "article-71856247",
    "article-71856063",
@@ -7828,6 +7830,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28604",
    "https://varietyindia.com/?p=28591",
    "https://varietyindia.com/?p=28600",
    "https://varietyindia.com/?p=28590",
@@ -7979,6 +7982,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 65
+  "https://www.hollywoodreporterindia.com/feed/": 66,
+  "https://www.france24.com/en/rss": 1
  }
 }
