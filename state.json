@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798306573",
    "https://www.aljazeera.com/?t=1798303684",
    "https://www.aljazeera.com/?t=1798305264",
    "https://www.aljazeera.com/?t=1798304607",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797972051",
    "https://www.aljazeera.com/?t=1797971137",
    "https://www.aljazeera.com/?t=1797964152",
-   "https://www.aljazeera.com/?t=1797962933",
-   "https://www.aljazeera.com/?t=1797965763"
+   "https://www.aljazeera.com/?t=1797962933"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#0",
@@ -1775,6 +1775,8 @@
    "614453aa-fa5a-11f1-bd15-83b348a8a090"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71859308",
+   "article-71859815",
    "article-71860141",
    "article-71859850",
    "article-71860175",
@@ -2072,9 +2074,7 @@
    "article-71853252",
    "article-71856613",
    "article-71856346",
-   "article-71856497",
-   "article-71856472",
-   "article-71852909"
+   "article-71856497"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944#publisher=newsstand",
@@ -2379,6 +2379,7 @@
    "https://www.ndtv.com/india-news/dense-fog-grounded-flights-trapped-smog-keeps-delhi-on-edge-12506042#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/ht-interview-congress-poll-guarantees-will-be-legally-binding-says-pargat-singh-101798309800993.html",
    "https://www.hindustantimes.com/india-news/3-female-university-students-among-4-killed-after-suv-hits-divider-overturns-in-bhopal-101798297530056.html",
    "https://www.hindustantimes.com/india-news/congress-says-decision-on-rjd-alliance-will-be-taken-at-india-bloc-meeting-101798305446105.html",
    "https://www.hindustantimes.com/india-news/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-dec-2830-101798304877561.html",
@@ -2677,10 +2678,10 @@
    "https://www.hindustantimes.com/india-news/delhi-traffic-police-issues-advisory-for-india-biennale-restricts-vehicle-movement-near-purana-qila-101798019207633.html",
    "https://www.hindustantimes.com/india-news/whistleblower-murder-sc-gives-more-time-to-up-village-head-to-surrender-in-view-of-wife-s-death-101798023399836.html",
    "https://www.hindustantimes.com/india-news/tamil-nadu-declares-24-of-38-districts-drought-affected-earmarks-1-000-crore-for-mitigation-101798022990062.html",
-   "https://www.hindustantimes.com/india-news/dmk-aiadmk-mps-oppose-mekedatu-dam-seek-centre-s-intervention-bjd-flags-declining-funds-to-odisha-101798022838749.html",
-   "https://www.hindustantimes.com/india-news/is-this-how-you-treat-a-two-time-mp-kirron-kher-alleges-mistreatment-at-chandigarh-polling-station-101798018305608.html"
+   "https://www.hindustantimes.com/india-news/dmk-aiadmk-mps-oppose-mekedatu-dam-seek-centre-s-intervention-bjd-flags-declining-funds-to-odisha-101798022838749.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-swathi-murder-in-coimbatore-will-you-kill-me-was-her-last-message-to-boyfriend-sanjay-he-reveals-to-cops-the-reason-for-murdering-her/articleshow/137069391.cms",
    "https://timesofindia.indiatimes.com/world/us/he-arrived-in-the-us-as-a-refugee-from-iran-at-age-two-by-18-he-owned-a-pizza-franchise-and-years-later-he-co-founded-an-ai-startup-that-raised-8-5-million/articleshow/136980332.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-small-trailer-bishnoi-gang-claims-responsibility-for-shooting-at-aslam-restaurant-in-delhi/articleshow/137059260.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mamdanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms",
@@ -2979,10 +2980,11 @@
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/he-cant-figure-it-out-former-india-cricketer-makes-big-remark-on-shreyas-iyer/articleshow/137034504.cms",
    "https://timesofindia.indiatimes.com/business/india-business/a-landlord-asked-tenant-to-vacate-a-rented-shop-to-start-his-own-business-but-tenant-argued-landlord-was-financially-well-off-additional-rent-controller-rules-against-eviction-saying-landlord-earns-rs-18-20-lakh-a-year-and-owns-a-rs-62-lakh-land-rover-but-delhi-high-court-overturns-decision/articleshow/137034657.cms",
    "https://timesofindia.indiatimes.com/world/canada/a-museum-director-bought-a-tortoise-in-florida-for-5-in-1942-and-took-him-to-nova-scotia-now-about-104-he-is-back-greeting-visitors-after-vets-removed-a-10-centimetre-bladder-stone-without-cutting-open-his-shell/articleshow/137034026.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-ohio-man-bought-his-mothers-house-in-2022-to-go-on-housing-people-with-disabilities-as-she-had-but-the-city-bars-more-than-two-unrelated-people-from-sharing-the-states-top-court-has-now-ruled-in-his-favour/articleshow/137035535.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/a-rajasthan-farmer-had-no-freshwater-for-his-familys-crops-so-naveen-poonia-built-two-shrimp-ponds-on-saline-land-in-churu-he-now-runs-seven-ponds-and-reports-rs-2-crore-turnover-from-around-55-tonnes-a-year/articleshow/137007397.cms"
+   "https://timesofindia.indiatimes.com/world/us/an-ohio-man-bought-his-mothers-house-in-2022-to-go-on-housing-people-with-disabilities-as-she-had-but-the-city-bars-more-than-two-unrelated-people-from-sharing-the-states-top-court-has-now-ruled-in-his-favour/articleshow/137035535.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/hotels-check-in-a-holiday-surge-as-demand-runs-hot/articleshow/137069048.cms",
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms",
    "https://economictimes.indiatimes.com/world/money/jeff-bezos-ex-wife-mackenzie-scott-once-worried-about-paying-rent-with-waitress-tips-now-shes-given-1-billion-to-feed-hungry-americans/articleshow/137064138.cms",
    "https://economictimes.indiatimes.com/world/business/singapore-couple-quit-their-high-paying-jobs-after-buying-a-51000-american-house-without-visiting-it-now-own-28-us-properties-worth-an-estimated-4-7-million/articleshow/137061212.cms",
    "https://economictimes.indiatimes.com/world/money/irs-1700-school-tax-credit-starts-january-1-who-qualifies-which-education-expenses-count-and-how-can-families-benefit-in-2027/articleshow/137062319.cms",
@@ -3280,9 +3282,7 @@
    "https://economictimes.indiatimes.com/world/money/nearly-9-in-10-trump-accounts-havent-been-claimed-leaving-billions-unmanaged-what-happens-to-your-childs-money-if-you-never-claim-it/articleshow/136982481.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/what-is-mers-virus-china-confirms-3-cases-including-1-death-as-us-expert-warns-of-a-hospital-nightmare-where-infections-could-spread-undetected-among-patients-and-doctors/articleshow/136987485.cms",
    "https://economictimes.indiatimes.com/industry/banking/finance/upi-mdr-rollout-remains-on-hold-no-fresh-implementation-date-yet/articleshow/136989810.cms",
-   "https://economictimes.indiatimes.com/news/india/heinous-acts-of-aggression-india-condemns-pakistans-airstrikes-on-afghanistan-calls-for-respect-for-kabuls-sovereignty/articleshow/136987978.cms",
-   "https://economictimes.indiatimes.com/world/us/whats-open-and-closed-on-christmas-2026-walmart-target-costco-grocery-stores-restaurants-banks/articleshow/136983255.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/chandrasekaran-warns-of-lasting-volatility-as-tata-steps-up-ai-manufacturing-investments/articleshow/136979334.cms"
+   "https://economictimes.indiatimes.com/news/india/heinous-acts-of-aggression-india-condemns-pakistans-airstrikes-on-afghanistan-calls-for-respect-for-kabuls-sovereignty/articleshow/136987978.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6924,6 +6924,11 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/gym-firing-grudge-against-owner-led-to-attack-four-held/articleshow/137068370.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/373-knives-296-mobile-phones-narcotics-seized-from-delhi-jails-in-5-yrs-cag/articleshow/137068378.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/lawrence-bishnoi-gang-claims-responsibility-for-firing-outside-eatery-in-jama-masjid-area/articleshow/137068354.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/unfit-vehicles-flawed-gps-deleted-challans-cag-audit-flags-transport-enforcement-mess/articleshow/137068345.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-to-give-rs-2-4l-annual-grant-to-centres-for-elderly/articleshow/137068342.cms",
    "https://timesofindia.indiatimes.com/city/delhi/content-creator-alleges-assault-in-connaught-place/articleshow/137068338.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-small-trailer-bishnoi-gang-claims-responsibility-for-shooting-at-aslam-restaurant-in-delhi/articleshow/137059260.cms",
    "https://timesofindia.indiatimes.com/city/delhi/long-waits-packed-trains-whats-going-wrong-with-urban-transport/articleshow/137062874.cms",
@@ -7117,6 +7122,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-student-s-death-2-held-family-questions-neighbour-s-claim-of-giving-him-rs-21-lakh-101798310258026.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-businessman-targeted-over-extortion-bid-police-arrest-2-three-minors-held-101798289874954.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhis-air-quality-improves-marginally-but-remains-very-poor-101798286776732.html",
    "https://www.hindustantimes.com/cities/delhi-news/tillu-tajpuriya-gang-module-busted-five-held-after-firing-at-delhi-businessman-s-house-101798282002519.html",
@@ -8036,6 +8042,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 108
+  "https://www.hollywoodreporterindia.com/feed/": 109
  }
 }
