@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/sheikh-hasina-postpones-plan-to-return-to-bangladesh/a-80297105?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-states-vote-on-afd-ban-review/live-80260581?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169074",
@@ -1031,6 +1031,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
    "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
    "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
    "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
@@ -1329,8 +1330,7 @@
    "https://www.theguardian.com/world/2026/dec/21/saudi-diplomats-uk-rape-allegations",
    "https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece",
    "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-   "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-   "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+   "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
@@ -1468,6 +1468,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "2796ba08-00f9-11f2-8e25-33eaecf1ca11",
    "0909df90-00f2-11f2-b400-c740708e7176",
    "a450f3b4-00af-11f2-8b8a-2521b35285d7",
    "61b2b0e0-0093-11f2-9e56-210df3103040",
@@ -1766,10 +1767,11 @@
    "e4f88bc4-fa2f-11f1-9ce8-8744aee1eebb",
    "776bc0f8-fa2f-11f1-8443-0fa7f65d9fbb",
    "c29fd526-fa27-11f1-ad24-77bbbd2cb590",
-   "ce075bf8-fa29-11f1-98ed-ad6698837db8",
-   "232f9580-fa31-11f1-a23c-5fb0400ddc29"
+   "ce075bf8-fa29-11f1-98ed-ad6698837db8"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71858564",
+   "article-71858573",
    "article-71858574",
    "article-71858526",
    "article-71858535",
@@ -2067,9 +2069,7 @@
    "article-71853742",
    "article-71853484",
    "article-71853402",
-   "article-71853831",
-   "article-71852684",
-   "article-71853773"
+   "article-71853831"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/cable-theft-leaves-new-barapullah-stretch-in-delhi-streetlights-non-functional-12514145#publisher=newsstand",
@@ -2676,6 +2676,8 @@
    "https://www.hindustantimes.com/india-news/dense-fog-envelops-parts-of-delhi-ncr-aqi-remains-very-poor-weather-pollution-update-101797997777034.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/articleshow/137056013.cms",
+   "https://timesofindia.indiatimes.com/defence/international/russian-missile-incident-puts-finland-and-nato-on-alert/articleshow/137056165.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/i-cant-accept-anyway-jofra-archer-reveals-why-psl-teams-cant-sign-him/articleshow/137053989.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/explained-sebis-scam-alert-on-whatsapp-how-it-aims-to-protect-your-stock-investments-and-bank-account/articleshow/137007906.cms",
    "https://timesofindia.indiatimes.com/world/australia/a-retired-lawyer-began-pulling-weeds-on-a-cleared-headland-near-his-australian-home-over-50-years-ago-and-today-the-4-5-hectare-patch-is-rare-littoral-rainforest-again-with-53-native-species-back-on-their-own/articleshow/137055049.cms",
@@ -2973,11 +2975,13 @@
    "https://timesofindia.indiatimes.com/world/us/two-pennsylvania-renters-agreed-to-buy-the-house-they-had-lived-in-since-2019-for-117000-but-failed-to-secure-a-92000-mortgage-appeals-judges-have-now-upheld-an-order-removing-them-from-the-property/articleshow/136977060.cms",
    "https://timesofindia.indiatimes.com/life-style/people/a-delhi-corporate-professional-quit-his-job-five-years-ago-and-began-studying-why-himachals-fields-lay-unused-prithvi-raj-das-now-works-with-35-farmers-to-grow-turmeric-on-45-bighas-and-pays-them-to-cultivate-their-own-land/articleshow/137007448.cms",
    "https://timesofindia.indiatimes.com/life-style/home-garden/germans-open-every-window-wide-for-about-5-minutes-2-to-3-times-a-day-even-in-freezing-winter-and-experts-say-this-habit-which-some-americans-call-house-burping-cuts-mould-and-wastes-less-heat-than-tilted-windows/articleshow/136993518.cms",
-   "https://timesofindia.indiatimes.com/world/us/in-2019-the-cash-family-moved-into-a-secluded-800000-connecticut-home-and-vanished-from-public-view-years-later-a-foreclosure-auction-led-a-new-owner-to-a-discovery-that-exposed-their-tragic-final-months/articleshow/137012218.cms",
-   "https://timesofindia.indiatimes.com/india/reports-of-blockade-false-says-lakshadweep-administration/articleshow/137029614.cms",
-   "https://timesofindia.indiatimes.com/world/us/lots-of-problems-trump-to-sign-ai-chip-bill-despite-warning-of-trade-fallout-with-china/articleshow/137027268.cms"
+   "https://timesofindia.indiatimes.com/world/us/in-2019-the-cash-family-moved-into-a-secluded-800000-connecticut-home-and-vanished-from-public-view-years-later-a-foreclosure-auction-led-a-new-owner-to-a-discovery-that-exposed-their-tragic-final-months/articleshow/137012218.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-26-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137054515.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-tightens-india-border-airport-security-after-sheikh-hasina-announces-december-28-return/articleshow/137051163.cms",
+   "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cut-losses-ride-winners-richard-driehaus-timeless-stock-picking-principles/articleshow/137055803.cms",
+   "https://economictimes.indiatimes.com/mf/analysis/bandhan-small-cap-among-top-5-smallcap-funds-with-highest-risk-adjusted-returns-check-sharpe-ratio-and-3-year-returns/what-does-risk-adjusted-returns-mean/slideshow/137055784.cms",
    "https://economictimes.indiatimes.com/mf/analysis/equity-mutual-fund-aum-surge-by-15-in-2026-smallcap-funds-lead-the-growth/articleshow/137055423.cms",
    "https://economictimes.indiatimes.com/wealth/invest/multiple-banks-report-cyberattack-incidents-in-december-2026-know-your-rights-and-what-you-can-do-in-emergency-cases/articleshow/137054274.cms",
    "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms",
@@ -3273,11 +3277,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/iit-chennai-graduates-mushroom-business-goes-from-losses-to-5x-returns-after-changing-the-product-spends-rs-10000-to-grow-magic-mushrooms-worth-rs-50000-police-arrest-24-year-old/articleshow/136972425.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/billionaires-nikhil-nithin-kamath-backed-stock-in-focus-after-bagging-fresh-rs-50-crore-order/articleshow/136968595.cms",
    "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-job-expectations-indias-gen-z-economy-is-waiting-for-its-talent-factory-to-fire-up-semiconductor-skilling-employment-advanced-technology-ai-jobs/articleshow/136972679.cms",
-   "https://economictimes.indiatimes.com/industry/telecom/former-nokia-india-head-tarun-chhabra-appointed-bsnl-chairman-and-managing-director/articleshow/136973102.cms",
-   "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/oyo-parent-prism-initiates-rs-2500-crore-debt-prepayment-after-five-days-of-stock-market-listing/articleshow/136972648.cms",
-   "https://economictimes.indiatimes.com/news/how-to/92-5-crore-bank-of-maharashtra-fraud-customer-accounts-targeted-by-fraudsters-how-to-report-unauthorised-transactions-claim-refund-and-recover-your-money/articleshow/136971695.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/lloyds-metals-and-energy-shares-jump-6-on-signing-of-term-sheet-for-panguna-copper-gold-project/articleshow/136971148.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/sjvn-shares-rocket-30-in-just-two-trading-sessions-whats-triggering-the-stellar-surge/articleshow/136970414.cms"
+   "https://economictimes.indiatimes.com/industry/telecom/former-nokia-india-head-tarun-chhabra-appointed-bsnl-chairman-and-managing-director/articleshow/136973102.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -7388,6 +7388,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hrithik-roshans-father-rakesh-roshan-seals-rs-8-lakh-a-month-office-lease-in-mumbai/articleshow/137055961.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/inside-katrina-kaifs-low-key-christmas-celebration-without-vicky-kaushal-love-war-preps-for-mahavatar-see-pics/articleshow/137054854.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/my-farewell-to-tollywood-mickey-j-meyer-announces-retirement-from-telugu-cinema-says-he-has-fulfilled-his-purpose-as-composer/articleshow/137055019.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/mamitha-baiju-eyes-antagonist-roles-irandu-vaanam-actress-says-pay-takes-a-back-seat-for-good-scripts-i-focused-more-on-enjoying-the-journey/articleshow/137054169.cms",
@@ -7686,8 +7687,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/after-saiyaara-ahaan-panday-and-aneet-padda-reunite-for-mohit-suris-satranga-romantic-drama-set-to-release-on-december-24-2027/articleshow/136915547.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/sillunu-oru-kaadhal-child-actress-shriya-sharma-shares-wedding-video-after-tying-the-knot-in-goa-honeymoon-pictures-follow/articleshow/136915584.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/nagarjuna-asks-tabu-to-choose-between-him-and-salman-khan-as-bigg-boss-host-drishyam-actress-says-you-are-the-two-people-i-love-so-much/articleshow/136915389.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-wins-hearts-with-forehead-kisses-for-young-fans-at-dubai-mall-greets-massive-crowd-as-king-trailer-lights-up-burj-khalifa/articleshow/136914793.cms",
-   "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/kantara-star-rishab-shetty-visits-balaji-temple-with-wife-pragathi-ahead-of-new-year-couple-seeks-blessings-and-offers-prayers/articleshow/136914259.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-wins-hearts-with-forehead-kisses-for-young-fans-at-dubai-mall-greets-massive-crowd-as-king-trailer-lights-up-burj-khalifa/articleshow/136914793.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71856278",
@@ -7975,7 +7975,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 60,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://www.hollywoodreporterindia.com/feed/": 61
  }
 }
