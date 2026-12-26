@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798114790",
    "https://www.aljazeera.com/?t=1798256298",
    "https://www.aljazeera.com/?t=1798244730",
    "https://www.aljazeera.com/?t=1798255709",
@@ -299,10 +300,10 @@
    "https://www.aljazeera.com/?t=1797930586",
    "https://www.aljazeera.com/?t=1797849792",
    "https://www.aljazeera.com/?t=1797921629",
-   "https://www.aljazeera.com/?t=1797924902",
-   "https://www.aljazeera.com/?t=1797926034"
+   "https://www.aljazeera.com/?t=1797924902"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo#2",
    "https://www.bbc.co.uk/news/articles/c6x22n1gle1do#3",
    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
    "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o#3",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o#1",
    "https://www.bbc.co.uk/news/videos/cv0l33067j22o#2",
    "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#0",
-   "https://www.bbc.co.uk/news/articles/ckj0552m0816o#0",
-   "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o#1"
+   "https://www.bbc.co.uk/news/articles/ckj0552m0816o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
@@ -2676,6 +2676,7 @@
    "https://www.hindustantimes.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-anti-doping-bill-opposition-protest-rahul-gandhi-modi-101797993350238.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/heavy-snowfall-disrupts-srinagar-airport-ops-for-2nd-day-40-flights-cancelled/articleshow/137052719.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/at-least-13-dead-in-fire-at-retirement-home-in-southern-brazil/articleshow/137052520.cms",
    "https://timesofindia.indiatimes.com/business/international-business/cd-sales-jump-16-in-us-how-taylor-swift-bts-and-others-are-reviving-the-charm-of-compact-discs/articleshow/137052440.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/bnp-activist-killed-in-fresh-bangladesh-violence-after-awami-league-announces-sheikh-hasinas-december-28-return/articleshow/137052120.cms",
@@ -2974,10 +2975,11 @@
    "https://timesofindia.indiatimes.com/world/us/a-florida-woman-was-owed-340627-79-in-unpaid-alimony-when-her-ex-husband-asked-to-cut-his-9500-monthly-payments-to-as-little-as-1-appeals-judges-have-now-reversed-orders-putting-both-payments-on-hold/articleshow/137019709.cms",
    "https://timesofindia.indiatimes.com/india/srinagarleh-road-shut-after-heavy-snowfall-iaf-airlifts-over-200-stranded-people-in-ladakh/articleshow/137022530.cms",
    "https://timesofindia.indiatimes.com/india/magnitude-4-8-earthquake-hits-himachal-pradeshs-kangra/articleshow/137022309.cms",
-   "https://timesofindia.indiatimes.com/india/government-begins-consultation-to-frame-ai-regulations-in-india-seeks-public-comments-by-january-31/articleshow/137022295.cms",
-   "https://timesofindia.indiatimes.com/sports/more-sports/others/sports-as-a-peoples-movement-mansukh-mandaviya-eyes-global-indian-diaspora-connect-through-world-girmitiya-games-2027/articleshow/137021143.cms"
+   "https://timesofindia.indiatimes.com/india/government-begins-consultation-to-frame-ai-regulations-in-india-seeks-public-comments-by-january-31/articleshow/137022295.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/king-charles-urges-compassion-over-technology-in-christmas-message-reflects-on-changing-world/articleshow/137052736.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/srinagar-airport-snowfall-disrupts-air-traffic-for-2nd-day-40-flights-cancelled/articleshow/137052715.cms",
    "https://economictimes.indiatimes.com/news/india/three-killed-in-jk-avalanche-amid-heavy-snowfall-thunderstorms-trigger-alert-in-rajouri-district/articleshow/137051985.cms",
    "https://economictimes.indiatimes.com/wealth/save/saturday-bank-holiday-december-26-are-sbi-hdfc-bank-icici-bank-and-other-banks-open-or-closed/articleshow/137042772.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/neogen-bets-on-battery-chemical-business-for-growth-but-valuation-runs-hot/articleshow/137052089.cms",
@@ -3275,9 +3277,7 @@
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-survived-the-2026-energy-shock-but-is-it-ready-for-the-next-one/articleshow/136970178.cms",
    "https://economictimes.indiatimes.com/news/india/parliamentary-panel-urges-mea-to-pursue-proposed-india-sri-lanka-bridge-across-palk-strait/articleshow/136961686.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/cochin-shipyard-grse-mazagon-dock-shares-plunge-up-to-33-in-2026-but-will-they-rally-in-2027-analysts-list-key-triggers/articleshow/136970505.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/capri-global-shares-rebound-13-after-23-plunge-in-just-two-trading-sessions-whats-happening/articleshow/136970317.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/bpcl-to-challenge-tamil-nadus-proposed-3306-crore-penalty-over-petrol-and-diesel-sales/articleshow/136969897.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/brother-lived-rent-free-in-a-jointly-owned-house-for-21-years-sought-his-late-brothers-half-his-brother-had-ended-joint-ownership-months-before-his-death-now-court-orders-sale-of-the-rs-5-crore-property/articleshow/136969060.cms"
+   "https://economictimes.indiatimes.com/markets/stocks/news/capri-global-shares-rebound-13-after-23-plunge-in-just-two-trading-sessions-whats-happening/articleshow/136970317.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6665,6 +6665,8 @@
    "https://www.business-standard.com/industry/news/gccs-flex-operators-drive-office-leasing-to-record-75-mn-sq-ft-in-2026-126122301023_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053840",
+   "https://www.dawn.com/news/2053842",
    "https://www.dawn.com/news/2053834",
    "https://www.dawn.com/news/2053879",
    "https://www.dawn.com/news/2053857",
@@ -6894,6 +6896,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-content-creator-thrashed-in-connaught-place-shares-video-of-head-injuries/articleshow/137052539.cms",
    "https://timesofindia.indiatimes.com/city/delhi/under-bridge-new-civic-buzz-ito-flyover-space-set-for-rs-16cr-makeover/articleshow/137047939.cms",
    "https://timesofindia.indiatimes.com/city/delhi/as-schools-shut-for-winter-238-teams-to-look-for-kids-left-out-of-classrooms/articleshow/137047935.cms",
    "https://timesofindia.indiatimes.com/city/delhi/elevated-road-to-be-part-of-360cr-delhi-cantt-station-revamp/articleshow/137047932.cms",
@@ -7373,6 +7376,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/mayan-chapter-1-beyond-the-shadows-ott-release-date-confirmed-when-and-where-to-watch-jayasurya-starrer-supernatural-thriller/articleshow/137052638.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collections-day-22-vs-gunmaaster-g9-day-29-shraddha-kapoor-film-jumps-108-3-on-friday-worldwide-gross-hits-rs-175-72-cr-emraan-hashmis-film-stands-at-rs-29-10-cr/articleshow/137051692.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/first-time-i-am-seeing-his-hair-act-tharun-moorthy-recalls-an-unforgettable-moment-with-mohanlal-on-athimanoharam-set/articleshow/137051806.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/i-practiced-all-my-romantic-scenes-with-my-sister-in-law-kamal-haasan-recalls-childhood-acting-memories/articleshow/137051479.cms",
@@ -7671,8 +7675,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/my-apologies-to-everyone-in-my-professional-circles-shraddha-kapoor-reveals-shakti-kapoor-scolded-her-over-work-complaints/articleshow/136910990.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hanuman-ansh-director-vishal-chaturvedi-questions-five-decades-of-tilak-wearing-villains-in-cinema-why-is-that-i-couldnt-understand-this/articleshow/136911478.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/music/news/michael-boltons-health-update-3-years-after-brain-cancer-diagnosis-the-singer-is-really-not-doing-well-after-fighting-brain-cancer/articleshow/136911446.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/injuries-have-become-second-nature-to-me-rashmika-mandanna-talks-about-her-health-struggles-at-mysaa-trailer-launch/articleshow/136911204.cms"
+   "https://timesofindia.indiatimes.com/entertainment/english/music/news/michael-boltons-health-update-3-years-after-brain-cancer-diagnosis-the-singer-is-really-not-doing-well-after-fighting-brain-cancer/articleshow/136911446.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71856278",
@@ -7957,6 +7960,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 45
+  "https://www.hollywoodreporterindia.com/feed/": 46,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
