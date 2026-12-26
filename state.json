@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798297397",
+   "https://www.aljazeera.com/?t=1798296579",
    "https://www.aljazeera.com/?t=1798295240",
    "https://www.aljazeera.com/?t=1798292276",
    "https://www.aljazeera.com/?t=1798286763",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1797946747",
    "https://www.aljazeera.com/?t=1797951587",
    "https://www.aljazeera.com/?t=1797930656",
-   "https://www.aljazeera.com/?t=1797958290",
-   "https://www.aljazeera.com/?t=1797959516",
-   "https://www.aljazeera.com/?t=1797955256"
+   "https://www.aljazeera.com/?t=1797958290"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#0",
@@ -1773,6 +1773,14 @@
    "910780e0-fa4a-11f1-a8db-6126cafc82fe"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71859405",
+   "article-71859711",
+   "article-71859496",
+   "article-71859629",
+   "article-71859732",
+   "article-71859347",
+   "article-71859696",
+   "article-71859590",
    "article-71859728",
    "article-71859623",
    "article-71859650",
@@ -2064,15 +2072,7 @@
    "article-71855576",
    "article-71855983",
    "article-71855996",
-   "article-71856069",
-   "article-71855995",
-   "article-71855997",
-   "article-71854200",
-   "article-71856009",
-   "article-71855975",
-   "article-71852934",
-   "article-61603436",
-   "article-71855967"
+   "article-71856069"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/shes-a-minor-forcibly-married-husband-of-viral-kumbh-mela-girl-arrested-12515745#publisher=newsstand",
@@ -2377,6 +2377,7 @@
    "https://www.ndtv.com/india-news/tamil-nadu-govt-to-move-supreme-court-against-scrapping-of-christian-quota-cm-vijay-12505765#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/congress-names-11-candidates-for-goa-polls-retains-3-sitting-mlas-101798297079942.html",
    "https://www.hindustantimes.com/india-news/cm-omar-abdullah-urges-people-to-avoid-unnecessary-travel-amid-heavy-snowfall-rain-in-jk-101798291679009.html",
    "https://www.hindustantimes.com/india-news/two-injured-after-car-runs-over-students-following-clash-during-exam-at-gorakhpur-university-101798290818069.html",
    "https://www.hindustantimes.com/india-news/two-sabarimala-pilgrims-rescued-after-falling-into-steep-gorge-in-forest-101798291351049.html",
@@ -2675,8 +2676,7 @@
    "https://www.hindustantimes.com/india-news/odisha-to-finalise-pesa-rules-soon-draft-to-go-before-state-cabinet-cm-majhi-101798018429322.html",
    "https://www.hindustantimes.com/india-news/man-kills-former-partner-before-dying-by-suicide-in-lucknow-police-101798017589461.html",
    "https://www.hindustantimes.com/india-news/deposit-100-crore-or-no-hearing-supreme-court-to-ozone-group-101798017170146.html",
-   "https://www.hindustantimes.com/india-news/review-rural-jobs-funds-under-vb-g-ram-g-every-quarter-parliamentary-panel-101798016629090.html",
-   "https://www.hindustantimes.com/india-news/how-can-bar-licenses-be-denied-to-5-star-hotels-asks-keralam-cm-101798016190007.html"
+   "https://www.hindustantimes.com/india-news/review-rural-jobs-funds-under-vb-g-ram-g-every-quarter-parliamentary-panel-101798016629090.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/city/goa/congress-announces-first-11-candidates-for-goa-assembly-polls-retains-3-sitting-mlas/articleshow/137064522.cms",
@@ -2981,6 +2981,10 @@
    "https://timesofindia.indiatimes.com/india/cbi-brings-back-key-mahadev-app-betting-accused-anil-agrawal-from-dubai/articleshow/137034102.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/assam-workers-toll-in-meghalaya-coal-mine-blast-rises-to-10-more-feared-trapped/articleshow/137065094.cms",
+   "https://economictimes.indiatimes.com/news/defence/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/articleshow/137065238.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/japanese-photographer-in-andhra-pradesh-gets-invited-to-lunch-by-strangers-says-meal-reminded-him-of-rice-balls-his-mother-used-to-pack-for-him/articleshow/137064844.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/nigeria-stampede-at-least-20-women-killed-as-crowd-surges-for-christmas-food-in-bauchi/articleshow/137064965.cms",
    "https://economictimes.indiatimes.com/world/money/irs-charitable-tax-deduction-2026-americans-have-until-december-31-to-claim-up-to-2000-without-itemizing-deductions/articleshow/137062050.cms",
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/goa/goa-assembly-elections-2027-congress-announces-list-of-11-candidates/articleshow/137064426.cms",
    "https://economictimes.indiatimes.com/news/india/delhi-jama-masjid-firing-gunmen-on-two-bikes-open-fire-outside-restaurants-no-injuries-reported/articleshow/137063768.cms",
@@ -3276,11 +3280,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/10-kg-lpg-cylinder-booking-how-to-book-through-indane-bharatgas-and-hp-gas-check-refill-prices-application-process-kyc-and-security-deposit/articleshow/136984569.cms",
    "https://economictimes.indiatimes.com/news/new-updates/planning-a-christmas-long-weekend-in-himachal-imd-forecasts-heavy-rain-and-snowfall-across-the-hill-state-manali-kufri-and-narkanda-may-get-a-white-christmas/articleshow/136983457.cms",
    "https://economictimes.indiatimes.com/wealth/invest/worried-about-gold-purity-due-to-rhenium-adulteration-what-bis-said-about-gold-purity-testing-device-and-how-igm-responded/articleshow/136984711.cms",
-   "https://economictimes.indiatimes.com/news/india/parliament-extends-protection-for-delhis-unauthorised-structures-and-encroachments-until-2030/articleshow/136984523.cms",
-   "https://economictimes.indiatimes.com/wealth/personal-finance-news/franklin-templeton-need-not-refund-rs-512-crore-sat/articleshow/136984167.cms",
-   "https://economictimes.indiatimes.com/world/business/us-stocks-to-watch-today-december-23-nvidia-anthropic-intel-and-rare-earth-stocks-in-focus-as-dow-sp-500-and-nasdaq-futures-edge-higher/articleshow/136981843.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/microsoft-president-brad-smith-compares-ai-risks-to-1937-tragedy-that-killed-over-100-warns-ai-cyberattack-could-hit-power-grids-water-supplies-within-60-days/articleshow/136982788.cms",
-   "https://economictimes.indiatimes.com/news/economy/finance/parliament-approves-rs-1-10-lakh-crore-additional-spending-for-fy27-as-rajya-sabha-clears-appropriation-bill/articleshow/136982690.cms"
+   "https://economictimes.indiatimes.com/news/india/parliament-extends-protection-for-delhis-unauthorised-structures-and-encroachments-until-2030/articleshow/136984523.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4206,6 +4206,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71859731",
    "article-71859620",
    "article-71859434",
    "article-71859500",
@@ -4504,8 +4505,7 @@
    "article-71837985",
    "article-71837943",
    "article-71837892",
-   "article-71837828",
-   "article-71837832"
+   "article-71837828"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6668,6 +6668,7 @@
    "https://www.business-standard.com/content/specials/deep-brain-stimulation-who-actually-qualifies-and-what-it-changes-day-to-day-126122300847_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053937",
    "https://www.dawn.com/news/2053939",
    "https://www.dawn.com/news/2053833",
    "https://www.dawn.com/news/2053927",
@@ -8023,6 +8024,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 93
+  "https://www.hollywoodreporterindia.com/feed/": 94
  }
 }
