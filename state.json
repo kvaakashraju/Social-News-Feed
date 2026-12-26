@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798223881",
    "https://www.aljazeera.com/?t=1798265565",
    "https://www.aljazeera.com/?t=1798115792",
    "https://www.aljazeera.com/?t=1798261500",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797940275",
    "https://www.aljazeera.com/?t=1797930765",
    "https://www.aljazeera.com/?t=1797934839",
-   "https://www.aljazeera.com/?t=1797932826",
-   "https://www.aljazeera.com/?t=1797934898"
+   "https://www.aljazeera.com/?t=1797932826"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo#0",
@@ -1770,6 +1770,10 @@
    "232f9580-fa31-11f1-a23c-5fb0400ddc29"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71856415",
+   "article-71858456",
+   "article-71858450",
+   "article-71858517",
    "article-71858490",
    "article-71856864",
    "article-71858478",
@@ -2065,11 +2069,7 @@
    "article-71853635",
    "article-71853536",
    "article-71852846",
-   "article-71853227",
-   "article-71852962",
-   "article-71853261",
-   "article-71853757",
-   "article-71853680"
+   "article-71853227"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-pm-tarique-rahmans-aide-on-awami-league-chiefs-new-return-date-political-bluff-12514077#publisher=newsstand",
@@ -2374,6 +2374,8 @@
    "https://www.ndtv.com/india-news/on-camera-speeding-car-hits-2-schoolchildren-crashes-into-wall-in-punjabs-moga-12503736#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/7-killed-in-j-k-in-24-hours-amid-weather-chaos-all-flights-at-srinagar-airport-cancelled-vaishno-devi-yatra-suspended-101798263849350.html",
+   "https://www.hindustantimes.com/india-news/fifth-accused-in-milan-dhaba-firing-incident-shot-dead-by-cops-in-haryana-rohtak-lovepreet-delhi-police-101798265500532.html",
    "https://www.hindustantimes.com/india-news/farmer-dies-by-suicide-in-karnatakas-belagavi-kin-allege-bank-pressure-to-recover-loan-of-over-rs-10-lakh-101798264978737.html",
    "https://www.hindustantimes.com/india-news/andhra-records-progress-in-irrigation-industry-technology-and-welfare-in-2026-101798263519892.html",
    "https://www.hindustantimes.com/india-news/woman-alleges-rape-by-bus-conductor-on-delhi-hardoi-journey-accused-arrested-101798260846319.html",
@@ -2671,9 +2673,7 @@
    "https://www.hindustantimes.com/india-news/8-juveniles-facing-serious-criminal-charges-flee-bhopal-observation-home-after-assaulting-security-staff-101797999160209.html",
    "https://www.hindustantimes.com/india-news/dense-fog-envelops-parts-of-delhi-ncr-aqi-remains-very-poor-weather-pollution-update-101797997777034.html",
    "https://www.hindustantimes.com/india-news/26-miners-injured-in-explosion-at-underground-colliery-in-jharkhand-s-dhanbad-101797998446679.html",
-   "https://www.hindustantimes.com/cities/pune-news/we-want-to-see-them-hanged-kopardi-victim-s-parents-to-hc-verdict-101797963096385.html",
-   "https://www.hindustantimes.com/india-news/cricketer-mohammed-shami-to-share-stage-with-pm-modi-today-december-23-amid-rld-joining-buzz-report-101797998156051.html",
-   "https://www.hindustantimes.com/india-news/delhi-airport-operations-hit-as-dense-fog-engulfs-capital-airlines-issue-advisory-air-india-indigo-igi-airport-101797997721743.html"
+   "https://www.hindustantimes.com/cities/pune-news/we-want-to-see-them-hanged-kopardi-victim-s-parents-to-hc-verdict-101797963096385.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/india/from-the-up-playbook-west-bengal-sees-8th-police-encounter-since-july/articleshow/137055047.cms",
@@ -6363,6 +6363,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/news/iit-nit-campus-placements-semiconductor-hiring-chip-design-vlsi-engineering-jobs-india-126122600193_1.html",
    "https://www.business-standard.com/india-news/chandigarh-civic-polls-bjp-wins-6-wards-congress-2-as-counting-continues-126122600152_1.html",
    "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html",
    "https://www.business-standard.com/india-news/meghalaya-illegal-coal-mine-blast-kills-8-workers-several-feared-trapped-126122500816_1.html",
@@ -6661,10 +6662,10 @@
    "https://www.business-standard.com/industry/news/puravankara-launches-housing-project-in-bengaluru-targets-800-cr-revenue-126122400220_1.html",
    "https://www.business-standard.com/world-news/uae-investors-exit-trump-linked-crypto-stake-ahead-of-democrat-takeover-126122400255_1.html",
    "https://www.business-standard.com/education/news/xat-2027-admit-card-likely-to-be-out-today-how-to-check-and-download-nc-126122400243_1.html",
-   "https://www.business-standard.com/india-news/bihar-politics-in-2026-nitish-retires-bjp-gets-first-cm-oppn-in-disarray-126122400217_1.html",
-   "https://www.business-standard.com/india-news/delhi-airport-fog-flight-delays-air-india-indigo-refunds-126122400235_1.html"
+   "https://www.business-standard.com/india-news/bihar-politics-in-2026-nitish-retires-bjp-gets-first-cm-oppn-in-disarray-126122400217_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053905",
    "https://www.dawn.com/news/2053899",
    "https://www.dawn.com/news/2053796",
    "https://www.dawn.com/news/2053876",
@@ -7971,7 +7972,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 57,
-  "https://www.dawn.com/feeds/home": 1
+  "https://www.hollywoodreporterindia.com/feed/": 58,
+  "https://www.france24.com/en/rss": 1
  }
 }
