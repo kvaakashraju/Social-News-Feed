@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798316307",
+   "https://www.aljazeera.com/?t=1798319428",
    "https://www.aljazeera.com/?t=1798315070",
    "https://www.aljazeera.com/?t=1798316324",
    "https://www.aljazeera.com/?t=1798309204",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1797974711",
    "https://www.aljazeera.com/?t=1797974536",
    "https://www.aljazeera.com/?t=1797974385",
-   "https://www.aljazeera.com/?t=1797968297",
-   "https://www.aljazeera.com/?t=1797966661",
-   "https://www.aljazeera.com/?t=1797968676"
+   "https://www.aljazeera.com/?t=1797968297"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
+   "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#1",
    "https://www.bbc.co.uk/news/videos/c32lldq57wppo#2",
    "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#0",
    "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c699eeg377vgo#1",
    "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o#0",
    "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o#1",
-   "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo#1",
-   "https://www.bbc.co.uk/news/articles/c61wrrqwve1do#1",
-   "https://www.bbc.co.uk/news/articles/c5gm3327y983o#0"
+   "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
@@ -1775,6 +1775,7 @@
    "5b66575a-fa67-11f1-9292-f360d708e32d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71860213",
    "article-71860185",
    "article-71860105",
    "article-71859308",
@@ -2073,8 +2074,7 @@
    "article-71853295",
    "article-71856552",
    "article-71856530",
-   "article-71853252",
-   "article-71856613"
+   "article-71853252"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-12516314#publisher=newsstand",
@@ -8057,6 +8057,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 119
+  "https://www.hollywoodreporterindia.com/feed/": 120
  }
 }
