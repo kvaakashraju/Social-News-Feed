@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798305264",
    "https://www.aljazeera.com/?t=1798304607",
    "https://www.aljazeera.com/?t=1798303849",
    "https://www.aljazeera.com/?t=1798298819",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797964152",
    "https://www.aljazeera.com/?t=1797962933",
    "https://www.aljazeera.com/?t=1797965763",
-   "https://www.aljazeera.com/?t=1797968273",
-   "https://www.aljazeera.com/?t=1797967604"
+   "https://www.aljazeera.com/?t=1797968273"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#0",
@@ -1032,6 +1032,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
    "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
    "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
    "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
@@ -1330,8 +1331,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
    "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
    "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
-   "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-   "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul"
+   "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
@@ -2379,6 +2379,8 @@
    "https://www.ndtv.com/india-news/fewer-classrooms-more-toilets-higher-costs-delhis-white-paper-on-aaps-school-model-12505977#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/3-female-university-students-among-4-killed-after-suv-hits-divider-overturns-in-bhopal-101798297530056.html",
+   "https://www.hindustantimes.com/india-news/congress-says-decision-on-rjd-alliance-will-be-taken-at-india-bloc-meeting-101798305446105.html",
    "https://www.hindustantimes.com/india-news/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-dec-2830-101798304877561.html",
    "https://www.hindustantimes.com/india-news/us-couple-detained-in-jaipur-for-sexual-exploitation-of-children-cops-seize-objectionable-videos-101798301958590.html",
    "https://www.hindustantimes.com/india-news/1-killed-as-suv-chases-repeatedly-rams-into-another-car-in-south-delhi-road-rage-incident-2-held-101798302331051.html",
@@ -2676,11 +2678,12 @@
    "https://www.hindustantimes.com/india-news/whistleblower-murder-sc-gives-more-time-to-up-village-head-to-surrender-in-view-of-wife-s-death-101798023399836.html",
    "https://www.hindustantimes.com/india-news/tamil-nadu-declares-24-of-38-districts-drought-affected-earmarks-1-000-crore-for-mitigation-101798022990062.html",
    "https://www.hindustantimes.com/india-news/dmk-aiadmk-mps-oppose-mekedatu-dam-seek-centre-s-intervention-bjd-flags-declining-funds-to-odisha-101798022838749.html",
-   "https://www.hindustantimes.com/india-news/is-this-how-you-treat-a-two-time-mp-kirron-kher-alleges-mistreatment-at-chandigarh-polling-station-101798018305608.html",
-   "https://www.hindustantimes.com/india-news/justice-can-t-feign-loss-of-vision-when-dealing-with-travails-of-accused-due-to-long-pendency-sc-101798022407854.html",
-   "https://www.hindustantimes.com/india-news/bombay-hc-allows-bmc-to-demolish-dilapidated-south-mumbai-building-where-dawood-ibrahim-once-stayed-with-family-101798019940113.html"
+   "https://www.hindustantimes.com/india-news/is-this-how-you-treat-a-two-time-mp-kirron-kher-alleges-mistreatment-at-chandigarh-polling-station-101798018305608.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/more-sports/snooker/billiards/sourav-kothari-scripts-history-becomes-only-second-indian-after-pankaj-advani-to-complete-billiards-grand-slam/articleshow/137067650.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-family-gave-250000-to-the-pennsylvania-rehab-hospital-that-treated-their-relative-after-a-trauma-47-nurses-and-therapists-will-now-get-up-to-about-5000-each-to-pay-down-their-student-loans-around-christmas/articleshow/137048532.cms",
+   "https://timesofindia.indiatimes.com/science/discovery/scientists-taught-rats-to-drive-tiny-cars-for-an-unusual-experiment-the-results-revealed-how-their-surroundings-shape-their-brains-and-could-offer-clues-to-improving-human-mental-health/articleshow/136986170.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/two-women-killed-24-injured-as-debris-from-intercepted-missile-falls-in-riyadh/articleshow/137065523.cms",
    "https://timesofindia.indiatimes.com/india/us-couple-arrested-in-jaipur-for-allegedly-filming-obscene-videos-of-children/articleshow/137067073.cms",
    "https://timesofindia.indiatimes.com/city/shimla/watch-shimla-in-celebration-mode-as-winter-carnival-turns-mall-road-the-ridge-into-festive-hotspots-ahead-of-new-year/articleshow/137066106.cms",
@@ -2977,10 +2980,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/a-rajasthan-farmer-had-no-freshwater-for-his-familys-crops-so-naveen-poonia-built-two-shrimp-ponds-on-saline-land-in-churu-he-now-runs-seven-ponds-and-reports-rs-2-crore-turnover-from-around-55-tonnes-a-year/articleshow/137007397.cms",
    "https://timesofindia.indiatimes.com/astrology/planets-transits/shani-pushya-nakshatra-2026-bring-home-these-7-things-on-december-26-for-wealth-prosperity-and-abundance-in-2027/articleshow/137033884.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-doctor-arrested-for-sexually-exploiting-phd-scholar-on-promise-of-marriage/articleshow/137035622.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/sridhar-vembu-admits-that-he-does-not-do-any-coding-by-hand-now-everything-is-with-ai-tools-but-tells-engineers-these-are-the-things-that-ai-cannot-do-and-you-only-will-have-to/articleshow/137035760.cms",
-   "https://timesofindia.indiatimes.com/defence/news/drdos-indigenous-underwater-vehicle-completes-deep-dive-trials-in-arabian-sea/articleshow/137035829.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mamdanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-and-tilak-varma-achieve-major-milestone-join-rohit-sharma-and-virat-kohli-in-elite-t20i-club/articleshow/137032646.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/sridhar-vembu-admits-that-he-does-not-do-any-coding-by-hand-now-everything-is-with-ai-tools-but-tells-engineers-these-are-the-things-that-ai-cannot-do-and-you-only-will-have-to/articleshow/137035760.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/singapore-couple-quit-their-high-paying-jobs-after-buying-a-51000-american-house-without-visiting-it-now-own-28-us-properties-worth-an-estimated-4-7-million/articleshow/137061212.cms",
@@ -6368,6 +6368,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/politics/akhilesh-poses-12-questions-to-bjp-over-banking-security-customer-issues-126122600869_1.html",
    "https://www.business-standard.com/world-news/2-killed-24-injured-in-saudi-as-intercepted-missile-debris-hits-homes-126122600856_1.html",
    "https://www.business-standard.com/india-news/bengal-govt-seeks-farmers-consent-for-land-purchase-for-jsw-project-126122600845_1.html",
    "https://www.business-standard.com/india-news/bmc-disconnects-illegal-water-connections-at-6-car-washing-centres-in-malad-126122600826_1.html",
@@ -6666,8 +6667,7 @@
    "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html",
    "https://www.business-standard.com/india-news/christmas-2026-is-dec-25-a-public-holiday-in-india-check-banks-schools-nc-126122400450_1.html",
    "https://www.business-standard.com/markets/news/bondada-engineering-shares-jump-17-on-5-601-crore-bharatnet-project-win-126122400585_1.html",
-   "https://www.business-standard.com/immigration/visa-overstay-us-elderly-fraud-from-prison-how-indian-man-ran-the-scam-126122400409_1.html",
-   "https://www.business-standard.com/markets/news/hpcl-ioc-flag-golden-crossover-bpcl-lags-here-s-what-analysts-say-126122400529_1.html"
+   "https://www.business-standard.com/immigration/visa-overstay-us-elderly-fraud-from-prison-how-indian-man-ran-the-scam-126122400409_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2052142",
@@ -8032,6 +8032,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 102
+  "https://www.hollywoodreporterindia.com/feed/": 103,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
