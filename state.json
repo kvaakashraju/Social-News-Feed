@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798241048",
    "https://www.aljazeera.com/?t=1798247246",
    "https://www.aljazeera.com/?t=1798246757",
    "https://www.aljazeera.com/?t=1798242809",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797919268",
    "https://www.aljazeera.com/?t=1797920360",
    "https://www.aljazeera.com/?t=1797920896",
-   "https://www.aljazeera.com/?t=1797875864",
-   "https://www.aljazeera.com/?t=1797860246"
+   "https://www.aljazeera.com/?t=1797875864"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
@@ -1770,6 +1770,7 @@
    "98402b2e-fa30-11f1-8aeb-975070a2e499"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71852683",
    "article-71853020",
    "article-71857220",
    "article-71856768",
@@ -2068,10 +2069,11 @@
    "article-71853381",
    "article-71853396",
    "article-71852886",
-   "article-71852993",
-   "article-71853110"
+   "article-71852993"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/illegal-arms-unit-busted-in-uttarakhand-notorious-criminal-arrested-cops-12513569#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-slams-maldives-over-christmas-ban-warns-american-tourists-12513560#publisher=newsstand",
    "https://www.ndtv.com/world-news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date-12513495#publisher=newsstand",
    "https://www.ndtv.com/world-news/iran-claims-2-more-oil-tankers-explode-in-strait-of-hormuz-12513534#publisher=newsstand",
    "https://www.ndtv.com/india-news/man-shot-dead-in-patna-probe-underway-12513517#publisher=newsstand",
@@ -2369,11 +2371,11 @@
    "https://www.ndtv.com/mumbai-news/77-year-old-man-strangled-pushed-to-floor-by-son-daughter-in-law-in-mumbai-12503098#publisher=newsstand",
    "https://www.ndtv.com/artificial-intelligence/elon-musk-doesnt-sound-like-the-humans-are-fully-in-control-of-ai-12503064#publisher=newsstand",
    "https://www.ndtv.com/india-news/delhi-bus-crash-drivers-negligence-delhi-transport-minister-rules-out-brake-failure-in-dtc-bus-crash-12502965#publisher=newsstand",
-   "https://www.ndtv.com/world-news/abortions-by-beating-graves-on-gun-point-latest-in-uk-grooming-gang-horrors-12502917#publisher=newsstand",
-   "https://www.ndtv.com/artificial-intelligence/claude-maker-says-sorry-to-its-ai-as-critics-warn-of-a-dangerous-path-12502945#publisher=newsstand",
-   "https://www.ndtv.com/india-news/unhappy-with-her-love-marriage-womans-family-opens-fire-at-husbands-home-in-gujarats-junagadh-12502846#publisher=newsstand"
+   "https://www.ndtv.com/world-news/abortions-by-beating-graves-on-gun-point-latest-in-uk-grooming-gang-horrors-12502917#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/accused-in-fatal-west-bengal-van-crash-shot-dead-by-cops-suvendu-adhikari-bjp-101798246715784.html",
+   "https://www.hindustantimes.com/india-news/j-k-tourists-killed-as-boulder-crushes-cab-on-jammu-srinagar-highway-101798247528272.html",
    "https://www.hindustantimes.com/india-news/ht-interview-we-can-t-have-digital-republics-ashwini-vaishnaw-says-online-platforms-must-abide-by-india-laws-meity-101798245853761.html",
    "https://www.hindustantimes.com/india-news/bsf-on-high-alert-ahead-of-sheikh-hasina-s-proposed-return-to-bangladesh-101798217744047.html",
    "https://www.hindustantimes.com/india-news/four-held-for-stabbing-17-year-old-boy-to-death-in-delhis-sonia-vihar-101798208605592.html",
@@ -2671,9 +2673,7 @@
    "https://www.hindustantimes.com/india-news/rahul-slams-bjp-govt-over-tribal-row-101797967118673.html",
    "https://www.hindustantimes.com/india-news/supplementary-demands-debate-venugopal-raises-issues-of-price-rise-unemployment-tribal-rights-101797967058933.html",
    "https://www.hindustantimes.com/india-news/retired-ias-officer-shailesh-kumar-singh-to-lead-probe-into-west-bengal-coal-mine-explosion-101797991460433.html",
-   "https://www.hindustantimes.com/india-news/renewable-energy-curtailment-more-than-doubles-in-2026-data-shows-101797991188311.html",
-   "https://www.hindustantimes.com/india-news/nia-recovers-large-cache-of-explosive-materials-linked-to-2021-lanjhi-ied-blast-case-in-jharkhand-101797990557075.html",
-   "https://www.hindustantimes.com/india-news/gauhati-high-court-sets-aside-order-declaring-assam-man-a-foreigner-in-22-101797989406245.html"
+   "https://www.hindustantimes.com/india-news/renewable-energy-curtailment-more-than-doubles-in-2026-data-shows-101797991188311.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/defence/news/china-pitches-ops-sindoor-narrative-to-sell-j-10c-fighters-lands-bangladesh-deal/articleshow/137047381.cms",
@@ -7937,7 +7937,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 36,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
+  "https://www.hollywoodreporterindia.com/feed/": 37,
+  "https://www.france24.com/en/rss": 1
  }
 }
