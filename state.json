@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798303684",
    "https://www.aljazeera.com/?t=1798305264",
    "https://www.aljazeera.com/?t=1798304607",
    "https://www.aljazeera.com/?t=1798303849",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797971137",
    "https://www.aljazeera.com/?t=1797964152",
    "https://www.aljazeera.com/?t=1797962933",
-   "https://www.aljazeera.com/?t=1797965763",
-   "https://www.aljazeera.com/?t=1797968273"
+   "https://www.aljazeera.com/?t=1797965763"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cqrkk011ggjno#0",
@@ -1775,6 +1775,8 @@
    "614453aa-fa5a-11f1-bd15-83b348a8a090"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71859784",
+   "article-71859448",
    "article-71859660",
    "article-71859688",
    "article-71860104",
@@ -2072,9 +2074,7 @@
    "article-71856347",
    "article-71856541",
    "article-71856431",
-   "article-71805100",
-   "article-71856339",
-   "article-71855810"
+   "article-71805100"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/fresh-avalanche-hits-j-ks-gurez-hours-after-multiple-snow-slides-kill-3-several-feared-trapped-12516009#publisher=newsstand",
@@ -6368,6 +6368,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/renault-issues-global-recall-of-2-200-alpine-evs-over-overheating-risk-126122600897_1.html",
    "https://www.business-standard.com/politics/akhilesh-poses-12-questions-to-bjp-over-banking-security-customer-issues-126122600869_1.html",
    "https://www.business-standard.com/world-news/2-killed-24-injured-in-saudi-as-intercepted-missile-debris-hits-homes-126122600856_1.html",
    "https://www.business-standard.com/india-news/bengal-govt-seeks-farmers-consent-for-land-purchase-for-jsw-project-126122600845_1.html",
@@ -6666,8 +6667,7 @@
    "https://www.business-standard.com/markets/news/indusind-bank-stock-gains-4-in-weak-market-hits-four-month-high-126122400558_1.html",
    "https://www.business-standard.com/companies/news/chalet-hotels-six-senses-vana-dehradun-wellness-retreat-acquisition-rs-479-crore-126122400592_1.html",
    "https://www.business-standard.com/india-news/christmas-2026-is-dec-25-a-public-holiday-in-india-check-banks-schools-nc-126122400450_1.html",
-   "https://www.business-standard.com/markets/news/bondada-engineering-shares-jump-17-on-5-601-crore-bharatnet-project-win-126122400585_1.html",
-   "https://www.business-standard.com/immigration/visa-overstay-us-elderly-fraud-from-prison-how-indian-man-ran-the-scam-126122400409_1.html"
+   "https://www.business-standard.com/markets/news/bondada-engineering-shares-jump-17-on-5-601-crore-bharatnet-project-win-126122400585_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2052142",
@@ -8032,6 +8032,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 104
+  "https://www.hollywoodreporterindia.com/feed/": 105
  }
 }
