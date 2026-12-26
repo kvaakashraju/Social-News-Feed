@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798258183",
+   "https://www.aljazeera.com/?t=1798262130",
    "https://www.aljazeera.com/?t=1798261171",
    "https://www.aljazeera.com/?t=1798256140",
    "https://www.aljazeera.com/?t=1798255588",
@@ -298,11 +300,12 @@
    "https://www.aljazeera.com/?t=1797934898",
    "https://www.aljazeera.com/?t=1797929817",
    "https://www.aljazeera.com/?t=1797931865",
-   "https://www.aljazeera.com/?t=1797929362",
-   "https://www.aljazeera.com/?t=1797846816",
-   "https://www.aljazeera.com/?t=1797930586"
+   "https://www.aljazeera.com/?t=1797929362"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo#0",
+   "https://www.bbc.co.uk/news/articles/cmy5530nvexxo#1",
+   "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#1",
    "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo#2",
    "https://www.bbc.co.uk/news/articles/c6x22n1gle1do#3",
    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#0",
@@ -599,10 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o#1",
    "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#1",
    "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo#0",
-   "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o#1",
-   "https://www.bbc.co.uk/news/videos/cv0l33067j22o#2",
-   "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#0",
-   "https://www.bbc.co.uk/news/articles/ckj0552m0816o#0"
+   "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
@@ -1770,6 +1770,8 @@
    "98402b2e-fa30-11f1-8aeb-975070a2e499"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71858427",
+   "article-71858425",
    "article-71856943",
    "article-71858426",
    "article-71858403",
@@ -2067,9 +2069,7 @@
    "article-71853012",
    "article-71853727",
    "article-71852951",
-   "article-71853433",
-   "article-71852637",
-   "article-71853351"
+   "article-71853433"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/delhi-winter-weather-imd-forecast-rain-likely-in-delhi-this-weekend-temperature-to-drop-by-7-degrees-celsius-12513928#publisher=newsstand",
@@ -2374,6 +2374,7 @@
    "https://www.ndtv.com/andhra-pradesh-news/36-foot-hanuman-statue-removed-in-andhra-pradesh-chief-minister-chandrababu-naidu-orders-action-12503475#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/andhra-records-progress-in-irrigation-industry-technology-and-welfare-in-2026-101798263519892.html",
    "https://www.hindustantimes.com/india-news/woman-alleges-rape-by-bus-conductor-on-delhi-hardoi-journey-accused-arrested-101798260846319.html",
    "https://www.hindustantimes.com/india-news/jjm-extension-ganga-projects-water-sharing-pacts-mark-jal-shakti-ministry-s-2026-101798259845054.html",
    "https://www.hindustantimes.com/india-news/delhi-content-creator-harsh-yadav-thrashed-in-connaught-place-police-take-cognisance-of-social-media-clip-101798253590594.html",
@@ -2672,10 +2673,13 @@
    "https://www.hindustantimes.com/cities/pune-news/we-want-to-see-them-hanged-kopardi-victim-s-parents-to-hc-verdict-101797963096385.html",
    "https://www.hindustantimes.com/india-news/cricketer-mohammed-shami-to-share-stage-with-pm-modi-today-december-23-amid-rld-joining-buzz-report-101797998156051.html",
    "https://www.hindustantimes.com/india-news/delhi-airport-operations-hit-as-dense-fog-engulfs-capital-airlines-issue-advisory-air-india-indigo-igi-airport-101797997721743.html",
-   "https://www.hindustantimes.com/india-news/delhi-high-court-orders-aap-to-remove-four-ai-posts-defaming-cm-rekha-gupta-101797995338751.html",
-   "https://www.hindustantimes.com/india-news/chandigarh-election-live-updates-chandigarh-municipal-polls-voting-today-aap-bjp-sad-chhattisgarh-poll-101797994749243.html"
+   "https://www.hindustantimes.com/india-news/delhi-high-court-orders-aap-to-remove-four-ai-posts-defaming-cm-rekha-gupta-101797995338751.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/coimbatore/mothers-phone-call-murder-confession-and-a-lake-search-boyfriend-reveals-where-he-dumped-coimbatore-techies-head/articleshow/137054058.cms",
+   "https://timesofindia.indiatimes.com/india/coal-mafia-over-workers-lives-rahul-slams-bjp-over-meghalaya-mine-blast-demands-arrests-of-mine-owners/articleshow/137054514.cms",
+   "https://timesofindia.indiatimes.com/world/australia/a-64-year-old-australian-farmer-who-admits-he-is-not-a-strong-swimmer-has-become-the-first-person-to-swim-the-full-1650-km-of-the-darling-river-after-111-days-in-the-water-raising-a240000-for-two-sick-friends/articleshow/136994803.cms",
+   "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-people-who-apologise-even-when-they-have-done-nothing-wrong-may-be-responding-to-social-expectations-a-study-published-in-psychological-science-examines-why-women-apologise-more-than-men/articleshow/137010597.cms",
    "https://timesofindia.indiatimes.com/city/bhopal/7-students-returning-from-tea-outing-in-fortuner-crash-into-divider-3-women-among-4-killed-in-bhopal/articleshow/137054106.cms",
    "https://timesofindia.indiatimes.com/india/rajasthan-govt-websites-remain-down-amid-suspected-ransomware-threat/articleshow/137054001.cms",
    "https://timesofindia.indiatimes.com/world/us/four-california-homebuyers-say-they-were-quoted-24845-68-for-a-sewer-connection-before-buying-a-house-then-discovered-the-cost-was-53343-13-appeal-judges-have-allowed-their-lawsuit-against-the-city-to-continue/articleshow/137018009.cms",
@@ -2971,13 +2975,10 @@
    "https://timesofindia.indiatimes.com/india/congress-does-my-way-or-highway-politics-pm-modi/articleshow/137027369.cms",
    "https://timesofindia.indiatimes.com/india/rahul-rebuffs-akhileshs-advice-for-restraint-on-using-traitor-tag/articleshow/137027306.cms",
    "https://timesofindia.indiatimes.com/world/us/an-everglades-python-hunter-thought-he-had-spotted-a-fallen-tree-lying-across-a-levee-road-but-it-was-a-17-foot-3-inch-burmese-python-weighing-nearly-200-pounds-the-biggest-he-has-ever-caught/articleshow/136975792.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-want-every-part-of-a-task-to-be-perfect-may-put-off-starting-it-when-they-value-immediate-rewards-a-new-mathematical-model-explains-why-perfectionism-can-have-opposite-effects/articleshow/137006992.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-white-deer-roamed-the-suburbs-of-milwaukee-for-about-three-years-and-became-a-familiar-sight-to-residents-when-she-was-struck-by-a-car-the-community-gathered-to-bury-her-and-began-planning-a-memorial/articleshow/136983222.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/a-cave-believed-to-be-jesus-christs-birthplace-has-remained-hidden-beneath-a-bethlehem-church-for-centuries-restoration-work-is-now-revealing-clues-about-its-ancient-past/articleshow/137014217.cms",
-   "https://timesofindia.indiatimes.com/india/1-year-on-21-of-schools-ignore-sc-directive-on-sanitary-pads/articleshow/137027164.cms",
-   "https://timesofindia.indiatimes.com/nri/us-canada-news/us-hikes-amount-for-investor-linked-green-cards-1-25m-required-for-non-priority-sector/articleshow/137026562.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-want-every-part-of-a-task-to-be-perfect-may-put-off-starting-it-when-they-value-immediate-rewards-a-new-mathematical-model-explains-why-perfectionism-can-have-opposite-effects/articleshow/137006992.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/invest/multiple-banks-report-cyberattack-incidents-in-december-2026-know-your-rights-and-what-you-can-do-in-emergency-cases/articleshow/137054274.cms",
    "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-survived-the-2026-energy-shock-but-is-it-ready-for-the-next-one/articleshow/136970178.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
@@ -3276,8 +3277,7 @@
    "https://economictimes.indiatimes.com/news/how-to/92-5-crore-bank-of-maharashtra-fraud-customer-accounts-targeted-by-fraudsters-how-to-report-unauthorised-transactions-claim-refund-and-recover-your-money/articleshow/136971695.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/lloyds-metals-and-energy-shares-jump-6-on-signing-of-term-sheet-for-panguna-copper-gold-project/articleshow/136971148.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/sjvn-shares-rocket-30-in-just-two-trading-sessions-whats-triggering-the-stellar-surge/articleshow/136970414.cms",
-   "https://economictimes.indiatimes.com/news/defence/indian-army-gets-big-road-connectivity-boost-along-china-border-nearly-90-roads-completed-parliament-panel-recommends-turning-bro-into-psu/articleshow/136970708.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/goa-minister-doesnt-want-state-to-become-cheap-holiday-hotspot-like-thailand-or-vietnam-says-goa-is-goa-amid-growing-complaints-about-taxi-fares-hotel-prices/articleshow/136970574.cms"
+   "https://economictimes.indiatimes.com/news/defence/indian-army-gets-big-road-connectivity-boost-along-china-border-nearly-90-roads-completed-parliament-panel-recommends-turning-bro-into-psu/articleshow/136970708.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4203,6 +4203,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71858463",
    "article-71858430",
    "article-71858363",
    "article-71858361",
@@ -4501,8 +4502,7 @@
    "article-71834867",
    "article-71834822",
    "article-71837402",
-   "article-71837389",
-   "article-71837386"
+   "article-71837389"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7086,6 +7086,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhis-records-very-poor-air-quality-low-visibility-in-parts-of-city-as-imd-forecasts-rain-101798260301287.html",
    "https://www.hindustantimes.com/cities/delhi-news/man-arrested-for-attacking-youth-with-bricks-stones-and-opening-fire-in-faridabad-101798251476313.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-new-police-unit-to-resolve-cybercrimes-in-real-time-d4c-illegal-transactions-grievance-redressal-101798250216104.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhis-barapullah-iii-corridor-goes-dark-after-theft-of-around-70-of-lights-101798221585028.html",
@@ -7820,6 +7821,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28590",
    "https://varietyindia.com/?p=28586",
    "https://varietyindia.com/?p=28582",
    "https://varietyindia.com/?p=28567",
@@ -7968,6 +7970,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 53
+  "https://www.hollywoodreporterindia.com/feed/": 54,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
