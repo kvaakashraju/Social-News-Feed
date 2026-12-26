@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798286763",
    "https://www.aljazeera.com/?t=1798286366",
    "https://www.aljazeera.com/?t=1798287094",
    "https://www.aljazeera.com/?t=1798284013",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797959516",
    "https://www.aljazeera.com/?t=1797955256",
    "https://www.aljazeera.com/?t=1797947968",
-   "https://www.aljazeera.com/?t=1797952241",
-   "https://www.aljazeera.com/?t=1797946083"
+   "https://www.aljazeera.com/?t=1797952241"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#0",
@@ -1773,6 +1773,12 @@
    "28f3810a-fa38-11f1-8554-7b125b9162b4"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71859153",
+   "article-71859104",
+   "article-71858856",
+   "article-71859027",
+   "article-71859139",
+   "article-71859195",
    "article-71859164",
    "article-71858774",
    "article-71835770",
@@ -2066,13 +2072,7 @@
    "article-71852694",
    "article-71853787",
    "article-71853694",
-   "article-71853865",
-   "article-71853156",
-   "article-71852382",
-   "article-71852113",
-   "article-71850176",
-   "article-71854163",
-   "article-71852961"
+   "article-71853865"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/coimbatore-techies-severed-head-recovered-from-lake-12515087#publisher=newsstand",
@@ -2377,6 +2377,8 @@
    "https://www.ndtv.com/delhi-news/dont-act-like-my-mother-in-law-rekha-gupta-slams-aap-over-attire-jibe-12505061#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/naidu-suspends-ambulance-driver-after-he-leaves-mother-newborn-2km-from-home-101798290958462.html",
+   "https://www.hindustantimes.com/india-news/selfinterest-primary-driver-behind-global-wars-indian-youth-must-lead-world-to-harmony-rss-chief-101798290549584.html",
    "https://www.hindustantimes.com/india-news/sikkim-police-gets-48-new-vehicles-101798290240021.html",
    "https://www.hindustantimes.com/india-news/ndrf-teams-reach-meghalaya-coal-mine-blast-site-assess-toxic-gas-levels-before-rescue-operation-101798285183150.html",
    "https://www.hindustantimes.com/india-news/india-always-stood-by-us-sheikh-hasina-expresses-special-gratitude-ahead-of-proposed-bangladesh-return-101798284083685.html",
@@ -2674,11 +2676,10 @@
    "https://www.hindustantimes.com/india-news/how-can-bar-licenses-be-denied-to-5-star-hotels-asks-keralam-cm-101798016190007.html",
    "https://www.hindustantimes.com/india-news/correcting-few-answers-will-not-fix-this-cjp-calls-for-re-examination-of-clat-ug-2027-amid-answer-key-row-clat-result-news-101798011877196.html",
    "https://www.hindustantimes.com/india-news/pm-modi-hapur-visit-live-updates-up-rally-farmers-day-mohammed-shami-yogi-adityanath-chaudhary-charan-singh-rld-101798014885692.html",
-   "https://www.hindustantimes.com/india-news/foreigners-tribunal-manufactured-evidence-to-declare-assam-woman-foreigner-gauhati-hc-101798015368721.html",
-   "https://www.hindustantimes.com/india-news/no-additional-power-needed-in-nov-dec-hence-no-gna-deal-keralam-cm-101798014461787.html",
-   "https://www.hindustantimes.com/india-news/parth-pawar-flags-aviation-safety-gaps-seeks-timely-accident-investigation-reports-101798013476140.html"
+   "https://www.hindustantimes.com/india-news/foreigners-tribunal-manufactured-evidence-to-declare-assam-woman-foreigner-gauhati-hc-101798015368721.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/step-up-and-give-the-kids-a-chance-jason-gillespie-wants-steve-smith-to-shoulder-no-3-spot-in-tests/articleshow/137062478.cms",
    "https://timesofindia.indiatimes.com/india/a-small-trailer-bishnoi-gang-claims-responsibility-for-shooting-at-aslam-restaurant-in-delhi/articleshow/137059260.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/jaiswal-will-jump-at-the-opportunity-srikkanth-lashes-out-at-selectors-over-openers-zimbabwe-odis-snub/articleshow/137061676.cms",
    "https://timesofindia.indiatimes.com/india/from-ukraine-to-iran-a-year-of-force-and-faltering-truces/articleshow/137060108.cms",
@@ -2977,8 +2978,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/shaheen-afridi-to-get-rs-78-crore-like-mitchell-marsh-psl-team-owner-responds/articleshow/137032287.cms",
    "https://timesofindia.indiatimes.com/business/india-business/woman-sells-property-for-rs-2-25-crore-but-says-sons-death-changed-plans-to-sell-it-furnished-inadvertently-claims-improvement-costs-keeps-capital-gains-in-bank-account-and-later-buys-rs-1-6-crore-house-but-taxman-denies-section-54f-relief-and-adds-rs-1-57-crore-before-itat-delhi-gives-relief/articleshow/137031609.cms",
    "https://timesofindia.indiatimes.com/world/us/a-washington-man-added-his-wife-to-deeds-for-the-surface-rights-of-inherited-texas-land-in-2020-because-he-feared-dying-of-covid-when-their-40-year-marriage-ended-judges-upheld-his-separate-ownership/articleshow/137000475.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/her-father-had-twice-failed-to-join-the-police-and-she-was-rejected-by-the-air-force-on-medical-grounds-now-engineer-shruti-shukla-from-sehore-has-cleared-navy-selection-on-her-tenth-attempt-across-the-armed-forces/articleshow/137031746.cms",
-   "https://timesofindia.indiatimes.com/science/discovery/harvard-researchers-followed-131821-people-for-up-to-43-years-and-found-those-who-drank-2-to-3-cups-of-coffee-a-day-developed-dementia-at-less-than-half-the-rate-of-people-who-rarely-drank-it/articleshow/137019561.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/her-father-had-twice-failed-to-join-the-police-and-she-was-rejected-by-the-air-force-on-medical-grounds-now-engineer-shruti-shukla-from-sehore-has-cleared-navy-selection-on-her-tenth-attempt-across-the-armed-forces/articleshow/137031746.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/meghalaya-coal-mine-blast-ndrf-reaches-site-assesses-toxic-gases-before-rescue-operation/articleshow/137062075.cms",
@@ -4206,6 +4206,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71859241",
    "article-71859251",
    "article-71859117",
    "article-71859069",
@@ -4504,8 +4505,7 @@
    "article-71837737",
    "article-71837693",
    "article-71837659",
-   "article-71837666",
-   "article-71837663"
+   "article-71837666"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -8013,6 +8013,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 85
+  "https://www.hollywoodreporterindia.com/feed/": 86
  }
 }
