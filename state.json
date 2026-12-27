@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/c5dj118z222eo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-us-couple-arrested-over-alleged-child-sexual-abuse-racket/live-80296675?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169068",
@@ -1777,6 +1777,9 @@
    "5b66575a-fa67-11f1-9292-f360d708e32d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71861371",
+   "article-71861379",
+   "article-71861356",
    "article-71861315",
    "article-71861295",
    "article-71861302",
@@ -2073,10 +2076,7 @@
    "article-71857042",
    "article-71856843",
    "article-71856860",
-   "article-71856400",
-   "article-71857005",
-   "article-71856769",
-   "article-71856980"
+   "article-71856400"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/delhi-man-asks-drunk-men-to-move-suv-to-roadside-they-ram-his-car-he-dies-delhi-road-rage-12516877#publisher=newsstand",
@@ -2683,6 +2683,13 @@
    "https://www.hindustantimes.com/india-news/assam-releases-1-363-crore-flood-relief-for-55-939-families-affected-by-this-year-s-floods-101798030911864.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/youre-going-to-harm-the-team-kapil-devs-blunt-warning-amid-gautam-gambhir-controversy/articleshow/137075132.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/green-card-rules-are-changing-for-these-applicants-starting-january-1-heres-what-will-be-different-and-new/articleshow/137075101.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/a-petrol-pump-owner-who-declared-rs-39-64-lakh-income-saw-his-assessed-income-rise-to-rs-60-73-lakh-after-the-taxman-disallowed-rs-21-08-lakh-in-staff-food-and-labour-costs-itat-bangalore-grants-relief-after-considering-his-ledger-extracts-sample-vouchers-and-audited-books/articleshow/137042685.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/called-nvidia-killer-ai-chip-company-cerebras-has-been-sued-by-investors-who-claim-that-the-company-lied-as-worlds-largest-and-fastest-ai-chips-wear-out-much-faster-than-/articleshow/137074489.cms",
+   "https://timesofindia.indiatimes.com/science/space/nasas-curiosity-rover-had-gone-five-years-without-taking-a-selfie-to-limit-wear-on-its-robotic-arm-engineers-adapted-its-movements-to-capture-57-images-ahead-of-a-record-5112-martian-days-on-the-planet/articleshow/137048805.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-relatives-who-behave-differently-in-private-and-at-family-gatherings-may-be-managing-their-social-image-what-impression-management-reveals-about-family-dynamics/articleshow/137060677.cms",
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/s-ve-shekhers-wife-uma-maheswari-passes-away-at-66-mk-stalin-pays-last-respects/articleshow/137075444.cms",
    "https://timesofindia.indiatimes.com/city/coimbatore/comedy-piece-last-meeting-severed-head-in-lake-how-coimbatore-techies-murder-unfolded/articleshow/137074875.cms",
    "https://timesofindia.indiatimes.com/city/lucknow/bjp-bets-big-on-obcs-names-6-in-9-member-list-for-mlc-polls/articleshow/137070872.cms",
    "https://timesofindia.indiatimes.com/india/solution-to-our-problems-lies-with-nda-sanjay-nishad-rules-out-split-amid-quota-row/articleshow/137075003.cms",
@@ -2975,14 +2982,7 @@
    "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms",
    "https://timesofindia.indiatimes.com/world/us/bing-crosbys-family-collection-sold-at-sothebys-for-6-7-million-led-by-a-1-2-million-hunting-painting-while-the-coat-his-wife-kathryn-wore-on-his-1966-christmas-tv-show-went-for-nearly-double-its-estimate/articleshow/137010464.cms",
    "https://timesofindia.indiatimes.com/world/us/sickos-trumps-christmas-message-targets-crime-in-us-cities-illegal-immigrants/articleshow/137046350.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-ohio-couples-basement-leaked-the-day-after-they-took-possession-of-the-house-and-a-neighbour-said-it-had-flooded-before-they-had-waived-the-inspection-and-appeals-judges-have-now-ruled-in-favour-of-the-seller/articleshow/137046440.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-26-year-old-monkey-at-an-atlanta-zoo-lost-her-brother-and-was-given-a-new-companion-brought-from-denver-the-two-older-monkeys-began-sitting-together-and-grooming-each-other-soon-after-meeting/articleshow/136969730.cms",
-   "https://timesofindia.indiatimes.com/city/shimla/himachal-consumer-commission-orders-united-india-insurance-to-pay-widow-rs-15-lakh-with-9-interest-after-rejecting-insurers-plea-that-her-husbands-vehicle-insurance-policy-was-not-transferred-to-his-name-following-the-purchase/articleshow/137042918.cms",
-   "https://timesofindia.indiatimes.com/city/ranchi/jharkhand-horror-man-5-others-held-for-killing-20-year-olds-father-dumping-body-in-forest/articleshow/137044683.cms",
-   "https://timesofindia.indiatimes.com/world/canada/a-vancouver-judge-found-facebook-posts-accusing-a-78-year-old-retired-engineer-and-his-charity-of-corruption-were-defamatory-awarded-each-c40000-and-ordered-the-posts-removed-from-facebook-within-30-days/articleshow/137040865.cms",
-   "https://timesofindia.indiatimes.com/world/us/christmas-storm-disrupts-us-celebrations-2-lakh-without-power-700-flights-cancelled/articleshow/137045933.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/merry-christmas-from-universe-nasa-shares-image-of-star-cluster-2500-light-years-from-earth/articleshow/137045581.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/we-are-under-rating-our-own-players-ex-pakistan-captain-questions-psls-mega-deals-takes-aim-at-pcb/articleshow/137008768.cms"
+   "https://timesofindia.indiatimes.com/world/us/an-ohio-couples-basement-leaked-the-day-after-they-took-possession-of-the-house-and-a-neighbour-said-it-had-flooded-before-they-had-waived-the-inspection-and-appeals-judges-have-now-ruled-in-favour-of-the-seller/articleshow/137046440.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/cement-makers-ramp-up-capacity-as-slower-growth-fuel-costs-squeeze-margins/articleshow/137075468.cms",
@@ -6370,6 +6370,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/leela-charts-global-push-with-dubai-debut-bets-on-domestic-luxury-travel-126122700167_1.html",
+   "https://www.business-standard.com/companies/news/daalchini-targets-1-000-cr-revenue-plans-expansion-across-smaller-cities-126122700159_1.html",
+   "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
    "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
    "https://www.business-standard.com/world-news/taiwan-s-night-markets-blend-food-shopping-and-everyday-social-life-126122700137_1.html",
    "https://www.business-standard.com/world-news/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-nfap-126122700112_1.html",
@@ -6666,10 +6669,7 @@
    "https://www.business-standard.com/markets/news/govt-invites-applications-for-technical-member-post-at-sat-in-mumbai-126122400861_1.html",
    "https://www.business-standard.com/industry/news/govt-urges-balance-between-e-commerce-boom-and-consumer-protection-126122400802_1.html",
    "https://www.business-standard.com/companies/news/bel-bags-fresh-orders-worth-1-035-crore-since-december-10-disclosure-126122400859_1.html",
-   "https://www.business-standard.com/finance/personal-finance/bitcoin-s-slide-should-investors-hold-buy-more-or-stay-away-now-126122400831_1.html",
-   "https://www.business-standard.com/companies/news/indian-artists-raza-bendre-hore-among-eight-to-set-new-auction-records-126122301148_1.html",
-   "https://www.business-standard.com/companies/news/indmoney-fy26-revenue-rises-42-to-rs-302-crore-operating-loss-narrows-126122400782_1.html",
-   "https://www.business-standard.com/finance/personal-finance/india-biennale-2026-delhi-art-heritage-exhibitions-venues-tickets-budget-travel-guide-126122400780_1.html"
+   "https://www.business-standard.com/finance/personal-finance/bitcoin-s-slide-should-investors-hold-buy-more-or-stay-away-now-126122400831_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054128",
@@ -7338,6 +7338,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/shafali-verma-first-to-score-1-000-t20i-runs-in-a-calendar-year-after-match-winning-61-against-south-africa-101798349077894.html",
    "https://www.hindustantimes.com/cricket/new-zealand-openers-weather-storm-to-be-28-0-at-tea-in-third-australia-test-101798346809579.html",
    "https://www.hindustantimes.com/cricket/ecb-ceo-richard-gould-skeptical-of-psl-i-have-no-idea-how-they-are-funding-that-101798340673766.html",
    "https://www.hindustantimes.com/cricket/mens-odi-xi-of-2026-beyond-runs-and-wickets-as-three-indians-make-the-cut-101798286818060.html",
@@ -7504,6 +7505,9 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sunny-deols-suryaa-ant-se-aarambh-tak-faces-certification-delay-indian-medical-association-raises-strong-objections-reports/articleshow/137075849.cms",
+   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/person-who-supported-me-the-most-was-rimi-chechi-muktha-opens-up-about-post-marriage-struggles-and-depression/articleshow/137075759.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/matthew-mcconaugheys-daughter-vida-alves-mcconaughey-refuses-to-watch-how-to-lose-a-guy-in-10-days-low-key-pretty-uncomfortable/articleshow/137075695.cms",
    "https://timesofindia.indiatimes.com/web-series/news/english/supernanny-star-jo-frost-calls-out-nick-cannon-for-comments-on-raising-12-kids-says-a-narcissistic-man-becomes-the-center-of-the-story/articleshow/137075597.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/after-sukumars-rc17-is-ram-charan-set-to-team-up-with-nag-ashwin-for-rc18-heres-what-we-know/articleshow/137075456.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/s-ve-shekhers-wife-uma-maheswari-passes-away-at-66-mk-stalin-pays-last-respects/articleshow/137075444.cms",
@@ -7800,10 +7804,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mithun-chakraborty-breaks-silence-on-king-controversy-amid-srk-fans-backlash-reveals-conversation-with-shah-rukh-khan-says-i-am-not-against-hindi-films/articleshow/136941177.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khans-monster-to-drop-eid-release-for-december-2027-debut-could-clash-with-avengers-secret-wars-or-ahaan-panday-and-aneet-paddas-film-reports/articleshow/136940957.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/taylor-swift-cheers-for-husband-travis-kelce-at-kansas-city-chiefs-vs-new-england-patriots-game-singer-opts-for-large-red-coat-amid-pregnancy-buzz/articleshow/136939271.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ananya-panday-praises-deepika-padukone-tara-sutaria-as-wonderful-women-my-biggest-love-story-in-life-is-with-my-girls-more-than-anyone-else-/articleshow/136940905.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-asked-him-do-you-trust-me-mithun-chakraborty-addresses-shah-rukh-khans-king-release-controversy-and-clears-the-air-on-bengali-film-prime-time-slots/articleshow/136940800.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/shes-the-man-actress-amanda-bynes-spotted-in-public-with-nitrous-oxide-gas-can-in-recent-photos/articleshow/136940646.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/javier-bardem-pitches-his-wife-penlope-cruz-as-the-next-james-bond-villain-she-could-be-very-dangerous-in-every-way/articleshow/136940538.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ananya-panday-praises-deepika-padukone-tara-sutaria-as-wonderful-women-my-biggest-love-story-in-life-is-with-my-girls-more-than-anyone-else-/articleshow/136940905.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71840232",
@@ -8103,6 +8104,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 154
+  "https://www.hollywoodreporterindia.com/feed/": 155
  }
 }
