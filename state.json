@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798367329",
    "https://www.aljazeera.com/?t=1798358125",
    "https://www.aljazeera.com/?t=1798357963",
    "https://www.aljazeera.com/?t=1798353408",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797944024",
    "https://www.aljazeera.com/?t=1797968899",
    "https://www.aljazeera.com/?t=1798011558",
-   "https://www.aljazeera.com/?t=1798011733",
-   "https://www.aljazeera.com/?t=1797929164"
+   "https://www.aljazeera.com/?t=1798011733"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/ckj0552m0816o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169068",
@@ -2383,6 +2383,7 @@
    "https://www.ndtv.com/world-news/thank-you-for-buying-trump-to-air-india-on-boeing-aircraft-deployment-12506799#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/differences-misunderstandings-may-have-led-to-coimbatore-techies-murder-police-101798365217836.html",
    "https://www.hindustantimes.com/india-news/palaniswami-hits-out-at-defectors-says-loyalty-matters-more-than-positions-101798366378598.html",
    "https://www.hindustantimes.com/india-news/woman-strangles-10-year-old-stepson-in-ghaziabad-after-he-complained-to-father-police-101798364499510.html",
    "https://www.hindustantimes.com/india-news/had-virat-kohli-informed-us-adequate-security-would-have-been-provided-karnataka-cm-dk-shivakumar-on-privacy-appeal-101798361385765.html",
@@ -2681,10 +2682,19 @@
    "https://www.hindustantimes.com/india-news/grateful-for-your-warmth-mohammed-shamis-insta-post-after-meeting-pm-modi-101798043976039.html",
    "https://www.hindustantimes.com/india-news/dont-try-to-become-my-mother-in-law-delhi-cm-rekha-gupta-slams-aap-over-saree-jibe-during-building-collapse-visit-101798042696937.html",
    "https://www.hindustantimes.com/india-news/unprecedented-rush-keralam-cm-defends-sabarimala-arrangements-suggests-tirupati-like-entry-system-101798029646676.html",
-   "https://www.hindustantimes.com/india-news/people-are-shivering-in-delhi-sp-mp-iqra-hasan-responds-to-nishikant-dubey-symbols-of-slavery-remark-101798037060407.html",
-   "https://www.hindustantimes.com/india-news/india-condemns-pakistan-airstrikes-on-afghanistan-persistent-series-of-heinous-acts-of-aggression-101798039584365.html"
+   "https://www.hindustantimes.com/india-news/people-are-shivering-in-delhi-sp-mp-iqra-hasan-responds-to-nishikant-dubey-symbols-of-slavery-remark-101798037060407.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/kanpur/retired-army-man-kills-wife-with-bricks-in-kanpur-attempts-suicide-by-slashing-wrist/articleshow/137078815.cms",
+   "https://timesofindia.indiatimes.com/india/memorandum-after-memorandum-akhilesh-alleges-bjp-campaigns-linked-to-government-contracts/articleshow/137079385.cms",
+   "https://timesofindia.indiatimes.com/india/mayawati-flags-freebie-politics-ahead-of-up-polls-says-bsp-will-form-govt-in-2027/articleshow/137079754.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-washington-dc-family-says-it-came-back-from-travelling-abroad-to-find-a-concrete-slab-a-double-fence-and-a-tree-partly-on-its-land-a-judge-ruled-they-had-sued-too-late-but-appeals-judges-have-now-revived-the-case/articleshow/137079659.cms",
+   "https://timesofindia.indiatimes.com/business/international-business/ai-tools-are-not-enough-why-companies-need-to-rethink-how-work-gets-done-in-2027/articleshow/137079776.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-highway-pushed-the-stuart-family-off-their-massachusetts-farm-in-1961-so-they-started-again-in-new-hampshire-after-they-milked-their-last-cows-91-acres-around-the-farm-have-been-protected-from-development-for-good/articleshow/137048940.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/14-jerks-rs-970-bill-bengaluru-engineer-turns-pothole-frustration-into-a-tech-powered-protest-builds-app-that-tracks-every-bump-on-his-bike-ride-and-invoices-the-government-for-damaged-roads/articleshow/136814720.cms",
+   "https://timesofindia.indiatimes.com/city/jaipur/us-couple-held-in-city-for-luring-minor-boys-home-shooting-explicit-videos/articleshow/137070313.cms",
+   "https://timesofindia.indiatimes.com/india/high-commission-assists-family-of-indian-driver-shot-dead-by-singapore-police-after-bus-rampage-injured-21/articleshow/137079261.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/rupee-vs-dollar-why-2027-could-be-a-turning-point-for-the-currency/articleshow/137079460.cms",
    "https://timesofindia.indiatimes.com/india/indian-researcher-uncovers-apollo-8-photos-of-secret-chinese-nuke-test/articleshow/137079652.cms",
    "https://timesofindia.indiatimes.com/world/pakistan/pakistan-farmers-give-government-20-days-to-address-demands-warn-of-nationwide-protests/articleshow/137079430.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/indian-man-from-punjab-dies-at-australia-beach-friends-seek-help-to-repatriate-his-body/articleshow/137079543.cms",
@@ -2974,17 +2984,7 @@
    "https://timesofindia.indiatimes.com/city/lucknow/woman-raped-by-conductor-on-moving-delhi-hardoi-bus-accused-arrested/articleshow/137052074.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/almost-a-year-after-nvidia-lost-250-billion-in-one-day-to-a-google-deal-jensen-huangs-companys-fears-may-have-turned-out-to-be-true-despite-publicly-declaring-we-are-/articleshow/137052271.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/we-dont-have-better-option-than-rohit-sharma-right-now-former-india-pacer-on-2027-odi-word-cup-plans/articleshow/137052335.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/twitter-founder-jack-dorsey-doesnt-want-five-american-labs-and-two-significant-governments-controlling-ai-says-what-they-should-fund-instead-/articleshow/137052301.cms",
-   "https://timesofindia.indiatimes.com/world/europe/putin-orders-second-largest-russian-military-draft-in-a-decade-targets-286000-men-for-2027/articleshow/137052360.cms",
-   "https://timesofindia.indiatimes.com/city/jammu/3-dead-1-missing-after-avalanche-hits-angayikot-village-in-jammu/articleshow/137051994.cms",
-   "https://timesofindia.indiatimes.com/world/us/tourists-deserve-to-know-us-blasts-maldives-over-christmas-restrictions/articleshow/137052127.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/husband-faces-capital-gains-tax-on-rs-2-61-crore-for-sale-of-two-properties-but-says-the-they-belonged-to-his-wife-and-his-pan-was-wrongly-entered-as-he-held-power-of-attorney-itat-orders-fresh-assessment-and-directs-action-against-wife-if-ownership-is-proved-even-beyond-the-limitation-period/articleshow/137044004.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/fiis-return-to-dalal-street-after-a-sell-off-but-will-the-buying-streak-last-in-2027/articleshow/137052022.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-north-carolina-couple-bought-two-bear-cubs-to-keep-them-from-being-separated-then-took-them-home-when-another-zoo-threatened-to-send-them-to-auction-the-brothers-are-now-23-and-live-together-in-california/articleshow/137010606.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/meet-duggu-don-the-racing-bull-a-burhanpur-farmer-bought-for-rs-15000-and-raised-on-a-diet-including-almonds-cashews-and-ghee-three-years-later-a-farmer-in-harda-paid-rs-15-51-lakh-for-the-animal/articleshow/137036792.cms",
-   "https://timesofindia.indiatimes.com/city/hyderabad/a-hyderabad-man-hires-urban-company-painter-for-rs-26000-claims-workers-damaged-refrigerator-and-washing-machine-and-left-work-unfinished-consumer-commission-orders-platform-and-professional-to-jointly-refund-entire-amount-with-12-interest-and-pay-rs-10000-compensation/articleshow/137051931.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/after-beating-gukesh-for-world-chess-title-javokhir-sindarov-and-family-receive-top-state-honours-in-uzbekistan/articleshow/137051497.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-california-homeowner-says-replacing-his-roof-was-supposed-to-resolve-his-insurers-concerns-but-after-spending-37000-he-lost-coverage-in-2023-judges-say-the-alleged-assurance-did-not-promise-future-renewals/articleshow/137014832.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/twitter-founder-jack-dorsey-doesnt-want-five-american-labs-and-two-significant-governments-controlling-ai-says-what-they-should-fund-instead-/articleshow/137052301.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/shots-fired-at-new-jerseys-american-dream-mall-shoppers-take-shelter-as-police-investigate/articleshow/137079542.cms",
@@ -7522,6 +7522,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/premgi-amaren-admits-copying-ilaiyaraajas-devotional-tune-for-vaibhav-starrer-manikanda-nobody-can-find-it/articleshow/137080190.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-4-live-shah-rukh-khan-starrer-is-set-to-cross-rs-155-crore-net-milestone-today-amid-durga-puja-controversy/articleshow/137079549.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-durga-puja-scene-row-cbfc-chief-shashi-shekhar-vempati-denies-watching-every-film-as-shah-rukh-khan-starrer-faces-post-release-cuts/articleshow/137079185.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/was-vishnu-vishal-and-mamitha-baijus-irandu-vaanam-inspired-by-the-kannada-film-murphy-fans-point-out-key-timeline-detail-in-ram-kumars-film/articleshow/137079100.cms",
@@ -7820,8 +7821,7 @@
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ravinder-chandrasekar-breaks-silence-after-bail-in-rs-8-84-crore-fraud-case-there-are-film-stars-and-politicians-involved-have-not-committed-this-crime/articleshow/136948539.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dear-santa-i-can-explain-jacqueline-fernandezs-first-post-amid-sukesh-chandrashekhar-documentary-row-hosts-christmas-party-with-disha-patani-sonam-bajwa-and-anusha-dandekar/articleshow/136947542.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/neetu-kapoor-says-she-has-quit-parties-reveals-she-gets-tired-of-answering-questions-about-ranbir-kapoor-alia-bhatt-and-granddaughter-raha/articleshow/136947362.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/samay-raina-reveals-bollywood-actress-in-her-40s-invited-him-home-while-husband-was-shooting-abroad-offered-to-pay-his-annual-rent-during-indias-got-latent-crisis-shares-details-on-koffee-with-karan-9/articleshow/136946560.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-star-vishnu-vishal-recalls-losing-rs-4-5-crore-after-trusting-filmmaker-fans-connect-it-to-arunraja-kamaraj/articleshow/136947116.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/samay-raina-reveals-bollywood-actress-in-her-40s-invited-him-home-while-husband-was-shooting-abroad-offered-to-pay-his-annual-rent-during-indias-got-latent-crisis-shares-details-on-koffee-with-karan-9/articleshow/136946560.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71861601",
@@ -8125,6 +8125,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 175
+  "https://www.hollywoodreporterindia.com/feed/": 176
  }
 }
