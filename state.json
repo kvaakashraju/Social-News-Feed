@@ -1032,6 +1032,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
    "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
    "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
    "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
@@ -1330,8 +1331,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
    "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
    "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-   "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-   "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool"
+   "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
@@ -1780,6 +1780,9 @@
    "90df3df8-fad9-11f1-b42a-334a3a2f79a8"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71862639",
+   "article-71862622",
+   "article-71862367",
    "article-71862196",
    "article-71862547",
    "article-71862258",
@@ -2076,10 +2079,7 @@
    "article-71858942",
    "article-71858888",
    "article-71858826",
-   "article-71858778",
-   "article-71859001",
-   "article-71858976",
-   "article-71858712"
+   "article-71858778"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/standoff-arrest-or-a-video-call-what-could-happen-when-sheikh-hasina-reaches-bangladesh-border-12518619#publisher=newsstand",
@@ -4213,6 +4213,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71862707",
    "article-71862613",
    "article-71862591",
    "article-71862483",
@@ -4511,8 +4512,7 @@
    "article-71840728",
    "article-71840623",
    "article-71840628",
-   "article-71840545",
-   "article-71840583"
+   "article-71840545"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6373,6 +6373,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/politics/politics-2026-stormy-streets-ruptures-and-a-year-of-protests-and-upheaval-126122700544_1.html",
    "https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html",
    "https://www.business-standard.com/world-news/wb-govt-to-provide-security-to-hasina-till-bangladesh-border-cm-suvendu-126122700306_1.html",
    "https://www.business-standard.com/india-news/two-coal-mine-disasters-one-agonising-wait-as-rescue-teams-battle-odds-126122700606_1.html",
@@ -6671,8 +6672,7 @@
    "https://www.business-standard.com/economy/news/nri-deposits-attract-126-3-bn-in-net-inflows-during-april-october-fy27-126122401249_1.html",
    "https://www.business-standard.com/economy/news/bank-of-maharashtra-contributes-11-crore-to-cm-s-drought-relief-fund-126122401242_1.html",
    "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html",
-   "https://www.business-standard.com/economy/news/omcs-incur-88-153-cr-loss-on-petrol-diesel-sales-in-april-november-126122401235_1.html",
-   "https://www.business-standard.com/finance/news/money-supply-growth-has-weaker-impact-on-inflation-since-fit-rbi-bulletin-126122401216_1.html"
+   "https://www.business-standard.com/economy/news/omcs-incur-88-153-cr-loss-on-petrol-diesel-sales-in-april-november-126122401235_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054165",
@@ -8153,7 +8153,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 197,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.hollywoodreporterindia.com/feed/": 198,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
