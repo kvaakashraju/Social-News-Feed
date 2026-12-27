@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798397362",
    "https://www.aljazeera.com/?t=1798399540",
    "https://www.aljazeera.com/?t=1798392056",
    "https://www.aljazeera.com/?t=1798396535",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798049421",
    "https://www.aljazeera.com/?t=1798024425",
    "https://www.aljazeera.com/?t=1798040121",
-   "https://www.aljazeera.com/?t=1798040069",
-   "https://www.aljazeera.com/?t=1798043743"
+   "https://www.aljazeera.com/?t=1798040069"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cm700qxlwqylo#2",
@@ -1034,6 +1034,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
    "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
    "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
    "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
@@ -1332,8 +1333,7 @@
    "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
    "https://www.theguardian.com/environment/2026/dec/22/natural-england-abolished-200-nature-reserves",
    "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-   "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-   "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb"
+   "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
@@ -1783,6 +1783,8 @@
    "7f80d2ca-faec-11f1-8ad0-39ecd55f96ae"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71862303",
+   "article-71862987",
    "article-71862922",
    "article-71862924",
    "article-71861899",
@@ -2080,9 +2082,7 @@
    "article-71858713",
    "article-71859171",
    "article-71858750",
-   "article-71858981",
-   "article-71858947",
-   "article-71858779"
+   "article-71858981"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand",
@@ -8182,6 +8182,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 213
+  "https://www.hollywoodreporterindia.com/feed/": 214
  }
 }
