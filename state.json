@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798394407",
    "https://www.aljazeera.com/?t=1798386789",
    "https://www.aljazeera.com/?t=1798385427",
    "https://www.aljazeera.com/?t=1798381971",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798024572",
    "https://www.aljazeera.com/?t=1798035080",
    "https://www.aljazeera.com/?t=1798031630",
-   "https://www.aljazeera.com/?t=1797854374",
-   "https://www.aljazeera.com/?t=1798037341"
+   "https://www.aljazeera.com/?t=1797854374"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo#2",
@@ -1034,6 +1034,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
    "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
    "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
    "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
@@ -1332,8 +1333,7 @@
    "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
    "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
    "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
-   "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
-   "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns"
+   "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
@@ -2084,6 +2084,21 @@
    "article-71859104"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/vodafone-uk-hit-by-cyberattack-but-says-limited-customer-data-was-accessed-12519069#publisher=newsstand",
+   "https://www.ndtv.com/india-news/conrad-sangma-orders-strict-action-in-jaintia-hills-mine-blast-case-12519057#publisher=newsstand",
+   "https://www.ndtv.com/india-news/15-tourists-rescued-from-snowbound-guldanda-in-daring-police-operation-12519060#publisher=newsstand",
+   "https://www.ndtv.com/india-news/j-ks-only-floating-post-office-submerges-in-dal-lake-tourists-rescued-to-safer-places-in-srinagar-12518060#publisher=newsstand",
+   "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
+   "https://www.ndtv.com/india-news/action-not-mere-imagination-gets-work-done-rss-chief-mohan-bhagwat-12518896#publisher=newsstand",
+   "https://www.ndtv.com/world-news/iran-plans-13-budget-increase-for-military-expansion-despite-economic-strains-12519032#publisher=newsstand",
+   "https://www.ndtv.com/india-news/protests-across-bengal-over-truck-drivers-death-in-encounter-12518979#publisher=newsstand",
+   "https://www.ndtv.com/india-news/karnataka-cm-shivakumar-finalises-congress-alliance-with-goa-forward-party-revolutionary-goans-party-12518830#publisher=newsstand",
+   "https://www.ndtv.com/india-news/2-dead-63-rescued-in-ladakh-avalanches-heavy-snow-slows-rescue-ops-12518958#publisher=newsstand",
+   "https://www.ndtv.com/world-news/police-officer-shot-dead-in-bangladesh-ahead-of-hasina-s-planned-return-12518479#publisher=newsstand",
+   "https://www.ndtv.com/india-news/pookie-for-heroin-delulu-for-lsd-liquid-story-for-hashish-oil-mumbai-cops-learn-gen-z-slang-used-as-code-for-drugs-12518892#publisher=newsstand",
+   "https://www.ndtv.com/india-news/flydubai-hero-captain-smit-machhar-honoured-by-gujarat-awarded-rs-25-lakh-12518795#publisher=newsstand",
+   "https://www.ndtv.com/world-news/sheikh-hasina-will-march-towards-india-bangladesh-border-on-monday-awami-league-to-ndtv-12518891#publisher=newsstand",
+   "https://www.ndtv.com/india-news/couple-swapping-party-busted-in-keralam-four-arrested-12516847#publisher=newsstand",
    "https://www.ndtv.com/india-news/jailed-mp-amritpal-singh-to-enter-parliament-on-monday-nearly-2-5-years-after-election-12518577#publisher=newsstand",
    "https://www.ndtv.com/india-news/video-roads-shut-flights-cancelled-but-a-kashmiri-wedding-goes-on-in-snow-12518866#publisher=newsstand",
    "https://www.ndtv.com/world-news/over-50-chinese-payment-companies-targeted-by-ai-driven-cyber-attacks-12518848#publisher=newsstand",
@@ -2368,22 +2383,7 @@
    "https://www.ndtv.com/india-news/explained-15-demands-of-chhattisgarhs-sarv-adivasi-samaj-12508674#publisher=newsstand",
    "https://www.ndtv.com/india-news/reporters-diary-will-beg-but-wont-go-back-workers-at-bengal-mine-tragedy-site-12508521#publisher=newsstand",
    "https://www.ndtv.com/business-news/indias-first-telecom-manufacturing-zone-in-gwalior-to-create-18-000-jobs-12508512#publisher=newsstand",
-   "https://www.ndtv.com/india-news/grateful-for-the-support-i-got-flydubai-hero-captain-smit-machchhar-to-ndtv-12508272#publisher=newsstand",
-   "https://www.ndtv.com/india-news/pm-narendra-modi-speaks-to-nepal-pm-balendra-shah-reviews-progress-on-key-agreements-12508379#publisher=newsstand",
-   "https://www.ndtv.com/india-news/mns-workers-attack-mumbai-bjp-chief-ameet-satams-office-amid-row-over-rss-chief-mohan-bhagwats-remarks-12507838#publisher=newsstand",
-   "https://www.ndtv.com/business-news/8th-pay-commission-could-push-housing-demand-up-20-heres-how-12508169#publisher=newsstand",
-   "https://www.ndtv.com/india-news/5-1-magnitude-earthquake-hits-northeast-third-in-4-days-12507363#publisher=newsstand",
-   "https://www.ndtv.com/opinion/how-the-ramayana-became-part-of-the-muslim-world-12508126#publisher=newsstand",
-   "https://www.ndtv.com/world-news/spacex-employee-made-to-work-80-hours-a-week-denied-medical-leave-he-dies-12508111#publisher=newsstand",
-   "https://www.ndtv.com/world-news/open-ai-full-report-on-ai-agents-wedding-i-am-jealous-i-love-you-too-kiss-me-12508057#publisher=newsstand",
-   "https://www.ndtv.com/business-news/food-inflation-from-onions-to-pulses-your-kitchen-budget-to-face-a-fresh-shock-in-2027-12508053#publisher=newsstand",
-   "https://www.ndtv.com/world-news/10-killed-in-bomb-blast-during-funeral-in-pakistan-qambar-khel-khyber-pakhtunkhwa-12507594#publisher=newsstand",
-   "https://www.ndtv.com/world-news/singapore-to-charge-megaspeed-with-criminal-proceeds-amid-nvidia-chips-diversion-probe-12507806#publisher=newsstand",
-   "https://www.ndtv.com/india-news/assam-milk-delivery-driver-dies-after-train-hits-his-van-dragged-for-150-metres-12507770#publisher=newsstand",
-   "https://www.ndtv.com/world-news/if-not-air-then-land-inside-sheikh-hasinas-bangladesh-return-plan-12507758#publisher=newsstand",
-   "https://www.ndtv.com/india-news/murder-accused-prashanta-barman-on-the-run-for-over-1-year-calcutta-high-court-calls-him-mr-india-of-anil-kapoor-film-12507622#publisher=newsstand",
-   "https://www.ndtv.com/india-news/telangana-stares-at-summer-water-power-crisis-el-nino-seeks-rs-30-000-crore-aid-from-centre-12507583#publisher=newsstand",
-   "https://www.ndtv.com/bhopal-news/bhopal-woman-raped-filmed-threatened-offered-rs-5-lakh-to-settle-12507607#publisher=newsstand"
+   "https://www.ndtv.com/india-news/grateful-for-the-support-i-got-flydubai-hero-captain-smit-machchhar-to-ndtv-12508272#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/calcutta-hc-reserves-order-on-plea-seeking-second-autopsy-of-nadia-truck-driver-killed-in-police-firing-101798388478465.html",
@@ -4215,6 +4215,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71862900",
    "article-71862834",
    "article-71862763",
    "article-71862816",
@@ -4513,8 +4514,7 @@
    "article-71841179",
    "article-71841160",
    "article-71841109",
-   "article-71840962",
-   "article-71840990"
+   "article-71840962"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6375,6 +6375,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/japan-has-agreed-to-open-source-tech-in-bullet-train-signalling-vaishnaw-126122700801_1.html",
+   "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
+   "https://www.business-standard.com/politics/2027-polls-pacts-and-power-will-shape-india-s-political-calendar-126122700439_1.html",
    "https://www.business-standard.com/finance/news/banking-on-basics-fintechs-return-to-old-school-payouts-amid-cyber-risks-126122700628_1.html",
    "https://www.business-standard.com/politics/cash-before-ballot-how-women-centric-schemes-are-shaping-assembly-polls-126122700445_1.html",
    "https://www.business-standard.com/book/vienna-s-jews-and-the-slow-unravelling-of-a-once-thriving-community-126122700751_1.html",
@@ -6671,12 +6674,10 @@
    "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
    "https://www.business-standard.com/economy/news/india-s-6-6-trn-trade-gateway-turning-deals-into-domestic-resilience-126122401464_1.html",
    "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html",
-   "https://www.business-standard.com/industry/aviation/11-airlines-shut-operations-in-10-years-civil-aviation-ministry-tells-ls-126122400694_1.html",
-   "https://www.business-standard.com/industry/news/hospital-chains-look-beyond-metros-smaller-cities-may-get-40-of-new-beds-126122401456_1.html",
-   "https://www.business-standard.com/india-news/pending-cases-in-25-high-courts-rise-12-to-6-5-million-in-five-years-126122400783_1.html",
-   "https://www.business-standard.com/economy/news/partners-to-get-more-leeway-on-local-legal-remedies-under-new-bit-framework-126122401444_1.html"
+   "https://www.business-standard.com/industry/aviation/11-airlines-shut-operations-in-10-years-civil-aviation-ministry-tells-ls-126122400694_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054179",
    "https://www.dawn.com/news/2054077",
    "https://www.dawn.com/news/2054168",
    "https://www.dawn.com/news/2054165",
@@ -8164,6 +8165,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 206
+  "https://www.hollywoodreporterindia.com/feed/": 207
  }
 }
