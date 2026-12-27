@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1797593106",
+   "https://www.aljazeera.com/?t=1798370861",
    "https://www.aljazeera.com/?t=1798369209",
    "https://www.aljazeera.com/?t=1798365677",
    "https://www.aljazeera.com/?t=1798369878",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1798019561",
    "https://www.aljazeera.com/?t=1798020399",
    "https://www.aljazeera.com/?t=1798012662",
-   "https://www.aljazeera.com/?t=1798013226",
-   "https://www.aljazeera.com/?t=1798009786",
-   "https://www.aljazeera.com/?t=1798015816"
+   "https://www.aljazeera.com/?t=1798013226"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#0",
+   "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo#1",
    "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#0",
    "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo#1",
    "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo#3",
    "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo#0",
    "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o#1",
-   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo#0",
-   "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o#0",
-   "https://www.bbc.co.uk/news/articles/ckj0552m0816o#1"
+   "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
@@ -1032,6 +1032,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
    "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
    "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
    "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
@@ -1330,8 +1331,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
    "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
    "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
-   "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
-   "https://www.theguardian.com/us-news/2026/dec/21/clavicular-pleads-not-guilty-charges"
+   "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
@@ -1779,6 +1779,8 @@
    "67fed63e-fab4-11f1-b8ee-678a3243b87f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71861789",
+   "article-71861666",
    "article-71861530",
    "article-71861688",
    "article-71861733",
@@ -2076,9 +2078,7 @@
    "article-71856544",
    "article-71856671",
    "article-71856237",
-   "article-71856526",
-   "article-71856945",
-   "article-71857215"
+   "article-71856526"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/telangana-news/telangana-congress-leader-grandmother-named-in-tribal-youth-death-case-12517885#publisher=newsstand",
@@ -2685,6 +2685,11 @@
    "https://www.hindustantimes.com/india-news/ayush-sector-supports-17-6-lakh-livelihoods-womem-accpunt-for-43-pc-jadhav-101798051891828.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/sydney-sixers-fielder-suffers-facial-fracture-after-collision-with-teammate-in-big-bash-set-to-undergo-surgery/articleshow/137080786.cms",
+   "https://timesofindia.indiatimes.com/india/will-view-everyone-with-equal-eye-mohammed-shami-says-amroha-youth-development-will-be-his-priority/articleshow/137081303.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/as-sergey-brin-returned-to-google-after-the-companys-code-red-in-2022-a-phrase-he-reportedly-used-to-use-is-let-a-thousand-flowers-grow-and-i-will-make-/articleshow/137078931.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/one-of-the-biggest-florida-healthcare-systems-hacked-by-same-ai-tool-that-targeted-51-us-government-websites-and-fbi-warned-about-read-orlando-healths-notice-and-updates/articleshow/137078863.cms",
+   "https://timesofindia.indiatimes.com/india/start-from-your-place-and-march-for-benapole-hasina-urges-supporters-to-mobilise-ahead-of-bangladesh-return/articleshow/137080846.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/a-slap-over-delay-in-handing-over-towel-karnataka-minister-under-fire-after-purported-video-surfaces/articleshow/137080068.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/a-rohtak-farmer-sowed-hd-2967-wheat-seeds-across-7-acres-but-found-mixed-varieties-growing-consumer-commission-orders-manufacturer-to-pay-rs-21000-for-crop-loss-plus-9-interest-and-rs-10000-in-additional-compensation-and-legal-costs/articleshow/137078247.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/9-women-killed-in-stampede-at-cameroon-stadium-ahead-of-french-rapper-tiakolas-concert-top-developments/articleshow/137080885.cms",
@@ -2979,12 +2984,7 @@
    "https://timesofindia.indiatimes.com/india/the-dictionary-of-2026-from-slopaganda-to-mogging-the-words-that-defined-our-year/articleshow/137042521.cms",
    "https://timesofindia.indiatimes.com/india/want-to-win-votes-in-up-raj-thackeray-claims-delhi-planning-to-trigger-mns-north-indian-clashes/articleshow/137053426.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/watch-kim-jong-uns-daughter-skis-at-new-resort-near-china-border/articleshow/137053020.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/faustino-oro-controversy-explained-how-messi-of-chess-award-snub-sparked-storm-in-argentina/articleshow/137052890.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/articleshow/137053416.cms",
-   "https://timesofindia.indiatimes.com/city/chandigarh/a-punjab-cardiac-surgeon-invests-rs-90-57-lakh-in-750-sq-ft-commercial-unit-at-sushma-pristine-project-in-zirakpur-gets-neither-promised-monthly-returns-of-rs-70650-nor-possession-consumer-commission-orders-developer-and-six-others-to-refund-entire-amount-with-12-annual-interest/articleshow/137053155.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/ai-decisions-vs-human-authority-economic-survey-2026-27-to-focus-on-safety-and-oversight-says-cea/articleshow/137053156.cms",
-   "https://timesofindia.indiatimes.com/world/europe/nato-to-boost-eastern-defences-after-finland-shoots-down-suspected-russian-missile/articleshow/137053043.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-man-paid-eternal-transcripts-rs-87800-to-retrieve-lost-academic-certificates-but-waited-nearly-two-years-for-his-class-10-marks-memo-consumer-commission-orders-firm-to-pay-rs-20000-compensation-and-rs-10000-costs-besides-a-conditional-rs-50000-refund/articleshow/137052492.cms"
+   "https://timesofindia.indiatimes.com/sports/chess/faustino-oro-controversy-explained-how-messi-of-chess-award-snub-sparked-storm-in-argentina/articleshow/137052890.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/cyber-scare-at-saraswat-bank-mumbai-based-lender-suspends-mobile-internet-banking-and-website/articleshow/137081014.cms",
@@ -4212,6 +4212,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71861824",
+   "article-71861777",
    "article-71861786",
    "article-71861664",
    "article-71861559",
@@ -4509,9 +4511,7 @@
    "article-71840138",
    "article-71840125",
    "article-71840107",
-   "article-71840010",
-   "article-71839985",
-   "article-71840016"
+   "article-71840010"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6372,6 +6372,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/indian-it-firms-set-for-muted-q3-growth-amid-weak-discretionary-spending-126122700465_1.html",
+   "https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html",
+   "https://www.business-standard.com/world-news/trade-at-petrapole-border-closed-as-agents-refuse-goods-amid-hasina-return-126122700307_1.html",
    "https://www.business-standard.com/industry/news/india-s-healthcare-paradox-strong-vital-signs-weak-affordability-pulse-126122700454_1.html",
    "https://www.business-standard.com/world-news/convict-must-be-arrested-bangladesh-on-alert-ahead-of-hasina-s-return-126122700373_1.html",
    "https://www.business-standard.com/world-news/four-killed-as-simrik-air-helicopter-crashes-in-nepal-s-dolakha-district-126122700271_1.html",
@@ -6668,10 +6671,7 @@
    "https://www.business-standard.com/markets/news/l-t-finance-turns-to-ai-led-platforms-to-improve-efficiency-and-growth-126122401189_1.html",
    "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
    "https://www.business-standard.com/companies/news/from-japani-balm-to-pickleball-what-india-shopped-for-on-flipkart-in-2026-126122401162_1.html",
-   "https://www.business-standard.com/finance/news/lok-sabha-passes-3-gst-bills-to-remove-arrest-powers-raise-prosecution-bar-126122401150_1.html",
-   "https://www.business-standard.com/economy/news/india-s-urban-poverty-declines-from-39-7-in-2011-to-8-6-in-2023-govt-126122400976_1.html",
-   "https://www.business-standard.com/india-news/delhi-police-steps-up-security-across-capital-ahead-of-christmas-new-year-126122401026_1.html",
-   "https://www.business-standard.com/india-news/maharashtra-j-khand-haryana-lag-centre-s-hpv-vaccination-targets-126122400887_1.html"
+   "https://www.business-standard.com/finance/news/lok-sabha-passes-3-gst-bills-to-remove-arrest-powers-raise-prosecution-bar-126122401150_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054143",
@@ -6960,6 +6960,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-rti-activist-shot-dead-by-3-assailants-while-returning-from-gym-in-dwarka-police-link-construction-dispute-angle/articleshow/137081366.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-road-rage-murder-cctv-shows-3-vehicles-chasing-car-at-high-speed-scorpio-crashing-into-wall/articleshow/137077845.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhis-dnd-flyover-noida-major-to-get-barrier-free-toll-collection-next-week-as-mcd-expands-mlff-system-to-11-locations-civic-body-reports-60-drop-in-unpaid-toll-notices-within-11-days/articleshow/137076763.cms",
    "https://timesofindia.indiatimes.com/city/delhi/five-ways-to-die-in-delhi/articleshow/137075137.cms",
@@ -7177,6 +7178,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhis-air-quality-worsens-marginally-remains-in-very-poor-category-101798373225759.html",
    "https://www.hindustantimes.com/cities/delhi-news/rti-activist-shot-dead-in-delhi-s-dwarka-police-start-investigation-101798367311997.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-imposes-rs-25-000-cost-on-dopt-for-frivolous-case-against-disabled-upsc-qualifier-101798366131131.html",
    "https://www.hindustantimes.com/cities/delhi-news/ngt-issues-notice-to-mcd-on-plea-alleging-unauthorised-religious-structure-in-park-101798354418770.html",
@@ -7354,6 +7356,8 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/sports/freak-bbl-collision-leaves-jafer-chohan-with-facial-fracture-spinner-to-undergo-surgery-101798367721443.html",
+   "https://www.hindustantimes.com/cricket/uday-saharan-smashes-most-sixes-in-a-vijay-hazare-trophy-innings-karnatakas-nikin-jose-slams-five-tons-in-six-matches-101798367953198.html",
    "https://www.hindustantimes.com/cricket/five-staggering-indian-cricket-statistics-from-2026-101798289257108.html",
    "https://www.hindustantimes.com/cricket/dushmantha-chameera-and-binura-fernando-ruled-out-of-third-t20i-against-india-sri-lankas-injury-woes-continue-101798361575127.html",
    "https://www.hindustantimes.com/cricket/new-zealand-109-3-with-third-test-against-australia-on-knife-edge-101798357910326.html",
@@ -7967,6 +7971,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28663",
    "https://varietyindia.com/?p=28655",
    "https://varietyindia.com/?p=28643",
    "https://varietyindia.com/?p=28650",
@@ -8129,7 +8134,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 180,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
+  "https://www.hollywoodreporterindia.com/feed/": 181
  }
 }
