@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798358125",
    "https://www.aljazeera.com/?t=1798357963",
    "https://www.aljazeera.com/?t=1798353408",
    "https://www.aljazeera.com/?t=1798356345",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797968899",
    "https://www.aljazeera.com/?t=1798011558",
    "https://www.aljazeera.com/?t=1798011733",
-   "https://www.aljazeera.com/?t=1797929164",
-   "https://www.aljazeera.com/?t=1798003967"
+   "https://www.aljazeera.com/?t=1797929164"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#0",
@@ -1779,6 +1779,10 @@
    "f08bd8c6-fab4-11f1-8e00-39982b3be138"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71861659",
+   "article-71861511",
+   "article-71861633",
+   "article-71861663",
    "article-71861667",
    "article-71857110",
    "article-71861665",
@@ -2074,11 +2078,7 @@
    "article-71857215",
    "article-71857188",
    "article-71856819",
-   "article-71857121",
-   "article-71856673",
-   "article-71857401",
-   "article-71856717",
-   "article-71857362"
+   "article-71857121"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/no-power-in-jammu-kashmir-sonamarg-hotel-tourist-charges-phone-in-car-snow-buries-him-12517652#publisher=newsstand",
@@ -2383,6 +2383,7 @@
    "https://www.ndtv.com/world-news/thank-you-for-buying-trump-to-air-india-on-boeing-aircraft-deployment-12506799#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/woman-strangles-10-year-old-stepson-in-ghaziabad-after-he-complained-to-father-police-101798364499510.html",
    "https://www.hindustantimes.com/india-news/had-virat-kohli-informed-us-adequate-security-would-have-been-provided-karnataka-cm-dk-shivakumar-on-privacy-appeal-101798361385765.html",
    "https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html",
    "https://www.hindustantimes.com/india-news/mumbai-based-saraswat-bank-temporarily-suspends-banking-services-after-cyber-incident-101798361927568.html",
@@ -2681,10 +2682,12 @@
    "https://www.hindustantimes.com/india-news/unprecedented-rush-keralam-cm-defends-sabarimala-arrangements-suggests-tirupati-like-entry-system-101798029646676.html",
    "https://www.hindustantimes.com/india-news/people-are-shivering-in-delhi-sp-mp-iqra-hasan-responds-to-nishikant-dubey-symbols-of-slavery-remark-101798037060407.html",
    "https://www.hindustantimes.com/india-news/india-condemns-pakistan-airstrikes-on-afghanistan-persistent-series-of-heinous-acts-of-aggression-101798039584365.html",
-   "https://www.hindustantimes.com/india-news/rajbir-ghuman-cm-s-osd-who-made-it-to-aap-s-punjab-list-was-under-ed-scanner-weeks-ago-101798031983226.html",
-   "https://www.hindustantimes.com/india-news/pm-modi-meets-pilot-smit-machchar-for-first-time-since-flydubai-incident-says-his-courage-knows-no-altitude-101798038938929.html"
+   "https://www.hindustantimes.com/india-news/rajbir-ghuman-cm-s-osd-who-made-it-to-aap-s-punjab-list-was-under-ed-scanner-weeks-ago-101798031983226.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/indian-researcher-uncovers-apollo-8-photos-of-secret-chinese-nuke-test/articleshow/137079652.cms",
+   "https://timesofindia.indiatimes.com/world/pakistan/pakistan-farmers-give-government-20-days-to-address-demands-warn-of-nationwide-protests/articleshow/137079430.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/indian-man-from-punjab-dies-at-australia-beach-friends-seek-help-to-repatriate-his-body/articleshow/137079543.cms",
    "https://timesofindia.indiatimes.com/india/had-he-informed-us-we-would-have-provided-security-dk-shivakumar-after-fans-mob-virat-kohlis-car-during-family-trip/articleshow/137078590.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/biker-sexually-harasses-woman-on-street-in-bengaluru-cctv-captures-act/articleshow/137065018.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/years-after-elon-musk-and-larry-page-stopped-being-good-friends-tesla-ceo-remembers-page-calling-him-speciesist-for-being-/articleshow/137078271.cms",
@@ -2981,10 +2984,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/meet-duggu-don-the-racing-bull-a-burhanpur-farmer-bought-for-rs-15000-and-raised-on-a-diet-including-almonds-cashews-and-ghee-three-years-later-a-farmer-in-harda-paid-rs-15-51-lakh-for-the-animal/articleshow/137036792.cms",
    "https://timesofindia.indiatimes.com/city/hyderabad/a-hyderabad-man-hires-urban-company-painter-for-rs-26000-claims-workers-damaged-refrigerator-and-washing-machine-and-left-work-unfinished-consumer-commission-orders-platform-and-professional-to-jointly-refund-entire-amount-with-12-interest-and-pay-rs-10000-compensation/articleshow/137051931.cms",
    "https://timesofindia.indiatimes.com/sports/chess/after-beating-gukesh-for-world-chess-title-javokhir-sindarov-and-family-receive-top-state-honours-in-uzbekistan/articleshow/137051497.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-california-homeowner-says-replacing-his-roof-was-supposed-to-resolve-his-insurers-concerns-but-after-spending-37000-he-lost-coverage-in-2023-judges-say-the-alleged-assurance-did-not-promise-future-renewals/articleshow/137014832.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/his-father-ran-a-bicycle-repair-shop-and-money-was-always-tight-today-youtuber-manoj-dey-from-jharkhand-reportedly-owns-a-2-crore-land-rover-defender-and-more/articleshow/137040343.cms",
-   "https://timesofindia.indiatimes.com/world/us/us-warship-spotted-off-cuba-aerial-tanker-movements-detected-report/articleshow/137051511.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/8-wickets-maharashtras-shraddha-pokharkar-scripts-cricket-history-with-record-breaking-spell/articleshow/137051200.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-california-homeowner-says-replacing-his-roof-was-supposed-to-resolve-his-insurers-concerns-but-after-spending-37000-he-lost-coverage-in-2023-judges-say-the-alleged-assurance-did-not-promise-future-renewals/articleshow/137014832.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/policy/budget-2027-cii-seeks-time-bound-disposal-of-tax-appeals-two-tds-rates-rule-based-refunds-in-fy28-budget/articleshow/137076251.cms",
@@ -3608,6 +3608,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568522.html",
    "https://www.cricinfo.com/ci/content/story/1568518.html",
    "https://www.cricinfo.com/ci/content/story/1568512.html",
    "https://www.cricinfo.com/ci/content/story/1568431.html",
@@ -3906,8 +3907,7 @@
    "https://www.cricinfo.com/ci/content/story/1565887.html",
    "https://www.cricinfo.com/ci/content/story/1565881.html",
    "https://www.cricinfo.com/ci/content/story/1565877.html",
-   "https://www.cricinfo.com/ci/content/story/1565875.html",
-   "https://www.cricinfo.com/ci/content/story/1565790.html"
+   "https://www.cricinfo.com/ci/content/story/1565875.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -6372,6 +6372,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/politics/lok-sabha-to-take-up-discussion-on-tribal-rights-development-on-monday-126122700372_1.html",
+   "https://www.business-standard.com/world-news/china-to-japan-hackers-widen-cyberattacks-across-asia-over-holiday-weekend-126122700375_1.html",
    "https://www.business-standard.com/health/reduced-water-intake-may-raise-risk-of-kidney-stone-warn-doctors-126122700361_1.html",
    "https://www.business-standard.com/budget/news/budget-news-cii-budget-2027-28-proposals-tds-rates-tax-refunds-appeals-126122700343_1.html",
    "https://www.business-standard.com/finance/news/volatile-ride-ahead-but-rupee-set-to-navigate-with-more-resilience-in-2027-126122700304_1.html",
@@ -6669,9 +6671,7 @@
    "https://www.business-standard.com/india-news/maharashtra-j-khand-haryana-lag-centre-s-hpv-vaccination-targets-126122400887_1.html",
    "https://www.business-standard.com/industry/banking/sbi-raises-rs-10-000-crore-through-10-year-infra-bonds-at-7-86-coupon-126122401130_1.html",
    "https://www.business-standard.com/industry/news/e-commerce-platforms-must-be-accountable-for-consumer-protection-joshi-126122401126_1.html",
-   "https://www.business-standard.com/companies/news/tvs-family-feud-spills-into-boardroom-as-sundaram-clayton-director-quits-126122401124_1.html",
-   "https://www.business-standard.com/finance/personal-finance/faceless-income-tax-assessment-gone-wrong-know-your-rights-and-remedies-126122401120_1.html",
-   "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html"
+   "https://www.business-standard.com/companies/news/tvs-family-feud-spills-into-boardroom-as-sundaram-clayton-director-quits-126122401124_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054141",
@@ -7521,6 +7521,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-4-live-shah-rukh-khan-starrer-is-set-to-cross-rs-155-crore-net-milestone-today-amid-durga-puja-controversy/articleshow/137079549.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-durga-puja-scene-row-cbfc-chief-shashi-shekhar-vempati-denies-watching-every-film-as-shah-rukh-khan-starrer-faces-post-release-cuts/articleshow/137079185.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/was-vishnu-vishal-and-mamitha-baijus-irandu-vaanam-inspired-by-the-kannada-film-murphy-fans-point-out-key-timeline-detail-in-ram-kumars-film/articleshow/137079100.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-teaser-salman-khan-treats-fans-on-birthday-with-violent-new-avatar-kalyug-hai-dialogue-and-slick-action/articleshow/137078809.cms",
@@ -7819,8 +7820,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dear-santa-i-can-explain-jacqueline-fernandezs-first-post-amid-sukesh-chandrashekhar-documentary-row-hosts-christmas-party-with-disha-patani-sonam-bajwa-and-anusha-dandekar/articleshow/136947542.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/neetu-kapoor-says-she-has-quit-parties-reveals-she-gets-tired-of-answering-questions-about-ranbir-kapoor-alia-bhatt-and-granddaughter-raha/articleshow/136947362.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/samay-raina-reveals-bollywood-actress-in-her-40s-invited-him-home-while-husband-was-shooting-abroad-offered-to-pay-his-annual-rent-during-indias-got-latent-crisis-shares-details-on-koffee-with-karan-9/articleshow/136946560.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-star-vishnu-vishal-recalls-losing-rs-4-5-crore-after-trusting-filmmaker-fans-connect-it-to-arunraja-kamaraj/articleshow/136947116.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sanam-saeed-criticises-dhurandhar-supports-indian-content-ban-in-pakistan-after-that-dont-believe-in-tit-for-tat-but-hamare-hi-logon-ke-baarein-main-ek-agenda-based-kahaani/articleshow/136945493.cms"
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-star-vishnu-vishal-recalls-losing-rs-4-5-crore-after-trusting-filmmaker-fans-connect-it-to-arunraja-kamaraj/articleshow/136947116.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71861601",
@@ -8124,6 +8124,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 173
+  "https://www.hollywoodreporterindia.com/feed/": 174
  }
 }
