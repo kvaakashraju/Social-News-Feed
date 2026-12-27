@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798367195",
    "https://www.aljazeera.com/?t=1798370420",
    "https://www.aljazeera.com/?t=1798369568",
    "https://www.aljazeera.com/?t=1798366804",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798030614",
    "https://www.aljazeera.com/?t=1798028454",
    "https://www.aljazeera.com/?t=1798024775",
-   "https://www.aljazeera.com/?t=1798025618",
-   "https://www.aljazeera.com/?t=1798021571"
+   "https://www.aljazeera.com/?t=1798025618"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o#2",
@@ -1032,6 +1032,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+   "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
    "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
    "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
    "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
@@ -1329,9 +1331,7 @@
    "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
    "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
    "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-   "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
-   "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
-   "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca"
+   "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
@@ -1779,6 +1779,15 @@
    "68b7f11a-facc-11f1-a27e-dd7b994e41c0"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71862099",
+   "article-71861852",
+   "article-71861748",
+   "article-71862144",
+   "article-71861779",
+   "article-71862083",
+   "article-71862060",
+   "article-71861964",
+   "article-71861706",
    "article-71862169",
    "article-71861993",
    "article-71861844",
@@ -2069,18 +2078,11 @@
    "article-71858534",
    "article-71858595",
    "article-71858564",
-   "article-71858573",
-   "article-71858574",
-   "article-71858526",
-   "article-71858535",
-   "article-71856426",
-   "article-71858553",
-   "article-71858434",
-   "article-71856416",
-   "article-71856415",
-   "article-71858456"
+   "article-71858573"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/delhi-3rd-warmest-december-morning-in-15-years-in-this-month-mercury-at-15-2-12518332#publisher=newsstand",
+   "https://www.ndtv.com/india-news/punjab-government-to-challenge-jailed-mp-amritpal-singhs-parole-to-attend-lok-sabha-session-12518346#publisher=newsstand",
    "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197#publisher=newsstand",
    "https://www.ndtv.com/india-news/cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-up-polls-12518084#publisher=newsstand",
    "https://www.ndtv.com/world-news/sheikh-hasina-plans-to-walk-into-bangladesh-via-petrapole-land-border-tells-supporters-on-call-come-to-benapole-12518156#publisher=newsstand",
@@ -2378,9 +2380,7 @@
    "https://www.ndtv.com/world-news/sheikh-hasina-knows-dhakas-homecoming-playbook-she-did-it-in-1981-2007-12507434#publisher=newsstand",
    "https://www.ndtv.com/world-news/11-killed-as-minibus-crashes-in-mexico-chiapas-while-trying-to-avoid-potholes-12506600#publisher=newsstand",
    "https://www.ndtv.com/opinion/threats-warnings-execution-why-does-hasina-still-want-to-return-to-dhaka-12507405#publisher=newsstand",
-   "https://www.ndtv.com/india-news/pm-modi-jabs-rahul-gandhis-gaddar-remark-for-allies-on-delimitation-bills-allies-come-and-go-shouldnt-call-them-traitors-12507268#publisher=newsstand",
-   "https://www.ndtv.com/india-news/pm-narendra-modi-flagged-yuvrajs-obstructionist-ways-at-nda-meeting-sources-on-rahul-gandhi-12507331#publisher=newsstand",
-   "https://www.ndtv.com/business-news/rs-535-crore-in-expenses-rs-45-crore-revenue-sarvam-ais-big-problem-12507263#publisher=newsstand"
+   "https://www.ndtv.com/india-news/pm-modi-jabs-rahul-gandhis-gaddar-remark-for-allies-on-delimitation-bills-allies-come-and-go-shouldnt-call-them-traitors-12507268#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/main-accused-in-odisha-hooch-tragedy-that-killed-40-arrested-in-ranchi-police-101798378097736.html",
@@ -2685,6 +2685,7 @@
    "https://www.hindustantimes.com/india-news/delhi-fog-alert-imd-delhi-igi-airport-issues-advisory-airlines-warn-passengers-flight-ops-indigo-air-india-status-101798073944444.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/govt-plans-aviation-policy-revamp-to-boost-new-airlines-pilot-notice-airport-slot-rules-under-review/articleshow/137083334.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/accenture-ceo-julie-sweet-may-have-just-busted-biggest-ai-myth-as-she-tells-everyone-predicting-death-of-it-services-companies-says-ai-itself-doesnt-get-the-value-it-is-when-companies-actually-/articleshow/136936865.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/18-sixes-196-runs-lsgs-new-ipl-recruit-uday-saharan-creates-vijay-hazare-trophy-history/articleshow/137079620.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/in-first-ever-case-in-china-hackers-use-ai-tools-to-break-into-payment-companies-internal-management-systems-change-codes-and-sent-transfer-orders-to-banks-stealing-hundreds-of-thousands-of-dollars/articleshow/137080858.cms",
@@ -2983,8 +2984,7 @@
    "https://timesofindia.indiatimes.com/world/australia/a-retired-lawyer-began-pulling-weeds-on-a-cleared-headland-near-his-australian-home-over-50-years-ago-and-today-the-4-5-hectare-patch-is-rare-littoral-rainforest-again-with-53-native-species-back-on-their-own/articleshow/137055049.cms",
    "https://timesofindia.indiatimes.com/city/chandigarh/chandigarh-municipal-corporation-results-today-bjp-aap-and-congress-in-contest-across-35-wards/articleshow/137051601.cms",
    "https://timesofindia.indiatimes.com/city/raipur/a-hyundai-creta-buyer-discovers-after-2-5-years-that-his-suvs-chassis-and-engine-numbers-belong-to-another-owner-dealer-ordered-to-correct-rc-or-provide-a-new-vehicle/articleshow/137054223.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/meet-padma-shri-awardee-popatrao-pawar-who-transformed-drought-hit-hiware-bazar-into-indias-crorepati-village-through-water-conservation-sustainable-farming-and-community-participation/articleshow/137055018.cms",
-   "https://timesofindia.indiatimes.com/science/wildlife/orphaned-wallaby-joey-rescued-beside-her-dead-mother-travels-1000-kilometres-for-care-a-chance-encounter-with-a-traveller-helps-bring-her-home/articleshow/137036398.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/meet-padma-shri-awardee-popatrao-pawar-who-transformed-drought-hit-hiware-bazar-into-indias-crorepati-village-through-water-conservation-sustainable-farming-and-community-participation/articleshow/137055018.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/wall-streets-fear-gauge-just-fell-to-its-lowest-since-september-what-the-vix-is-and-why-calm-markets-can-turn-quickly/articleshow/137081678.cms",
@@ -6962,6 +6962,7 @@
    "https://www.dawn.com/news/2052553"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/indigo-crew-gets-surprise-christmas-gifts-from-passenger-at-30000-feet-but-captain-has-a-heartwarming-surprise-waiting-for-him-after-landing-complete-with-handwritten-notes-and-handmade-flowers/articleshow/137083113.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-rti-activist-shot-dead-by-3-assailants-while-returning-from-gym-in-dwarka-police-link-construction-dispute-angle/articleshow/137081366.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-road-rage-murder-cctv-shows-3-vehicles-chasing-car-at-high-speed-scorpio-crashing-into-wall/articleshow/137077845.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhis-dnd-flyover-noida-major-to-get-barrier-free-toll-collection-next-week-as-mcd-expands-mlff-system-to-11-locations-civic-body-reports-60-drop-in-unpaid-toll-notices-within-11-days/articleshow/137076763.cms",
@@ -8141,6 +8142,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 188
+  "https://www.hollywoodreporterindia.com/feed/": 189
  }
 }
