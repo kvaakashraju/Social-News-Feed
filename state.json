@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798370420",
+   "https://www.aljazeera.com/?t=1798369568",
+   "https://www.aljazeera.com/?t=1798366804",
+   "https://www.aljazeera.com/?t=1798343530",
    "https://www.aljazeera.com/?t=1798369354",
    "https://www.aljazeera.com/?t=1798362102",
    "https://www.aljazeera.com/?t=1797593106",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1798028454",
    "https://www.aljazeera.com/?t=1798024775",
    "https://www.aljazeera.com/?t=1798025618",
-   "https://www.aljazeera.com/?t=1798021571",
-   "https://www.aljazeera.com/?t=1798022534",
-   "https://www.aljazeera.com/?t=1798014646",
-   "https://www.aljazeera.com/?t=1798019561",
-   "https://www.aljazeera.com/?t=1798020399"
+   "https://www.aljazeera.com/?t=1798021571"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o#0",
@@ -1032,6 +1032,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
    "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
    "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
    "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
@@ -1330,8 +1331,7 @@
    "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
    "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
    "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca",
-   "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
-   "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away"
+   "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
@@ -1477,6 +1477,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "d24ea82c-01f6-11f2-abf8-2d6a25bbf5ac",
+   "9c073f18-01f6-11f2-ac30-8303dc48916f",
+   "742d755c-01f6-11f2-ae5b-c50dd649f101",
    "25facd6e-01e5-11f2-ab50-694a5ca0cc3e",
    "dd246b7c-01e4-11f2-8953-c5ea6f955301",
    "0ee55550-01e4-11f2-b20b-79a976fb0ec6",
@@ -1773,12 +1776,16 @@
    "68b7f11a-facc-11f1-a27e-dd7b994e41c0",
    "bd0fc936-facc-11f1-af88-8d9aaf83a3a6",
    "21646f36-facd-11f1-8590-c9e95512b324",
-   "ac8e73a4-facd-11f1-a27e-f37c444cc816",
-   "32148194-face-11f1-93bf-e92301d74b06",
-   "583a52f8-facf-11f1-ad19-b7fb91c42b02",
-   "67fed63e-fab4-11f1-b8ee-678a3243b87f"
+   "ac8e73a4-facd-11f1-a27e-f37c444cc816"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71861749",
+   "article-71861960",
+   "article-71861670",
+   "article-71861742",
+   "article-71859805",
+   "article-71861928",
+   "article-71861806",
    "article-71861699",
    "article-71861545",
    "article-71861743",
@@ -2071,14 +2078,7 @@
    "article-71858426",
    "article-71858403",
    "article-71858390",
-   "article-71856896",
-   "article-71858354",
-   "article-71851466",
-   "article-71855874",
-   "article-71858342",
-   "article-71855866",
-   "article-71852683",
-   "article-71853020"
+   "article-71856896"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197#publisher=newsstand",
@@ -2685,6 +2685,8 @@
    "https://www.hindustantimes.com/india-news/director-of-firm-operating-asansol-coal-mine-arrested-west-bengal-cmo-says-all-10-accused-in-chinakuri-blast-case-held-101798075039810.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/snowfall-cripples-himachal-163-roads-shut-and-power-supply-disrupted-across-districts/articleshow/137082487.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/indias-economy-grows-nearly-8-despite-global-challenges-pm-modi-highlights-2026-milestones/articleshow/137082612.cms",
    "https://timesofindia.indiatimes.com/india/earthquake-of-magnitude-4-3-strikes-himachal-pradeshs-chamba-at-7-km-depth/articleshow/137082571.cms",
    "https://timesofindia.indiatimes.com/india/nobody-can-erase-anyone-as-long-as-ambedkars-constitution-remains-owaisi/articleshow/137082471.cms",
    "https://timesofindia.indiatimes.com/business/india-business/gold-silver-prices-likely-to-remain-volatile-this-week-amid-thin-holiday-trading/articleshow/137082222.cms",
@@ -2982,9 +2984,7 @@
    "https://timesofindia.indiatimes.com/defence/international/china-makes-its-own-aerial-tankers-so-why-is-it-still-buying-russian-ones/articleshow/137054968.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/apne-ghar-ki-murgi-daal-barabar-ex-pakistan-cricketers-blunt-take-on-babar-azams-psl-treatment/articleshow/137054583.cms",
    "https://timesofindia.indiatimes.com/science/wildlife/brisbane-reserve-without-a-koala-for-over-20-years-now-has-more-than-25-and-rescued-animals-and-their-baby-joeys-are-driving-the-remarkable-comeback/articleshow/137036214.cms",
-   "https://timesofindia.indiatimes.com/city/coimbatore/mothers-phone-call-murder-confession-and-a-lake-search-boyfriend-reveals-where-he-dumped-coimbatore-techies-head/articleshow/137054058.cms",
-   "https://timesofindia.indiatimes.com/india/coal-mafia-over-workers-lives-rahul-slams-bjp-over-meghalaya-mine-blast-demands-arrests-of-mine-owners/articleshow/137054514.cms",
-   "https://timesofindia.indiatimes.com/world/australia/a-64-year-old-australian-farmer-who-admits-he-is-not-a-strong-swimmer-has-become-the-first-person-to-swim-the-full-1650-km-of-the-darling-river-after-111-days-in-the-water-raising-a240000-for-two-sick-friends/articleshow/136994803.cms"
+   "https://timesofindia.indiatimes.com/city/coimbatore/mothers-phone-call-murder-confession-and-a-lake-search-boyfriend-reveals-where-he-dumped-coimbatore-techies-head/articleshow/137054058.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/the-us-government-is-selling-139-billion-of-debt-monday-why-treasury-auctions-you-have-never-heard-of-can-affect-your-loan-and-savings-rates/articleshow/137081236.cms",
@@ -6372,6 +6372,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/cameroon-stampede-several-killed-ahead-of-french-rapper-tiakola-s-concert-126122700540_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/amca-deal-puts-private-industry-in-cockpit-focus-on-aircraft-ecosystem-126122700503_1.html",
    "https://www.business-standard.com/companies/news/indian-it-firms-set-for-muted-q3-growth-amid-weak-discretionary-spending-126122700465_1.html",
    "https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html",
@@ -6670,8 +6671,7 @@
    "https://www.business-standard.com/industry/news/coal-stocks-at-power-plants-rise-49-to-26-mt-within-two-months-126122401195_1.html",
    "https://www.business-standard.com/content/specials/crypto-safety-in-india-7-things-every-investor-should-check-before-trading-in-2027-126122400791_1.html",
    "https://www.business-standard.com/markets/news/l-t-finance-turns-to-ai-led-platforms-to-improve-efficiency-and-growth-126122401189_1.html",
-   "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
-   "https://www.business-standard.com/companies/news/from-japani-balm-to-pickleball-what-india-shopped-for-on-flipkart-in-2026-126122401162_1.html"
+   "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054154",
@@ -8140,7 +8140,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 185,
-  "https://www.france24.com/en/rss": 1
+  "https://www.hollywoodreporterindia.com/feed/": 186
  }
 }
