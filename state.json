@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798297499",
    "https://www.aljazeera.com/?t=1798332985",
    "https://www.aljazeera.com/?t=1798335337",
    "https://www.aljazeera.com/?t=1798330264",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1797990407",
    "https://www.aljazeera.com/?t=1797987516",
    "https://www.aljazeera.com/?t=1797980685",
-   "https://www.aljazeera.com/?t=1797986516",
-   "https://www.aljazeera.com/?t=1797949213"
+   "https://www.aljazeera.com/?t=1797986516"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo#3",
@@ -1776,6 +1776,8 @@
    "5b66575a-fa67-11f1-9292-f360d708e32d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71861234",
+   "article-71857425",
    "article-71857432",
    "article-71857426",
    "article-71857400",
@@ -2073,9 +2075,7 @@
    "article-71856292",
    "article-71853949",
    "article-71856881",
-   "article-71856363",
-   "article-71856612",
-   "article-71856296"
+   "article-71856363"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-12516314#publisher=newsstand",
@@ -2380,6 +2380,8 @@
    "https://www.ndtv.com/india-news/rights-panel-seeks-report-on-asansol-mine-blast-from-bengal-coal-ministry-12506117#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/9-pilgrims-including-2-children-killed-in-suv-crash-on-bengaluru-mysuru-highway-101798337931074.html",
+   "https://www.hindustantimes.com/india-news/coimbatore-murder-case-victim-s-head-recovered-from-valankulam-lake-after-10-hour-search-101798312563752.html",
    "https://www.hindustantimes.com/india-news/droupadi-murmu-annapurna-devi-who-died-while-saving-lives-who-scaled-mt-elbrus-among-awarded-top-kids-honour-101798335096753.html",
    "https://www.hindustantimes.com/india-news/bodies-taken-to-assam-after-meghalaya-coal-mine-blast-ndrf-national-disaster-response-force-search-operations-101798334568311.html",
    "https://www.hindustantimes.com/india-news/prompts-visible-dates-mismatch-hc-fines-lawyer-10-000-for-plea-generated-by-ai-101798334157252.html",
@@ -2677,11 +2679,10 @@
    "https://www.hindustantimes.com/india-news/ktrs-wife-moves-hc-against-naming-her-accused-in-oocyte-racket-101798027131578.html",
    "https://www.hindustantimes.com/india-news/india-morocco-explore-avenues-to-enhance-military-defence-ties-101798026247669.html",
    "https://www.hindustantimes.com/india-news/supreme-court-gives-up-village-head-2-more-weeks-to-surrender-in-murder-case-101798026110530.html",
-   "https://www.hindustantimes.com/india-news/rahul-gandhi-calls-chinakuri-mine-disaster-result-of-criminal-negligence-101798026110386.html",
-   "https://www.hindustantimes.com/india-news/blast-wave-of-heated-coal-particles-more-blasts-chinakuri-mine-survivor-recalls-ordeal-bengal-asansol-rescue-operation-101798025239817.html",
-   "https://www.hindustantimes.com/india-news/swiggy-zomato-looting-small-restaurants-customers-raghav-chadha-urges-transparency-in-food-delivery-platforms-101798024493089.html"
+   "https://www.hindustantimes.com/india-news/rahul-gandhi-calls-chinakuri-mine-disaster-result-of-criminal-negligence-101798026110386.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/south-asia/anarchy-will-be-dealt-with-firmly-bangladesh-home-minister-warns-ahead-of-hasinas-return/articleshow/137073633.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/at-least-9-killed-as-innova-crashes-into-divider-on-bengaluru-mysuru-expressway/articleshow/137073687.cms",
    "https://timesofindia.indiatimes.com/defence/news/armed-forces-tribunal-denies-bail-to-iaf-officer-convicted-for-disobeying-orders-during-op-sindoor/articleshow/137060804.cms",
    "https://timesofindia.indiatimes.com/city/chandigarh/cbi-searches-13-locations-in-case-involving-cms-osd/articleshow/137070380.cms",
@@ -2980,10 +2981,11 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/india-likely-to-tour-bangladesh-bcb-president-hints-at-big-surprises-in-new-ftp/articleshow/137040000.cms",
    "https://timesofindia.indiatimes.com/city/bhubaneswar/a-rs-17-58-platform-fee-costs-swiggy-over-rs-1-3-lakh-as-odisha-consumer-commission-orders-rs-1-lakh-punitive-damages-rs-20000-compensation-and-rs-10000-legal-costs-over-inadequate-disclosure-of-mandatory-charges/articleshow/137041723.cms",
    "https://timesofindia.indiatimes.com/world/us/a-south-carolina-family-spent-10-years-wondering-who-bought-their-seven-year-old-a-christmas-gift-and-left-a-poem-about-his-late-son-social-media-helped-find-him-and-they-returned-with-a-poem-of-their-own/articleshow/137008849.cms",
-   "https://timesofindia.indiatimes.com/city/shillong/after-west-bengal-several-feared-trapped-after-explosion-at-illegal-rat-hole-coal-mine-in-meghalaya/articleshow/137040922.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-california-man-walking-his-dog-watched-a-sea-turtle-crawl-ashore-and-lay-eggs-the-first-confirmed-nest-in-san-diego-county-a-king-tide-has-already-washed-away-some-of-the-sand-but-officials-wont-move-it/articleshow/137026909.cms"
+   "https://timesofindia.indiatimes.com/city/shillong/after-west-bengal-several-feared-trapped-after-explosion-at-illegal-rat-hole-coal-mine-in-meghalaya/articleshow/137040922.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/cons-products/food/rice-on-the-top-indias-chefs-are-rewriting-the-story-of-rice-one-indigenous-grain-at-a-time/articleshow/137073389.cms",
+   "https://economictimes.indiatimes.com/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond/articleshow/137073717.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/israel-protests-thousands-take-to-streets-in-tel-aviv-against-government-pm-eisenkot-warns-of-dangerous-incitement/articleshow/137073632.cms",
    "https://economictimes.indiatimes.com/world/business/nvidia-director-sold-1-39-billion-in-stock-before-shares-plunged-40-how-did-mark-stevens-get-the-timing-right/articleshow/137062583.cms",
    "https://economictimes.indiatimes.com/news/india/fresh-avalanche-strikes-gurez-in-j-ks-bandipora-several-feared-trapped-rescue-ops-underway/articleshow/137066016.cms",
@@ -3281,9 +3283,7 @@
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/no-more-one-click-payouts-banks-tighten-rules-for-business-payments-amid-cyber-scares/articleshow/136994268.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/nj-state-of-emergency-new-jersey-declares-emergency-ahead-of-christmas-storm-heavy-rain-strong-winds-and-flooding-expected/articleshow/136993957.cms",
    "https://economictimes.indiatimes.com/news/india/nsa-ajit-doval-says-shift-from-humanity-to-materialism-fuels-global-turmoil/articleshow/136993670.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/oracle-layoffs-soon-larry-ellisons-263-billion-ai-bet-sparks-fears-of-41000-more-job-cuts-as-employees-face-100-hour-workweeks-and-sleepless-nights/articleshow/136992328.cms",
-   "https://economictimes.indiatimes.com/industry/auto/auto-news/auto-industry-faces-skilled-labour-shortage-amid-growth/articleshow/136994028.cms",
-   "https://economictimes.indiatimes.com/world/money/irs-tax-refunds-2027-forecast-why-will-900000-fewer-americans-get-refunds-who-is-affected-check-here-if-you-will-get-a-refund/articleshow/136990701.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/oracle-layoffs-soon-larry-ellisons-263-billion-ai-bet-sparks-fears-of-41000-more-job-cuts-as-employees-face-100-hour-workweeks-and-sleepless-nights/articleshow/136992328.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4209,6 +4209,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71861236",
    "article-71861233",
    "article-71861227",
    "article-71861222",
@@ -4507,8 +4508,7 @@
    "article-71838621",
    "article-71838351",
    "article-71838402",
-   "article-71838459",
-   "article-71838485"
+   "article-71838459"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6671,6 +6671,10 @@
    "https://www.business-standard.com/markets/news/bondada-engineering-shares-jump-17-on-5-601-crore-bharatnet-project-win-126122400585_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054083",
+   "https://www.dawn.com/news/2054057",
+   "https://www.dawn.com/news/2054085",
+   "https://www.dawn.com/news/2054080",
    "https://www.dawn.com/news/2054081",
    "https://www.dawn.com/news/2053956",
    "https://www.dawn.com/news/2053953",
@@ -8072,6 +8076,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 141
+  "https://www.hollywoodreporterindia.com/feed/": 142
  }
 }
