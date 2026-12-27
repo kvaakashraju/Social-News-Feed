@@ -1,6 +1,11 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798383434",
+   "https://www.aljazeera.com/?t=1798384780",
+   "https://www.aljazeera.com/?t=1798381956",
+   "https://www.aljazeera.com/?t=1798383809",
+   "https://www.aljazeera.com/?t=1798383538",
    "https://www.aljazeera.com/?t=1798358557",
    "https://www.aljazeera.com/?t=1798382786",
    "https://www.aljazeera.com/?t=1798367195",
@@ -295,14 +300,11 @@
    "https://www.aljazeera.com/?t=1798035155",
    "https://www.aljazeera.com/?p=5271267",
    "https://www.aljazeera.com/?t=1798019705",
-   "https://www.aljazeera.com/?t=1798028979",
-   "https://www.aljazeera.com/?t=1798027694",
-   "https://www.aljazeera.com/?t=1798027507",
-   "https://www.aljazeera.com/?t=1798030308",
-   "https://www.aljazeera.com/?t=1798030614",
-   "https://www.aljazeera.com/?t=1798028454"
+   "https://www.aljazeera.com/?t=1798028979"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cq788x74yjz2o#0",
+   "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo#1",
    "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o#2",
    "https://www.bbc.co.uk/news/articles/c3y0085rxvlko#0",
    "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go#0",
    "https://www.bbc.co.uk/news/articles/cm879zv1v791o#0",
    "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o#1",
-   "https://www.bbc.co.uk/news/articles/cjdx13drg319o#3",
-   "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o#3",
-   "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo#3"
+   "https://www.bbc.co.uk/news/articles/cjdx13drg319o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf",
@@ -1032,6 +1032,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
    "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
    "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
    "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
@@ -1330,8 +1331,7 @@
    "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
    "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
    "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
-   "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
-   "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb"
+   "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
@@ -1780,6 +1780,11 @@
    "cb879f48-f54f-11f1-981a-6f3097fddfb8"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71862000",
+   "article-71862340",
+   "article-71862018",
+   "article-71862290",
+   "article-71862264",
    "article-71862308",
    "article-71861788",
    "article-71861586",
@@ -2074,12 +2079,7 @@
    "article-71858507",
    "article-71858879",
    "article-71858892",
-   "article-71858887",
-   "article-71858687",
-   "article-71858753",
-   "article-71858800",
-   "article-71858751",
-   "article-71858675"
+   "article-71858887"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/boyfriends-misunderstanding-defence-for-murdering-coimbatore-techie-12518013#publisher=newsstand",
@@ -2384,6 +2384,7 @@
    "https://www.ndtv.com/opinion/threats-warnings-execution-why-does-hasina-still-want-to-return-to-dhaka-12507405#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/ndrf-identifies-3-more-interconnected-mines-at-meghalaya-blast-site-101798383738491.html",
    "https://www.hindustantimes.com/india-news/truck-movement-at-india-bangladesh-border-in-petrapole-halted-day-before-sheikh-hasina-proposed-return-101798377224169.html",
    "https://www.hindustantimes.com/india-news/us-man-in-jaipur-child-abuse-case-gets-police-remand-wife-sent-to-judicial-custody-101798381160009.html",
    "https://www.hindustantimes.com/india-news/main-accused-in-odisha-hooch-tragedy-that-killed-40-arrested-in-ranchi-police-101798378097736.html",
@@ -2682,10 +2683,14 @@
    "https://www.hindustantimes.com/india-news/parl-sittings-may-wrap-up-early-on-christmas-eve-101798052815014.html",
    "https://www.hindustantimes.com/india-news/tushar-khokhariya-accused-in-ekta-kapoor-balaji-telefilms-firing-case-injured-after-encounter-during-bid-to-flee-in-mumbai-101798078517725.html",
    "https://www.hindustantimes.com/india-news/no-central-data-on-cases-pending-before-juvenile-justice-boards-govt-tells-rajya-sabha-101798077478588.html",
-   "https://www.hindustantimes.com/cities/lucknow-news/trade-pacts-will-benefit-farmers-modi-at-up-rally-101798056652622.html",
-   "https://www.hindustantimes.com/india-news/gurugram-fire-water-lines-for-fire-extinguishing-system-in-ild-grand-society-sector-37-were-diverted-to-taps-overhead-tanks-101798076992560.html"
+   "https://www.hindustantimes.com/cities/lucknow-news/trade-pacts-will-benefit-farmers-modi-at-up-rally-101798056652622.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/rest-of-world/panic-yells-ambulances-over-20-dead-in-stampede-at-cameroon-concert-videos-show-crowd-surge/articleshow/137084815.cms",
+   "https://timesofindia.indiatimes.com/india/congress-seals-alliance-with-gfp-rgp-for-2027-goa-assembly-elections/articleshow/137084614.cms",
+   "https://timesofindia.indiatimes.com/world/south-asia/millions-heading-to-benapole-to-welcome-sheikh-hasina-us-awami-league-chief/articleshow/137082960.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/digital-borders-explained-how-biometric-checks-are-changing-international-travel-for-indians/articleshow/137081909.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/japans-smfg-eyes-51-stake-in-yes-bank-in-a-deal-worth-over-8-billion/articleshow/137084974.cms",
    "https://timesofindia.indiatimes.com/city/ranchi/singapore-envoy-simon-wong-returns-to-jharkhand-village-a-year-after-missing-staffers-wedding-due-to-indigo-flight-disruptions-fulfils-promise-to-bless-newlyweds-in-person-and-tries-his-hand-at-making-deoghars-famous-peda/articleshow/137084121.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/developers-across-four-states-texas-ohio-alabama-and-georgia-are-racing-for-datacentre-permits-and-tax-breaks-before-democratic-politicians-can-tighten-the-rules-in-january/articleshow/137084074.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-scripts-history-breaks-de-kocks-unique-t20i-record-with-brisk-start/articleshow/137084330.cms",
@@ -2980,12 +2985,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/virat-kohli-should-be-given-the-opportunity-to-reach-100-tons-even-beyond-the-world-cup-former-india-cricketer-makes-honest-admission/articleshow/137056501.cms",
    "https://timesofindia.indiatimes.com/city/kolkata/she-wants-to-become-a-surrogate-for-her-younger-sister-but-is-4-years-over-the-age-limit-now-she-has-approached-calcutta-high-court/articleshow/137056803.cms",
    "https://timesofindia.indiatimes.com/city/delhi/bus-rams-into-people-standing-outside-delhis-lotus-temple/articleshow/137057229.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/american-national-escapes-from-police-custody-near-ulundurpet/articleshow/137056228.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/may-you-score-at-least-78-why-javed-akhtar-wants-smriti-mandhana-to-achieve-this-special-feat-against-south-africa/articleshow/137055872.cms",
-   "https://timesofindia.indiatimes.com/world/uk/relatives-of-an-elderly-owner-asked-a-valuer-to-look-over-a-terraced-house-in-wales-in-an-ordinary-plastic-box-he-found-gold-coins-that-have-now-sold-at-auction-for-69340-money-that-will-help-pay-for-the-owners-care/articleshow/136994795.cms",
-   "https://timesofindia.indiatimes.com/world/us/meet-persy-arcement-the-new-jersey-girl-who-invented-an-ice-cream-themed-board-game-at-the-age-of-8-during-the-pandemic-at-15-her-creation-is-being-rolled-out-to-2100-target-stores-across-the-us/articleshow/137034620.cms",
-   "https://timesofindia.indiatimes.com/science/discovery/in-a-study-of-1730-americans-a-five-minute-conversation-with-an-ai-chatbot-made-29-of-people-abandon-a-false-belief-they-held-and-the-same-chatbot-was-even-more-persuasive-when-people-were-told-it-was-a-human-expert/articleshow/137054588.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/nigerian-billionaire-adebayo-ogunlesi-is-still-searching-for-the-harvard-employee-who-accepted-his-late-application-50-years-ago-he-went-on-to-build-a-billion-dollar-career-and-co-found-a-firm-bought-for-12-5-billion/articleshow/137054214.cms"
+   "https://timesofindia.indiatimes.com/city/chennai/american-national-escapes-from-police-custody-near-ulundurpet/articleshow/137056228.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/railways/switzerlands-railway-tracks-have-solar-panels-trains-can-run-right-over-them-internet-says-us-could-create-around-27000-well-paying-jobs-if-it-adopted-same-idea/articleshow/137084272.cms",
@@ -4213,6 +4213,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71862591",
+   "article-71862483",
    "article-71862335",
    "article-71862145",
    "article-71862297",
@@ -4510,9 +4512,7 @@
    "article-71840628",
    "article-71840545",
    "article-71840583",
-   "article-71840511",
-   "article-71840493",
-   "article-71810575"
+   "article-71840511"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6373,6 +6373,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html",
    "https://www.business-standard.com/world-news/wb-govt-to-provide-security-to-hasina-till-bangladesh-border-cm-suvendu-126122700306_1.html",
    "https://www.business-standard.com/india-news/two-coal-mine-disasters-one-agonising-wait-as-rescue-teams-battle-odds-126122700606_1.html",
    "https://www.business-standard.com/industry/news/govt-may-sell-3-500-crore-bsnl-land-parcel-eyes-wider-asset-monetisation-126122700605_1.html",
@@ -6671,10 +6672,10 @@
    "https://www.business-standard.com/economy/news/bank-of-maharashtra-contributes-11-crore-to-cm-s-drought-relief-fund-126122401242_1.html",
    "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html",
    "https://www.business-standard.com/economy/news/omcs-incur-88-153-cr-loss-on-petrol-diesel-sales-in-april-november-126122401235_1.html",
-   "https://www.business-standard.com/finance/news/money-supply-growth-has-weaker-impact-on-inflation-since-fit-rbi-bulletin-126122401216_1.html",
-   "https://www.business-standard.com/economy/news/competitiveness-not-tariffs-alone-to-drive-gains-from-india-s-ftas-126122401202_1.html"
+   "https://www.business-standard.com/finance/news/money-supply-growth-has-weaker-impact-on-inflation-since-fit-rbi-bulletin-126122401216_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2053993",
    "https://www.dawn.com/news/2054154",
    "https://www.dawn.com/news/2054150",
    "https://www.dawn.com/news/2054143",
@@ -8150,6 +8151,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 194
+  "https://www.hollywoodreporterindia.com/feed/": 195,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
