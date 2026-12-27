@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798397032",
    "https://www.aljazeera.com/?t=1798394407",
    "https://www.aljazeera.com/?t=1798386789",
    "https://www.aljazeera.com/?t=1798385427",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798043743",
    "https://www.aljazeera.com/?t=1798024572",
    "https://www.aljazeera.com/?t=1798035080",
-   "https://www.aljazeera.com/?t=1798031630",
-   "https://www.aljazeera.com/?t=1797854374"
+   "https://www.aljazeera.com/?t=1798031630"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo#2",
@@ -1782,6 +1782,8 @@
    "90df3df8-fad9-11f1-b42a-334a3a2f79a8"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71862924",
+   "article-71861899",
    "article-71862598",
    "article-71862285",
    "article-71861643",
@@ -2079,9 +2081,7 @@
    "article-71858981",
    "article-71858947",
    "article-71858779",
-   "article-71850176",
-   "article-71859153",
-   "article-71859104"
+   "article-71850176"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/vodafone-uk-hit-by-cyberattack-but-says-limited-customer-data-was-accessed-12519069#publisher=newsstand",
@@ -2688,6 +2688,7 @@
    "https://www.hindustantimes.com/india-news/150-exam-leaks-in-12-yrs-khera-slams-govt-in-rs-101798053175010.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/missing-year-end-chill-wet-mild-weather-may-persist-in-north/articleshow/137090299.cms",
    "https://timesofindia.indiatimes.com/india/hasinas-bangladesh-return-row-normalisation-of-ties-with-dhaka-a-priority-for-delhi/articleshow/137089942.cms",
    "https://timesofindia.indiatimes.com/india/snowfall-death-toll-rises-to-12-in-jk-several-missing/articleshow/137090063.cms",
    "https://timesofindia.indiatimes.com/tv/news/kannada/bigg-boss-kannada-13-winner-dhanush-manjunath-lifts-the-trophy-takes-home-rs-50-lakh/articleshow/137086399.cms",
@@ -2986,8 +2987,7 @@
    "https://timesofindia.indiatimes.com/india/gaddar-deshdrohi-umar-khalid-heckled-as-he-returns-to-tihar-after-interim-bail/articleshow/137060340.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/unfair-to-demand-the-same-valuations-psl-franchise-owner-says-pakistan-players-cannot-expect-overseas-level-pay/articleshow/137061192.cms",
    "https://timesofindia.indiatimes.com/sports/wwe/top-stories/wrestlemania-43-host-or-40-man-royal-rumble-john-cenas-potential-blockbuster-announcement-upon-wwe-raw-return-in-2027/articleshow/137058413.cms",
-   "https://timesofindia.indiatimes.com/world/us/youre-next-after-jacky-liang-killing-california-train-video-of-racial-abuse-on-another-asian-goes-viral/articleshow/137060479.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-queens-homeowner-took-out-a-393000-mortgage-in-2006-foreclosure-papers-were-left-at-his-door-while-he-was-in-guyana-following-deportation-and-judges-have-now-upheld-the-dismissal-of-the-case-against-him/articleshow/137016091.cms"
+   "https://timesofindia.indiatimes.com/world/us/youre-next-after-jacky-liang-killing-california-train-video-of-racial-abuse-on-another-asian-goes-viral/articleshow/137060479.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/murder-in-cold-blood-is-not-justice-rahul-gandhi-seeks-sc-monitored-probe-into-truck-drivers-death-in-bengal-police-firing/articleshow/137088375.cms",
@@ -3611,6 +3611,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568575.html",
    "https://www.cricinfo.com/ci/content/story/1568565.html",
    "https://www.cricinfo.com/ci/content/story/1568570.html",
    "https://www.cricinfo.com/ci/content/story/1568558.html",
@@ -3909,8 +3910,7 @@
    "https://www.cricinfo.com/ci/content/story/1565946.html",
    "https://www.cricinfo.com/ci/content/story/1565940.html",
    "https://www.cricinfo.com/ci/content/story/1565923.html",
-   "https://www.cricinfo.com/ci/content/story/1565906.html",
-   "https://www.cricinfo.com/ci/content/story/1565882.html"
+   "https://www.cricinfo.com/ci/content/story/1565906.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -8168,6 +8168,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 208
+  "https://www.hollywoodreporterindia.com/feed/": 209
  }
 }
