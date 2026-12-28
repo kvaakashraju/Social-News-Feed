@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798457150",
+   "https://www.aljazeera.com/?t=1798460241",
    "https://www.aljazeera.com/?t=1798460945",
    "https://www.aljazeera.com/?t=1798441750",
    "https://www.aljazeera.com/?t=1798450410",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798100499",
    "https://www.aljazeera.com/?t=1798095809",
    "https://www.aljazeera.com/?t=1797948411",
-   "https://www.aljazeera.com/?t=1798094651",
-   "https://www.aljazeera.com/?t=1798097854",
-   "https://www.aljazeera.com/?t=1797766433"
+   "https://www.aljazeera.com/?t=1798094651"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/c6evvem420gro#2",
@@ -1036,6 +1036,10 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+   "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+   "https://www.theguardian.com/politics/2026/dec/28/parliaments-rules-on-lobbying-and-second-jobs-still-fail-sniff-test-says-top-labour-mp",
+   "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
    "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
    "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
    "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
@@ -1331,11 +1335,7 @@
    "https://www.theguardian.com/politics/2026/dec/22/greens-community-diners-cost-of-living-loneliness",
    "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release",
    "https://www.theguardian.com/us-news/2026/dec/22/california-king-tides-high-surf-flooding",
-   "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
-   "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-   "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-   "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-   "https://www.theguardian.com/uk-news/2026/dec/22/scrooges-cancel-hampstead-london-mixed-christmas-swim"
+   "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
@@ -1792,6 +1792,9 @@
    "bb947bc6-fb4c-11f1-8021-03181b061a84"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71865083",
+   "article-71865179",
+   "article-71864802",
    "article-71865109",
    "article-71864801",
    "article-71856166",
@@ -2088,10 +2091,7 @@
    "article-71859660",
    "article-71859688",
    "article-71860104",
-   "article-71859903",
-   "article-71860098",
-   "article-71859904",
-   "article-71859854"
+   "article-71859903"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/samajwadi-party-congress-seat-sharing-tussle-why-neither-can-afford-a-split-12522238#publisher=newsstand",
@@ -2396,6 +2396,7 @@
    "https://www.ndtv.com/india-news/cops-crpf-drones-dog-squads-search-for-telangana-boy-missing-for-6-days-12510960#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/tamil-nadu-all-party-meet-opposes-mekedatu-dam-to-send-delegation-to-meet-modi-101798462353512.html",
    "https://www.hindustantimes.com/india-news/centre-proposes-higher-fines-for-repeat-speeding-offences-licence-impounding-for-third-violation-101798459593001.html",
    "https://www.hindustantimes.com/india-news/4-arrested-for-robbing-suv-after-booking-it-in-greater-noida-police-101798458332335.html",
    "https://www.hindustantimes.com/india-news/after-agartala-airport-gets-immigration-nod-tripura-eyes-flights-to-southeast-asiaminister-101798457191986.html",
@@ -2694,10 +2695,11 @@
    "https://www.hindustantimes.com/india-news/over-1-500-tripura-students-enrol-on-centre-s-exam-prep-karo-portal-for-competitive-exams-101798109351739.html",
    "https://www.hindustantimes.com/india-news/had-a-warm-conversation-pm-modi-speaks-to-nepals-balen-shah-says-both-sides-committed-to-strengthening-ties-101798108962774.html",
    "https://www.hindustantimes.com/india-news/sangam-vihar-bus-driver-did-not-apply-brakes-or-press-emergency-stop-button-before-crash-delhi-police-to-court-101798107536638.html",
-   "https://www.hindustantimes.com/india-news/govt-sounds-alarm-over-deepfakes-revenge-porn-digital-arrest-must-protect-our-citizens-ashwini-vaishnaw-online-harms-101798107857338.html",
-   "https://www.hindustantimes.com/india-news/anupam-khers-mumbai-school-defaced-by-youth-congress-after-his-national-anthem-challenge-to-rahul-gandhi-101798105658458.html"
+   "https://www.hindustantimes.com/india-news/govt-sounds-alarm-over-deepfakes-revenge-porn-digital-arrest-must-protect-our-citizens-ashwini-vaishnaw-online-harms-101798107857338.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/its-my-capital-psl-team-owner-hits-back-at-doubts-over-huge-offers-for-stars-says-international-cricket-is-nobodys-private-estate/articleshow/137110432.cms",
+   "https://timesofindia.indiatimes.com/world/middle-east/israel-beyond-netanyahu-what-the-eisenkot-era-could-mean-for-palestinians/articleshow/137106080.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-finds-it-hard-to-hit-me-india-allrounders-huge-claim-on-sooryavanshi/articleshow/137108501.cms",
    "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-family-maintained-a-half-acre-strip-beyond-their-fence-for-decades-before-a-neighbouring-storage-business-asked-them-to-clear-it-appeal-judges-have-upheld-a-ruling-rejecting-their-claim-to-the-land/articleshow/137080656.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-staged-a-sinister-drama-can-only-be-extradited-bangladesh/articleshow/137110894.cms",
@@ -2995,9 +2997,7 @@
    "https://timesofindia.indiatimes.com/india/now-opponents-will-be-clean-bowled-by-him-cricketer-mohammed-shami-makes-political-debut-joins-rld-ahead-of-up-polls/articleshow/137078322.cms",
    "https://timesofindia.indiatimes.com/world/us/an-iowa-couple-built-a-waterfront-home-on-floridas-clearwater-beach-in-1987-the-state-has-now-bought-the-30-acre-property-for-20-5-million-to-protect-coastal-habitat-and-potentially-expand-public-access/articleshow/137068479.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-it-worker-in-england-applied-for-115-jobs-after-being-laid-off-then-spent-25000-of-his-redundancy-money-on-a-converted-tuk-tuk-his-mobile-coffee-business-made-23000-in-sales-in-its-best-month/articleshow/137035173.cms",
-   "https://timesofindia.indiatimes.com/science/discovery/a-five-minute-conversation-with-an-ai-chatbot-was-enough-to-change-the-minds-of-29-of-people-who-held-false-beliefs-a-study-of-1730-americans-found-the-chatbot-was-even-more-persuasive-when-they-thought-they-were-speaking-to-a-human-expert/articleshow/137036357.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-takes-the-fight-to-israels-streets-protests-against-eisenkot-govt-turn-violent/articleshow/137076967.cms",
-   "https://timesofindia.indiatimes.com/india/buy-one-voter-use-them-in-two-states-rahul-gandhi-alleges-bjps-new-vote-theft-scheme-in-up/articleshow/137077863.cms"
+   "https://timesofindia.indiatimes.com/science/discovery/a-five-minute-conversation-with-an-ai-chatbot-was-enough-to-change-the-minds-of-29-of-people-who-held-false-beliefs-a-study-of-1730-americans-found-the-chatbot-was-even-more-persuasive-when-they-thought-they-were-speaking-to-a-human-expert/articleshow/137036357.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/china-condemns-us-strikes-on-cuba-calls-for-halt-to-military-action/articleshow/137109523.cms",
@@ -3621,6 +3621,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568664.html",
    "https://www.cricinfo.com/ci/content/story/1568340.html",
    "https://www.cricinfo.com/ci/content/story/1568645.html",
    "https://www.cricinfo.com/ci/content/story/1568630.html",
@@ -3919,8 +3920,7 @@
    "https://www.cricinfo.com/ci/content/story/1566013.html",
    "https://www.cricinfo.com/ci/content/story/1565993.html",
    "https://www.cricinfo.com/ci/content/story/1565973.html",
-   "https://www.cricinfo.com/ci/content/story/1565979.html",
-   "https://www.cricinfo.com/ci/content/story/1565983.html"
+   "https://www.cricinfo.com/ci/content/story/1565979.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -4225,6 +4225,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71864192",
    "article-71864584",
    "article-71865088",
    "article-71865030",
@@ -4523,8 +4524,7 @@
    "article-71843712",
    "article-71843696",
    "article-71843685",
-   "article-71843677",
-   "article-71843648"
+   "article-71843677"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6385,6 +6385,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/complaints-against-illegal-loan-apps-more-than-double-in-4-years-govt-126122800942_1.html",
+   "https://www.business-standard.com/finance/news/rbi-s-ai-tool-to-detect-mule-accounts-deployed-in-31-banks-says-report-126122800932_1.html",
    "https://www.business-standard.com/industry/news/christmas-sales-surge-on-qcom-platforms-zepto-up-70-bigbasket-200-126122800906_1.html",
    "https://www.business-standard.com/economy/news/rajasthan-s-exports-hit-11-18-billion-in-fy26-up-15-8-from-fy22-126122800905_1.html",
    "https://www.business-standard.com/finance/news/rupee-falls-to-over-one-month-closing-low-amid-strong-demand-for-dollar-126122800881_1.html",
@@ -6682,9 +6684,7 @@
    "https://www.business-standard.com/india-news/sikkim-tops-st-human-development-index-ranks-first-in-livelihood-category-126122500556_1.html",
    "https://www.business-standard.com/elections/punjab-elections/congress-announces-first-list-of-candidates-for-2027-punjab-elections-126122500786_1.html",
    "https://www.business-standard.com/economy/news/gujarat-offers-up-to-6-000-to-households-switching-from-lpg-to-png-126122500704_1.html",
-   "https://www.business-standard.com/opinion/columns/the-case-against-listing-of-tata-sons-in-the-interest-of-india-s-future-126122500859_1.html",
-   "https://www.business-standard.com/india-news/west-bengal-launches-atal-krishak-scheme-with-1-610-cr-farmer-aid-126122500331_1.html",
-   "https://www.business-standard.com/opinion/columns/ai-s-growing-power-why-humanity-has-no-precedent-for-what-comes-next-126122500856_1.html"
+   "https://www.business-standard.com/opinion/columns/the-case-against-listing-of-tata-sons-in-the-interest-of-india-s-future-126122500859_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054364",
@@ -7444,6 +7444,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/harsha-bhogle-reacts-to-gautam-gambhirs-never-held-a-bat-comment-i-was-collateral-damage-he-was-going-after-someone-else-101798460993908.html",
    "https://www.hindustantimes.com/cricket/england-add-spinner-jack-leach-to-squad-for-cape-town-test-against-south-africa-101798457716661.html",
    "https://www.hindustantimes.com/cricket/mens-t20i-xi-of-2026-abhishek-sharma-ishan-kishan-jasprit-bumrah-and-arshdeep-make-the-cut-101798291616174.html",
    "https://www.hindustantimes.com/cricket/he-doesnt-care-who-you-are-sri-lanka-all-rounder-dasun-shanaka-reveals-what-makes-vaibhav-sooryavanshi-such-a-fearless-batter-101798447605410.html",
@@ -8276,6 +8277,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://www.france24.com/en/rss": 1
  }
 }
