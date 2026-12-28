@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798492659",
+   "https://www.aljazeera.com/?t=1798470391",
    "https://www.aljazeera.com/?t=1798494347",
    "https://www.aljazeera.com/?t=1798477244",
    "https://www.aljazeera.com/?t=1798494634",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798131444",
    "https://www.aljazeera.com/?t=1798138869",
    "https://www.aljazeera.com/?t=1798141549",
-   "https://www.aljazeera.com/?t=1798139106",
-   "https://www.aljazeera.com/?t=1798140381",
-   "https://www.aljazeera.com/?t=1797364456"
+   "https://www.aljazeera.com/?t=1798139106"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o#2",
@@ -907,6 +907,8 @@
    "https://www.dw.com/en/israel-eisenkot-won-t-surrender-to-netanyahu-s-attempts-to-oust-him/a-80267265?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
+   "https://news.un.org/en/story/2026/12/1169082",
+   "https://news.un.org/en/story/2026/12/1169081",
    "https://news.un.org/en/story/2026/12/1169080",
    "https://news.un.org/en/story/2026/12/1169079",
    "https://news.un.org/en/story/2026/12/1169075",
@@ -1038,6 +1040,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+   "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
    "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
    "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
    "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
@@ -1335,9 +1339,7 @@
    "https://www.theguardian.com/us-news/2026/dec/22/nolan-wells-congressional-investigation",
    "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
    "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
-   "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms",
-   "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
-   "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
+   "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
@@ -1799,6 +1801,7 @@
    "0bb1b744-fbcb-11f1-8eb8-dbe4a27b6ee4"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71864878",
    "article-71865850",
    "article-71865658",
    "article-71865749",
@@ -2097,8 +2100,7 @@
    "article-71862465",
    "article-71862360",
    "article-71862236",
-   "article-71862430",
-   "article-71862103"
+   "article-71862430"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/overnight-rain-after-cloud-seeding-improves-delhis-aqi-officials-12523920#publisher=newsstand",
@@ -8314,7 +8316,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 28,
-  "https://www.business-standard.com/rss/latest.rss": 25
+  "https://www.hollywoodreporterindia.com/feed/": 29,
+  "https://www.business-standard.com/rss/latest.rss": 26
  }
 }
