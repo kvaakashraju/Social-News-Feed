@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798474763",
    "https://www.aljazeera.com/?t=1798466953",
    "https://www.aljazeera.com/?t=1798455625",
    "https://www.aljazeera.com/?t=1798467265",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798122492",
    "https://www.aljazeera.com/?t=1798109072",
    "https://www.aljazeera.com/?t=1798098742",
-   "https://www.aljazeera.com/?t=1798105068",
-   "https://www.aljazeera.com/?t=1798121836"
+   "https://www.aljazeera.com/?t=1798105068"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/ck053336011zo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-europe-s-far-right-parties-compare-to-germany-s-hardline-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/israel-eisenkot-won-t-surrender-to-netanyahu-s-attempts-to-oust-him/a-80267265?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-news-magdeburg-marks-two-years-since-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169080",
@@ -1798,6 +1798,10 @@
    "671ec550-fbb1-11f1-8139-477526a6e029"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71866362",
+   "article-71866177",
+   "article-71865705",
+   "article-71865753",
    "article-71865923",
    "article-71865934",
    "article-71865550",
@@ -2093,11 +2097,7 @@
    "article-71862169",
    "article-71861993",
    "article-71861844",
-   "article-71861827",
-   "article-71861853",
-   "article-71861854",
-   "article-71862091",
-   "article-71861952"
+   "article-71861827"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/ghar-wapsi-andhra-outreach-to-bring-tribals-back-to-hinduism-gains-ground-12523187#publisher=newsstand",
@@ -2402,6 +2402,8 @@
    "https://www.ndtv.com/world-news/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads-12510744#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/7-killed-in-gunfire-in-manipur-s-kamjong-district-says-police-official-101798471194134.html",
+   "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-ndrf-finds-no-human-remains-or-belongings-but-search-for-workers-to-continue-101798475753440.html",
    "https://www.hindustantimes.com/india-news/orange-alert-issued-for-avalanches-in-5-uttarakhand-districts-till-tuesday-evening-101798471295655.html",
    "https://www.hindustantimes.com/india-news/acs-officer-arrested-in-rs-7-85cr-civic-body-irregularity-case-assam-police-101798470635345.html",
    "https://www.hindustantimes.com/india-news/brs-seeks-ed-probe-into-links-between-sale-of-hospital-chain-and-cm-reddy-s-family-101798469074506.html",
@@ -2699,11 +2701,13 @@
    "https://www.hindustantimes.com/india-news/ntca-approves-translocation-of-five-more-tigers-from-corbett-to-rajaji-in-uttarakhand-101798119614641.html",
    "https://www.hindustantimes.com/india-news/fresh-front-view-cctv-captures-dtc-bus-mowing-down-vehicles-dragging-people-in-delhi-crash-that-killed-8-101798115176672.html",
    "https://www.hindustantimes.com/india-news/uttarakhand-vigilance-arrests-129-people-including-19-gazetted-officers-since-2022-101798116793882.html",
-   "https://www.hindustantimes.com/india-news/dk-shivakumar-invites-hd-kumaraswamy-to-contest-2028-polls-from-kanakapura-101798115559304.html",
-   "https://www.hindustantimes.com/india-news/kuki-man-shot-dead-in-manipur-on-christmas-eve-101798116493588.html",
-   "https://www.hindustantimes.com/india-news/hc-stays-punjab-govts-mawan-dheeyan-satkar-video-pao-inaam-jitto-schemes-ahead-of-polls-101798114466875.html"
+   "https://www.hindustantimes.com/india-news/dk-shivakumar-invites-hd-kumaraswamy-to-contest-2028-polls-from-kanakapura-101798115559304.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/tcs-and-infosys-see-sharpest-drop-in-h-1b-visa-registrations-amid-us-curbs-2026-vs-2027-numbers-compared/articleshow/137112969.cms",
+   "https://timesofindia.indiatimes.com/city/navi-mumbai/navi-mumbais-seven-groups-of-customers-lose-valuables-after-thieves-break-into-30-bank-of-baroda-lockers-ncdrc-upholds-rs-70-5-lakh-payout-for-security-lapses/articleshow/137107404.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-and-brittany-mahomes-15-and-the-mahomies-foundation-reports-over-2-million-in-revenue-as-fundraising-expenses-rise/articleshow/137115114.cms",
+   "https://timesofindia.indiatimes.com/sports/international-sports/andre-agassi-and-steffi-graf-business-ventures-how-tennis-legends-built-their-wealth-through-investments-real-estate-and-major-brands/articleshow/137109619.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-to-every-manager-treat-ai-agents-like-you-just-hired-super-smart-dedicated-employees-not-as-chatbots-give-them-your-hardest-/articleshow/137112554.cms",
    "https://timesofindia.indiatimes.com/sports/chess/indias-pranav-v-dethrones-magnus-carlsen-to-become-new-world-rapid-champion/articleshow/137116875.cms",
    "https://timesofindia.indiatimes.com/world/us/a-minnesota-farmer-challenged-his-neighbour-after-a-new-survey-led-to-fences-being-moved-and-trees-removed-judges-have-upheld-the-rejection-of-his-six-acre-land-claim-and-2836-in-damages-awarded-to-his-neighbour/articleshow/137114143.cms",
@@ -2999,11 +3003,7 @@
    "https://timesofindia.indiatimes.com/chattisgarh/chhattisgarh-civic-polls-bjp-wins-8-mayor-president-posts-congress-secures-6-and-independents-bag-2-in-urban-local-body-elections-with-results-declared-across-16-civic-bodies-in-12-districts/articleshow/137080175.cms",
    "https://timesofindia.indiatimes.com/india/could-undermine-public-trust-congress-flags-hc-judges-reservation-remarks-urges-cji-to-intervene/articleshow/137079846.cms",
    "https://timesofindia.indiatimes.com/world/us/florida-stabbing-suspect-who-killed-wife-3-children-had-filed-for-divorce-in-october/articleshow/137081804.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/sydney-sixers-fielder-suffers-facial-fracture-after-collision-with-teammate-in-big-bash-set-to-undergo-surgery/articleshow/137080786.cms",
-   "https://timesofindia.indiatimes.com/india/will-view-everyone-with-equal-eye-mohammed-shami-says-amroha-youth-development-will-be-his-priority/articleshow/137081303.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/as-sergey-brin-returned-to-google-after-the-companys-code-red-in-2022-a-phrase-he-reportedly-used-to-use-is-let-a-thousand-flowers-grow-and-i-will-make-/articleshow/137078931.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/one-of-the-biggest-florida-healthcare-systems-hacked-by-same-ai-tool-that-targeted-51-us-government-websites-and-fbi-warned-about-read-orlando-healths-notice-and-updates/articleshow/137078863.cms",
-   "https://timesofindia.indiatimes.com/india/start-from-your-place-and-march-for-benapole-hasina-urges-supporters-to-mobilise-ahead-of-bangladesh-return/articleshow/137080846.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/sydney-sixers-fielder-suffers-facial-fracture-after-collision-with-teammate-in-big-bash-set-to-undergo-surgery/articleshow/137080786.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/money/ssi-december-31-payment-who-gets-paid-early-social-security-january-2027-payment-schedule-3-6-cola-increase-and-what-beneficiaries-need-to-know/articleshow/137110619.cms",
@@ -4231,6 +4231,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71866325",
+   "article-71866387",
    "article-71866117",
    "article-71866266",
    "article-71866262",
@@ -4528,9 +4530,7 @@
    "article-71844819",
    "article-71844733",
    "article-71844742",
-   "article-71844707",
-   "article-71844618",
-   "article-71844462"
+   "article-71844707"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6995,6 +6995,7 @@
    "https://www.dawn.com/news/2052798"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/andaman-police-seize-376kg-meth-worth-rs-300-crore-in-week-long-coastal-sweep-across-little-andaman/articleshow/137118314.cms",
    "https://timesofindia.indiatimes.com/city/delhi/aap-councillors-disrupt-house-meet-demand-withdrawal-of-fir/articleshow/137114961.cms",
    "https://timesofindia.indiatimes.com/city/delhi/dmrc-appeals-for-witnesses-in-blue-line-death-case/articleshow/137114954.cms",
    "https://timesofindia.indiatimes.com/city/delhi/ncrtc-invites-bids-to-develop-ev-charging-hub-at-sarai-kale-khan/articleshow/137114703.cms",
@@ -8300,7 +8301,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 4,
-  "https://www.business-standard.com/rss/latest.rss": 1
+  "https://www.hollywoodreporterindia.com/feed/": 5,
+  "https://www.business-standard.com/rss/latest.rss": 2
  }
 }
