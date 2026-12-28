@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798460392",
    "https://www.aljazeera.com/?t=1798447820",
    "https://www.aljazeera.com/?t=1798461410",
    "https://www.aljazeera.com/?t=1798470114",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798117864",
    "https://www.aljazeera.com/?t=1798091868",
    "https://www.aljazeera.com/?t=1798114683",
-   "https://www.aljazeera.com/?t=1798112163",
-   "https://www.aljazeera.com/?t=1798109888"
+   "https://www.aljazeera.com/?t=1798112163"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o#2",
@@ -1038,6 +1038,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
    "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
    "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
    "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
@@ -1336,8 +1337,7 @@
    "https://www.theguardian.com/us-news/2026/dec/22/measles-plan-outbreak-vaccine",
    "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
    "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-   "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-   "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller"
+   "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
@@ -1495,6 +1495,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "ac8bfe88-02d6-11f2-8914-99633f9b5e89",
    "bae25de2-02d6-11f2-8925-d5f7717f7742",
    "6c0c4910-02d3-11f2-831b-e35068b84993",
    "238ccaae-02cc-11f2-a986-d1845ed879fd",
@@ -1793,10 +1794,14 @@
    "f80cebfe-fbb2-11f1-99c7-735e02c1237c",
    "75c934a0-fbb1-11f1-a275-571a94d02e4f",
    "d621b34a-fbb1-11f1-acf3-fb60a418162e",
-   "2f49eb18-fbb2-11f1-89c5-83554120a5eb",
-   "97e03aae-fbaf-11f1-b83c-17dbee847767"
+   "2f49eb18-fbb2-11f1-89c5-83554120a5eb"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71865145",
+   "article-71866126",
+   "article-71865608",
+   "article-71865661",
+   "article-71866108",
    "article-71865241",
    "article-71864421",
    "article-71865656",
@@ -2091,12 +2096,7 @@
    "article-71861732",
    "article-71861614",
    "article-71861764",
-   "article-71861749",
-   "article-71861960",
-   "article-71861670",
-   "article-71861742",
-   "article-71859805",
-   "article-71861928"
+   "article-71861749"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/kabristans-will-go-to-pakistan-india-does-not-need-them-adityanath-12522144#publisher=newsstand",
@@ -2703,6 +2703,9 @@
    "https://www.hindustantimes.com/india-news/hc-stays-punjab-govts-mawan-dheeyan-satkar-video-pao-inaam-jitto-schemes-ahead-of-polls-101798114466875.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasinas-return-bid-cctv-shows-armed-men-with-machetes-near-bangladesh-border/articleshow/137115139.cms",
+   "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-indias-koneru-humpy-misses-medal-by-a-whisker-as-lei-tingjie-clinches-womens-title/articleshow/137113542.cms",
+   "https://timesofindia.indiatimes.com/science/gaganyaan-g1-orbital-module-clears-key-environmental-tests-set-for-sriharikota-in-january/articleshow/137116084.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/in-early-2026-meta-made-ai-usage-a-core-performance-metric-employees-racked-up-trillions-of-tokens-come-december-cto-andrew-bosworth-and-vp-pedro-canahuati-tell-employees-we-need-a-clearer-view-of-what-were-spending/articleshow/137113967.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-turns-off-secret-claude-feature-that-counted-users-key-presses-and-mouse-movements-after-being-exposed-online-says-it-was-looking-for-/articleshow/137114986.cms",
    "https://timesofindia.indiatimes.com/india/new-developments-old-debates-the-stories-that-will-spill-over-into-2027/articleshow/137106143.cms",
@@ -2999,10 +3002,7 @@
    "https://timesofindia.indiatimes.com/world/uk/18-year-old-indian-origin-student-luka-patel-killed-after-being-hit-by-police-car-in-london/articleshow/137080637.cms",
    "https://timesofindia.indiatimes.com/world/us/a-massachusetts-boy-received-christmas-toys-from-a-charity-when-his-family-was-struggling-decades-later-he-runs-four-addiction-treatment-centres-and-his-company-has-given-more-than-40000-to-that-same-charity/articleshow/137070873.cms",
    "https://timesofindia.indiatimes.com/world/us/kentucky-erased-more-than-118-million-in-medical-debt-days-before-christmas-taking-its-relief-programmes-total-to-270-million-and-helping-112000-residents-so-far/articleshow/137053341.cms",
-   "https://timesofindia.indiatimes.com/world/us/trump-weighs-cuba-military-action-as-us-moves-22-refuelling-tankers-to-florida/articleshow/137080527.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-4-live-shah-rukh-khan-starrer-is-set-to-cross-rs-155-crore-net-milestone-today-amid-durga-puja-controversy/articleshow/137079549.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/a-year-after-sending-legal-notice-to-perplexity-over-comet-blocking-openais-dots-and-showing-door-to-metas-muse-amazon-is-reportedly-changing-track-comes-two-months-after-ceo-andy-jassy-told-investors-that-external-ai-agents-are-not-/articleshow/137078522.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/cyberattacks-ai-threats-and-deepfakes-how-indias-digital-defences-were-tested-in-2026/articleshow/137080165.cms"
+   "https://timesofindia.indiatimes.com/world/us/trump-weighs-cuba-military-action-as-us-moves-22-refuelling-tankers-to-florida/articleshow/137080527.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/defence/us-attacks-cuba-what-comes-next-for-cuba-inside-donald-trumps-game-plan-to-humble-havana-cuba-regime-change-cuba-economic-sanctions-cuba-oil-blockade/articleshow/137106828.cms",
@@ -4230,6 +4230,9 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71866139",
+   "article-71866164",
+   "article-71866205",
    "article-71866063",
    "article-71865997",
    "article-71865907",
@@ -4526,10 +4529,7 @@
    "article-71844449",
    "article-71844425",
    "article-71844368",
-   "article-71844381",
-   "article-71844383",
-   "article-71844313",
-   "article-71844069"
+   "article-71844381"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6390,6 +6390,11 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/pak-can-sustain-growth-without-crisis-if-it-boosts-exports-central-bank-126122800279_1.html",
+   "https://www.business-standard.com/world-news/singapore-charges-megaspeed-over-alleged-162-million-nvidia-chip-smuggling-126122801277_1.html",
+   "https://www.business-standard.com/india-news/rajya-sabha-passes-railways-amendment-bill-paving-way-for-hsr-framework-126122801273_1.html",
+   "https://www.business-standard.com/industry/banking/banks-outpace-nbfcs-in-gold-loan-growth-market-share-rises-to-55-6-rbi-126122801270_1.html",
+   "https://www.business-standard.com/world-news/disasters-2026-a-year-of-nature-s-fury-and-the-cost-of-human-negligence-126122801269_1.html",
    "https://www.business-standard.com/finance/news/rbi-flags-governance-cyber-risks-as-nbfcs-grow-in-systemic-importance-126122801256_1.html",
    "https://www.business-standard.com/politics/hasina-vows-another-return-bid-as-dhaka-insists-on-extradition-process-126122801204_1.html",
    "https://www.business-standard.com/world-news/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law-126122801253_1.html",
@@ -6684,12 +6689,7 @@
    "https://www.business-standard.com/world-news/hasina-to-return-to-bangladesh-via-petrapole-benapole-border-on-dec-28-126122600190_1.html",
    "https://www.business-standard.com/industry/news/iit-nit-campus-placements-semiconductor-hiring-chip-design-vlsi-engineering-jobs-india-126122600193_1.html",
    "https://www.business-standard.com/india-news/chandigarh-civic-polls-bjp-wins-6-wards-congress-2-as-counting-continues-126122600152_1.html",
-   "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html",
-   "https://www.business-standard.com/india-news/meghalaya-illegal-coal-mine-blast-kills-8-workers-several-feared-trapped-126122500816_1.html",
-   "https://www.business-standard.com/world-news/us-warns-travellers-after-maldives-imposes-ban-on-christmas-activities-126122600094_1.html",
-   "https://www.business-standard.com/india-news/delhi-air-very-poor-as-aqi-tops-400-at-many-stations-rain-likely-today-126122600110_1.html",
-   "https://www.business-standard.com/india-news/sir-differences-within-ec-preparations-for-7-assembly-polls-to-shape-2027-126122600085_1.html",
-   "https://www.business-standard.com/opinion/columns/why-india-s-latest-banking-reform-falls-short-of-meaningful-change-126122500863_1.html"
+   "https://www.business-standard.com/industry/news/safety-concerns-shadow-india-s-1-100-mt-coal-production-target-for-2027-126122600154_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054373",
@@ -8101,6 +8101,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28742",
    "https://varietyindia.com/?p=28726",
    "https://varietyindia.com/?p=28725",
    "https://varietyindia.com/?p=28729",
@@ -8296,6 +8297,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
