@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798411483",
+   "https://www.aljazeera.com/?t=1798485159",
+   "https://www.aljazeera.com/?t=1798482593",
    "https://www.aljazeera.com/?t=1798466395",
    "https://www.aljazeera.com/?t=1798487669",
    "https://www.aljazeera.com/?t=1798477138",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1798131324",
    "https://www.aljazeera.com/?t=1798132772",
    "https://www.aljazeera.com/?t=1798128994",
-   "https://www.aljazeera.com/?t=1798133009",
-   "https://www.aljazeera.com/?t=1798121482",
-   "https://www.aljazeera.com/?t=1798130720",
-   "https://www.aljazeera.com/?t=1798122802"
+   "https://www.aljazeera.com/?t=1798133009"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o#2",
@@ -1038,6 +1038,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
    "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
    "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
    "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
@@ -1336,8 +1337,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
    "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
    "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
-   "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
-   "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church"
+   "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
@@ -2705,6 +2705,8 @@
    "https://www.hindustantimes.com/india-news/fresh-front-view-cctv-captures-dtc-bus-mowing-down-vehicles-dragging-people-in-delhi-crash-that-killed-8-101798115176672.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/south-asia/deaths-arson-and-political-violence-bangladesh-in-turmoil-after-hasinas-failed-return-bid-3-killed/articleshow/137109980.cms",
+   "https://timesofindia.indiatimes.com/sports/international-sports/andre-agassi-shares-a-heartwarming-christmas-moment-with-steffi-graf-as-he-reflects-on-the-love-that-changed-his-life/articleshow/137070348.cms",
    "https://timesofindia.indiatimes.com/world/us/us-strikes-on-cuba-thousands-rally-in-havana-as-democrats-move-to-block-further-military-action-key-points/articleshow/137121594.cms",
    "https://timesofindia.indiatimes.com/world/us/an-iowa-couples-2008-wills-let-their-son-buy-80-acres-of-the-family-farm-at-its-farm-use-value-of-207042-instead-of-the-400000-estate-price-and-an-appeals-court-has-ruled-he-can-still-buy-it-at-that-price/articleshow/137075816.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-apprentice-watchmaker-paid-10-for-a-box-of-spare-parts-at-a-london-flea-market-in-1987-one-of-the-pieces-may-be-the-oldest-wearable-watch-in-the-world-and-it-still-runs/articleshow/137101743.cms",
@@ -3002,9 +3004,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/digital-borders-explained-how-biometric-checks-are-changing-international-travel-for-indians/articleshow/137081909.cms",
    "https://timesofindia.indiatimes.com/business/india-business/japans-smfg-eyes-51-stake-in-yes-bank-in-a-deal-worth-over-8-billion/articleshow/137084974.cms",
    "https://timesofindia.indiatimes.com/city/ranchi/singapore-envoy-simon-wong-returns-to-jharkhand-village-a-year-after-missing-staffers-wedding-due-to-indigo-flight-disruptions-fulfils-promise-to-bless-newlyweds-in-person-and-tries-his-hand-at-making-deoghars-famous-peda/articleshow/137084121.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/developers-across-four-states-texas-ohio-alabama-and-georgia-are-racing-for-datacentre-permits-and-tax-breaks-before-democratic-politicians-can-tighten-the-rules-in-january/articleshow/137084074.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-scripts-history-breaks-de-kocks-unique-t20i-record-with-brisk-start/articleshow/137084330.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-maryland-woman-came-home-from-a-work-trip-to-find-nine-large-trees-on-her-land-cut-down-and-a-neighbours-note-in-her-mailbox-a-jury-put-the-damage-at-933000-and-the-tree-company-said-it-would-appeal/articleshow/137075049.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/developers-across-four-states-texas-ohio-alabama-and-georgia-are-racing-for-datacentre-permits-and-tax-breaks-before-democratic-politicians-can-tighten-the-rules-in-january/articleshow/137084074.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/putin-confirms-russian-missile-breached-finnish-airspace-blames-technical-malfunction/articleshow/137118258.cms",
@@ -8313,8 +8313,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 18,
-  "https://www.business-standard.com/rss/latest.rss": 15,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.hollywoodreporterindia.com/feed/": 19,
+  "https://www.business-standard.com/rss/latest.rss": 16
  }
 }
