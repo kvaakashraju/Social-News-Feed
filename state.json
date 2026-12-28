@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798455521",
    "https://www.aljazeera.com/?t=1798445574",
    "https://www.aljazeera.com/?t=1798446840",
    "https://www.aljazeera.com/?t=1798453560",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798095214",
    "https://www.aljazeera.com/?t=1798012206",
    "https://www.aljazeera.com/?t=1798047880",
-   "https://www.aljazeera.com/?t=1798086403",
-   "https://www.aljazeera.com/?t=1798082493"
+   "https://www.aljazeera.com/?t=1798086403"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cm879zv1v791o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/france-faces-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/when-will-germany-ban-new-year-s-eve-fireworks/a-80262401?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/when-will-germany-ban-new-year-s-eve-fireworks/a-80262401?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169075",
@@ -1036,6 +1036,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
    "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
    "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
    "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
@@ -1334,8 +1335,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
    "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
    "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
-   "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-   "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel"
+   "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/28/nx-s1-6093256/protests-continue-against-israels-new-prime-minister",
@@ -1791,6 +1791,9 @@
    "458a18a6-faf1-11f1-9f5d-49a4f5a631a8"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71862085",
+   "article-71864586",
+   "article-71826336",
    "article-71803748",
    "article-71864725",
    "article-71864625",
@@ -2087,10 +2090,7 @@
    "article-71859804",
    "article-71859693",
    "article-71859584",
-   "article-71859898",
-   "article-71859571",
-   "article-71859630",
-   "article-71859871"
+   "article-71859898"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/artificial-intelligence/am-i-doing-the-right-thing-here-anthropic-ceo-asks-his-own-ai-12521381#publisher=newsstand",
@@ -2395,6 +2395,9 @@
    "https://www.ndtv.com/india-news/coimbatore-techie-murder-coimbatore-techie-found-beheaded-on-birthday-eve-wanted-to-end-relationship-12510718#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/cold-wave-dense-fog-to-follow-himalayan-snowfall-northwest-india-braces-for-chilly-new-year-101798455391224.html",
+   "https://www.hindustantimes.com/india-news/retired-engineer-wife-lose-rs-1-55-crore-to-digital-arrest-fraud-in-kota-101798454791069.html",
+   "https://www.hindustantimes.com/india-news/aiadmks-dissident-mla-shanmugam-questions-epss-leadership-calls-party-meeting-a-gathering-of-loyalists-101798453612180.html",
    "https://www.hindustantimes.com/india-news/social-justice-ministry-consulting-expert-panel-on-product-accessibility-rules-athawale-101798454071390.html",
    "https://www.hindustantimes.com/india-news/lucknow-fire-tragedy-up-stf-arrests-building-s-co-owner-who-was-absconding-in-indirapuram-101798452091023.html",
    "https://www.hindustantimes.com/india-news/three-bills-to-amend-laws-on-designs-trademarks-gis-introduced-in-rajya-sabha-101798451916511.html",
@@ -2691,12 +2694,17 @@
    "https://www.hindustantimes.com/india-news/anupam-khers-mumbai-school-defaced-by-youth-congress-after-his-national-anthem-challenge-to-rahul-gandhi-101798105658458.html",
    "https://www.hindustantimes.com/india-news/cji-surya-kant-s-tirupati-visit-private-no-religious-leader-or-cm-accompanied-sc-clarifies-101798107435035.html",
    "https://www.hindustantimes.com/india-news/provide-toilets-for-special-needs-kids-sc-tells-schools-flags-lack-of-menstrual-hygiene-facilities-for-girls-101798105851319.html",
-   "https://www.hindustantimes.com/india-news/you-can-wash-streets-not-mindset-rahul-congress-leaders-slam-bjp-over-purification-ritual-after-asansol-visit-101798103125563.html",
-   "https://www.hindustantimes.com/india-news/india-japan-working-to-improve-mobility-of-skilled-indian-workers-jaishankar-101798106244390.html",
-   "https://www.hindustantimes.com/india-news/officials-reject-lakshadweep-blockade-allegations-blame-local-disruptions-for-delays-in-unloading-101798103831588.html",
-   "https://www.hindustantimes.com/india-news/educator-khan-sir-visits-hanuman-temple-dargah-in-patna-days-after-major-road-accident-101798093256253.html"
+   "https://www.hindustantimes.com/india-news/you-can-wash-streets-not-mindset-rahul-congress-leaders-slam-bjp-over-purification-ritual-after-asansol-visit-101798103125563.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/hasina-tests-dhakas-resolve-with-return-bid-india-sees-little-merit-in-extradition-request/articleshow/137106862.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/just-kept-going-after-every-ball-sunil-gavaskar-drops-big-verdict-on-vaibhav-sooryavanshi/articleshow/137105761.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-says-he-often-asks-claude-a-blunt-question-when-he-is-unsure-about-something-and-the-answer-he-gets-is-clarifying-as-it-tells-him-what-he-did-not-/articleshow/137086801.cms",
+   "https://timesofindia.indiatimes.com/legal/news/new-year-party-rules-faq-drunk-driving-loud-music-entry-restrictions-and-your-legal-rights/articleshow/137107585.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/bugger-we-wish-wed-caught-it-alex-carey-rues-costly-drop-as-tom-blundell-scripts-mcg-history/articleshow/137107535.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/unprovoked-act-of-aggression-russia-south-africa-and-brazil-condemn-us-strike-on-cuba-how-world-reacted/articleshow/137106804.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/aged-71-googles-former-ceo-eric-schmidt-says-that-i-care-about-democracy-and-freedom-thats-why-at-this-point-in-my-own-life-i-want-to-work-on-/articleshow/137103786.cms",
+   "https://timesofindia.indiatimes.com/city/vijayawada/he-arrived-in-dubai-as-an-office-boy-in-2008-worked-his-way-up-from-a-hotel-bellman-to-an-operations-manager-and-car-rental-fleet-manager-before-founding-exotic-drive-in-2019-and-scaling-the-luxury-car-rental-brand-for-vip-clients-by-2023/articleshow/137103778.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/japan-education-minister-quits-over-fundraising-scandal-second-cabinet-exit-for-pm-takaichi/articleshow/137105902.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-york-bank-won-a-foreclosure-ruling-in-2010-but-failed-to-identify-the-borrowers-heirs-after-she-died-in-2011-the-mortgage-was-discharged-in-2024-and-appeals-judges-have-now-upheld-the-rejection-of-the-banks-bid-to-revive-the-case/articleshow/136664546.cms",
    "https://timesofindia.indiatimes.com/city/coimbatore/couldnt-accept-breakup-thought-of-suicide-what-coimbatore-techies-boyfriend-told-cops/articleshow/137094679.cms",
@@ -2988,15 +2996,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-never-speak-up-in-meetings-but-complain-afterwards-may-fear-being-judged-how-workplace-insecurity-influences-communication/articleshow/137066713.cms",
    "https://timesofindia.indiatimes.com/nri/us-canada-news/indian-origin-teen-dies-by-suicide-in-us-probe-reveals-inappropriate-relationship-with-teacher/articleshow/137075139.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/no-indo-pak-cricket-no-money-wasim-akrams-blunt-take-on-biggest-rivalry-in-world-cricket/articleshow/137075737.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/youre-going-to-harm-the-team-kapil-devs-blunt-warning-amid-gautam-gambhir-controversy/articleshow/137075132.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/green-card-rules-are-changing-for-these-applicants-starting-january-1-heres-what-will-be-different-and-new/articleshow/137075101.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/a-petrol-pump-owner-who-declared-rs-39-64-lakh-income-saw-his-assessed-income-rise-to-rs-60-73-lakh-after-the-taxman-disallowed-rs-21-08-lakh-in-staff-food-and-labour-costs-itat-bangalore-grants-relief-after-considering-his-ledger-extracts-sample-vouchers-and-audited-books/articleshow/137042685.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/called-nvidia-killer-ai-chip-company-cerebras-has-been-sued-by-investors-who-claim-that-the-company-lied-as-worlds-largest-and-fastest-ai-chips-wear-out-much-faster-than-/articleshow/137074489.cms",
-   "https://timesofindia.indiatimes.com/science/space/nasas-curiosity-rover-had-gone-five-years-without-taking-a-selfie-to-limit-wear-on-its-robotic-arm-engineers-adapted-its-movements-to-capture-57-images-ahead-of-a-record-5112-martian-days-on-the-planet/articleshow/137048805.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-relatives-who-behave-differently-in-private-and-at-family-gatherings-may-be-managing-their-social-image-what-impression-management-reveals-about-family-dynamics/articleshow/137060677.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/s-ve-shekhers-wife-uma-maheswari-passes-away-at-66-mk-stalin-pays-last-respects/articleshow/137075444.cms",
-   "https://timesofindia.indiatimes.com/city/coimbatore/comedy-piece-last-meeting-severed-head-in-lake-how-coimbatore-techies-murder-unfolded/articleshow/137074875.cms",
-   "https://timesofindia.indiatimes.com/city/lucknow/bjp-bets-big-on-obcs-names-6-in-9-member-list-for-mlc-polls/articleshow/137070872.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/youre-going-to-harm-the-team-kapil-devs-blunt-warning-amid-gautam-gambhir-controversy/articleshow/137075132.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/parliament-winter-session-gadkari-introduces-highways-motor-vehicles-amendment-bills-in-lok-sabha/articleshow/137102737.cms",
@@ -6384,6 +6384,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html",
    "https://www.business-standard.com/education/news/upessc-principal-headmaster-city-intimation-slip-2026-out-how-to-download-nc-126122800683_1.html",
    "https://www.business-standard.com/india-news/vaishnaw-introduces-railways-bill-seeks-stricter-penalties-safety-reforms-126122800579_1.html",
    "https://www.business-standard.com/india-news/no-restrictions-on-sheikh-hasina-s-activities-as-india-is-a-democracy-govt-126122800501_1.html",
@@ -6682,8 +6683,7 @@
    "https://www.business-standard.com/markets/news/india-s-premium-over-emerging-market-peers-widens-despite-valuation-dip-126122500601_1.html",
    "https://www.business-standard.com/technology/tech-news/from-laboratories-to-markets-the-hard-road-ahead-for-indian-deeptech-126122500795_1.html",
    "https://www.business-standard.com/world-news/pope-leo-xiv-flags-ai-challenges-in-christmas-appeal-for-human-dignity-126122500448_1.html",
-   "https://www.business-standard.com/world-news/bangladesh-on-high-alert-as-hasina-plans-return-govt-warns-of-firm-action-126122500673_1.html",
-   "https://www.business-standard.com/india-news/bjp-nda-govt-is-taking-india-to-new-heights-of-progress-says-pm-modi-126122500708_1.html"
+   "https://www.business-standard.com/world-news/bangladesh-on-high-alert-as-hasina-plans-return-govt-warns-of-firm-action-126122500673_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054357",
@@ -7237,6 +7237,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/6yearold-survives-near-fatal-cracker-blast-after-22-days-of-treatment-at-delhi-hospital-101798454240182.html",
    "https://www.hindustantimes.com/cities/delhi-news/long-queues-outside-delhi-schools-as-nursery-admission-registration-closes-101798453987260.html",
    "https://www.hindustantimes.com/cities/delhi-news/over-105-mn-tonnes-of-legacy-waste-yet-to-be-cleared-from-delhi-s-three-landfill-sites-rs-told-101798453110061.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhis-pollution-battle-yamuna-fish-deaths-and-green-push-mark-environment-story-of-2026-101798452983526.html",
@@ -7629,6 +7630,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/when-vijayakanth-took-his-friend-away-to-stop-him-from-acting-with-vijay-in-poove-unakkaga/articleshow/137107355.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/charlie-sheen-reveals-he-started-smoking-seeing-johnny-depp-who-looked-cool-doing-it-calls-him-instigator/articleshow/137106375.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/who-is-vetri-heres-all-you-need-to-know-about-the-irandu-vaanam-actor-winning-praise-as-fans-hate-his-character-in-the-vishnu-vishal-and-mamitha-baiju-starrer/articleshow/137106193.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vivek-agnihotri-takes-a-break-from-x-says-he-is-not-interested-in-debates-outrage-criticism/articleshow/137105549.cms",
@@ -7927,8 +7929,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahead-of-king-release-lets-look-inside-shah-rukh-khan-and-gauri-khans-iconic-homes-in-mumbai-dubai-and-delhi/articleshow/136969879.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/who-is-juhi-bhatt-meet-the-actress-model-and-creator-engaged-to-youtuber-ranveer-allahbadia/articleshow/136969824.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwood-passes-away-at-96-arnold-schwarzenegger-steven-spielberg-viola-davis-james-gunn-and-other-hollywood-celebrities-pay-tribute-to-the-screen-legend/articleshow/136968798.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/when-chiranjeevi-called-hollywood-legend-clint-eastwood-an-inspiration-praised-his-decision-to-keep-acting-and-directing-in-his-90s/articleshow/136969599.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/avengers-doomsday-post-credit-scene-is-no-longer-limited-to-infinity-vision-to-be-played-across-all-formats-from-now-on/articleshow/136968856.cms"
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/when-chiranjeevi-called-hollywood-legend-clint-eastwood-an-inspiration-praised-his-decision-to-keep-acting-and-directing-in-his-90s/articleshow/136969599.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71864442",
@@ -8264,6 +8265,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.france24.com/en/rss": 1
  }
 }
