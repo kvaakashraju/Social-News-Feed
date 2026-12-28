@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798447820",
    "https://www.aljazeera.com/?t=1798461410",
    "https://www.aljazeera.com/?t=1798470114",
    "https://www.aljazeera.com/?t=1798469383",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798091868",
    "https://www.aljazeera.com/?t=1798114683",
    "https://www.aljazeera.com/?t=1798112163",
-   "https://www.aljazeera.com/?t=1798109888",
-   "https://www.aljazeera.com/?t=1798106527"
+   "https://www.aljazeera.com/?t=1798109888"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o#2",
@@ -1796,6 +1796,20 @@
    "e8d72b0c-fba0-11f1-9141-f71f68c724c1"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71866037",
+   "article-71865896",
+   "article-71865848",
+   "article-71865901",
+   "article-71865981",
+   "article-71864966",
+   "article-71866085",
+   "article-71865849",
+   "article-71859819",
+   "article-71865792",
+   "article-71866001",
+   "article-71865506",
+   "article-71865677",
+   "article-71865729",
    "article-71865270",
    "article-71865474",
    "article-71864994",
@@ -2081,21 +2095,7 @@
    "article-71861806",
    "article-71861699",
    "article-71861545",
-   "article-71861743",
-   "article-71861913",
-   "article-71861560",
-   "article-71861774",
-   "article-71861832",
-   "article-71861744",
-   "article-71861789",
-   "article-71861666",
-   "article-71861530",
-   "article-71861688",
-   "article-71861733",
-   "article-71861659",
-   "article-71861511",
-   "article-71861633",
-   "article-71861663"
+   "article-71861743"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/kabristans-will-go-to-pakistan-india-does-not-need-them-adityanath-12522144#publisher=newsstand",
@@ -2702,6 +2702,8 @@
    "https://www.hindustantimes.com/india-news/hc-stays-punjab-govts-mawan-dheeyan-satkar-video-pao-inaam-jitto-schemes-ahead-of-polls-101798114466875.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/new-developments-old-debates-the-stories-that-will-spill-over-into-2027/articleshow/137106143.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-new-jersey-businessmans-company-sued-his-former-girlfriend-saying-more-than-10-million-was-a-loan-for-a-horse-farm-a-judge-found-he-had-controlled-the-money-himself-and-an-appeals-court-has-now-upheld-her-win/articleshow/137113371.cms",
    "https://timesofindia.indiatimes.com/city/delhi/parents-trade-blows-during-school-sports-day-at-delhis-jawaharlal-nehru-stadium/articleshow/137110437.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/so-many-elements-of-sachin-bavuma-earns-tendulkar-comparison-after-fifty-in-second-test/articleshow/137112933.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-consumer-panel-orders-tata-aia-to-pay-rs-1-10-crore-to-widow-after-insurer-accepted-overdue-premium-sought-medical-tests-for-policy-revival-but-rejected-death-claim-citing-lapse-after-policyholder-died-of-a-heart-attack/articleshow/137085696.cms",
@@ -2999,9 +3001,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/a-year-after-sending-legal-notice-to-perplexity-over-comet-blocking-openais-dots-and-showing-door-to-metas-muse-amazon-is-reportedly-changing-track-comes-two-months-after-ceo-andy-jassy-told-investors-that-external-ai-agents-are-not-/articleshow/137078522.cms",
    "https://timesofindia.indiatimes.com/business/india-business/cyberattacks-ai-threats-and-deepfakes-how-indias-digital-defences-were-tested-in-2026/articleshow/137080165.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-co-founder-jack-clark-advises-people-to-get-some-sleep-as-he-predicts-in-2027-ai-will-feel-like-10-times-more-intense-as-compared-to-this-year-anthropic-has-signs-ai-will-/articleshow/137078609.cms",
-   "https://timesofindia.indiatimes.com/city/kanpur/retired-army-man-kills-wife-with-bricks-in-kanpur-attempts-suicide-by-slashing-wrist/articleshow/137078815.cms",
-   "https://timesofindia.indiatimes.com/india/memorandum-after-memorandum-akhilesh-alleges-bjp-campaigns-linked-to-government-contracts/articleshow/137079385.cms",
-   "https://timesofindia.indiatimes.com/india/mayawati-flags-freebie-politics-ahead-of-up-polls-says-bsp-will-form-govt-in-2027/articleshow/137079754.cms"
+   "https://timesofindia.indiatimes.com/city/kanpur/retired-army-man-kills-wife-with-bricks-in-kanpur-attempts-suicide-by-slashing-wrist/articleshow/137078815.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-trusts-given-january-15-deadline-to-settle-internal-disputes-or-face-legal-action/articleshow/137110170.cms",
@@ -4229,6 +4229,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71866063",
    "article-71865997",
    "article-71865907",
    "article-71865916",
@@ -4527,8 +4528,7 @@
    "article-71844381",
    "article-71844383",
    "article-71844313",
-   "article-71844069",
-   "article-71844029"
+   "article-71844069"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6389,6 +6389,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/banking/bank-branches-digital-banking-units-expand-as-atm-network-shrinks-rbi-126122801223_1.html",
+   "https://www.business-standard.com/markets/news/steady-q3-earnings-potential-tariff-hikes-offer-upside-to-listed-telcos-126122801224_1.html",
+   "https://www.business-standard.com/companies/news/verse-innovation-to-start-ipo-process-in-january-2027-says-ceo-umang-bedi-126122801215_1.html",
    "https://www.business-standard.com/technology/tech-news/cert-in-issues-second-high-severity-warning-for-apple-products-in-a-week-126122801200_1.html",
    "https://www.business-standard.com/finance/news/rbi-eyes-continuous-cyber-risk-supervision-govt-reviews-preparedness-126122801203_1.html",
    "https://www.business-standard.com/industry/news/odisha-seeks-integration-of-pmay-rooftop-solar-schemes-at-national-level-126122801199_1.html",
@@ -6685,10 +6688,7 @@
    "https://www.business-standard.com/india-news/bengal-coal-mine-blast-rescue-ops-enter-13th-day-dewatering-underway-126122600061_1.html",
    "https://www.business-standard.com/world-news/finland-s-airspace-violated-after-it-says-dec-23-missile-was-russian-126122600070_1.html",
    "https://www.business-standard.com/world-news/the-good-climate-news-of-2026-emissions-dip-clean-energy-gains-momentum-126122600062_1.html",
-   "https://www.business-standard.com/world-news/fuel-vessel-struck-at-yemen-s-ras-isa-port-amid-ongoing-houthi-conflict-126122600058_1.html",
-   "https://www.business-standard.com/world-news/russia-ukraine-christmas-ceasefire-ends-as-kyiv-hit-by-missiles-says-mayor-126122600056_1.html",
-   "https://www.business-standard.com/world-news/trinidad-and-tobago-withdraws-diplomats-from-cuba-amid-us-pressure-126122600054_1.html",
-   "https://www.business-standard.com/world-news/iran-backed-iraqi-militia-claims-attack-on-us-military-base-in-kuwait-126122600027_1.html"
+   "https://www.business-standard.com/world-news/fuel-vessel-struck-at-yemen-s-ras-isa-port-amid-ongoing-houthi-conflict-126122600058_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054373",
@@ -7454,6 +7454,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/mashrafe-mortaza-former-bangladesh-captain-arrested-in-dhaka-along-with-his-father-101798470314388.html",
    "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-uttar-pradesh-face-struggling-tripura-in-must-win-final-group-d-tie-101798468223589.html",
    "https://www.hindustantimes.com/cricket/ipl-owners-in-the-mix-definitely-cricket-victoria-ceo-on-melbourne-renegades-takeover-101798466789059.html",
    "https://www.hindustantimes.com/cricket/harsha-bhogle-reacts-to-gautam-gambhirs-never-held-a-bat-comment-i-was-collateral-damage-he-was-going-after-someone-else-101798460993908.html",
@@ -7648,6 +7649,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/jr-ntr-janhvi-kapoor-chuttamalle-ai-deepfake-case-police-confirm-arrests-say-yes-we-have-made-arrests/articleshow/137115216.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/isha-koppikar-on-why-she-no-longer-seeks-unnecessary-approval-in-entertainment-industry-you-cannot-please-everyone/articleshow/137113820.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ileana-dcruz-calls-2026-her-hardest-year-yet-says-it-broke-me-in-more-ways-than-i-imagined/articleshow/137113687.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/nitesh-tiwari-recalls-aamir-khans-joke-about-dangals-fate-main-toh-logon-ko-weight-loss-sikha-loonga-aap-soch-lo-aap-kya-karoge-agar-film-nahi-chali-toh-exclusive/articleshow/137113500.cms",
@@ -7946,8 +7948,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-pens-cryptic-note-amid-naseeruddin-shah-dhurandhar-row-seniority-deserves-respect-but-respect-also-deserves-seniority/articleshow/136975770.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/clint-eastwood-passes-away-kollywood-stars-karthi-vikram-prabhu-karthik-subbaraj-and-others-pay-tribute-to-hollywood-legend/articleshow/136976525.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/malaika-arora-recalls-feeling-numb-during-her-first-performance-on-moving-train-for-shah-rukh-khans-chaiyya-chaiyya/articleshow/136976044.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ajith-mobbed-by-fans-on-the-sets-of-daredevil-in-chennai-police-escort-actor-amid-huge-crowd/articleshow/136975441.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwood-and-christina-sandera-the-quiet-romance-that-began-at-a-carmel-hotel-and-lasted-a-decade/articleshow/136973652.cms"
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ajith-mobbed-by-fans-on-the-sets-of-daredevil-in-chennai-police-escort-actor-amid-huge-crowd/articleshow/136975441.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71865033",
@@ -8293,7 +8294,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 2,
-  "https://www.france24.com/en/rss": 1
+  "https://www.hollywoodreporterindia.com/feed/": 3,
+  "https://www.france24.com/en/rss": 2
  }
 }
