@@ -1035,6 +1035,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+   "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
    "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
    "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
    "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
@@ -1332,9 +1334,7 @@
    "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
    "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
    "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
-   "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young",
-   "https://www.theguardian.com/us-news/2026/dec/22/us-man-cancer-money-suicide",
-   "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge"
+   "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
@@ -1788,6 +1788,11 @@
    "712765b0-facc-11f1-b943-e75c3a5c918f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71862429",
+   "article-71864468",
+   "article-71864457",
+   "article-71864148",
+   "article-71864442",
    "article-71864446",
    "article-71864376",
    "article-71861813",
@@ -2082,12 +2087,7 @@
    "article-71859574",
    "article-71859405",
    "article-71859711",
-   "article-71859496",
-   "article-71859629",
-   "article-71859732",
-   "article-71859347",
-   "article-71859696",
-   "article-71859590"
+   "article-71859496"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-iran-war-us-president-donald-trump-called-iran-war-success-but-secret-us-report-reveals-military-failures-12520269#publisher=newsstand",
@@ -2392,6 +2392,8 @@
    "https://www.ndtv.com/india-news/manipurs-displaced-families-to-see-another-muted-christmas-in-relief-camps-12510360#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/pune-man-86-loses-10-lakh-in-fake-police-arrest-scam-101798445270722.html",
+   "https://www.hindustantimes.com/india-news/lok-sabha-extends-jpcs-report-deadline-on-one-nation-one-election-proposal-to-2027-101798445314472.html",
    "https://www.hindustantimes.com/india-news/kharge-calls-delimitation-part-of-bjp-s-seat-theft-plan-after-getting-caught-in-vote-theft-101798444950736.html",
    "https://www.hindustantimes.com/india-news/biker-40-killed-as-concrete-crash-barrier-falls-from-flyover-in-ghaziabad-101798443868147.html",
    "https://www.hindustantimes.com/india-news/carpenter-arrested-for-killing-damoh-trader-over-stock-market-losses-4-others-held-police-101798444589887.html",
@@ -2689,11 +2691,12 @@
    "https://www.hindustantimes.com/india-news/ed-moves-high-court-against-karti-chidambaram-s-discharge-in-visa-case-101798099028723.html",
    "https://www.hindustantimes.com/india-news/spicejets-fleet-could-shrink-to-just-2-aircraft-amid-mounting-financial-woes-101798098557691.html",
    "https://www.hindustantimes.com/india-news/andhra-pradesh-intelligence-inspector-masterminds-17-lakh-robbery-from-gold-merchant-arrested-101798097329103.html",
-   "https://www.hindustantimes.com/india-news/congress-seeks-details-of-suspected-foreign-nationals-identified-removed-through-sir-in-telangana-101798097528503.html",
-   "https://www.hindustantimes.com/india-news/very-soon-sp-chief-akhilesh-yadav-on-up-seat-sharing-deal-with-congress-says-talks-still-on-101798096355943.html",
-   "https://www.hindustantimes.com/india-news/indian-woman-saranya-ravichandiran-missing-pattaya-thailand-4-days-scuba-dive-koh-sak-island-complaint-supervisor-101798091671455.html"
+   "https://www.hindustantimes.com/india-news/congress-seeks-details-of-suspected-foreign-nationals-identified-removed-through-sir-in-telangana-101798097528503.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/hasina-wants-to-return-safety-fears-real-india-draws-line-on-extradition-sends-message-to-bangladesh/articleshow/137102986.cms",
+   "https://timesofindia.indiatimes.com/india/motor-vehicles-amendment-bill-2026-what-could-change-for-drivers-and-vehicle-owners/articleshow/137102655.cms",
+   "https://timesofindia.indiatimes.com/city/lucknow/he-faced-over-150-job-rejections-in-australia-cleaned-airport-floors-and-delivered-newspapers-to-pay-his-bills-today-aamir-qutub-runs-a-rs-10-crore-technology-company-with-operations-in-four-countries/articleshow/137099262.cms",
    "https://timesofindia.indiatimes.com/defence/international/trump-attacks-third-sovereign-nation-why-cubas-soviet-era-military-is-no-match-for-us-firepower/articleshow/137101814.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/a-mans-tata-tiago-was-gutted-in-a-fire-but-hdfc-bank-charged-him-rs-29039-as-foreclosure-fees-even-after-the-insurer-settled-his-car-loan-rohtak-consumer-panel-orders-refund-with-9-interest/articleshow/137100420.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/virat-kohli-rohit-sharmas-next-assignment-when-will-they-play-for-india/articleshow/137102090.cms",
@@ -2990,12 +2993,12 @@
    "https://timesofindia.indiatimes.com/city/mumbai/16-corporators-skip-uddhav-thackerays-meeting-spark-defection-buzz-over-to-eknath-shinde-camp-amid-fund-complaints/articleshow/137073668.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/watch-glenn-phillips-takes-one-handed-stunner-to-dismiss-steve-smith-as-australia-stumble-in-boxing-day-test/articleshow/137073791.cms",
    "https://timesofindia.indiatimes.com/india/my-army-is-bigger-brazils-lula-aims-to-build-support-network-larger-than-india-china/articleshow/137073918.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-tacoma-man-lived-in-his-home-for-more-than-20-years-but-fell-behind-on-property-taxes-his-home-was-valued-at-391000-when-the-debt-topped-19000-and-judges-have-now-upheld-its-tax-foreclosure/articleshow/137057437.cms",
-   "https://timesofindia.indiatimes.com/world/us/cuba-poses-no-threat-bipartisan-lawmakers-warn-as-trump-weighs-military-action/articleshow/137073719.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/ipl-founder-lalit-modi-says-cricketer-vaibhav-sooryavanshi-gifted-him-a-signed-bat-on-his-birthday-jokes-he-has-confiscated-it-the-worlds-bowlers-will-thank-me/articleshow/137054683.cms",
-   "https://timesofindia.indiatimes.com/world/south-asia/anarchy-will-be-dealt-with-firmly-bangladesh-home-minister-warns-ahead-of-hasinas-return/articleshow/137073633.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-tacoma-man-lived-in-his-home-for-more-than-20-years-but-fell-behind-on-property-taxes-his-home-was-valued-at-391000-when-the-debt-topped-19000-and-judges-have-now-upheld-its-tax-foreclosure/articleshow/137057437.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/defence/why-did-the-us-bomb-military-sites-in-cubas-havana/articleshow/137102721.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/risks-are-too-high-hasinas-son-sajeeb-wazed-opposed-her-return-to-bangladesh/articleshow/137102720.cms",
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/nikhil-kamath-questions-future-of-amazon-flipkart-says-trust-and-emotion-could-drive-next-phase-of-commerce/articleshow/137097598.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/the-game-of-thrones-power-struggles-that-rocked-india-inc-in-2026-like-tata-group-noel-tata-vs-chandrasekaran-tvs-family-feud-hdfc-bank-coforge-op-bhatt-religare-burman/articleshow/137101598.cms",
    "https://economictimes.indiatimes.com/ai/ai-insights/indian-it-needs-greater-transparency-on-whats-shrinking-in-the-ai-era-nasscom-chair-srikanth-velamakanni/articleshow/137099708.cms",
    "https://economictimes.indiatimes.com/news/new-updates/passenger-surprises-indigo-pilots-and-cabin-crew-with-christmas-gifts-but-their-unexpected-return-gesture-leaves-him-overwhelmed-watch-viral-video/articleshow/137102080.cms",
@@ -3292,10 +3295,7 @@
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/fresh-snowfall-disrupts-srinagar-airport-operations-mumbai-flight-returns/articleshow/137031639.cms",
    "https://economictimes.indiatimes.com/wealth/legal/will/father-took-rs-6-5-lakh-education-loan-for-sons-mba-in-canada-banks-dd-error-forced-him-to-leave-course-he-sought-rs-16l-compensation-gets-relief-in-consumer-commission/articleshow/137006116.cms",
    "https://economictimes.indiatimes.com/nri/work/trump-on-offshoring-white-collar-jobs-federal-contractors-curbs-lower-cost-foreign-labor-are-over-for-american-workers/articleshow/137031367.cms",
-   "https://economictimes.indiatimes.com/nri/latest-updates/gujaratis-take-reverse-donkey-route-via-mexico-to-escape-us-deportation-scrutiny/articleshow/137031294.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/petrol-pump-owner-declares-rs-39-64-lakh-income-claims-rs-21-lakh-in-staff-food-and-labour-expenses-income-tax-dept-objects-but-he-wins-case-in-itat-bangalore/articleshow/137015434.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-to-resume-mumbai-tel-aviv-direct-flights-after-seven-year-gap/articleshow/137030494.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/trump-to-sign-bill-tightening-chinas-access-to-advanced-us-chips-retains-export-discretion/articleshow/137030229.cms"
+   "https://economictimes.indiatimes.com/nri/latest-updates/gujaratis-take-reverse-donkey-route-via-mexico-to-escape-us-deportation-scrutiny/articleshow/137031294.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6381,6 +6381,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/spicejet-in-talks-with-investors-no-shutdown-plans-cmd-ajay-singh-126122800431_1.html",
    "https://www.business-standard.com/finance/personal-finance/global-banks-urge-households-to-keep-cash-at-home-here-s-what-to-know-126122800448_1.html",
    "https://www.business-standard.com/companies/news/equitas-sfb-raises-80-million-50-million-ifc-funding-mse-lending-126122800444_1.html",
    "https://www.business-standard.com/industry/news/how-ai-and-silent-layoffs-reshaped-india-s-hiring-landscape-in-2026-126122800380_1.html",
@@ -6679,10 +6680,10 @@
    "https://www.business-standard.com/finance/personal-finance/cyber-fraud-in-2026-new-tricks-rising-losses-and-lessons-for-2027-126122500468_1.html",
    "https://www.business-standard.com/technology/tech-reviews/plaud-notepin-s-review-a-capable-ai-note-taker-but-with-some-caveats-126122500450_1.html",
    "https://www.business-standard.com/industry/news/indian-ceos-upbeat-on-growth-92-expect-to-increase-hiring-kpmg-survey-126122500439_1.html",
-   "https://www.business-standard.com/india-news/akhilesh-yadav-rahul-gandhi-traitor-gaddar-remark-row-seat-sharing-delimitation-126122500428_1.html",
-   "https://www.business-standard.com/markets/news/waaree-energies-stock-outlook-retail-solar-growth-us-tariffs-capacity-expansion-126122500427_1.html"
+   "https://www.business-standard.com/india-news/akhilesh-yadav-rahul-gandhi-traitor-gaddar-remark-row-seat-sharing-delimitation-126122500428_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054352",
    "https://www.dawn.com/news/2054345",
    "https://www.dawn.com/news/2054344",
    "https://www.dawn.com/news/2054347",
@@ -6981,8 +6982,7 @@
    "https://www.dawn.com/news/2052711",
    "https://www.dawn.com/news/2052768",
    "https://www.dawn.com/news/2052755",
-   "https://www.dawn.com/news/2052776",
-   "https://www.dawn.com/news/2052708"
+   "https://www.dawn.com/news/2052776"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/rti-activist-murder-3-accused-held-in-delhi-one-shot-in-leg-during-weapon-recovery/articleshow/137101411.cms",
@@ -7919,6 +7919,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/practically-every-door-was-slammed-shut-in-my-face-at-the-start-sangram-singh-gets-candid-about-venturing-into-acting-exclusive/articleshow/136967317.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71864442",
    "article-71863837",
    "article-71861813",
    "article-71861701",
