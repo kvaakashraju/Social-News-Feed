@@ -1798,6 +1798,8 @@
    "7baad216-fba2-11f1-baa2-17fe83286003"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71866036",
+   "article-71866275",
    "article-71866125",
    "article-71864788",
    "article-71866145",
@@ -2095,9 +2097,7 @@
    "article-71862050",
    "article-71862339",
    "article-71862241",
-   "article-71862063",
-   "article-71862036",
-   "article-71862146"
+   "article-71862063"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/61-new-polymarket-accounts-bet-on-us-striking-cuba-before-attack-report-12523692#publisher=newsstand",
@@ -3006,6 +3006,12 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/18-sixes-196-runs-lsgs-new-ipl-recruit-uday-saharan-creates-vijay-hazare-trophy-history/articleshow/137079620.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/credit-card-additions-rise-to-a-three-year-high-in-november/articleshow/137120805.cms",
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/nbfcs-lean-more-on-banks-for-funding/articleshow/137120454.cms",
+   "https://economictimes.indiatimes.com/news/economy/policy/rbi-eyes-continuous-cyber-risk-supervision-closer-scrutiny-of-lenders-business-models/articleshow/137110413.cms",
+   "https://economictimes.indiatimes.com/industry/auto/auto-news/govt-seeks-to-clear-air-on-concerns-over-vehicle-classification/articleshow/137120018.cms",
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/finmin-asks-psbs-to-maintain-credit-flow-step-up-cybersecurity/articleshow/137120613.cms",
+   "https://economictimes.indiatimes.com/news/india/rat-hole-coal-mining-continues-unabated-in-meghalaya-hills/articleshow/137119388.cms",
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/electrical-equipment-makers-to-invest-4-billion-in-capacity-expansion/articleshow/137120182.cms",
    "https://economictimes.indiatimes.com/world/money/ssi-december-31-payment-who-gets-paid-early-social-security-january-2027-payment-schedule-3-6-cola-increase-and-what-beneficiaries-need-to-know/articleshow/137110619.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-crisis-fia-seeks-urgent-govt-intervention-warns-failure-of-another-airline-could-seriously-impact-economy/articleshow/137110928.cms",
@@ -3299,13 +3305,7 @@
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-face-deposit-squeeze-credit-grows-19-5-deposits-growth-lags-at-16-2-in-a-fortnight/articleshow/137040116.cms",
    "https://economictimes.indiatimes.com/news/defence/japan-to-pay-us-10-25-billion-to-host-troops-in-country-a-more-than-50-increase-how-tokyos-sympathy-budget-began-in-1978/articleshow/137039447.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/maine-power-outages-on-christmas-day-maine-power-outages-leave-over-30000-without-electricity-on-christmas-eve-how-to-check-cmp-and-versant-outage-maps/articleshow/137039124.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/mallikarjun-kharge-accuses-modi-govt-of-weakening-democracy-says-delimitation-will-hurt-scs-sts/articleshow/137039134.cms",
-   "https://economictimes.indiatimes.com/wealth/legal/will/after-24-years-of-marriage-husband-could-not-bear-wifes-insulting-nature-against-him-and-disrespectful-words-against-his-mother-madras-hc-upholds-divorce-on-mental-cruelty-grounds/articleshow/137038537.cms",
-   "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/budget-2027-icai-seeks-tax-relief-for-msmes-firms-and-high-earners/articleshow/137038998.cms",
-   "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
-   "https://economictimes.indiatimes.com/markets/ipos/fpos/eqt-backed-straive-files-drhp-with-sebi-for-rs-3000-crore-ipo-issue-to-be-entirely-ofs/articleshow/137038313.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/meta-glasses-ban-in-the-netherlands-what-it-means-for-us-owners-of-ray-ban-meta-smart-glasses-and-why-a-dutch-court-raised-privacy-concerns/articleshow/137038037.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/bihar-pearl-bhagalpurs-small-round-grained-rice-specially-saved-for-weddings-gets-gi-tag-has-fragrance-that-fills-the-entire-kitchen-as-it-cooks-and-naturally-thickens-kheer/articleshow/137037542.cms"
+   "https://economictimes.indiatimes.com/news/politics-and-nation/mallikarjun-kharge-accuses-modi-govt-of-weakening-democracy-says-delimitation-will-hurt-scs-sts/articleshow/137039134.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -8311,7 +8311,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 12,
-  "https://www.business-standard.com/rss/latest.rss": 9
+  "https://www.hollywoodreporterindia.com/feed/": 13,
+  "https://www.business-standard.com/rss/latest.rss": 10
  }
 }
