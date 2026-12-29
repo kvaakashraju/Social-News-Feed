@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/rule-breaking-is-contagious-and-good-examples-barely-help/a-79980025?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-policies/a-80270065?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-resistance-is-mounting-against-the-shift-to-the-right/a-80270065?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169086",
@@ -1043,6 +1043,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+   "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
    "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
    "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
    "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
@@ -1340,9 +1342,7 @@
    "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood",
    "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
    "https://www.theguardian.com/us-news/2026/dec/23/kentucky-inmates-burning-house",
-   "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-   "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-   "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather"
+   "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
@@ -1513,6 +1513,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "fb12b7bc-03a9-11f2-9b3e-91592f3bbec6",
    "3affc232-03a7-11f2-80c2-89442043b84b",
    "10536f1e-03a9-11f2-a71a-5d297fbf37b8",
    "54ce4852-03a5-11f2-b405-d1f678d6aa7e",
@@ -1811,10 +1812,10 @@
    "af3bc72a-fcb5-11f1-b55d-4324448cdd4f",
    "8e2af84e-fcb0-11f1-b9be-317de97e71c4",
    "afd7169c-fc99-11f1-9e03-cb382cffdb98",
-   "f0fdddc8-fc89-11f1-9d43-837a1ac08dfe",
-   "1a01afd8-fc8a-11f1-95f7-4d426bc52224"
+   "f0fdddc8-fc89-11f1-9d43-837a1ac08dfe"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71869540",
    "article-71869863",
    "article-71869954",
    "article-71869352",
@@ -2113,8 +2114,7 @@
    "article-71865677",
    "article-71865729",
    "article-71865270",
-   "article-71865474",
-   "article-71864994"
+   "article-71865474"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rs-4-crore-cash-gold-worth-rs-54-lakh-mines-officer-arrested-for-bribery-in-chhattisgarh-12527670#publisher=newsstand",
@@ -2419,6 +2419,8 @@
    "https://www.ndtv.com/india-news/shes-a-minor-forcibly-married-husband-of-viral-kumbh-mela-girl-arrested-12515745#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/congress-sets-up-coordination-committees-in-4-party-ruled-states-himachal-pradesh-karnataka-telangana-keralam-101798564236587.html",
+   "https://www.hindustantimes.com/india-news/bjp-appoints-ritu-khanduri-bhushan-as-uttarakhand-election-campaign-committee-chairman-ahead-of-2027-assembly-polls-101798563626022.html",
    "https://www.hindustantimes.com/india-news/parliamentary-panel-pulls-up-mha-for-passing-cybercrime-law-proposal-to-meity-101798562599399.html",
    "https://www.hindustantimes.com/india-news/from-airlifting-stranded-civilians-to-dropping-supplies-iaf-bolsters-rescue-efforts-as-avalanches-cut-off-parts-of-kashmir-ladakh-101798560008918.html",
    "https://www.hindustantimes.com/india-news/coimbatore-murder-accused-r-sanjay-s-parents-shifted-to-salem-police-department-101798562396693.html",
@@ -2716,11 +2718,11 @@
    "https://www.hindustantimes.com/india-news/ncp-plans-show-of-strength-in-baramati-on-ajit-pawar-s-first-death-anniversary-101798215164578.html",
    "https://www.hindustantimes.com/india-news/bail-denied-to-iaf-officer-accused-of-disobeying-orders-feigning-headache-during-op-sindoor-101798216468989.html",
    "https://www.hindustantimes.com/india-news/3-killed-as-passenger-bus-catches-fire-after-car-collision-in-rajasthan-s-chomu-101798215066321.html",
-   "https://www.hindustantimes.com/india-news/congress-announces-first-list-of-51-candidates-for-punjab-assembly-election-2027-101798212826694.html",
-   "https://www.hindustantimes.com/india-news/shots-fired-outside-bjp-leader-rajesh-pradhans-rohtak-office-22-year-old-injured-101798210170965.html",
-   "https://www.hindustantimes.com/india-news/odisha-govt-warns-forest-staff-on-strike-after-colleague-killed-in-elephant-attack-101798210432830.html"
+   "https://www.hindustantimes.com/india-news/congress-announces-first-list-of-51-candidates-for-punjab-assembly-election-2027-101798212826694.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/maldives-president-muizzus-aide-denied-entry-into-india-mea-says-looking-into-it/articleshow/137147623.cms",
+   "https://timesofindia.indiatimes.com/sports/wwe/top-stories/john-cena-celebrates-aew-star-claudio-castagnolis-birthday-how-the-wwe-icons-unexpected-tribute-highlights-mutual-respect-across-wrestling-promotions/articleshow/137135162.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/follows-me-everywhere-tom-blundell-reveals-cool-story-behind-viral-towel-celebration/articleshow/137140402.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/weeks-after-anthropic-ceo-dario-amodei-called-for-an-ai-speed-limit-uber-co-founder-travis-kalanick-proposes-his-own-rules-the-major-ai-labs-have-mostly-lost-their-way-in-/articleshow/137142015.cms",
    "https://timesofindia.indiatimes.com/world/us/he-got-a-taste-for-blood-the-strategy-backroom-talks-behind-trumps-cuba-attack/articleshow/137146146.cms",
@@ -3018,11 +3020,13 @@
    "https://timesofindia.indiatimes.com/world/us/reckless-president-ro-khanna-slams-trump-after-cuba-strikes-demands-impeachment/articleshow/137115151.cms",
    "https://timesofindia.indiatimes.com/world/us/force-like-theyve-never-seen-trump-warns-cuba-against-retaliation-after-airstrikes/articleshow/137114063.cms",
    "https://timesofindia.indiatimes.com/sports/nba/top-stories/stephen-currys-new-injury-gets-a-concerning-update-from-steve-kerr-as-warriors-prepare-to-face-the-suns/articleshow/137106662.cms",
-   "https://timesofindia.indiatimes.com/sports/nba/top-stories/lebron-james-foundation-delivers-holiday-essentials-to-akron-homes-as-his-commitment-to-education-and-community-continues/articleshow/137063477.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/29-wins-439-sixes-world-cup-glory-ishan-kishan-vaibhav-sooryavanshi-headline-indias-historic-t20i-year/articleshow/137111644.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-breaks-diplomatic-ties-with-us-orders-officials-to-leave-havana-foreign-min-says-leaders-ready-to-die-fighting/articleshow/137114059.cms"
+   "https://timesofindia.indiatimes.com/sports/nba/top-stories/lebron-james-foundation-delivers-holiday-essentials-to-akron-homes-as-his-commitment-to-education-and-community-continues/articleshow/137063477.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/trumps-un-ambassador-defends-us-strike-on-cuba-says-wont-let-island-become-houthis-of-the-caribbean/articleshow/137146351.cms",
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/charity-commissioner-relaxes-srtt-meeting-curbs-asks-trustees-to-restructure-perpetual-tenures-and-appoint-three-new-trustees-by-jan-15/articleshow/137140607.cms",
+   "https://economictimes.indiatimes.com/world/money/trump-accounts-eligibility-the-governments-1000-baby-bonus-doesnt-arrive-until-parents-act-why-millions-of-kids-born-since-2025-could-miss-the-deposit/articleshow/137141375.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/cuban-armed-forces-in-full-combat-readiness-envoy-says-at-un-security-council-meeting-after-us-strikes/articleshow/137148010.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/putin-expresses-solidarity-with-cuba-after-us-strike-on-havana/articleshow/137146559.cms",
    "https://economictimes.indiatimes.com/world/money/social-security-cola-2027-getting-a-3-6-raise-how-much-more-will-you-receive-every-month-calculate-your-new-benefit-and-check-when-higher-payments-arrive/articleshow/137141854.cms",
    "https://economictimes.indiatimes.com/news/india/hasina-wrote-to-indias-foreign-secretary-on-december-24-conveyed-plan-to-return-to-bangladesh-mea/articleshow/137141658.cms",
@@ -3318,11 +3322,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/articleshow/137074142.cms",
    "https://economictimes.indiatimes.com/news/india/traders-fear-border-disruption-as-bangladesh-shuts-key-port-ahead-of-hasinas-return/articleshow/137073925.cms",
    "https://economictimes.indiatimes.com/news/india/earthquake-of-magnitude-3-2-strikes-assams-karbi-anglong/articleshow/137074308.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/hezbollah-protest-blocks-beirut-airport-access-over-30-flights-cancelled/articleshow/137073729.cms",
-   "https://economictimes.indiatimes.com/industry/cons-products/food/rice-on-the-top-indias-chefs-are-rewriting-the-story-of-rice-one-indigenous-grain-at-a-time/articleshow/137073389.cms",
-   "https://economictimes.indiatimes.com/ai/ai-insights/know-when-to-say-no-to-your-ai-agent-artificial-intelligence-in-2027-ai-personal-assistants-and-privacy-risks-jaspreet-bindra-aibeyond/articleshow/137073717.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/israel-protests-thousands-take-to-streets-in-tel-aviv-against-government-pm-eisenkot-warns-of-dangerous-incitement/articleshow/137073632.cms",
-   "https://economictimes.indiatimes.com/world/business/nvidia-director-sold-1-39-billion-in-stock-before-shares-plunged-40-how-did-mark-stevens-get-the-timing-right/articleshow/137062583.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/hezbollah-protest-blocks-beirut-airport-access-over-30-flights-cancelled/articleshow/137073729.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -3644,6 +3644,8 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568801.html",
+   "https://www.cricinfo.com/ci/content/story/1568802.html",
    "https://www.cricinfo.com/ci/content/story/1568794.html",
    "https://www.cricinfo.com/ci/content/story/1568792.html",
    "https://www.cricinfo.com/ci/content/story/1568791.html",
@@ -3941,9 +3943,7 @@
    "https://www.cricinfo.com/ci/content/story/1566103.html",
    "https://www.cricinfo.com/ci/content/story/1566089.html",
    "https://www.cricinfo.com/ci/content/story/1566087.html",
-   "https://www.cricinfo.com/ci/content/story/1566083.html",
-   "https://www.cricinfo.com/ci/content/story/1566068.html",
-   "https://www.cricinfo.com/ci/content/story/1566058.html"
+   "https://www.cricinfo.com/ci/content/story/1566083.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -4248,6 +4248,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71870106",
    "article-71870090",
    "article-71870055",
    "article-71869877",
@@ -4546,8 +4547,7 @@
    "article-71849094",
    "article-71849069",
    "article-71848998",
-   "article-71848882",
-   "article-71848859"
+   "article-71848882"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6710,6 +6710,7 @@
    "https://www.business-standard.com/india-news/japan-has-agreed-to-open-source-tech-in-bullet-train-signalling-vaishnaw-126122700801_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054590",
    "https://www.dawn.com/news/2054587",
    "https://www.dawn.com/news/2054580",
    "https://www.dawn.com/news/2054577",
@@ -7008,8 +7009,7 @@
    "https://www.dawn.com/news/2053039",
    "https://www.dawn.com/news/2053035",
    "https://www.dawn.com/news/2053032",
-   "https://www.dawn.com/news/2053025",
-   "https://www.dawn.com/news/2053016"
+   "https://www.dawn.com/news/2053025"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/three-held-for-jahangirpuri-shooting/articleshow/137146585.cms",
@@ -8422,6 +8422,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 13
+  "https://www.business-standard.com/rss/latest.rss": 14
  }
 }
