@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798500284",
    "https://www.aljazeera.com/?t=1798503099",
    "https://www.aljazeera.com/?t=1798462734",
    "https://www.aljazeera.com/?t=1798502803",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798149871",
    "https://www.aljazeera.com/?t=1798148333",
    "https://www.aljazeera.com/?t=1798154801",
-   "https://www.aljazeera.com/?t=1798121921",
-   "https://www.aljazeera.com/?t=1798147671"
+   "https://www.aljazeera.com/?t=1798121921"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
@@ -1502,6 +1502,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "73ce3476-0321-11f2-80b1-994487d8510b",
+   "58c70316-0307-11f2-b453-f9b0b1f93de7",
    "a1546cfe-02f3-11f2-b012-49d5357c407f",
    "21f12138-02ed-11f2-9921-81ab82b184e9",
    "4ec40186-02e2-11f2-96d0-efce76e40f09",
@@ -1799,11 +1801,11 @@
    "3a0b0578-fbe9-11f1-a724-6d0a84a1b4f9",
    "5285c270-fbbf-11f1-a7f5-651252a01e17",
    "0788eb22-fbdc-11f1-a9d8-afc5c2e394f5",
-   "a9f5256e-fbd8-11f1-a11c-e3bc9de10e80",
-   "52f96a36-fbc9-11f1-97a1-7f515205955b",
-   "0bb1b744-fbcb-11f1-8eb8-dbe4a27b6ee4"
+   "a9f5256e-fbd8-11f1-a11c-e3bc9de10e80"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71866221",
+   "article-71866122",
    "article-71865905",
    "article-71865639",
    "article-71865045",
@@ -2101,9 +2103,7 @@
    "article-71862290",
    "article-71862264",
    "article-71862308",
-   "article-71861788",
-   "article-71861586",
-   "article-71862465"
+   "article-71861788"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint-12523983#publisher=newsstand",
@@ -8325,9 +8325,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 36,
-  "https://www.business-standard.com/rss/latest.rss": 33,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6,
-  "https://www.france24.com/en/rss": 1
+  "https://www.hollywoodreporterindia.com/feed/": 37,
+  "https://www.business-standard.com/rss/latest.rss": 34,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7
  }
 }
