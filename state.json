@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798503099",
+   "https://www.aljazeera.com/?t=1798462734",
+   "https://www.aljazeera.com/?t=1798502803",
+   "https://www.aljazeera.com/?t=1798499340",
    "https://www.aljazeera.com/?t=1798492812",
    "https://www.aljazeera.com/?t=1798492659",
    "https://www.aljazeera.com/?t=1798470391",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1798148333",
    "https://www.aljazeera.com/?t=1798154801",
    "https://www.aljazeera.com/?t=1798121921",
-   "https://www.aljazeera.com/?t=1798147671",
-   "https://www.aljazeera.com/?t=1798144068",
-   "https://www.aljazeera.com/?t=1798131444",
-   "https://www.aljazeera.com/?t=1798138869",
-   "https://www.aljazeera.com/?t=1798141549"
+   "https://www.aljazeera.com/?t=1798147671"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
@@ -3010,6 +3010,8 @@
    "https://timesofindia.indiatimes.com/world/us/a-montana-mother-died-in-2014-leaving-an-estate-for-five-children-with-it-still-open-11-years-later-a-judge-removed-the-two-in-charge-without-warning-and-the-states-top-court-has-now-reversed-that-decision/articleshow/137085867.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/markets/stocks/news/15-stocks-to-bet-on-in-2027-as-market-gains-narrow/articleshow/137121763.cms",
+   "https://economictimes.indiatimes.com/mf/analysis/how-to-invest-rs-10-lakh-in-2027-wealth-managers-picks-for-three-risk-profiles/articleshow/137121853.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/putin-confirms-russian-missile-breached-finnish-airspace-blames-technical-malfunction/articleshow/137118258.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/gail-seeks-partner-companies-for-lng-ship-to-ship-transfer/articleshow/137120520.cms",
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/credit-card-additions-rise-to-a-three-year-high-in-november/articleshow/137120805.cms",
@@ -3307,9 +3309,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/chicago-weather-on-christmas-will-snow-return-to-the-city-latest-forecast-reveals-temperatures-wind-conditions-and-what-residents-can-expect-on-december-25/articleshow/137040630.cms",
    "https://economictimes.indiatimes.com/news/india/several-feared-trapped-after-blast-at-illegal-rat-hole-coal-mine-in-meghalayas-east-jaintia-hills/articleshow/137040961.cms",
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/gtri-urges-india-to-stay-out-of-trumps-us-offshoring-review-as-indian-gccs-face-uncertainty/articleshow/137040808.cms",
-   "https://economictimes.indiatimes.com/news/defence/peace-in-country-no-crpf-personnel-killed-in-2026-first-time-in-nearly-4-decades-amit-shah/articleshow/137040591.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/banks-face-deposit-squeeze-credit-grows-19-5-deposits-growth-lags-at-16-2-in-a-fortnight/articleshow/137040116.cms",
-   "https://economictimes.indiatimes.com/news/defence/japan-to-pay-us-10-25-billion-to-host-troops-in-country-a-more-than-50-increase-how-tokyos-sympathy-budget-began-in-1978/articleshow/137039447.cms"
+   "https://economictimes.indiatimes.com/news/defence/peace-in-country-no-crpf-personnel-killed-in-2026-first-time-in-nearly-4-decades-amit-shah/articleshow/137040591.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -3631,6 +3631,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568698.html",
    "https://www.cricinfo.com/ci/content/story/1568692.html",
    "https://www.cricinfo.com/ci/content/story/1568688.html",
    "https://www.cricinfo.com/ci/content/story/1568687.html",
@@ -3929,8 +3930,7 @@
    "https://www.cricinfo.com/ci/content/story/1566021.html",
    "https://www.cricinfo.com/ci/content/story/1566031.html",
    "https://www.cricinfo.com/ci/content/story/1566008.html",
-   "https://www.cricinfo.com/ci/content/story/1566018.html",
-   "https://www.cricinfo.com/ci/content/story/1566016.html"
+   "https://www.cricinfo.com/ci/content/story/1566018.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -8319,8 +8319,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 33,
-  "https://www.business-standard.com/rss/latest.rss": 30,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.hollywoodreporterindia.com/feed/": 34,
+  "https://www.business-standard.com/rss/latest.rss": 31,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
