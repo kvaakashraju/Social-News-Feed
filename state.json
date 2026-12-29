@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798545867",
    "https://www.aljazeera.com/?t=1798550604",
    "https://www.aljazeera.com/?t=1798562602",
    "https://www.aljazeera.com/?t=1798562170",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798207285",
    "https://www.aljazeera.com/?t=1798205656",
    "https://www.aljazeera.com/?t=1798179732",
-   "https://www.aljazeera.com/?t=1798208142",
-   "https://www.aljazeera.com/?t=1798203372"
+   "https://www.aljazeera.com/?t=1798208142"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/rule-breaking-is-contagious-and-good-examples-barely-help/a-79980025?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-policies/a-80270065?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169086",
@@ -1345,6 +1345,7 @@
    "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
    "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
    "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
    "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
@@ -1815,6 +1816,8 @@
    "f0fdddc8-fc89-11f1-9d43-837a1ac08dfe"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71869988",
+   "article-71870054",
    "article-71869540",
    "article-71869863",
    "article-71869954",
@@ -2112,9 +2115,7 @@
    "article-71866001",
    "article-71865506",
    "article-71865677",
-   "article-71865729",
-   "article-71865270",
-   "article-71865474"
+   "article-71865729"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rs-4-crore-cash-gold-worth-rs-54-lakh-mines-officer-arrested-for-bribery-in-chhattisgarh-12527670#publisher=newsstand",
@@ -2419,6 +2420,7 @@
    "https://www.ndtv.com/india-news/shes-a-minor-forcibly-married-husband-of-viral-kumbh-mela-girl-arrested-12515745#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/india-rejects-bangladesh-allegations-over-hasina-return-bid-urges-dhaka-to-rein-in-elements-vitiating-ties-101798563960504.html",
    "https://www.hindustantimes.com/india-news/congress-sets-up-coordination-committees-in-4-party-ruled-states-himachal-pradesh-karnataka-telangana-keralam-101798564236587.html",
    "https://www.hindustantimes.com/india-news/bjp-appoints-ritu-khanduri-bhushan-as-uttarakhand-election-campaign-committee-chairman-ahead-of-2027-assembly-polls-101798563626022.html",
    "https://www.hindustantimes.com/india-news/parliamentary-panel-pulls-up-mha-for-passing-cybercrime-law-proposal-to-meity-101798562599399.html",
@@ -2717,10 +2719,10 @@
    "https://www.hindustantimes.com/india-news/mns-workers-attack-bjp-spokesperson-s-office-in-mumbai-war-of-words-continues-101798217224365.html",
    "https://www.hindustantimes.com/india-news/ncp-plans-show-of-strength-in-baramati-on-ajit-pawar-s-first-death-anniversary-101798215164578.html",
    "https://www.hindustantimes.com/india-news/bail-denied-to-iaf-officer-accused-of-disobeying-orders-feigning-headache-during-op-sindoor-101798216468989.html",
-   "https://www.hindustantimes.com/india-news/3-killed-as-passenger-bus-catches-fire-after-car-collision-in-rajasthan-s-chomu-101798215066321.html",
-   "https://www.hindustantimes.com/india-news/congress-announces-first-list-of-51-candidates-for-punjab-assembly-election-2027-101798212826694.html"
+   "https://www.hindustantimes.com/india-news/3-killed-as-passenger-bus-catches-fire-after-car-collision-in-rajasthan-s-chomu-101798215066321.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/level-2-offences-fines-demerit-points-mahmudullah-riyad-mushfiqur-rahim-penalised-for-separate-code-of-conduct-breaches/articleshow/137148028.cms",
    "https://timesofindia.indiatimes.com/india/maldives-president-muizzus-aide-denied-entry-into-india-mea-says-looking-into-it/articleshow/137147623.cms",
    "https://timesofindia.indiatimes.com/sports/wwe/top-stories/john-cena-celebrates-aew-star-claudio-castagnolis-birthday-how-the-wwe-icons-unexpected-tribute-highlights-mutual-respect-across-wrestling-promotions/articleshow/137135162.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/follows-me-everywhere-tom-blundell-reveals-cool-story-behind-viral-towel-celebration/articleshow/137140402.cms",
@@ -3019,8 +3021,7 @@
    "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-consumer-panel-orders-tata-aia-to-pay-rs-1-10-crore-to-widow-after-insurer-accepted-overdue-premium-sought-medical-tests-for-policy-revival-but-rejected-death-claim-citing-lapse-after-policyholder-died-of-a-heart-attack/articleshow/137085696.cms",
    "https://timesofindia.indiatimes.com/world/us/reckless-president-ro-khanna-slams-trump-after-cuba-strikes-demands-impeachment/articleshow/137115151.cms",
    "https://timesofindia.indiatimes.com/world/us/force-like-theyve-never-seen-trump-warns-cuba-against-retaliation-after-airstrikes/articleshow/137114063.cms",
-   "https://timesofindia.indiatimes.com/sports/nba/top-stories/stephen-currys-new-injury-gets-a-concerning-update-from-steve-kerr-as-warriors-prepare-to-face-the-suns/articleshow/137106662.cms",
-   "https://timesofindia.indiatimes.com/sports/nba/top-stories/lebron-james-foundation-delivers-holiday-essentials-to-akron-homes-as-his-commitment-to-education-and-community-continues/articleshow/137063477.cms"
+   "https://timesofindia.indiatimes.com/sports/nba/top-stories/stephen-currys-new-injury-gets-a-concerning-update-from-steve-kerr-as-warriors-prepare-to-face-the-suns/articleshow/137106662.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/trumps-un-ambassador-defends-us-strike-on-cuba-says-wont-let-island-become-houthis-of-the-caribbean/articleshow/137146351.cms",
@@ -6710,6 +6711,7 @@
    "https://www.business-standard.com/india-news/japan-has-agreed-to-open-source-tech-in-bullet-train-signalling-vaishnaw-126122700801_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054591",
    "https://www.dawn.com/news/2054590",
    "https://www.dawn.com/news/2054587",
    "https://www.dawn.com/news/2054580",
@@ -7008,8 +7010,7 @@
    "https://www.dawn.com/news/2053029",
    "https://www.dawn.com/news/2053039",
    "https://www.dawn.com/news/2053035",
-   "https://www.dawn.com/news/2053032",
-   "https://www.dawn.com/news/2053025"
+   "https://www.dawn.com/news/2053032"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/three-held-for-jahangirpuri-shooting/articleshow/137146585.cms",
@@ -8422,6 +8423,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 14
+  "https://www.business-standard.com/rss/latest.rss": 15
  }
 }
