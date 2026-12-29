@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798550604",
    "https://www.aljazeera.com/?t=1798562602",
    "https://www.aljazeera.com/?t=1798562170",
    "https://www.aljazeera.com/?t=1798542275",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1798205656",
    "https://www.aljazeera.com/?t=1798179732",
    "https://www.aljazeera.com/?t=1798208142",
-   "https://www.aljazeera.com/?t=1798203372",
-   "https://www.aljazeera.com/?t=1798208700"
+   "https://www.aljazeera.com/?t=1798203372"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
+   "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#1",
    "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o#2",
    "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o#0",
    "https://www.bbc.co.uk/news/articles/c9m223jg817po#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#0",
    "https://www.bbc.co.uk/news/articles/c804w4evprzko#1",
    "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#1",
-   "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#3",
-   "https://www.bbc.co.uk/news/videos/c68x0x8pp517o#2",
-   "https://www.bbc.co.uk/news/articles/cmde11wk203jo#3"
+   "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
@@ -1043,6 +1043,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+   "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
    "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
    "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
    "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models",
@@ -1339,10 +1342,7 @@
    "https://www.theguardian.com/us-news/2026/dec/23/kentucky-inmates-burning-house",
    "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
    "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-   "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-   "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-   "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+   "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
@@ -1513,6 +1513,10 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "3affc232-03a7-11f2-80c2-89442043b84b",
+   "10536f1e-03a9-11f2-a71a-5d297fbf37b8",
+   "54ce4852-03a5-11f2-b405-d1f678d6aa7e",
+   "fa4e8c7e-03a5-11f2-8db9-133215767fbd",
    "cbf35d2a-03a3-11f2-bbaf-43e18c3cd075",
    "58711218-0397-11f2-94e6-47b799d30c89",
    "804f0856-0399-11f2-89bc-67513b4c0041",
@@ -1808,13 +1812,11 @@
    "8e2af84e-fcb0-11f1-b9be-317de97e71c4",
    "afd7169c-fc99-11f1-9e03-cb382cffdb98",
    "f0fdddc8-fc89-11f1-9d43-837a1ac08dfe",
-   "1a01afd8-fc8a-11f1-95f7-4d426bc52224",
-   "7cdf85f8-fc62-11f1-b049-7d8740eee235",
-   "daa2c65c-fc83-11f1-aef8-b3ee28f5d8f3",
-   "8181b330-fc7e-11f1-91f6-79d627eb6071",
-   "818f0164-fc7b-11f1-b835-15a8bb368a18"
+   "1a01afd8-fc8a-11f1-95f7-4d426bc52224"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71869863",
+   "article-71869954",
    "article-71869352",
    "article-71869971",
    "article-71869671",
@@ -2112,9 +2114,7 @@
    "article-71865729",
    "article-71865270",
    "article-71865474",
-   "article-71864994",
-   "article-71865374",
-   "article-71865289"
+   "article-71864994"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rs-4-crore-cash-gold-worth-rs-54-lakh-mines-officer-arrested-for-bribery-in-chhattisgarh-12527670#publisher=newsstand",
@@ -2721,6 +2721,8 @@
    "https://www.hindustantimes.com/india-news/odisha-govt-warns-forest-staff-on-strike-after-colleague-killed-in-elephant-attack-101798210432830.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/follows-me-everywhere-tom-blundell-reveals-cool-story-behind-viral-towel-celebration/articleshow/137140402.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/weeks-after-anthropic-ceo-dario-amodei-called-for-an-ai-speed-limit-uber-co-founder-travis-kalanick-proposes-his-own-rules-the-major-ai-labs-have-mostly-lost-their-way-in-/articleshow/137142015.cms",
    "https://timesofindia.indiatimes.com/world/us/he-got-a-taste-for-blood-the-strategy-backroom-talks-behind-trumps-cuba-attack/articleshow/137146146.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/lost-in-rajkot-returned-in-pune-sri-lankan-cricketer-janith-liyanage-thanks-stranger-for-finding-his-wallet/articleshow/137146699.cms",
    "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-was-ordered-to-pay-his-disabled-ex-wife-2650-a-month-in-2012-then-sought-a-reduction-when-she-earned-about-400-a-month-as-a-cashier-six-years-after-his-request-judges-have-rejected-it/articleshow/137145258.cms",
@@ -3018,9 +3020,7 @@
    "https://timesofindia.indiatimes.com/sports/nba/top-stories/stephen-currys-new-injury-gets-a-concerning-update-from-steve-kerr-as-warriors-prepare-to-face-the-suns/articleshow/137106662.cms",
    "https://timesofindia.indiatimes.com/sports/nba/top-stories/lebron-james-foundation-delivers-holiday-essentials-to-akron-homes-as-his-commitment-to-education-and-community-continues/articleshow/137063477.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/29-wins-439-sixes-world-cup-glory-ishan-kishan-vaibhav-sooryavanshi-headline-indias-historic-t20i-year/articleshow/137111644.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-breaks-diplomatic-ties-with-us-orders-officials-to-leave-havana-foreign-min-says-leaders-ready-to-die-fighting/articleshow/137114059.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/nearly-30-driverless-waymo-cars-line-up-outside-miami-womans-home-at-2-am-google-apologises-clarifies-people-were-depending-on-waymo-to/articleshow/137111839.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/like-a-child-having-a-spoon-taken-away-bancrofts-blunt-reaction-to-bbl-retire-out-as-waugh-backs-thunders-move/articleshow/137113018.cms"
+   "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-breaks-diplomatic-ties-with-us-orders-officials-to-leave-havana-foreign-min-says-leaders-ready-to-die-fighting/articleshow/137114059.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/putin-expresses-solidarity-with-cuba-after-us-strike-on-havana/articleshow/137146559.cms",
@@ -4248,6 +4248,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71870090",
    "article-71870055",
    "article-71869877",
    "article-71869942",
@@ -4546,8 +4547,7 @@
    "article-71849069",
    "article-71848998",
    "article-71848882",
-   "article-71848859",
-   "article-71848766"
+   "article-71848859"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6710,6 +6710,7 @@
    "https://www.business-standard.com/india-news/japan-has-agreed-to-open-source-tech-in-bullet-train-signalling-vaishnaw-126122700801_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054587",
    "https://www.dawn.com/news/2054580",
    "https://www.dawn.com/news/2054577",
    "https://www.dawn.com/news/2054575",
@@ -7008,8 +7009,7 @@
    "https://www.dawn.com/news/2053035",
    "https://www.dawn.com/news/2053032",
    "https://www.dawn.com/news/2053025",
-   "https://www.dawn.com/news/2053016",
-   "https://www.dawn.com/news/2053013"
+   "https://www.dawn.com/news/2053016"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/three-held-for-jahangirpuri-shooting/articleshow/137146585.cms",
@@ -7744,6 +7744,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/archana-puran-singhs-son-ayushmaan-sethi-buys-his-first-home-in-mumbai-gives-a-glimpse-of-his-3-bhk-with-wooden-furniture-vintage-charm-and-lush-green-views/articleshow/137146994.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-is-a-visual-spectacle-arshad-warsi-hails-shah-rukh-khans-action-thriller-for-its-incredible-action-world-class-vfx-and-music-amid-durga-puja-row/articleshow/137145809.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/which-car-do-you-want-you-name-it-chiranjeevi-offered-to-gift-director-bobby-kolli-a-car-after-waltair-veerayya-success-heres-why-he-refused/articleshow/137145553.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/nani-praises-vishnu-vishal-and-mamitha-baijus-irandu-vaanam-as-the-sci-fi-romance-wins-hearts-says-every-moment-every-performance-worked-like-magic/articleshow/137145154.cms",
@@ -8042,8 +8043,7 @@
    "https://timesofindia.indiatimes.com/web-series/news/english/harry-potter-series-director-mark-mylod-opens-up-about-questions-on-why-the-show-was-made-id-say-watch-an-episode/articleshow/137006989.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/allu-arjun-shares-video-of-son-allu-ayaan-observing-ayyappa-deeksha-says-happy-and-proud-of-your-voluntary-act/articleshow/137008500.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/chimbu-deven-recalls-puli-criticism-and-baahubali-comparisons-says-he-is-still-happy-with-the-vijay-starrer-we-still-like-the-film/articleshow/137007562.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/you-dont-like-it-throw-him-out-raees-director-rahul-dholakia-takes-a-sarcastic-swipe-at-naseeruddin-shah-amid-raging-dhurandhar-controversy/articleshow/137007439.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mahesh-babu-and-namrata-shirodkar-host-post-wedding-celebration-for-nephew-siddharth-galla-welcome-hyein-kim-to-the-family/articleshow/137006487.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/you-dont-like-it-throw-him-out-raees-director-rahul-dholakia-takes-a-sarcastic-swipe-at-naseeruddin-shah-amid-raging-dhurandhar-controversy/articleshow/137007439.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71867764",
@@ -8422,7 +8422,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 12,
-  "https://www.dawn.com/feeds/home": 1
+  "https://www.business-standard.com/rss/latest.rss": 13
  }
 }
