@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798556641",
    "https://www.aljazeera.com/?t=1798547282",
    "https://www.aljazeera.com/?t=1798551283",
    "https://www.aljazeera.com/?t=1798551558",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798201128",
    "https://www.aljazeera.com/?t=1798180450",
    "https://www.aljazeera.com/?t=1798197825",
-   "https://www.aljazeera.com/?t=1798195100",
-   "https://www.aljazeera.com/?t=1798178309"
+   "https://www.aljazeera.com/?t=1798195100"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/crkgvv488pj9o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/germany-resistance-is-mounting-against-the-shift-to-the-right/a-80270065?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-germany-s-strict-organ-donation-rules-leave-patients-waiting/a-80210147?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169084",
@@ -1813,6 +1813,22 @@
    "ac91a014-fc77-11f1-85fa-55e4cca8c1e6"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71868955",
+   "article-71869536",
+   "article-71869039",
+   "article-71869234",
+   "article-71868977",
+   "article-71869361",
+   "article-71869318",
+   "article-71869505",
+   "article-71869311",
+   "article-71869325",
+   "article-71869297",
+   "article-71869024",
+   "article-71869294",
+   "article-71869283",
+   "article-71869161",
+   "article-71869110",
    "article-71868978",
    "article-71869305",
    "article-71869069",
@@ -2096,23 +2112,7 @@
    "article-71865473",
    "article-71865159",
    "article-71828209",
-   "article-71865327",
-   "article-71865345",
-   "article-71865044",
-   "article-71865426",
-   "article-71865476",
-   "article-71865063",
-   "article-71865503",
-   "article-71865253",
-   "article-71864948",
-   "article-71865367",
-   "article-71864928",
-   "article-71865158",
-   "article-71865007",
-   "article-71864977",
-   "article-71865305",
-   "article-71865444",
-   "article-71865344"
+   "article-71865327"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/google-says-hacker-stole-code-of-its-ai-models-gemini-4-hydrogen-and-gemini-4-carbon-12527115#publisher=newsstand",
@@ -2417,6 +2417,7 @@
    "https://www.ndtv.com/world-news/sheikh-hasina-on-homecoming-death-warrant-doesnt-frighten-me-returning-to-stand-by-your-side-12514848#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/22yearold-arrested-in-up-for-kidnapping-repeatedly-raping-minor-girl-over-days-101798552040318.html",
    "https://www.hindustantimes.com/india-news/mla-sapam-ranjan-appointed-new-bjp-chief-of-manipur-101798552608792.html",
    "https://www.hindustantimes.com/india-news/antidoping-amendment-bill-passed-in-lok-sabha-facilitators-to-face-up-to-5-years-in-jail-101798552311635.html",
    "https://www.hindustantimes.com/india-news/my-community-is-ruined-kharge-slams-rss-alleges-tribals-facing-pressure-in-bjp-ruled-states-101798549652169.html",
@@ -2715,10 +2716,13 @@
    "https://www.hindustantimes.com/india-news/coimbatore-techie-s-boyfriend-arrested-hours-after-woman-s-headless-body-found-101798207345839.html",
    "https://www.hindustantimes.com/india-news/rahul-gandhi-targets-bjp-after-former-up-mla-seeks-reservation-free-india-101798205427470.html",
    "https://www.hindustantimes.com/india-news/revanth-reddy-meets-ashwini-vaishnaw-urges-centre-to-fast-track-high-speed-rail-corridors-in-telangana-101798201387441.html",
-   "https://www.hindustantimes.com/india-news/mohammed-shami-fills-form-8-to-register-as-voter-in-amroha-amid-up-poll-debut-buzz-101798202192032.html",
-   "https://www.hindustantimes.com/india-news/all-36-bodies-recovered-from-chinakuri-mine-identified-handed-over-to-families-101798201892982.html"
+   "https://www.hindustantimes.com/india-news/mohammed-shami-fills-form-8-to-register-as-voter-in-amroha-amid-up-poll-debut-buzz-101798202192032.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/netflix-walked-away-from-warner-bros-discovery-in-february-days-after-co-ceo-ted-sarandos-sent-a-company-wide-email-saying-why-they-want-to-buy-warner-bros-now-american-biggest-investor-michael-burrys-big-worry-about-the-company-is-that-it-may-be-dumb-enough-to-/articleshow/137137501.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/dont-fear-the-ai-takeover-as-yet-as-robots-are-just-creative-monkeys-for-now-says-one-of-americas-most-popular-michio-kaku-and-why-he-is-not-worried/articleshow/137142605.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/sugar-stockholding-limit-extended-by-three-months-new-rules-take-effect-from-january-1/articleshow/137144235.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/passenger-alleges-chicken-served-on-vaishno-devi-bound-shri-shakti-express-irctc-orders-probe/articleshow/137143596.cms",
    "https://timesofindia.indiatimes.com/india/i-have-already-fathered-five-children-mallikarjun-kharge-takes-dig-at-rss-chiefs-remark-on-hindu-population/articleshow/137142705.cms",
    "https://timesofindia.indiatimes.com/india/vijays-blockbuster-debut-bhajan-clubbing-cockroaches-more-10-things-that-got-india-talking-in-2026/articleshow/137110733.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/overwhelming-for-us-steve-waugh-spells-out-why-australia-struggle-to-win-in-india/articleshow/137143212.cms",
@@ -3014,11 +3018,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/her-rs-47-lakh-jewellery-went-missing-from-a-joint-bank-locker-after-her-father-in-laws-death-nearly-eight-years-later-union-bank-has-been-ordered-to-pay-rs-50-5-lakh-plus-interest/articleshow/137105322.cms",
    "https://timesofindia.indiatimes.com/india/the-dictionary-of-2026-from-slopaganda-to-mogging-the-words-that-defined-our-year/articleshow/137042521.cms",
    "https://timesofindia.indiatimes.com/india/couldnt-protect-honour-of-his-home-azam-khan-takes-swipe-at-mohammed-shami-after-rld-induction/articleshow/137107708.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/he-has-serious-anger-issues-travis-kelce-sparks-concern-over-his-temper-after-flipping-off-nick-bosa-during-chiefs-win-as-he-faces-a-possible-14926-fine/articleshow/137102650.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/caitlin-clarks-growing-sporting-legacy-sparks-debate-as-linda-cohn-rejects-dennis-eckersley-comparison/articleshow/137110130.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/its-my-capital-psl-team-owner-hits-back-at-doubts-over-huge-offers-for-stars-says-international-cricket-is-nobodys-private-estate/articleshow/137110432.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/israel-beyond-netanyahu-what-the-eisenkot-era-could-mean-for-palestinians/articleshow/137106080.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-finds-it-hard-to-hit-me-india-allrounders-huge-claim-on-sooryavanshi/articleshow/137108501.cms"
+   "https://timesofindia.indiatimes.com/sports/nfl/news/he-has-serious-anger-issues-travis-kelce-sparks-concern-over-his-temper-after-flipping-off-nick-bosa-during-chiefs-win-as-he-faces-a-possible-14926-fine/articleshow/137102650.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/us/12-countries-including-canada-poland-and-the-uk-urge-households-to-keep-emergency-cash-amid-ai-cyberattack-fears-which-essential-services-are-most-vulnerable-and-what-should-you-protect/articleshow/137143024.cms",
@@ -3642,6 +3642,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568792.html",
    "https://www.cricinfo.com/ci/content/story/1568791.html",
    "https://www.cricinfo.com/ci/content/story/1568761.html",
    "https://www.cricinfo.com/ci/content/story/1568752.html",
@@ -3940,8 +3941,7 @@
    "https://www.cricinfo.com/ci/content/story/1566083.html",
    "https://www.cricinfo.com/ci/content/story/1566068.html",
    "https://www.cricinfo.com/ci/content/story/1566058.html",
-   "https://www.cricinfo.com/ci/content/story/1566054.html",
-   "https://www.cricinfo.com/ci/content/story/1566048.html"
+   "https://www.cricinfo.com/ci/content/story/1566054.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -8414,6 +8414,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 4
+  "https://www.business-standard.com/rss/latest.rss": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
