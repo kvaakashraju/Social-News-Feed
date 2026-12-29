@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798503703",
    "https://www.aljazeera.com/?t=1798501850",
    "https://www.aljazeera.com/?t=1798509241",
    "https://www.aljazeera.com/?t=1798499694",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798161251",
    "https://www.aljazeera.com/?t=1798156192",
    "https://www.aljazeera.com/?t=1798158843",
-   "https://www.aljazeera.com/?t=1798154687",
-   "https://www.aljazeera.com/?t=1798149871"
+   "https://www.aljazeera.com/?t=1798154687"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
@@ -1804,6 +1804,7 @@
    "0788eb22-fbdc-11f1-a9d8-afc5c2e394f5"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71866264",
    "article-71864527",
    "article-71866221",
    "article-71866122",
@@ -2102,8 +2103,7 @@
    "article-71862340",
    "article-71862018",
    "article-71862290",
-   "article-71862264",
-   "article-71862308"
+   "article-71862264"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/uttarakhand-congress-targets-bjp-seeks-faster-cbi-probe-in-ankita-bhandari-case-12524096#publisher=newsstand",
@@ -2710,6 +2710,7 @@
    "https://www.hindustantimes.com/india-news/matter-of-grave-concern-india-condemns-attack-on-oman-bound-tanker-carrying-13-indians-2-missing-101798127501166.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/international-business/oil-prices-rise-marginally-as-gulf-tensions-keep-markets-on-edge/articleshow/137125743.cms",
    "https://timesofindia.indiatimes.com/india/cant-blame-govt-for-every-takedown-meta-told/articleshow/137125122.cms",
    "https://timesofindia.indiatimes.com/world/us/trump-says-us-may-go-all-the-way-in-cuba-vows-island-will-be-free/articleshow/137125537.cms",
    "https://timesofindia.indiatimes.com/city/ludhiana/he-paid-rs-23838-for-mirrors-and-toughened-glass-but-dealer-left-kitchen-and-bathroom-windows-unfinished-ludhiana-consumer-panel-orders-refund-and-rs-10000-compensation/articleshow/137125186.cms",
@@ -3008,8 +3009,7 @@
    "https://timesofindia.indiatimes.com/india/snowfall-death-toll-rises-to-12-in-jk-several-missing/articleshow/137090063.cms",
    "https://timesofindia.indiatimes.com/tv/news/kannada/bigg-boss-kannada-13-winner-dhanush-manjunath-lifts-the-trophy-takes-home-rs-50-lakh/articleshow/137086399.cms",
    "https://timesofindia.indiatimes.com/world/us/in-1999-a-massachusetts-neighbour-transferred-three-parcels-to-a-womans-son-for-1-when-she-and-her-husband-tried-to-sell-them-for-620000-in-2020-he-demanded-1-1-million-and-judges-have-upheld-orders-to-enforce-the-sale/articleshow/137075146.cms",
-   "https://timesofindia.indiatimes.com/real-estate/news/an-illinois-man-built-a-five-bedroom-home-partly-underground-for-about-15000-to-cut-energy-costs-49-years-later-it-generated-about-200-calls-and-more-than-50-showings-before-selling-for-60500/articleshow/137070837.cms",
-   "https://timesofindia.indiatimes.com/life-style/relationships/work/woman-reveals-how-australia-ruined-corporate-culture-for-her-my-manager-tells-me-to-go-home-and-have-a-life/articleshow/137044421.cms"
+   "https://timesofindia.indiatimes.com/real-estate/news/an-illinois-man-built-a-five-bedroom-home-partly-underground-for-about-15000-to-cut-energy-costs-49-years-later-it-generated-about-200-calls-and-more-than-50-showings-before-selling-for-60500/articleshow/137070837.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/tax/teacher-gets-income-tax-notice-for-rs-13-11-lakh-unexplained-cash-she-wins-case-in-itat-chandigarh-for-this-reason/articleshow/137111283.cms",
@@ -4237,6 +4237,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71867318",
    "article-71867285",
    "article-71867290",
    "article-71866467",
@@ -4535,8 +4536,7 @@
    "article-71845238",
    "article-71845083",
    "article-71845035",
-   "article-71844964",
-   "article-71844997"
+   "article-71844964"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -8343,7 +8343,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 42,
-  "https://www.business-standard.com/rss/latest.rss": 39
+  "https://www.hollywoodreporterindia.com/feed/": 43,
+  "https://www.business-standard.com/rss/latest.rss": 40,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
