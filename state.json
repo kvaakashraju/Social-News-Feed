@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798524615",
    "https://www.aljazeera.com/?t=1798489195",
    "https://www.aljazeera.com/?t=1798482128",
    "https://www.aljazeera.com/?t=1798523167",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798134012",
    "https://www.aljazeera.com/?t=1798157861",
    "https://www.aljazeera.com/?t=1798169276",
-   "https://www.aljazeera.com/?t=1798172523",
-   "https://www.aljazeera.com/?t=1798168156"
+   "https://www.aljazeera.com/?t=1798172523"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo#0",
@@ -1806,6 +1806,8 @@
    "958021f0-fbfc-11f1-b851-01ee10313586"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71867811",
+   "article-71867899",
    "article-71867716",
    "article-71867627",
    "article-71867636",
@@ -2103,9 +2105,7 @@
    "article-71862550",
    "article-71862926",
    "article-71862486",
-   "article-71862717",
-   "article-71862303",
-   "article-71862987"
+   "article-71862717"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/artificial-intelligence/claude-makers-engineer-said-ai-should-be-allowed-to-kill-anthropic-reacts-12524779#publisher=newsstand",
@@ -2712,6 +2712,7 @@
    "https://www.hindustantimes.com/india-news/canada-warns-oci-cardholders-against-anti-government-protests-in-india-could-be-deported-101798161471935.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/zoho-founder-sridhar-vembu-updates-his-observation-on-ai-taking-away-software-engineering-jobs-says-ai-will-not-take-away-these-jobs-as-/articleshow/137132285.cms",
    "https://timesofindia.indiatimes.com/india/follow-rules-maintain-dignity-birla-rebuts-oppn-charge-on-rahul-not-being-allowed-to-speak/articleshow/137132096.cms",
    "https://timesofindia.indiatimes.com/india/up-polls-priyanka-dodges-seat-sharing-questions-as-sp-congress-talks-drag-on/articleshow/137130302.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/mumbais-water-paradox-why-is-a-city-surrounded-by-the-sea-imposing-water-restrictions/articleshow/137131202.cms",
@@ -3010,8 +3011,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-parents-who-keep-calling-their-grown-up-children-several-times-a-day-may-struggle-with-separation-anxiety-why-staying-connected-can-sometimes-turn-into-excessive-monitoring/articleshow/137077246.cms",
    "https://timesofindia.indiatimes.com/city/chennai/a-tamil-nadu-man-buys-asus-laptop-for-rs-54990-but-finds-its-battery-lasts-only-4-hours-and-discovers-that-no-battery-backup-specification-was-ever-disclosed-consumer-commission-orders-company-to-refund-full-laptop-cost-with-interest-and-pay-rs-35000-compensation/articleshow/137095180.cms",
    "https://timesofindia.indiatimes.com/world/us/trump-targets-cuba-over-drones-missiles-as-invasion-fears-grow/articleshow/137096113.cms",
-   "https://timesofindia.indiatimes.com/world/uk/an-english-landlord-wanted-1650-a-month-for-a-cottage-said-to-have-two-bedrooms-a-tribunal-found-the-second-was-a-mezzanine-above-a-cupboard-with-room-for-a-single-mattress-and-cut-the-tenants-rent-to-1250/articleshow/137077010.cms",
-   "https://timesofindia.indiatimes.com/world/australia/an-australian-couple-bought-a-23-metre-railway-carriage-to-turn-it-into-a-holiday-rental-but-bushfiresdestroyed-their-home-just-metres-away-they-lived-in-the-carriage-for-three-years-and-are-now-selling-it/articleshow/136994829.cms"
+   "https://timesofindia.indiatimes.com/world/uk/an-english-landlord-wanted-1650-a-month-for-a-cottage-said-to-have-two-bedrooms-a-tribunal-found-the-second-was-a-mezzanine-above-a-cupboard-with-room-for-a-single-mattress-and-cut-the-tenants-rent-to-1250/articleshow/137077010.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/wealth/save/epfo-mis-3-0-launch-for-portal-member-after-a-year-of-major-pf-reforms-will-epfo-roll-out-its-digital-transformation-in-early-2027/articleshow/137132090.cms",
@@ -4239,6 +4239,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71867935",
    "article-71867952",
    "article-71867837",
    "article-71867778",
@@ -4537,8 +4538,7 @@
    "article-71846252",
    "article-71846272",
    "article-71846135",
-   "article-71845996",
-   "article-71845985"
+   "article-71845996"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7708,6 +7708,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-inches-towards-rs-200-crore-net-in-india-crosses-rs-350-crore-worldwide/articleshow/137132420.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-wishes-twinkle-khanna-on-her-birthday-with-romantic-archery-lesson-says-god-has-already-blessed-me-with-the-jackpot/articleshow/137132421.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/trailer-park-boys-star-daniel-lillford-passes-away-following-cancer-battle/articleshow/137132108.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-abhijeet-bhattacharya-slams-shah-rukh-khan-over-durga-puja-scene-let-me-go-to-bombay/articleshow/137131855.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-fans-slam-bajrang-dal-workers-over-disruption-of-king-screening-in-west-bengal-chant-srk-zindabad-watch/articleshow/137131253.cms",
@@ -8005,9 +8007,7 @@
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/russo-brothers-defend-robert-downey-jrs-doctor-doom-casting-and-avengers-doomsdays-iron-man-twist-after-mixed-reviews-saying-the-two-film-story-will-reveal-more-in-secret-wars/articleshow/136996161.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/abhishek-bachchan-and-aishwarya-rai-bachchan-arrive-hand-in-hand-and-twin-in-black-shah-rukh-khan-makes-a-rare-appearance-poses-for-the-media-at-anil-kapoors-70th-birthday-bash-pics-inside/articleshow/136995630.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/virat-kohli-had-a-massive-entourage-rahul-dravid-carried-his-own-kit-bag-shah-rukh-khan-was-approachable-writer-anuja-chauhan-recalls-ad-shoots-with-stars/articleshow/136995246.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-akshay-kumar-r-madhavan-kartik-aaryan-suniel-shetty-and-more-arrive-as-anil-kapoor-rings-in-his-70th-birthday-with-bollywood-friends-pics/articleshow/136994953.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-like-to-be-very-private-about-my-relationships-samay-raina-breaks-silence-on-medha-shankr-dating-rumours-on-koffee-with-karan-season-9/articleshow/136993138.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-explains-why-he-filed-defamation-suit-against-carryminati-you-are-making-fun-of-that-effeminate-side-of-me-if-he-does-it-again-i-will-take-him-back-to-court/articleshow/136992190.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-akshay-kumar-r-madhavan-kartik-aaryan-suniel-shetty-and-more-arrive-as-anil-kapoor-rings-in-his-70th-birthday-with-bollywood-friends-pics/articleshow/136994953.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71867834",
@@ -8161,6 +8161,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28767",
    "https://varietyindia.com/?p=28763",
    "https://varietyindia.com/?p=28761",
    "https://varietyindia.com/?p=28753",
