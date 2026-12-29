@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1798172523"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo#0",
+   "https://www.bbc.co.uk/news/articles/cw2447qzr0vro#1",
    "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo#0",
    "https://www.bbc.co.uk/news/articles/c9m223jg817po#0",
    "https://www.bbc.co.uk/news/articles/cqkggny12j9ro#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo#0",
    "https://www.bbc.co.uk/news/articles/cm7022219kl4o#1",
    "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#0",
-   "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#0",
-   "https://www.bbc.co.uk/news/articles/c64gnge034p7o#1",
-   "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#0"
+   "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
@@ -1806,6 +1806,7 @@
    "06b9f44e-fbfe-11f1-9e30-7ba36d6a4e64"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71867939",
    "article-71867954",
    "article-71867864",
    "article-71867866",
@@ -2104,8 +2105,7 @@
    "article-71861708",
    "article-71861891",
    "article-71862151",
-   "article-71862989",
-   "article-71861879"
+   "article-71862989"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/poison-pills-and-cold-cream-when-us-tried-to-kill-fidel-castro-using-his-ex-12525254#publisher=newsstand",
@@ -2712,6 +2712,13 @@
    "https://www.hindustantimes.com/india-news/pm-modi-president-murmu-lead-tributes-on-atal-bihari-vajpayees-birth-anniversary-good-governance-day-indian-democracy-101798176525959.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/my-community-was-ruined-by-you-mallikarjun-kharge-tears-into-bjp-rss-over-vanvasi-row-in-rajya-sabha/articleshow/137133053.cms",
+   "https://timesofindia.indiatimes.com/india/good-thing-shashi-tharoor-breaks-ranks-with-congress-backs-centres-stand-on-cuba-strikes/articleshow/137133789.cms",
+   "https://timesofindia.indiatimes.com/india/bhai-jaldi-bolein-gorakhpur-jana-tha-ravi-kishans-sirsashan-jibe-at-rahuls-adivasi-speech/articleshow/137131143.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/8th-pay-commission-will-63-da-be-merged-into-basic-pay-and-reset-to-zero-or-continue-separately-motilal-oswal-estimates-show-how-the-choice-could-change-the-governments-annual-salary-bill-and-the-consumption-boost-for-government-employees/articleshow/137131085.cms",
+   "https://timesofindia.indiatimes.com/world/us/indian-origin-executive-aarti-shah-studied-mathematics-and-statistics-in-gujarat-and-joined-eli-lilly-in-1994-she-rose-to-lead-its-global-it-team-joined-nvidias-board-and-has-been-named-for-a-diaspora-honour/articleshow/137130066.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-toy-company-went-to-court-in-2020-after-rapper-t-i-and-his-wife-tiny-accused-it-of-copying-the-look-of-their-pop-group-omg-girlz-six-years-and-four-trials-later-a-judge-has-entered-a-19-7-million-judgment/articleshow/137132214.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/odishas-seed-girl-harshita-mohanty-how-a-14-year-old-is-saving-hundreds-of-traditional-crop-varieties-and-protecting-indias-farming-heritage/articleshow/137103634.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/it-was-gods-test-match-sourav-ganguly-recalls-2001-eden-magic-says-australia-will-test-team-india/articleshow/137131821.cms",
    "https://timesofindia.indiatimes.com/etimes/trending/harry-potter-author-jk-rowling-is-not-the-villain-the-campaign-against-her-is-/articleshow/137132146.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/zoho-founder-sridhar-vembu-updates-his-observation-on-ai-taking-away-software-engineering-jobs-says-ai-will-not-take-away-these-jobs-as-/articleshow/137132285.cms",
@@ -3004,16 +3011,12 @@
    "https://timesofindia.indiatimes.com/india/pm-modi-interacts-with-pradhan-mantri-rashtriya-bal-puraskar-winners-video/articleshow/137097204.cms",
    "https://timesofindia.indiatimes.com/world/us/shooting-at-california-gurdwara-7-injured-one-suspect-held/articleshow/137096085.cms",
    "https://timesofindia.indiatimes.com/legal/news/bajaj-allianz-denied-a-woman-cashless-treatment-after-her-accident-in-2013-citing-a-four-year-waiting-period-in-her-2010-health-policy-assam-consumer-court-finds-insurer-guilty-orders-it-to-pay-rs-63000-hospital-bill-plus-rs-30000-compensation/articleshow/137096898.cms",
-   "https://timesofindia.indiatimes.com/india/bid-to-assassinate-sheikh-hasina-ahead-of-planned-bangladesh-return-bengal-cops-arrest-3-men-2-guns-recovered/articleshow/137096708.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-scripts-history-surpasses-dhoni-pant-gill-and-sehwag-in-t20i-record-books/articleshow/137095958.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/railways-amendment-bill-proposes-rs-2000-fine-for-taking-blankets-and-linen-rs-3000-for-damaging-seats-and-stone-pelting-offenders-who-fail-to-pay-could-face-jail-bill-also-proposes-enabling-a-separate-regulatory-framework-for-bullet-trains-high-speed-corridors/articleshow/137095936.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/yes-bank-shares-jump-over-4-as-japans-smfg-plans-open-offer-to-raise-stake-to-51/articleshow/137096470.cms",
-   "https://timesofindia.indiatimes.com/world/us/shooting-at-us-gurdwara-at-least-7-people-injured-suspect-arrested/articleshow/137096085.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/indias-lpg-appetite-grows-imports-may-jump-to-26-3-million-tonnes-by-fy30-as-demand-rises/articleshow/137096100.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-parents-who-keep-calling-their-grown-up-children-several-times-a-day-may-struggle-with-separation-anxiety-why-staying-connected-can-sometimes-turn-into-excessive-monitoring/articleshow/137077246.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/a-tamil-nadu-man-buys-asus-laptop-for-rs-54990-but-finds-its-battery-lasts-only-4-hours-and-discovers-that-no-battery-backup-specification-was-ever-disclosed-consumer-commission-orders-company-to-refund-full-laptop-cost-with-interest-and-pay-rs-35000-compensation/articleshow/137095180.cms"
+   "https://timesofindia.indiatimes.com/india/bid-to-assassinate-sheikh-hasina-ahead-of-planned-bangladesh-return-bengal-cops-arrest-3-men-2-guns-recovered/articleshow/137096708.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/new-updates/maharashtra-man-makes-crorepati-village-out-of-drought-hit-region-how-padma-shri-popatrao-pawar-revived-hiware-bazar-into-a-model-for-rural-india/articleshow/137132767.cms",
+   "https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms",
+   "https://economictimes.indiatimes.com/news/india/census-2027-first-phase-completed-across-india-except-manipur/articleshow/137133307.cms",
    "https://economictimes.indiatimes.com/news/new-updates/mumbai-mom-with-no-job-earns-rs-2-3-lakh-a-month-by-turning-2-spare-bedrooms-into-airbnb-internet-user-calls-it-such-an-insane-idea/articleshow/137131062.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/delhi-metro-golden-line-completion-update-two-tbms-break-through-together-at-mahipalpur-after-digging-1-4-km-tunnels-check-what-dmrc-said/articleshow/137132381.cms",
    "https://economictimes.indiatimes.com/news/new-updates/new-covid-19-variant-pj-2-1-explained-what-is-perijove-what-are-its-symptoms-how-dangerous-is-it-and-has-it-reached-india/articleshow/137132788.cms",
@@ -3310,10 +3313,7 @@
    "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/liquor-stocks/slideshow/137059253.cms",
    "https://economictimes.indiatimes.com/wealth/save/rbis-new-digital-payment-rules-get-rs-100-per-day-if-your-upi-imps-and-atm-transaction-refund-is-delayed/articleshow/137058368.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-opens-door-for-foreign-litigation-funders-in-banks-overseas-debt-recovery/articleshow/137048248.cms",
-   "https://economictimes.indiatimes.com/nri/work/infosys-tcs-see-us-h-1b-approvals-rise-but-registrations-plunge-after-100000-fee/articleshow/137058073.cms",
-   "https://economictimes.indiatimes.com/news/economy/indicators/indias-fiscal-deficit-may-fall-to-4-in-fy28-but-pay-commission-poses-risk/articleshow/137052914.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/north-koreas-kim-jong-un-opens-new-tourist-spot-near-china-border-daughter-ju-ae-seen-skiing-in-latest-photos/articleshow/137057504.cms"
+   "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-opens-door-for-foreign-litigation-funders-in-banks-overseas-debt-recovery/articleshow/137048248.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -3635,6 +3635,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568738.html",
    "https://www.cricinfo.com/ci/content/story/1568707.html",
    "https://www.cricinfo.com/ci/content/story/1568698.html",
    "https://www.cricinfo.com/ci/content/story/1568692.html",
@@ -3933,8 +3934,7 @@
    "https://www.cricinfo.com/ci/content/story/1566025.html",
    "https://www.cricinfo.com/ci/content/story/1566030.html",
    "https://www.cricinfo.com/ci/content/story/1566021.html",
-   "https://www.cricinfo.com/ci/content/story/1566031.html",
-   "https://www.cricinfo.com/ci/content/story/1566008.html"
+   "https://www.cricinfo.com/ci/content/story/1566031.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -6399,6 +6399,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/personal-finance/what-to-know-about-investing-bonus-in-lump-sum-or-staggered-manner-126122900508_1.html",
+   "https://www.business-standard.com/markets/news/multibagger-cupid-jumps-over-8-ahead-of-f-o-entry-expert-shares-outlook-126122900507_1.html",
    "https://www.business-standard.com/finance/personal-finance/no-return-of-old-pension-scheme-for-central-govt-staff-centre-confirms-126122900496_1.html",
    "https://www.business-standard.com/world-news/north-korea-steals-record-6-95-billion-in-virtual-assets-in-2026-126122900481_1.html",
    "https://www.business-standard.com/finance/personal-finance/mutual-funds-stocks-gold-getting-the-balance-right-in-a-portfolio-126122900482_1.html",
@@ -6696,11 +6698,10 @@
    "https://www.business-standard.com/health/reduced-water-intake-may-raise-risk-of-kidney-stone-warn-doctors-126122700361_1.html",
    "https://www.business-standard.com/budget/news/budget-news-cii-budget-2027-28-proposals-tds-rates-tax-refunds-appeals-126122700343_1.html",
    "https://www.business-standard.com/finance/news/volatile-ride-ahead-but-rupee-set-to-navigate-with-more-resilience-in-2027-126122700304_1.html",
-   "https://www.business-standard.com/india-news/karnataka-cm-shivakumar-launches-online-exchange-platform-for-tdr-126122700287_1.html",
-   "https://www.business-standard.com/economy/news/govt-plans-nationwide-fta-outreach-from-january-5-to-boost-export-gains-126122700250_1.html",
-   "https://www.business-standard.com/industry/news/ai-driven-cyber-threats-hit-multiple-sectors-in-2026-govt-tightens-rules-126122700275_1.html"
+   "https://www.business-standard.com/india-news/karnataka-cm-shivakumar-launches-online-exchange-platform-for-tdr-126122700287_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054548",
    "https://www.dawn.com/news/2054546",
    "https://www.dawn.com/news/2054542",
    "https://www.dawn.com/news/2054543",
@@ -6999,8 +7000,7 @@
    "https://www.dawn.com/news/2052997",
    "https://www.dawn.com/news/2052995",
    "https://www.dawn.com/news/2052994",
-   "https://www.dawn.com/news/2052873",
-   "https://www.dawn.com/news/2052861"
+   "https://www.dawn.com/news/2052873"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/the-year-that-was-delhis-2026-story-one-frame-at-a-time/articleshow/137132531.cms",
@@ -7510,6 +7510,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/josh-hazlewood-jack-clayton-stay-away-from-australia-celebrations-vs-new-zealand-amid-viral-illness-concerns-101798528692989.html",
    "https://www.hindustantimes.com/cricket/3rd-test-day-4-steve-smith-holds-firm-as-australia-face-uphill-battle-to-deny-new-zealand-101798529220007.html",
    "https://www.hindustantimes.com/cricket/for-40-seconds-my-child-was-out-of-my-sight-after-virat-kohli-irfan-pathan-raises-alarm-over-paparazzi-behaviour-101798519669486.html",
    "https://www.hindustantimes.com/cricket/mashrafe-mortaza-faces-10-day-remand-request-as-police-allege-links-to-terrorist-activities-101798516827566.html",
@@ -8377,7 +8378,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://www.france24.com/en/rss": 1
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
