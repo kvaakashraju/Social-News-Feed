@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1798141549"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
+   "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo#3",
    "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o#2",
    "https://www.bbc.co.uk/news/videos/ckr553070prvo#2",
    "https://www.bbc.co.uk/news/videos/c6evvem420gro#2",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno#1",
    "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#0",
    "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo#1",
-   "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#2",
-   "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo#1",
-   "https://www.bbc.co.uk/news/articles/ck053336011zo#1"
+   "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
@@ -2708,6 +2708,7 @@
    "https://www.hindustantimes.com/india-news/fresh-front-view-cctv-captures-dtc-bus-mowing-down-vehicles-dragging-people-in-delhi-crash-that-killed-8-101798115176672.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/were-not-fighting-trump-claims-us-has-total-control-over-hormuz-war-in-final-period/articleshow/137124501.cms",
    "https://timesofindia.indiatimes.com/city/guwahati/seven-nagas-killed-in-manipur-ambush-kuki-council-urges-ec-to-defer-polls/articleshow/137119814.cms",
    "https://timesofindia.indiatimes.com/city/kolkata/700-awami-league-seniors-in-exile-since-2024-make-85km-journey-with-their-apa/articleshow/137119756.cms",
    "https://timesofindia.indiatimes.com/world/us/a-utah-couple-married-in-1996-and-spent-most-of-their-marriage-overseas-she-moved-home-from-japan-and-filed-for-divorce-he-argued-the-case-belonged-in-japan-and-judges-have-now-let-it-go-ahead-in-utah/articleshow/137099363.cms",
@@ -3006,8 +3007,7 @@
    "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-to-be-escorted-by-hundreds-of-supporters-from-kolkata-to-benapole-police-officer-shot-dead-in-bangladesh-top-developments/articleshow/137086360.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/israel-launches-fresh-strikes-on-lebanon-after-killing-hezbollah-military-commander/articleshow/137086044.cms",
    "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-arjun-erigaisi-praggnanandhaa-share-lead-koneru-humpy-makes-remarkable-comeback/articleshow/137086492.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-montana-mother-died-in-2014-leaving-an-estate-for-five-children-with-it-still-open-11-years-later-a-judge-removed-the-two-in-charge-without-warning-and-the-states-top-court-has-now-reversed-that-decision/articleshow/137085867.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/rising-grocery-bills-and-shrinking-output-the-economic-cost-of-a-warming-planet/articleshow/137081015.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-montana-mother-died-in-2014-leaving-an-estate-for-five-children-with-it-still-open-11-years-later-a-judge-removed-the-two-in-charge-without-warning-and-the-states-top-court-has-now-reversed-that-decision/articleshow/137085867.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/international/world-news/putin-confirms-russian-missile-breached-finnish-airspace-blames-technical-malfunction/articleshow/137118258.cms",
@@ -6999,6 +6999,7 @@
    "https://www.dawn.com/news/2052806"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/fire-spread-rapidly-because-walls-were-lined-with-cheap-pvc-panels/articleshow/137120186.cms",
    "https://timesofindia.indiatimes.com/city/delhi/traffic-curbs-likely-in-cp-india-gate-on-dec-31/articleshow/137120071.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-week-after-bus-crash-family-swings-between-hope-and-despair/articleshow/137118863.cms",
    "https://timesofindia.indiatimes.com/city/delhi/boy-hit-with-bat-in-janakpuri-suffers-injuries-fir-registered/articleshow/137118964.cms",
@@ -8318,8 +8319,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 32,
-  "https://www.business-standard.com/rss/latest.rss": 29,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://www.hollywoodreporterindia.com/feed/": 33,
+  "https://www.business-standard.com/rss/latest.rss": 30,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
