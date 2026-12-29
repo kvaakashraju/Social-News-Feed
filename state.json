@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798513810",
    "https://www.aljazeera.com/?t=1798509319",
    "https://www.aljazeera.com/?t=1798508783",
    "https://www.aljazeera.com/?t=1798503703",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798166142",
    "https://www.aljazeera.com/?t=1798165760",
    "https://www.aljazeera.com/?t=1798124617",
-   "https://www.aljazeera.com/?t=1798161251",
-   "https://www.aljazeera.com/?t=1798156192"
+   "https://www.aljazeera.com/?t=1798161251"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
@@ -1804,6 +1804,7 @@
    "5285c270-fbbf-11f1-a7f5-651252a01e17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71867440",
    "article-71867406",
    "article-71867340",
    "article-71865707",
@@ -2102,8 +2103,7 @@
    "article-71862196",
    "article-71862547",
    "article-71862258",
-   "article-71862541",
-   "article-71862501"
+   "article-71862541"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/opinion/tarique-rahman-is-helping-sheikh-hasina-recover-what-she-lost-political-relevance-12524411#publisher=newsstand",
@@ -2408,6 +2408,8 @@
    "https://www.ndtv.com/india-news/practice-positive-politics-pm-modi-to-bjp-workers-ahead-of-polls-season-12513356#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/bill-to-bolster-rail-safety-passed-in-rajya-sabha-amid-protests-by-opposition-101798516750713.html",
+   "https://www.hindustantimes.com/india-news/956-candidates-clear-first-ever-national-eligibility-cum-entrance-test-preayurveda-101798517444494.html",
    "https://www.hindustantimes.com/india-news/centre-adds-117-tribal-communities-to-st-list-expands-tribal-ministrys-budget-threefold-101798516202835.html",
    "https://www.hindustantimes.com/india-news/3-workers-killed-as-granite-block-falls-on-them-in-andhra-pradesh-quarry-police-101798516250474.html",
    "https://www.hindustantimes.com/india-news/sheikh-hasins-dramatic-u-turn-after-hours-of-drama-at-petrapole-border-timeline-101798509735849.html",
@@ -2705,9 +2707,7 @@
    "https://www.hindustantimes.com/india-news/gst-implemented-after-addressing-concerns-of-statessitharaman-101798138638314.html",
    "https://www.hindustantimes.com/india-news/meity-to-question-meta-on-december-28-over-automated-takedowns-101798138519171.html",
    "https://www.hindustantimes.com/india-news/delhi-police-nabs-seven-from-four-states-in-2024-4-2-crore-online-stock-ipo-fraud-101798163799966.html",
-   "https://www.hindustantimes.com/india-news/up-minister-sanjay-nishad-renews-pressure-on-reservation-issue-threatens-to-reconsider-alliance-with-bjp-101798142716309.html",
-   "https://www.hindustantimes.com/cities/chandigarh-news/nc-moves-j-k-hc-against-lg-s-five-assembly-nominations-101798106287309.html",
-   "https://www.hindustantimes.com/india-news/meity-consultative-paper-does-india-need-an-ai-law-government-seeks-views-101798138578359.html"
+   "https://www.hindustantimes.com/india-news/up-minister-sanjay-nishad-renews-pressure-on-reservation-issue-threatens-to-reconsider-alliance-with-bjp-101798142716309.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/india/answer-about-your-own-leadership-first-tej-pratap-hits-back-after-congress-claims-lalu-yadav-under-house-arrest/articleshow/137126558.cms",
@@ -6699,6 +6699,10 @@
    "https://www.business-standard.com/industry/news/iit-nit-campus-placements-semiconductor-hiring-chip-design-vlsi-engineering-jobs-india-126122600193_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054408",
+   "https://www.dawn.com/news/2054404",
+   "https://www.dawn.com/news/2054472",
+   "https://www.dawn.com/news/2054475",
    "https://www.dawn.com/news/2054478",
    "https://www.dawn.com/news/2054498",
    "https://www.dawn.com/news/2054499",
@@ -6994,11 +6998,7 @@
    "https://www.dawn.com/news/2052935",
    "https://www.dawn.com/news/2052972",
    "https://www.dawn.com/news/2052970",
-   "https://www.dawn.com/news/2052941",
-   "https://www.dawn.com/news/2052939",
-   "https://www.dawn.com/news/2052973",
-   "https://www.dawn.com/news/2052976",
-   "https://www.dawn.com/news/2052840"
+   "https://www.dawn.com/news/2052941"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/delhi-man-drives-suv-into-police-station-to-escape-men-in-scorpio-fortuner-chasing-him-over-old-road-rage-dispute-attackers-tried-to-push-his-vehicle-off-flyover/articleshow/137126556.cms",
@@ -8349,7 +8349,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 50,
-  "https://www.business-standard.com/rss/latest.rss": 47
+  "https://www.hollywoodreporterindia.com/feed/": 51,
+  "https://www.business-standard.com/rss/latest.rss": 48
  }
 }
