@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798566495",
+   "https://www.aljazeera.com/?t=1798576829",
    "https://www.aljazeera.com/?t=1798575409",
    "https://www.aljazeera.com/?t=1798570712",
    "https://www.aljazeera.com/?t=1798574317",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798217635",
    "https://www.aljazeera.com/?t=1798235779",
    "https://www.aljazeera.com/?t=1798230811",
-   "https://www.aljazeera.com/?t=1798231757",
-   "https://www.aljazeera.com/?t=1798229092",
-   "https://www.aljazeera.com/?t=1798198722"
+   "https://www.aljazeera.com/?t=1798231757"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/cop-deadlock-prompts-calls-for-a-reset-of-climate-diplomacy/a-80020494?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/rembrandt-s-the-night-watch-is-more-alive-than-you-d-expect/a-79972540?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/rule-breaking-is-contagious-and-good-examples-barely-help/a-79980025?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169086",
@@ -8443,8 +8443,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 29,
-  "https://www.hollywoodreporterindia.com/feed/": 11,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
+  "https://www.business-standard.com/rss/latest.rss": 30,
+  "https://www.hollywoodreporterindia.com/feed/": 12,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
  }
 }
