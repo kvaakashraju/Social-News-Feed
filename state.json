@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798577541",
    "https://www.aljazeera.com/?t=1798566495",
    "https://www.aljazeera.com/?t=1798576829",
    "https://www.aljazeera.com/?t=1798575409",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798233262",
    "https://www.aljazeera.com/?t=1798217635",
    "https://www.aljazeera.com/?t=1798235779",
-   "https://www.aljazeera.com/?t=1798230811",
-   "https://www.aljazeera.com/?t=1798231757"
+   "https://www.aljazeera.com/?t=1798230811"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/crx22gw8891wo#0",
@@ -1517,6 +1517,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "a51c5f44-03d0-11f2-9df8-95a35284d0f0",
    "8a8ca08e-039f-11f2-9c22-2971ff2e504d",
    "04b7b8e4-039b-11f2-9ead-6bdff046c061",
    "55d79008-03a7-11f2-9f82-d36c2470e03c",
@@ -1815,8 +1816,7 @@
    "d02d198a-fd04-11f1-b1d1-054c3534a59f",
    "db5c3ab8-facd-11f1-86de-119423f2390f",
    "3c87d514-fcee-11f1-9d41-237e3b517a25",
-   "7f318ddc-fcd1-11f1-80ac-11552fe63e15",
-   "af3bc72a-fcb5-11f1-b55d-4324448cdd4f"
+   "7f318ddc-fcd1-11f1-80ac-11552fe63e15"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
    "article-71869915",
@@ -2121,6 +2121,7 @@
    "article-71865241"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/us-cuban-diplomats-spar-at-un-over-strikes-12528229#publisher=newsstand",
    "https://www.ndtv.com/world-news/nasa-astronauts-successfully-replace-cooling-pump-on-space-station-12528210#publisher=newsstand",
    "https://www.ndtv.com/delhi-news/2-killed-2-injured-as-bike-carrying-4-crashes-into-tree-in-delhi-cops-12528162#publisher=newsstand",
    "https://www.ndtv.com/gurgaon-news/gurugram-high-rise-fire-builder-son-sent-to-judicial-custody-12528119#publisher=newsstand",
@@ -2419,8 +2420,7 @@
    "https://www.ndtv.com/world-news/florida-apartment-stabbing-us-man-stabs-woman-3-children-to-death-then-dials-911-12516670#publisher=newsstand",
    "https://www.ndtv.com/world-news/2-mexican-women-allege-sexual-assault-during-us-immigration-detention-12516693#publisher=newsstand",
    "https://www.ndtv.com/india-news/9-pilgrims-returning-from-tirupati-killed-in-karnataka-crash-bengaluru-mysuru-highway-12516607#publisher=newsstand",
-   "https://www.ndtv.com/world-news/sheikh-hasina-likely-in-kolkata-today-head-for-dhaka-tomorrow-aide-to-ndtv-former-bangladesh-foreign-minister-and-awami-league-joint-general-secretary-12516630#publisher=newsstand",
-   "https://www.ndtv.com/india-news/lok-sabha-confirms-misa-bharti-pappu-yadav-9-opposition-mps-cross-voted-delimitation-bill-12516094#publisher=newsstand"
+   "https://www.ndtv.com/world-news/sheikh-hasina-likely-in-kolkata-today-head-for-dhaka-tomorrow-aide-to-ndtv-former-bangladesh-foreign-minister-and-awami-league-joint-general-secretary-12516630#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
@@ -8444,8 +8444,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 31,
-  "https://www.hollywoodreporterindia.com/feed/": 13,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
+  "https://www.business-standard.com/rss/latest.rss": 32,
+  "https://www.hollywoodreporterindia.com/feed/": 14,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7
  }
 }
