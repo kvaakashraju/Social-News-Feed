@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798534351",
    "https://www.aljazeera.com/?t=1798528194",
    "https://www.aljazeera.com/?t=1798536696",
    "https://www.aljazeera.com/?t=1798537988",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798189164",
    "https://www.aljazeera.com/?t=1798184003",
    "https://www.aljazeera.com/?t=1798185817",
-   "https://www.aljazeera.com/?t=1798187542",
-   "https://www.aljazeera.com/?t=1797939304"
+   "https://www.aljazeera.com/?t=1798187542"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cq7778nxlre4o#0",
@@ -1511,6 +1511,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "dec9bd68-0385-11f2-aba0-319874839cb3",
+   "c55b2544-0383-11f2-a6fa-f588791d3a45",
    "a4b218aa-037b-11f2-b4cb-73ca11425882",
    "9e6aaafc-0380-11f2-85a8-17472de1e8a7",
    "d288d2e4-0355-11f2-9dc4-d177d17322e5",
@@ -1808,11 +1810,10 @@
    "fa481b08-fc77-11f1-a8bf-87313e56c340",
    "28cce8fa-fc64-11f1-a8e0-7149c591a353",
    "32cd6696-fc63-11f1-9a1f-f7c42edf2190",
-   "c9cb4f2c-fc63-11f1-9d98-3f9851dfc893",
-   "be31dbc6-faed-11f1-be67-590aa4ff10b1",
-   "030f1bd6-fc52-11f1-829d-7f18868ae200"
+   "c9cb4f2c-fc63-11f1-9d98-3f9851dfc893"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71868658",
    "article-71868501",
    "article-71868701",
    "article-71868125",
@@ -2111,8 +2112,7 @@
    "article-71849645",
    "article-71864316",
    "article-71835770",
-   "article-71864306",
-   "article-71864267"
+   "article-71864306"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/500-gb-of-child-porn-10-000-photos-found-on-phones-of-us-couple-in-jaipur-12526232#publisher=newsstand",
@@ -2417,6 +2417,8 @@
    "https://www.ndtv.com/business-news/global-chip-giants-rush-to-hire-indian-engineers-as-demand-surges-12514273#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/if-you-want-to-live-in-west-bengal-you-will-have-to-sing-vande-mataram-says-cm-suvendu-adhikari-101798547231213.html",
+   "https://www.hindustantimes.com/india-news/opposition-flags-decade-long-gap-in-short-duration-discussions-in-parliament-101798546788723.html",
    "https://www.hindustantimes.com/india-news/jeevansathi-zwayam-face-cybersecurity-incidents-info-edge-says-user-services-unaffected-101798545888879.html",
    "https://www.hindustantimes.com/india-news/rss-didn-t-coin-vanvasi-freedom-fighters-did-jp-nadda-hits-back-at-cong-on-tribal-debate-101798544328254.html",
    "https://www.hindustantimes.com/india-news/mohammad-shami-responds-to-owaisi-unemployment-in-up-remark-says-here-to-work-for-people-101798536367976.html",
@@ -2714,11 +2716,12 @@
    "https://www.hindustantimes.com/india-news/forced-to-eat-sleep-in-toilet-51-year-old-woman-rescued-after-two-years-of-confinement-in-tamil-nadu-s-ariyalur-101798195420562.html",
    "https://www.hindustantimes.com/india-news/bjp-launches-regional-yatras-in-poll-bound-uttar-pradesh-from-ayodhya-varanasi-mathura-101798197695509.html",
    "https://www.hindustantimes.com/india-news/tn-singappen-special-force-handles-658-complaints-rescues-22-missing-people-in-a-week-101798196940512.html",
-   "https://www.hindustantimes.com/india-news/ajmer-court-murders-haryana-gangster-arrested-in-rajasthan-s-hanumangarh-101798196613989.html",
-   "https://www.hindustantimes.com/india-news/coimbatore-techie-murder-family-refuses-to-take-body-until-head-is-recovered-101798193097811.html",
-   "https://www.hindustantimes.com/india-news/centrebacked-de-addiction-centres-treat-over-910-000-people-in-2025-26-govt-tells-ls-101798193794432.html"
+   "https://www.hindustantimes.com/india-news/ajmer-court-murders-haryana-gangster-arrested-in-rajasthan-s-hanumangarh-101798196613989.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/boris-cherny-who-said-engineering-is-dead-and-that-claude-writes-100-code-at-anthropic-reveals-the-three-qualities-that-the-company-looks-for-in-a-candidate-when-hiring-for-six-figure-roles/articleshow/137121427.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/services-activity-expands-9-9-in-october-as-transport-banking-and-it-drive-growth/articleshow/137140241.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/ericsson-ceo-sends-message-to-44-telecom-companies-across-europe-says-that-to-compete-with-elon-musks-starlink-all-of-us-need-to-/articleshow/137139217.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-jersey-lottery-player-scanned-a-30-scratch-ticket-at-several-shops-and-each-slip-told-him-to-file-a-claim-for-a-prize-too-big-to-pay-in-store-no-numbers-matched-and-judges-have-now-ruled-he-won-nothing/articleshow/137134768.cms",
    "https://timesofindia.indiatimes.com/world/canada/a-surrey-british-columbia-couple-ran-a-fish-and-chips-restaurant-for-15-years-their-landlord-tried-to-block-a-lease-renewal-over-insurance-and-plumbing-issues-but-a-court-has-now-allowed-them-to-stay/articleshow/137138182.cms",
    "https://timesofindia.indiatimes.com/world/us/in-bedford-new-york-an-appraiser-spotted-an-18th-century-korean-jar-being-used-as-a-plant-pot-in-a-living-room-after-identifying-it-as-a-rare-joseon-dynasty-piece-it-sold-at-auction-for-344400-more-than-34-times-its-high-estimate/articleshow/137139540.cms",
@@ -3015,12 +3018,12 @@
    "https://timesofindia.indiatimes.com/world/rest-of-world/japan-education-minister-quits-over-fundraising-scandal-second-cabinet-exit-for-pm-takaichi/articleshow/137105902.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-york-bank-won-a-foreclosure-ruling-in-2010-but-failed-to-identify-the-borrowers-heirs-after-she-died-in-2011-the-mortgage-was-discharged-in-2024-and-appeals-judges-have-now-upheld-the-rejection-of-the-banks-bid-to-revive-the-case/articleshow/136664546.cms",
    "https://timesofindia.indiatimes.com/city/coimbatore/couldnt-accept-breakup-thought-of-suicide-what-coimbatore-techies-boyfriend-told-cops/articleshow/137094679.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-arrested-for-harassing-woman-jogger-in-kasturi-nagar/articleshow/137097638.cms",
-   "https://timesofindia.indiatimes.com/world/us/meet-aarav-rao-the-indian-origin-student-from-plano-texas-who-saw-vegetables-going-to-waste-in-his-fridge-at-15-and-built-an-ai-camera-to-track-food-freshness-his-idea-earned-a-100000-award-package/articleshow/137038497.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-maine-landowner-says-a-former-owners-6350-mortgage-from-1981-was-paid-off-decades-ago-but-remains-on-the-property-records-the-states-top-court-has-revived-his-bid-to-clear-the-title-45-years-later/articleshow/136664769.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-florida-homeowner-stepped-outside-her-house-overnight-to-discover-nearly-30-self-driving-waymo-vehicles-lined-up-along-her-residential-street-passengers-said-the-companys-ride-hailing-app-had-directed-them-to-the-neighbourhood/articleshow/136664675.cms"
+   "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-arrested-for-harassing-woman-jogger-in-kasturi-nagar/articleshow/137097638.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/new-updates/gujarat-man-hides-nearly-3000-liquor-bottles-under-toilet-madhapar-police-seize-stock-worth-over-rs-10-lakh-ahead-of-new-years-eve/articleshow/137140230.cms",
+   "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/akhilesh-yadav-says-sp-congress-alliance-on-track-bjp-defeat-is-priority/articleshow/137139727.cms",
+   "https://economictimes.indiatimes.com/news/economy/finance/india-not-ready-for-comprehensive-crypto-regulation-says-parliamentary-panel/articleshow/137139530.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/from-f1-circuit-to-european-ports-inside-gautam-adanis-rs-45000-crore-shopping-spree-in-2026/articleshow/137129294.cms",
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/mohammed-shamis-political-innings-at-rld-begins-with-bouncers-as-up-rivals-take-aim-at-the-cricketer/articleshow/137138711.cms",
    "https://economictimes.indiatimes.com/news/defence/centre-rolls-out-rs-115-67-crore-scheme-to-boost-civil-defence-preparedness/articleshow/137139316.cms",
@@ -3317,10 +3320,7 @@
    "https://economictimes.indiatimes.com/news/politics-and-nation/amritpal-singh-gets-3-day-custody-parole-to-attend-parliaments-winter-session-from-december-28/articleshow/137066141.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-bangladesh-return-december-28-death-warrant-does-not-frighten-me-yunus-india-exile-death-sentence/articleshow/137059469.cms",
    "https://economictimes.indiatimes.com/news/india/assam-workers-toll-in-meghalaya-coal-mine-blast-rises-to-10-more-feared-trapped/articleshow/137065094.cms",
-   "https://economictimes.indiatimes.com/news/defence/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/articleshow/137065238.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/japanese-photographer-in-andhra-pradesh-gets-invited-to-lunch-by-strangers-says-meal-reminded-him-of-rice-balls-his-mother-used-to-pack-for-him/articleshow/137064844.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/nigeria-stampede-at-least-20-women-killed-as-crowd-surges-for-christmas-food-in-bauchi/articleshow/137064965.cms",
-   "https://economictimes.indiatimes.com/world/money/irs-charitable-tax-deduction-2026-americans-have-until-december-31-to-claim-up-to-2000-without-itemizing-deductions/articleshow/137062050.cms"
+   "https://economictimes.indiatimes.com/news/defence/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/articleshow/137065238.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4246,6 +4246,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71868840",
+   "article-71868678",
    "article-71868751",
    "article-71868670",
    "article-71868689",
@@ -4543,9 +4545,7 @@
    "article-71847748",
    "article-71847632",
    "article-71847644",
-   "article-71847599",
-   "article-71847579",
-   "article-71847568"
+   "article-71847599"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6406,6 +6406,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/india-news/india-s-public-buses-need-more-than-speed-governors-and-electric-upgrades-126122900882_1.html",
    "https://www.business-standard.com/world-news/malaysia-s-anwar-removes-ahmad-zahid-as-deputy-pm-in-cabinet-reshuffle-126122900869_1.html",
    "https://www.business-standard.com/world-news/chinese-cities-abruptly-tighten-curbs-on-end-of-year-festivities-126122900866_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/pakistan-records-deadliest-year-of-violence-since-2012-toll-rises-42-126122900848_1.html",
@@ -6704,8 +6705,7 @@
    "https://www.business-standard.com/opinion/editorial/online-safety-rules-must-protect-users-without-curbing-innovation-126122700733_1.html",
    "https://www.business-standard.com/opinion/editorial/higher-foreign-investment-alone-won-t-transform-public-sector-banks-126122700728_1.html",
    "https://www.business-standard.com/economy/news/manufacturing-wages-vis-a-vis-production-in-fy26-lower-than-fy19-126122700791_1.html",
-   "https://www.business-standard.com/industry/agriculture/india-s-agriculture-sector-weathers-one-of-its-gravest-crises-in-2026-126122700786_1.html",
-   "https://www.business-standard.com/markets/interviews/invest-long-term-in-equities-let-specialists-do-the-job-anand-rathi-126122700295_1.html"
+   "https://www.business-standard.com/industry/agriculture/india-s-agriculture-sector-weathers-one-of-its-gravest-crises-in-2026-126122700786_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054568",
@@ -7731,6 +7731,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dragon-jr-ntr-and-prashanth-neel-may-release-both-parts-in-2027-second-instalment-eyes-december-release/articleshow/137140627.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/nora-fatehi-reviews-eetha-in-long-note-shraddha-kapoor-calls-her-firecracker-life-without-art-is-life-without-soul/articleshow/137140624.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/huma-qureshis-new-rental-deal-actress-leases-her-936-sq-ft-mumbai-apartment-for-11-months-gets-rs-2-lakh-as-security-deposit-details-inside/articleshow/137139704.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-production-house-red-chillies-entertainments-website-gets-allegedly-hacked-showcasing-the-dhurandhar-meme-amid-the-king-controversy-report/articleshow/137139705.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-reveals-why-he-is-his-own-driver-bodyguard-and-manager-people-like-steven-spielberg-and-charlize-theron-came-up-to-me-and-said/articleshow/137139719.cms",
@@ -8028,9 +8030,7 @@
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/anand-mahindra-remembers-clint-eastwood-and-his-influence-on-his-childhood-and-says-he-taught-him-to-respect-the-power-of-silence/articleshow/137005287.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/athimanoharam-twitter-review-mohanlal-and-tharun-moorthy-score-strong-early-buzz-against-shah-rukh-khans-king/articleshow/137004253.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-x-review-from-solid-entertainer-to-epic-level-of-disappointment-shah-rukh-khans-film-leaves-x-users-sharply-divided/articleshow/137004356.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/priyanka-chopra-joins-nick-jonas-on-stage-at-jonas-brothers-final-concert-of-2026-family-celebrates-with-special-toast-watch/articleshow/136999084.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/leonardo-dicaprio-remembers-clint-eastwood-in-a-rare-heartfelt-tribute-to-the-million-dollar-baby-star-i-feel-incredibly-honoured-to-have-worked-with-him/articleshow/137004440.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-mania-grips-shah-rukh-khans-fans-celebrate-theatrical-release-with-firecrackers-confetti-watch/articleshow/137003244.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/priyanka-chopra-joins-nick-jonas-on-stage-at-jonas-brothers-final-concert-of-2026-family-celebrates-with-special-toast-watch/articleshow/136999084.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71867764",
@@ -8405,7 +8405,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
