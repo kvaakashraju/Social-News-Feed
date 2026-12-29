@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798543330",
+   "https://www.aljazeera.com/?t=1798545217",
+   "https://www.aljazeera.com/?t=1798534406",
+   "https://www.aljazeera.com/?t=1798539533",
    "https://www.aljazeera.com/?t=1798534351",
    "https://www.aljazeera.com/?t=1798528194",
    "https://www.aljazeera.com/?t=1798536696",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1798188975",
    "https://www.aljazeera.com/?t=1798187003",
    "https://www.aljazeera.com/?t=1798187074",
-   "https://www.aljazeera.com/?t=1797849914",
-   "https://www.aljazeera.com/?t=1798189164",
-   "https://www.aljazeera.com/?t=1798184003",
-   "https://www.aljazeera.com/?t=1798185817",
-   "https://www.aljazeera.com/?t=1798187542"
+   "https://www.aljazeera.com/?t=1797849914"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cq7778nxlre4o#0",
@@ -1041,6 +1041,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
    "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
    "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
    "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
@@ -1339,8 +1340,7 @@
    "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
    "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast",
    "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
-   "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-   "https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service"
+   "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
@@ -1813,6 +1813,12 @@
    "c9cb4f2c-fc63-11f1-9d98-3f9851dfc893"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71868050",
+   "article-71868937",
+   "article-71868600",
+   "article-71868835",
+   "article-71868752",
+   "article-71868604",
    "article-71868908",
    "article-71868745",
    "article-71868644",
@@ -2106,13 +2112,7 @@
    "article-71864148",
    "article-71864442",
    "article-71864446",
-   "article-71864376",
-   "article-71861813",
-   "article-71864251",
-   "article-71864312",
-   "article-71864371",
-   "article-71864355",
-   "article-71849645"
+   "article-71864376"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/already-fathered-5-m-kharges-retort-to-rss-chiefs-3-children-appeal-12526648#publisher=newsstand",
@@ -2417,6 +2417,8 @@
    "https://www.ndtv.com/business-news/coffee-conversations-and-work-inside-indias-growing-cafe-culture-12502973#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/bharat-ncap-2-0-to-assess-pedestrian-motorcyclist-safety-in-new-car-ratings-101798549548401.html",
+   "https://www.hindustantimes.com/india-news/india-took-legitimate-precautions-to-ensure-sheikh-hasina-safety-on-indian-soil-mea-101798549029538.html",
    "https://www.hindustantimes.com/india-news/delhi-hc-spam-folder-no-excuse-for-missing-emails-regarding-fee-deadline-101798548830209.html",
    "https://www.hindustantimes.com/india-news/if-you-want-to-live-in-west-bengal-you-will-have-to-sing-vande-mataram-says-cm-suvendu-adhikari-101798547231213.html",
    "https://www.hindustantimes.com/india-news/opposition-flags-decade-long-gap-in-short-duration-discussions-in-parliament-101798546788723.html",
@@ -2714,11 +2716,15 @@
    "https://www.hindustantimes.com/india-news/read-indian-philosophers-before-glorifying-western-thinkers-rajnath-singh-101798199549297.html",
    "https://www.hindustantimes.com/india-news/govt-proposes-crackdown-on-clickbait-content-seeks-greater-accountability-for-digital-platforms-101798195163679.html",
    "https://www.hindustantimes.com/india-news/17yearold-found-shot-dead-in-rented-thar-in-east-delhi-madhu-vihar-injuries-probe-101798198422895.html",
-   "https://www.hindustantimes.com/india-news/forced-to-eat-sleep-in-toilet-51-year-old-woman-rescued-after-two-years-of-confinement-in-tamil-nadu-s-ariyalur-101798195420562.html",
-   "https://www.hindustantimes.com/india-news/bjp-launches-regional-yatras-in-poll-bound-uttar-pradesh-from-ayodhya-varanasi-mathura-101798197695509.html",
-   "https://www.hindustantimes.com/india-news/tn-singappen-special-force-handles-658-complaints-rescues-22-missing-people-in-a-week-101798196940512.html"
+   "https://www.hindustantimes.com/india-news/forced-to-eat-sleep-in-toilet-51-year-old-woman-rescued-after-two-years-of-confinement-in-tamil-nadu-s-ariyalur-101798195420562.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/was-called-for-a-meeting-mea-on-if-bangladesh-govt-summoned-envoy/articleshow/137140591.cms",
+   "https://timesofindia.indiatimes.com/india/she-herself-wants-to-return-mea-on-sheikh-hasinas-extradition-demand-by-bangladesh/articleshow/137141472.cms",
+   "https://timesofindia.indiatimes.com/sports/football/top-stories/please-the-big-leaders-stop-the-wars-cristiano-ronaldo-pleads-for-global-peace-in-2027-amid-us-strikes-on-cuba/articleshow/137139551.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/nasa-astronauts-begin-third-spacewalk-to-complete-iss-cooling-system-repairs/articleshow/137141470.cms",
+   "https://timesofindia.indiatimes.com/city/mumbai/watch-woman-sits-on-motorcycles-fuel-tank-films-stunt-on-busy-vasai-road/articleshow/137137582.cms",
+   "https://timesofindia.indiatimes.com/city/chandigarh/bomb-threat-email-targets-cm-bhagwant-manns-office-bank-of-india-offices-and-punjab-secretariat/articleshow/137139351.cms",
    "https://timesofindia.indiatimes.com/india/watch-buried-under-10-feet-of-snow-for-4-days-man-rescued-alive-from-minamarg-avalanche/articleshow/137140691.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/icc-punishes-aiden-markram-after-his-bat-hits-england-fan-during-sa-vs-eng-2nd-test/articleshow/137136305.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/boris-cherny-who-said-engineering-is-dead-and-that-claude-writes-100-code-at-anthropic-reveals-the-three-qualities-that-the-company-looks-for-in-a-candidate-when-hiring-for-six-figure-roles/articleshow/137121427.cms",
@@ -3012,15 +3018,11 @@
    "https://timesofindia.indiatimes.com/india/hasina-tests-dhakas-resolve-with-return-bid-india-sees-little-merit-in-extradition-request/articleshow/137106862.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/just-kept-going-after-every-ball-sunil-gavaskar-drops-big-verdict-on-vaibhav-sooryavanshi/articleshow/137105761.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-says-he-often-asks-claude-a-blunt-question-when-he-is-unsure-about-something-and-the-answer-he-gets-is-clarifying-as-it-tells-him-what-he-did-not-/articleshow/137086801.cms",
-   "https://timesofindia.indiatimes.com/legal/news/new-year-party-rules-faq-drunk-driving-loud-music-entry-restrictions-and-your-legal-rights/articleshow/137107585.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/bugger-we-wish-wed-caught-it-alex-carey-rues-costly-drop-as-tom-blundell-scripts-mcg-history/articleshow/137107535.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/unprovoked-act-of-aggression-russia-south-africa-and-brazil-condemn-us-strike-on-cuba-how-world-reacted/articleshow/137106804.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/aged-71-googles-former-ceo-eric-schmidt-says-that-i-care-about-democracy-and-freedom-thats-why-at-this-point-in-my-own-life-i-want-to-work-on-/articleshow/137103786.cms",
-   "https://timesofindia.indiatimes.com/city/vijayawada/he-arrived-in-dubai-as-an-office-boy-in-2008-worked-his-way-up-from-a-hotel-bellman-to-an-operations-manager-and-car-rental-fleet-manager-before-founding-exotic-drive-in-2019-and-scaling-the-luxury-car-rental-brand-for-vip-clients-by-2023/articleshow/137103778.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/japan-education-minister-quits-over-fundraising-scandal-second-cabinet-exit-for-pm-takaichi/articleshow/137105902.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-new-york-bank-won-a-foreclosure-ruling-in-2010-but-failed-to-identify-the-borrowers-heirs-after-she-died-in-2011-the-mortgage-was-discharged-in-2024-and-appeals-judges-have-now-upheld-the-rejection-of-the-banks-bid-to-revive-the-case/articleshow/136664546.cms"
+   "https://timesofindia.indiatimes.com/legal/news/new-year-party-rules-faq-drunk-driving-loud-music-entry-restrictions-and-your-legal-rights/articleshow/137107585.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/explained-how-indias-fight-against-doping-changes-under-the-amended-act/articleshow/137140724.cms",
+   "https://economictimes.indiatimes.com/news/economy/agriculture/el-nio-threat-puts-wheat-mustard-and-lentil-crops-at-risk-this-rabi/articleshow/137140756.cms",
    "https://economictimes.indiatimes.com/news/new-updates/gujarat-man-hides-nearly-3000-liquor-bottles-under-toilet-madhapar-police-seize-stock-worth-over-rs-10-lakh-ahead-of-new-years-eve/articleshow/137140230.cms",
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/akhilesh-yadav-says-sp-congress-alliance-on-track-bjp-defeat-is-priority/articleshow/137139727.cms",
    "https://economictimes.indiatimes.com/news/economy/finance/india-not-ready-for-comprehensive-crypto-regulation-says-parliamentary-panel/articleshow/137139530.cms",
@@ -3318,9 +3320,7 @@
    "https://economictimes.indiatimes.com/news/new-updates/tamil-nadu-farmer-spends-rs-1500-a-day-just-to-keep-his-paddy-fields-alive-uses-60-litres-of-diesel-daily-even-helps-15-other-farmers/articleshow/137066148.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-hits-back-at-fund-diversion-allegations-says-promoter-ajay-singh-pumped-in-over-rs-500-crore/articleshow/137060248.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/amritpal-singh-gets-3-day-custody-parole-to-attend-parliaments-winter-session-from-december-28/articleshow/137066141.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-bangladesh-return-december-28-death-warrant-does-not-frighten-me-yunus-india-exile-death-sentence/articleshow/137059469.cms",
-   "https://economictimes.indiatimes.com/news/india/assam-workers-toll-in-meghalaya-coal-mine-blast-rises-to-10-more-feared-trapped/articleshow/137065094.cms",
-   "https://economictimes.indiatimes.com/news/defence/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/articleshow/137065238.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-bangladesh-return-december-28-death-warrant-does-not-frighten-me-yunus-india-exile-death-sentence/articleshow/137059469.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4246,6 +4246,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71868993",
    "article-71868840",
    "article-71868678",
    "article-71868751",
@@ -4544,8 +4545,7 @@
    "article-71847824",
    "article-71847748",
    "article-71847632",
-   "article-71847644",
-   "article-71847599"
+   "article-71847644"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6406,6 +6406,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/maharashtra-to-set-up-task-force-to-tap-india-s-ftas-with-us-eu-canada-126122900816_1.html",
+   "https://www.business-standard.com/industry/auto/affordable-evs-gain-traction-as-8-20-lakh-segment-leads-consumer-interest-126122900938_1.html",
    "https://www.business-standard.com/industry/agriculture/india-s-rice-economy-stares-at-a-crisis-as-crops-wither-in-the-south-126122900921_1.html",
    "https://www.business-standard.com/content/specials/ahead-of-jee-main-adamas-university-opens-2027-b-tech-admissions-in-ai-cyber-security-and-robotics-126122900751_1.html",
    "https://www.business-standard.com/markets/cryptocurrency/india-not-ready-for-comprehensive-crypto-regulation-parliamentary-panel-126122900827_1.html",
@@ -6703,9 +6705,7 @@
    "https://www.business-standard.com/finance/news/banking-on-basics-fintechs-return-to-old-school-payouts-amid-cyber-risks-126122700628_1.html",
    "https://www.business-standard.com/politics/cash-before-ballot-how-women-centric-schemes-are-shaping-assembly-polls-126122700445_1.html",
    "https://www.business-standard.com/book/vienna-s-jews-and-the-slow-unravelling-of-a-once-thriving-community-126122700751_1.html",
-   "https://www.business-standard.com/opinion/columns/india-s-manufacturing-dream-needs-more-than-just-free-trade-agreements-126122700744_1.html",
-   "https://www.business-standard.com/opinion/columns/2027-could-bring-a-return-to-the-past-and-a-giant-leap-into-the-future-126122700739_1.html",
-   "https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html"
+   "https://www.business-standard.com/opinion/columns/india-s-manufacturing-dream-needs-more-than-just-free-trade-agreements-126122700744_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054568",
