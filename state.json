@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/israel-eisenkot-won-t-surrender-to-netanyahu-s-attempts-to-oust-him/a-80267265?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169082",
@@ -1804,6 +1804,9 @@
    "5285c270-fbbf-11f1-a7f5-651252a01e17"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71867365",
+   "article-71863622",
+   "article-71862390",
    "article-71865910",
    "article-71866264",
    "article-71864527",
@@ -2100,10 +2103,7 @@
    "article-71862501",
    "article-71862182",
    "article-71862326",
-   "article-71862000",
-   "article-71862340",
-   "article-71862018",
-   "article-71862290"
+   "article-71862000"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/8th-pay-commission-pension-hike-central-government-pensioners-revised-pension-finance-ministry-clarification-benefits-12524178#publisher=newsstand",
@@ -2408,6 +2408,8 @@
    "https://www.ndtv.com/india-news/fake-cyber-call-centre-busted-at-noidas-supernova-tower-3-arrested-12513226#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/sheikh-hasins-dramatic-u-turn-after-hours-of-drama-at-petrapole-border-timeline-101798509735849.html",
+   "https://www.hindustantimes.com/india-news/gwalior-businessman-sells-bank-account-for-rs-10-000-to-scammers-for-cyber-fraud-arrested-police-101798514029846.html",
    "https://www.hindustantimes.com/india-news/dense-fog-disrupts-train-services-in-delhi-several-trains-delayed-by-over-2-hours-101798513956678.html",
    "https://www.hindustantimes.com/india-news/man-abducts-4-year-old-planned-to-kill-her-to-avenge-mother-ending-friendship-in-pune-police-101798514233054.html",
    "https://www.hindustantimes.com/india-news/59-domestic-coal-based-power-plants-had-low-fuel-stocks-as-of-dec-20-govt-tells-rajya-sabha-101798514142893.html",
@@ -2705,11 +2707,12 @@
    "https://www.hindustantimes.com/cities/chandigarh-news/nc-moves-j-k-hc-against-lg-s-five-assembly-nominations-101798106287309.html",
    "https://www.hindustantimes.com/india-news/meity-consultative-paper-does-india-need-an-ai-law-government-seeks-views-101798138578359.html",
    "https://www.hindustantimes.com/india-news/bank-of-india-suspends-digital-services-amid-cyberattack-attempts-sbi-life-reports-incident-101798159425560.html",
-   "https://www.hindustantimes.com/india-news/centre-calls-for-new-law-on-online-abuse-frauds-ashwini-vaishnaw-meity-cyber-crime-cyber-law-online-fraud-101798159877205.html",
-   "https://www.hindustantimes.com/india-news/48-magnitude-earthquake-hits-himachals-kangra-tremors-felt-in-chandigarh-lasted-for-several-seconds-101798133459673.html",
-   "https://www.hindustantimes.com/india-news/corporate-policies-not-above-constitution-govt-says-big-tech-must-comply-with-law-of-land-101798131826422.html"
+   "https://www.hindustantimes.com/india-news/centre-calls-for-new-law-on-online-abuse-frauds-ashwini-vaishnaw-meity-cyber-crime-cyber-law-online-fraud-101798159877205.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/life-style/people/have-hit-rock-bottom-2023-computer-science-graduate-makes-emotional-plea-for-help-after-years-of-job-struggles-family-responsibilities-and-failed-attempts-to-enter-the-tech-industry/articleshow/137109294.cms",
+   "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
+   "https://timesofindia.indiatimes.com/sports/chess/of-course-its-a-surprise-world-no-1-magnus-carlsen-reacts-after-pranav-v-wins-2026-world-rapid-championship/articleshow/137126650.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/ex-bangladesh-cricket-captain-mashrafe-mortaza-arrested-awami-league-condemns-action/articleshow/137126499.cms",
    "https://timesofindia.indiatimes.com/business/india-business/landlord-dies-during-eviction-case-tenant-says-proceedings-cannot-continue-without-widow-being-included-in-case-he-also-questions-why-a-family-of-17-needs-more-space-when-a-fourth-floor-exists-but-delhi-high-court-rejects-his-challenge/articleshow/137107312.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-fitted-a-roller-door-to-an-open-carport-and-the-council-refused-permission-fearing-more-cars-on-the-street-an-inspector-has-let-the-door-stay-but-the-space-must-be-kept-free-for-one-family-car/articleshow/137104013.cms",
@@ -3006,10 +3009,7 @@
    "https://timesofindia.indiatimes.com/world/australia/a-retired-lawyer-began-pulling-weeds-on-a-cleared-headland-near-his-australian-home-over-50-years-ago-and-today-the-4-5-hectare-patch-is-rare-littoral-rainforest-again-with-53-native-species-back-on-their-own/articleshow/137055049.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/us-vastly-underestimated-iran-war-campaign-secret-report-flags-major-failures/articleshow/137091351.cms",
    "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-agreed-to-pay-the-mortgage-on-his-former-wifes-home-when-their-23-year-marriage-ended-in-2022-a-medical-diagnosis-led-him-to-seek-relief-but-appeals-judges-have-upheld-his-obligation/articleshow/137075749.cms",
-   "https://timesofindia.indiatimes.com/world/us/not-necessary-trump-refuses-to-sign-bill-tightening-us-chip-exports-to-china/articleshow/137091530.cms",
-   "https://timesofindia.indiatimes.com/world/canada/a-saskatchewan-couple-paid-c2-2-million-for-a-house-then-learned-it-was-more-than-a-metre-too-tall-the-city-had-inspected-it-11-times-without-flagging-it-and-two-new-appeals-could-still-cost-them-the-building/articleshow/137070851.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/becoming-a-parent-changes-your-dna-scarlett-johansson-reveals-how-being-a-mother-shaped-her-perspective-on-acting-and-life-but-says-she-doesnt-choose-films-with-children-in-her-mind/articleshow/137057457.cms",
-   "https://timesofindia.indiatimes.com/life-style/relationships/work/psychology-says-people-who-change-into-comfortable-clothes-immediately-after-returning-home-from-work-may-be-using-a-simple-habit-to-mentally-disconnect-from-their-professional-lives/articleshow/137012149.cms"
+   "https://timesofindia.indiatimes.com/world/us/not-necessary-trump-refuses-to-sign-bill-tightening-us-chip-exports-to-china/articleshow/137091530.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/sports/football/ronaldo-retirement-portuguese-football-legend-says-we-will-see-keeps-plans-open-despite-1000-goal-target-wife-says-eight-more/articleshow/137126138.cms",
@@ -6699,6 +6699,7 @@
    "https://www.business-standard.com/industry/news/iit-nit-campus-placements-semiconductor-hiring-chip-design-vlsi-engineering-jobs-india-126122600193_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054499",
    "https://www.dawn.com/news/2054491",
    "https://www.dawn.com/news/2054514",
    "https://www.dawn.com/news/2054508",
@@ -6997,8 +6998,7 @@
    "https://www.dawn.com/news/2052976",
    "https://www.dawn.com/news/2052840",
    "https://www.dawn.com/news/2052848",
-   "https://www.dawn.com/news/2052843",
-   "https://www.dawn.com/news/2052839"
+   "https://www.dawn.com/news/2052843"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/delhi-man-drives-suv-into-police-station-to-escape-men-in-scorpio-fortuner-chasing-him-over-old-road-rage-dispute-attackers-tried-to-push-his-vehicle-off-flyover/articleshow/137126556.cms",
@@ -7700,6 +7700,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/english/music/news/keith-urban-wishes-daughter-faith-margaret-on-her-16th-birthday-as-she-spends-the-holidays-with-mother-nicole-kidman-and-sister-sunday-rose-in-australia/articleshow/137126871.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/tamil-nadu-cm-vijay-to-reunite-with-ajith-kumar-in-gladiators-rumoured-10-minute-cameo-report-sparks-excitement/articleshow/137126769.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-star-vishnu-vishal-questions-actors-doing-8-films-a-year-says-this-affects-producers/articleshow/137126349.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/star-trek-and-the-great-mouse-detective-star-eve-brenner-passes-away-at-101/articleshow/137126295.cms",
@@ -7998,8 +7999,7 @@
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-2024-clint-eastwood-went-on-his-last-public-outing-the-actors-final-photo-was-from-an-event-that-was-close-to-the-actors-heart/articleshow/136975800.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/simi-garewal-recalls-amitabh-bachchan-was-ready-to-clean-the-floor-during-his-financial-crisis/articleshow/136982746.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/imtiaz-ali-reacts-as-naseeruddin-shah-faces-backlash-over-dhurandhar-remarks-he-does-not-mince-his-words-when-hes-uncomfortable/articleshow/136981543.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/he-has-different-way-of-thinking-anup-jalota-backs-naseeruddin-shah-over-dhurandhar-remarks/articleshow/136980636.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/svc63-salman-khan-and-vamshi-paidipallys-film-is-not-halted-makers-clarify-amid-rumours/articleshow/136980602.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/he-has-different-way-of-thinking-anup-jalota-backs-naseeruddin-shah-over-dhurandhar-remarks/articleshow/136980636.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71864573",
@@ -8347,7 +8347,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.hollywoodreporterindia.com/feed/": 47,
-  "https://www.business-standard.com/rss/latest.rss": 44
+  "https://www.hollywoodreporterindia.com/feed/": 48,
+  "https://www.business-standard.com/rss/latest.rss": 45
  }
 }
