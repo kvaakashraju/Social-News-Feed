@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798526825",
+   "https://www.aljazeera.com/?t=1797576441",
    "https://www.aljazeera.com/?t=1798525131",
    "https://www.aljazeera.com/?t=1798521155",
    "https://www.aljazeera.com/?t=1798534528",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798179896",
    "https://www.aljazeera.com/?t=1798177721",
    "https://www.aljazeera.com/?t=1798179279",
-   "https://www.aljazeera.com/?t=1798175718",
-   "https://www.aljazeera.com/?t=1798177417",
-   "https://www.aljazeera.com/?t=1798134012"
+   "https://www.aljazeera.com/?t=1798175718"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/world-leaders-condemn-us-strike-on-cuba/live-80303551?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169082",
@@ -1342,6 +1342,7 @@
    "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
    "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
    "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
    "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
@@ -1806,6 +1807,12 @@
    "f2437904-fc34-11f1-83b8-7572a7ea1684"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71866268",
+   "article-71868261",
+   "article-71868225",
+   "article-71868256",
+   "article-71867503",
+   "article-71865299",
    "article-71868182",
    "article-71868097",
    "article-71867887",
@@ -2099,13 +2106,7 @@
    "article-71863905",
    "article-71863898",
    "article-71863791",
-   "article-71863860",
-   "article-71863862",
-   "article-71861866",
-   "article-71863843",
-   "article-71861552",
-   "article-71861822",
-   "article-71861982"
+   "article-71863860"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/grave-of-truck-driver-rubel-sheikh-killed-in-west-bengal-encounter-under-cctv-watch-over-exhumation-fear-12525631#publisher=newsstand",
@@ -2712,6 +2713,7 @@
    "https://www.hindustantimes.com/india-news/stalin-taunts-tn-cm-over-3-files-says-no-astrologer-auspicious-time-needed-to-open-policy-files-101798181828466.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/we-cant-support-us-allies-oppose-cuba-strikes-urge-restraint-and-diplomacy/articleshow/137135064.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/info-edge-confirms-jeevansathi-hit-by-cybersecurity-incident-in-bse-exchange-filing-company-says-incidents-involved-unauthorised-access-to-certain-systems-and-information-pertaining-to-/articleshow/137133753.cms",
    "https://timesofindia.indiatimes.com/city/rajkot/bizarre-booze-bunker-gujarat-bootlegger-hides-2492-bottles-beneath-bathroom-video-viral/articleshow/137134747.cms",
    "https://timesofindia.indiatimes.com/world/us/a-utah-couple-sued-the-builder-of-their-443800-custom-home-over-1500-of-unfinished-work-then-said-the-real-losses-were-above-300000-the-states-top-court-ruled-the-bigger-claims-were-never-in-the-lawsuit/articleshow/137107419.cms",
@@ -3010,10 +3012,12 @@
    "https://timesofindia.indiatimes.com/city/bengaluru/a-karnataka-man-buys-a-smartphone-for-rs-23499-but-it-explodes-in-his-trouser-pocket-during-a-scooter-ride-leaving-him-with-burn-injuries-and-requiring-plastic-surgery-consumer-commission-orders-brand-owner-and-manufacturer-to-pay-rs-1-23-lakh/articleshow/137095906.cms",
    "https://timesofindia.indiatimes.com/world/us/an-illinois-man-said-a-branch-from-his-neighbours-tree-wrecked-his-air-conditioner-and-wanted-help-with-the-4800-replacement-a-surveyor-found-the-tree-stood-on-his-own-land-and-appeals-judges-have-upheld-his-defeat/articleshow/137079758.cms",
    "https://timesofindia.indiatimes.com/defence/news/tejas-mk2-how-this-fighter-differs-from-the-current-tejas-fleet/articleshow/137098513.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/meet-piyush-jha-the-20-year-old-founder-developing-a-compact-reactor-that-uses-microbes-to-break-down-industrial-pollutants-anand-mahindra-has-praised-the-startups-effort-to-make-water-treatment-affordable/articleshow/137079013.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/29-wins-in-a-year-team-india-sets-new-t20i-record-after-3-0-sri-lanka-sweep/articleshow/137097754.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/meet-piyush-jha-the-20-year-old-founder-developing-a-compact-reactor-that-uses-microbes-to-break-down-industrial-pollutants-anand-mahindra-has-praised-the-startups-effort-to-make-water-treatment-affordable/articleshow/137079013.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-says-factories-battery-storage-drug-discovery-agriculture-will-see-ai-revolution-identifies-8-industries-headed-for-major-shake-up/articleshow/137134158.cms",
+   "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-price-gap-leaves-oil-firms-with-rs-74000-crore-bill-despite-govt-aid/articleshow/137134241.cms",
+   "https://economictimes.indiatimes.com/wealth/legal/will/swiggy-delivers-half-plates-of-food-instead-of-3-full-plates-order-customer-wins-rs-20000-compensation-in-consumer-commission-after-not-being-satisfied-with-a-nominal-refund-from-the-app/articleshow/137130293.cms",
    "https://economictimes.indiatimes.com/news/new-updates/anand-mahindra-praises-20-year-old-pranav-venkatesh-after-world-rapid-chess-championship-win-who-is-indias-new-chess-star-who-defeated-praggnanandhaa/articleshow/137134101.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/jet-set-pay-oil-firms-foot-rs-5323-crore-bill-to-shield-airlines/articleshow/137133964.cms",
    "https://economictimes.indiatimes.com/news/new-updates/maharashtra-man-makes-crorepati-village-out-of-drought-hit-region-how-padma-shri-popatrao-pawar-revived-hiware-bazar-into-a-model-for-rural-india/articleshow/137132767.cms",
@@ -3310,10 +3314,7 @@
    "https://economictimes.indiatimes.com/wealth/invest/cm-kamal-yojana-application-status-check-how-to-check-application-status-online-for-second-instalment-of-rs-10000/articleshow/137059217.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/consistent-performers/slideshow/137056066.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/who-melted-your-gold-and-silver-and-is-the-worst-over/articleshow/137008060.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/three-men-on-a-scooter-were-loading-cartons-into-a-car-on-christmas-night-in-roorkee-police-grew-suspicious-arrested-them-with-500-bottles-of-banned-cough-syrup/articleshow/137059085.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/2026-a-year-of-loud-protests-and-many-voices-for-the-opposition-with-an-off-key-note/articleshow/137055127.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/liquor-stocks/slideshow/137059253.cms",
-   "https://economictimes.indiatimes.com/wealth/save/rbis-new-digital-payment-rules-get-rs-100-per-day-if-your-upi-imps-and-atm-transaction-refund-is-delayed/articleshow/137058368.cms"
+   "https://economictimes.indiatimes.com/news/new-updates/three-men-on-a-scooter-were-loading-cartons-into-a-car-on-christmas-night-in-roorkee-police-grew-suspicious-arrested-them-with-500-bottles-of-banned-cough-syrup/articleshow/137059085.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -3635,6 +3636,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568761.html",
    "https://www.cricinfo.com/ci/content/story/1568752.html",
    "https://www.cricinfo.com/ci/content/story/1568742.html",
    "https://www.cricinfo.com/ci/content/story/1568738.html",
@@ -3933,8 +3935,7 @@
    "https://www.cricinfo.com/ci/content/story/1566058.html",
    "https://www.cricinfo.com/ci/content/story/1566054.html",
    "https://www.cricinfo.com/ci/content/story/1566048.html",
-   "https://www.cricinfo.com/ci/content/story/1566025.html",
-   "https://www.cricinfo.com/ci/content/story/1566030.html"
+   "https://www.cricinfo.com/ci/content/story/1566025.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -6399,6 +6400,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/personal-finance/looking-beyond-stock-tips-how-young-investors-can-evaluate-a-business-126122900619_1.html",
+   "https://www.business-standard.com/industry/aviation/govt-says-18-airports-under-udan-do-not-have-scheduled-flights-now-126122800651_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/india-advises-its-citizens-in-cuba-to-exercise-caution-following-us-strikes-126122900540_1.html",
    "https://www.business-standard.com/blueprint-defence-magazine/reports/a-155mm-gun-could-boost-the-indian-army-s-firepower-126122900562_1.html",
    "https://www.business-standard.com/immigration/us-visa-woes-to-ai-layoffs-72-of-indian-techies-willing-to-switch-careers-126122900559_1.html",
@@ -6696,9 +6699,7 @@
    "https://www.business-standard.com/companies/news/newgen-software-founder-chairman-and-md-diwakar-nigam-passes-away-126122700603_1.html",
    "https://www.business-standard.com/world-news/cameroon-stampede-several-killed-ahead-of-french-rapper-tiakola-s-concert-126122700540_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/amca-deal-puts-private-industry-in-cockpit-focus-on-aircraft-ecosystem-126122700503_1.html",
-   "https://www.business-standard.com/companies/news/indian-it-firms-set-for-muted-q3-growth-amid-weak-discretionary-spending-126122700465_1.html",
-   "https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html",
-   "https://www.business-standard.com/world-news/trade-at-petrapole-border-closed-as-agents-refuse-goods-amid-hasina-return-126122700307_1.html"
+   "https://www.business-standard.com/companies/news/indian-it-firms-set-for-muted-q3-growth-amid-weak-discretionary-spending-126122700465_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054555",
@@ -7283,6 +7284,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-heavy-snowfall-in-jammu-and-kashmir-severe-cold-day-in-himachal-pradesh-dense-fog-alert-in-7-states/articleshow/136890972.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/pace-of-delhi-sterilisation-programme-slowed-despite-sc-orders-to-control-stray-dog-population-101798537122403.html",
    "https://www.hindustantimes.com/cities/delhi-news/mcd-warns-restaurants-against-overcrowding-lays-down-fire-safety-norms-for-new-year-s-eve-101798535047720.html",
    "https://www.hindustantimes.com/cities/delhi-news/teenage-domestic-worker-kills-73-year-old-woman-with-sillbatta-in-delhi-s-hari-nagar-101798532897742.html",
    "https://www.hindustantimes.com/cities/delhi-news/upset-over-getting-scolded-house-help-murders-73-year-old-woman-at-delhi-house-police-101798531635380.html",
@@ -8015,6 +8017,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-twitter-reviews-shah-rukh-khans-action-film-declared-a-blockbuster-fans-applaud-suhana-khan-abhisehk-bachchan-and-anil-kapoors-standout-performances/articleshow/137000586.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71867503",
    "article-71867834",
    "article-71867719",
    "article-71866312",
