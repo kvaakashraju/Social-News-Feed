@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798570712",
    "https://www.aljazeera.com/?t=1798574317",
    "https://www.aljazeera.com/?t=1798560495",
    "https://www.aljazeera.com/?t=1798561556",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798231757",
    "https://www.aljazeera.com/?t=1798229092",
    "https://www.aljazeera.com/?t=1798198722",
-   "https://www.aljazeera.com/?t=1798227669",
-   "https://www.aljazeera.com/?t=1798226037"
+   "https://www.aljazeera.com/?t=1798227669"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#0",
@@ -1043,6 +1043,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
    "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
    "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
    "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
@@ -1341,8 +1342,7 @@
    "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
    "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
    "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
-   "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-   "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico"
+   "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
@@ -2119,6 +2119,11 @@
    "article-71865848"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/delhi-news/2-killed-2-injured-as-bike-carrying-4-crashes-into-tree-in-delhi-cops-12528162#publisher=newsstand",
+   "https://www.ndtv.com/gurgaon-news/gurugram-high-rise-fire-builder-son-sent-to-judicial-custody-12528119#publisher=newsstand",
+   "https://www.ndtv.com/india-news/newborn-found-abandoned-near-university-in-lucknow-cops-12528106#publisher=newsstand",
+   "https://www.ndtv.com/india-news/railway-halt-in-punjab-offers-bjp-a-political-opportunity-ahead-of-polls-12528084#publisher=newsstand",
+   "https://www.ndtv.com/world-news/got-a-taste-for-blood-ally-on-why-donald-trump-ordered-strikes-on-cuba-12528073#publisher=newsstand",
    "https://www.ndtv.com/india-news/himanta-sarma-slams-congress-over-deleted-post-on-indigenous-community-12528060#publisher=newsstand",
    "https://www.ndtv.com/india-news/3-pms-3-decades-of-diplomacy-vikram-misris-journey-in-foreign-service-12528053#publisher=newsstand",
    "https://www.ndtv.com/india-news/jailed-gangster-behind-murder-of-punjab-congress-leaders-son-3-arrested-12528042#publisher=newsstand",
@@ -2413,12 +2418,7 @@
    "https://www.ndtv.com/india-news/9-pilgrims-returning-from-tirupati-killed-in-karnataka-crash-bengaluru-mysuru-highway-12516607#publisher=newsstand",
    "https://www.ndtv.com/world-news/sheikh-hasina-likely-in-kolkata-today-head-for-dhaka-tomorrow-aide-to-ndtv-former-bangladesh-foreign-minister-and-awami-league-joint-general-secretary-12516630#publisher=newsstand",
    "https://www.ndtv.com/india-news/lok-sabha-confirms-misa-bharti-pappu-yadav-9-opposition-mps-cross-voted-delimitation-bill-12516094#publisher=newsstand",
-   "https://www.ndtv.com/world-news/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-12516314#publisher=newsstand",
-   "https://www.ndtv.com/india-news/us-national-escapes-from-tn-police-arrested-in-cuddalore-12514944#publisher=newsstand",
-   "https://www.ndtv.com/india-news/over-120-rajasthan-government-websites-shut-over-cyberattack-threat-12516289#publisher=newsstand",
-   "https://www.ndtv.com/world-news/mexico-seizes-1-200-kg-of-cocaine-floating-in-bundles-in-pacific-waters-12516297#publisher=newsstand",
-   "https://www.ndtv.com/india-news/uttar-pradesh-samajwadi-party-announces-candidates-for-mlc-elections-12515583#publisher=newsstand",
-   "https://www.ndtv.com/india-news/assam-stf-arrests-key-suspect-in-kolkata-over-rs-2-500-crore-cross-border-cyber-fraud-syndicate-12516290#publisher=newsstand"
+   "https://www.ndtv.com/world-news/zelensky-warns-of-possible-massive-russian-strikes-before-new-year-12516314#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
@@ -2723,6 +2723,8 @@
    "https://www.hindustantimes.com/india-news/mns-workers-attack-bjp-spokesperson-s-office-in-mumbai-war-of-words-continues-101798217224365.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/nfl/news/crybaby-joe-burrow-gets-compared-to-an-elementary-school-kid-after-bizarre-incident-leave-fans-amused/articleshow/137150725.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/russell-wilson-and-ciaras-4-million-commitment-brings-hope-to-the-lives-of-children-battling-illnesses/articleshow/137151364.cms",
    "https://timesofindia.indiatimes.com/india/review-rera-consider-one-time-settlement-for-homebuyers-sc-amicus/articleshow/137151749.cms",
    "https://timesofindia.indiatimes.com/india/periodic-table-evolution-back-in-ncerts-class-10-textbooks/articleshow/137151813.cms",
    "https://timesofindia.indiatimes.com/india/ed-to-tap-australia-on-assets-linked-to-punjab-netas/articleshow/137151290.cms",
@@ -3020,9 +3022,7 @@
    "https://timesofindia.indiatimes.com/city/ghaziabad/man-killed-2-injured-as-concrete-barrier-falls-from-ghaziabad-flyover-onto-vehicles-on-nh-9/articleshow/137108910.cms",
    "https://timesofindia.indiatimes.com/world/us/a-kansas-woman-waiting-for-a-kidney-and-pancreas-transplant-was-mistakenly-listed-as-inactive-for-67-days-despite-twice-being-told-she-was-still-active-after-her-death-at-33-judges-have-reopened-her-familys-case/articleshow/137117202.cms",
    "https://timesofindia.indiatimes.com/world/us/a-minnesota-resort-founded-by-a-family-in-1934-will-close-its-guest-operations-in-september-2028-after-94-years-the-owners-considered-outside-management-but-decided-the-business-should-end-with-their-family/articleshow/137020539.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/psychology-says-parents-who-compare-their-childrens-childhood-with-their-own-may-overlook-how-differently-children-grow-up-today-how-generational-experiences-influence-parenting-decisions/articleshow/137038702.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/the-dream-continues-yashasvi-jaiswal-shares-heartfelt-birthday-post-with-career-throwback-pictures/articleshow/137116342.cms",
-   "https://timesofindia.indiatimes.com/india/manipur-violence-7-naga-people-killed-1-injured-in-suspected-militant-attack-in-kamjong/articleshow/137117761.cms"
+   "https://timesofindia.indiatimes.com/life-style/parenting/psychology-says-parents-who-compare-their-childrens-childhood-with-their-own-may-overlook-how-differently-children-grow-up-today-how-generational-experiences-influence-parenting-decisions/articleshow/137038702.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/defence/bangladesh-to-buy-attack-helicopters-from-turkey/articleshow/137151477.cms",
@@ -8442,7 +8442,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 25,
-  "https://www.hollywoodreporterindia.com/feed/": 7
+  "https://www.business-standard.com/rss/latest.rss": 26,
+  "https://www.hollywoodreporterindia.com/feed/": 8,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
