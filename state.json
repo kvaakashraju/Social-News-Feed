@@ -303,6 +303,9 @@
    "https://www.aljazeera.com/?t=1797628928"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c68jj04n48meo#0",
+   "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o#2",
+   "https://www.bbc.co.uk/news/articles/cw300l7240gdo#3",
    "https://www.bbc.co.uk/news/articles/cxvggedm53j8o#0",
    "https://www.bbc.co.uk/news/articles/cmgee132pp40o#1",
    "https://www.bbc.co.uk/news/articles/c64ggenxepklo#1",
@@ -599,10 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cw144zz42exeo#0",
    "https://www.bbc.co.uk/news/articles/ckddd77d0769o#0",
    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#1",
-   "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#0",
-   "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#1",
-   "https://www.bbc.co.uk/news/articles/credq33yx69vo#3",
-   "https://www.bbc.co.uk/news/articles/cm8686eyen6vo#1"
+   "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-all-1573-rdf",
@@ -1825,6 +1825,14 @@
    "275fe796-fd41-11f1-8869-c5055deeb694"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71872137",
+   "article-71872474",
+   "article-71872851",
+   "article-71872715",
+   "article-71872260",
+   "article-71865299",
+   "article-71872399",
+   "article-71872576",
    "article-71872741",
    "article-71872881",
    "article-71871926",
@@ -2116,15 +2124,7 @@
    "article-71867827",
    "article-71868166",
    "article-71868301",
-   "article-71868312",
-   "article-71868297",
-   "article-71868196",
-   "article-71868053",
-   "article-71863948",
-   "article-71868260",
-   "article-71866268",
-   "article-71868261",
-   "article-71868225"
+   "article-71868312"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/fourth-arrest-in-meghalaya-coal-mine-blast-case-search-ops-continue-12531008#publisher=newsstand",
@@ -2731,6 +2731,7 @@
    "https://www.hindustantimes.com/india-news/coupleswapping-party-busted-in-keralam-4-arrested-101798345558867.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/thought-someone-was-having-a-party-jnu-students-recall-loud-noises-before-btech-student-found-dead-in-hostel/articleshow/137171814.cms",
    "https://timesofindia.indiatimes.com/sports/chess/hes-not-rude-just-expressing-himself-chief-arbiter-backs-magnus-carlsen-in-swearing-row-with-hans-niemann/articleshow/137171343.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/kansas-city-chiefs-could-lose-travis-kelce-as-retirement-speculation-raises-questions-about-his-next-move/articleshow/137164376.cms",
    "https://timesofindia.indiatimes.com/sports/mlb/news/how-did-derek-jeters-journey-from-new-york-yankees-legend-to-business-investor-take-shape/articleshow/137169693.cms",
@@ -3029,10 +3030,10 @@
    "https://timesofindia.indiatimes.com/business/india-business/jio-spacex-anthropic-more-the-ipos-that-broke-records-and-the-underdogs-that-stole-the-show-in-2026/articleshow/137136528.cms",
    "https://timesofindia.indiatimes.com/legal/news/delhi-skin-clinic-ordered-to-pay-rs-50000-after-brides-acne-scar-treatment-caused-pain-swelling-and-itching-forcing-her-to-postpone-her-pre-wedding-photoshoot-commission-cites-deficiency-in-service/articleshow/137138186.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/former-bangladesh-cricketer-and-sheikh-hasinas-party-mp-mashrafe-mortaza-sent-to-six-day-remand-in-anti-terrorism-case/articleshow/137137692.cms",
-   "https://timesofindia.indiatimes.com/india/continuous-efforts-on-centre-in-ls-as-561-km-of-bengal-stretch-along-india-bangladesh-remains-unfenced/articleshow/137136326.cms",
-   "https://timesofindia.indiatimes.com/world/us/are-cuba-weapons-really-a-threat-to-us-visual-analyses-contradicts-trump-claims-flags-gaps-in-evidence/articleshow/137134454.cms"
+   "https://timesofindia.indiatimes.com/india/continuous-efforts-on-centre-in-ls-as-561-km-of-bengal-stretch-along-india-bangladesh-remains-unfenced/articleshow/137136326.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/delhi-police-busts-crypto-network-linked-to-cyber-fraud-23-arrested-rs-8000-crore-trail-traced/articleshow/137171570.cms",
    "https://economictimes.indiatimes.com/news/economy/policy/seven-in-ten-small-ticket-personal-loan-borrowers-already-have-three-or-more-loans-rbi/articleshow/137170491.cms",
    "https://economictimes.indiatimes.com/wealth/save/small-savings-scheme-interest-rates-2027-will-government-increase-ppf-interest-rate-from-7-1-in-its-quarterly-review-g-sec-yield-inflation-fd-rates-rise/articleshow/137170952.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/average-smartphone-prices-more-than-double-to-rs-34500-in-five-years-as-memory-costs-surge-govt/articleshow/137170890.cms",
@@ -3331,8 +3332,7 @@
    "https://economictimes.indiatimes.com/wealth/invest/gold-falls-30-silver-crashes-63-why-indian-investors-still-poured-rs-18355-crore-into-etfs/articleshow/137043353.cms",
    "https://economictimes.indiatimes.com/wealth/earn/5-career-resolutions-to-ditch-in-2027-rethink-your-goals-for-better-growth/articleshow/137042801.cms",
    "https://economictimes.indiatimes.com/wealth/invest/factor-indices-alpha-shines-other-factors-struggle-in-2026/articleshow/137042516.cms",
-   "https://economictimes.indiatimes.com/wealth/spend/holiday-season-why-meaningful-giving-matters-more-than-the-ritual-of-gifting/articleshow/137042336.cms",
-   "https://economictimes.indiatimes.com/wealth/spend/credit-card-devaluations-more-benefit-cuts-expected-in-2027-should-you-reassess-your-card/articleshow/137041781.cms"
+   "https://economictimes.indiatimes.com/wealth/spend/holiday-season-why-meaningful-giving-matters-more-than-the-ritual-of-gifting/articleshow/137042336.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4258,6 +4258,9 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71872968",
+   "article-71873037",
+   "article-71872445",
    "article-71872760",
    "article-71872907",
    "article-71872883",
@@ -4554,10 +4557,7 @@
    "article-71851920",
    "article-71851841",
    "article-71851798",
-   "article-71851776",
-   "article-71851696",
-   "article-71851685",
-   "article-71851613"
+   "article-71851776"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6720,6 +6720,7 @@
    "https://www.business-standard.com/india-news/japan-has-agreed-to-open-source-tech-in-bullet-train-signalling-vaishnaw-126122700801_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054778",
    "https://www.dawn.com/news/2054783",
    "https://www.dawn.com/news/2054772",
    "https://www.dawn.com/news/2054767",
@@ -7018,8 +7019,7 @@
    "https://www.dawn.com/news/2053242",
    "https://www.dawn.com/news/2053238",
    "https://www.dawn.com/news/2053229",
-   "https://www.dawn.com/news/2053228",
-   "https://www.dawn.com/news/2053227"
+   "https://www.dawn.com/news/2053228"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/delhi-swiggy-delivery-partner-throws-customers-food-order-on-road-after-claiming-he-waited-outside-house-for-an-hour-says-he-travelled-12km-and-paid-rs-317-himself-sparking-debate-over-delivery-delays-and-food-wastage/articleshow/137170034.cms",
@@ -8274,6 +8274,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28757",
    "https://varietyindia.com/?p=28875",
    "https://varietyindia.com/?p=28820",
    "https://varietyindia.com/?p=28862",
@@ -8520,8 +8521,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 95,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
-  "https://www.france24.com/en/rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 96,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
