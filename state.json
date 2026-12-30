@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798569851",
    "https://www.aljazeera.com/?t=1798646547",
    "https://www.aljazeera.com/?t=1798639416",
    "https://www.aljazeera.com/?t=1798644829",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1798320456",
    "https://www.aljazeera.com/?t=1798323695",
    "https://www.aljazeera.com/?t=1798319013",
-   "https://www.aljazeera.com/?t=1798312788",
-   "https://www.aljazeera.com/?t=1798320799"
+   "https://www.aljazeera.com/?t=1798312788"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no#0",
+   "https://www.bbc.co.uk/news/videos/c8vggpkve47yo#2",
    "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo#1",
    "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o#0",
    "https://www.bbc.co.uk/news/articles/cw3dd82971jgo#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c607441zejvjo#3",
    "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro#3",
    "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro#2",
-   "https://www.bbc.co.uk/news/articles/cqp8686d0k52o#1",
-   "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#0",
-   "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo#0"
+   "https://www.bbc.co.uk/news/articles/cqp8686d0k52o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/9-anticipated-cultural-highlights-of-2027/a-80047910?maca=en-rss-en-all-1573-rdf",
@@ -1047,6 +1047,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
    "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
    "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
    "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
@@ -1345,10 +1346,10 @@
    "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
    "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
    "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-   "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
-   "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message"
+   "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
    "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
    "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
    "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
@@ -1829,6 +1830,8 @@
    "bbe76966-fd82-11f1-9095-c968bf34f682"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71874031",
+   "article-71874022",
    "article-71873487",
    "article-71873350",
    "article-71873426",
@@ -2126,9 +2129,7 @@
    "article-71869025",
    "article-71869601",
    "article-71868940",
-   "article-71869653",
-   "article-71869467",
-   "article-71869377"
+   "article-71869653"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/2-killed-as-cng-tank-explodes-while-refuelling-car-in-gujarats-chhota-udepur-12532206#publisher=newsstand",
@@ -2433,6 +2434,9 @@
    "https://www.ndtv.com/world-news/us-iran-war-us-president-donald-trump-called-iran-war-success-but-secret-us-report-reveals-military-failures-12520269#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy-101798650329370.html",
+   "https://www.hindustantimes.com/india-news/police-remand-of-us-national-arrested-in-jaipur-for-child-pornography-extended-by-three-days-101798647070417.html",
+   "https://www.hindustantimes.com/india-news/modi-asks-ministers-to-take-women-quota-pitch-to-public-counter-opposition-on-delimitation-101798649390496.html",
    "https://www.hindustantimes.com/india-news/7-convicted-for-kidnapping-sexually-exploiting-12-year-old-girl-in-delhi-101798639675848.html",
    "https://www.hindustantimes.com/india-news/delhis-air-quality-slips-to-poor-at-213-amid-cold-wave-jahangirpuri-worst-hit-101798646803067.html",
    "https://www.hindustantimes.com/india-news/calcutta-high-court-orders-review-of-autopsy-report-of-bengal-nadia-truck-driver-killed-in-police-firing-101798646192989.html",
@@ -2729,12 +2733,11 @@
    "https://www.hindustantimes.com/india-news/bengal-dancer-arrested-after-pak-flag-displayed-alongside-tricolour-at-show-in-malda-101798368555543.html",
    "https://www.hindustantimes.com/india-news/markets-shut-helipad-readied-at-petrapole-before-sheikh-hasina-planned-border-crossing-into-bangladesh-101798367630057.html",
    "https://www.hindustantimes.com/india-news/differences-misunderstandings-may-have-led-to-coimbatore-techies-murder-police-101798365217836.html",
-   "https://www.hindustantimes.com/india-news/palaniswami-hits-out-at-defectors-says-loyalty-matters-more-than-positions-101798366378598.html",
-   "https://www.hindustantimes.com/india-news/woman-strangles-10-year-old-stepson-in-ghaziabad-after-he-complained-to-father-police-101798364499510.html",
-   "https://www.hindustantimes.com/india-news/had-virat-kohli-informed-us-adequate-security-would-have-been-provided-karnataka-cm-dk-shivakumar-on-privacy-appeal-101798361385765.html",
-   "https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html"
+   "https://www.hindustantimes.com/india-news/palaniswami-hits-out-at-defectors-says-loyalty-matters-more-than-positions-101798366378598.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/off-the-field/he-couldnt-even-look-after-his-own-wife-and-child-hasin-jahan-takes-swipe-at-mohammed-shami-over-political-move/articleshow/137176035.cms",
+   "https://timesofindia.indiatimes.com/business/international-business/milk-them-like-cows-gucci-parent-kering-faces-heat-after-remarks-on-customers-go-viral/articleshow/137177221.cms",
    "https://timesofindia.indiatimes.com/city/ahmedabad/days-before-his-wedding-gujarat-groom-to-be-stabs-parents-and-brother-before-dying-by-suicide-over-dispute-mother-critical/articleshow/137177376.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/as-scientists-turn-aquarium-fish-cells-into-lasers-florida-researcher-nathan-dawson-says-animals-are-only-that-one-step-away-from/articleshow/137173632.cms",
    "https://timesofindia.indiatimes.com/business/india-business/rbi-asks-banks-to-simulate-over-two-dozen-cyberattacks-fraud-scenarios-amid-rising-ai-threats-report/articleshow/137177596.cms",
@@ -3032,9 +3035,7 @@
    "https://timesofindia.indiatimes.com/india/i-have-already-fathered-five-children-mallikarjun-kharge-takes-dig-at-rss-chiefs-remark-on-hindu-population/articleshow/137142705.cms",
    "https://timesofindia.indiatimes.com/india/vijays-blockbuster-debut-bhajan-clubbing-cockroaches-more-10-things-that-got-india-talking-in-2026/articleshow/137110733.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/overwhelming-for-us-steve-waugh-spells-out-why-australia-struggle-to-win-in-india/articleshow/137143212.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-challenged-a-110000-bank-deposit-he-said-his-brothers-arranged-while-their-mother-was-ill-he-sued-four-brothers-and-a-sister-in-law-but-judges-have-now-upheld-the-dismissal-of-his-civil-lawsuit/articleshow/137140644.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-dallas-concert-investor-put-210000-into-a-2019-show-and-received-a-plaque-on-stage-then-sued-over-his-money-judges-have-upheld-a-147500-award-against-the-company-but-removed-a-founders-personal-liability/articleshow/137140944.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-ai-startup-co-founder-paid-57-24-for-5-4-million-shares-in-2024-and-later-lost-his-job-the-company-repurchased-his-unvested-shares-for-112-60-and-a-delaware-magistrate-says-he-should-get-records-to-value-his-stake/articleshow/137143571.cms"
+   "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-challenged-a-110000-bank-deposit-he-said-his-brothers-arranged-while-their-mother-was-ill-he-sued-four-brothers-and-a-sister-in-law-but-judges-have-now-upheld-the-dismissal-of-his-civil-lawsuit/articleshow/137140644.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/us/google-gemini-ai-hack-could-china-or-russia-get-googles-latest-ai-technology-were-gemini-4-models-and-users-personal-data-compromised/articleshow/137176174.cms",
@@ -6724,6 +6725,8 @@
    "https://www.business-standard.com/india-news/japan-has-agreed-to-open-source-tech-in-bullet-train-signalling-vaishnaw-126122700801_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054801",
+   "https://www.dawn.com/news/2054806",
    "https://www.dawn.com/news/2054797",
    "https://www.dawn.com/news/2054788",
    "https://www.dawn.com/news/2054794",
@@ -7021,11 +7024,10 @@
    "https://www.dawn.com/news/2053262",
    "https://www.dawn.com/news/2053259",
    "https://www.dawn.com/news/2053256",
-   "https://www.dawn.com/news/2053254",
-   "https://www.dawn.com/news/2053248",
-   "https://www.dawn.com/news/2052147"
+   "https://www.dawn.com/news/2053254"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-records-lowest-dec-aqi-since-2015/articleshow/137178164.cms",
    "https://timesofindia.indiatimes.com/city/delhi/hc-declines-urgent-hearing-of-sukeshs-plea-to-stop-documentary/articleshow/137175268.cms",
    "https://timesofindia.indiatimes.com/city/delhi/he-had-no-disputes-with-anyone-family-of-jnu-student-found-dead-with-head-injuries-awaits-post-mortem-report-brother-says-they-have-received-different-accounts-of-what-happened-inside-the-hostel/articleshow/137173989.cms",
    "https://timesofindia.indiatimes.com/city/delhi/blinkits-6-minute-coca-cola-delivery-leaves-an-american-man-impressed-as-he-marvels-at-indias-quick-commerce-revolution-saying-he-has-never-experienced-such-convenience-anywhere-else-in-the-world-and-is-amazed-by-how-quickly-everyday-essentials-reach-customers/articleshow/137173919.cms",
@@ -7324,8 +7326,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/kofta-tempered-with-anger-management-secret-behind-old-delhis-breakfast-legend/articleshow/136919589.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-rs-1499-pair-of-shoes-a-rs-6-bag-and-a-three-year-fight-delhi-shopper-gets-rs-10000-as-consumer-commission-directs-bata-to-ensure-all-its-stores-and-dealers-follow-the-national-commissions-carry-bag-rules/articleshow/136919670.cms",
    "https://timesofindia.indiatimes.com/city/delhi/sangam-vihar-tragedy-5-videos-show-dtc-bus-carnage-6-dead-30-injured-pm-expresses-grief-delhi-govt-orders-probe-as-brake-failure-suspected/articleshow/136918944.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/dtc-electric-bus-ploughs-into-several-people-in-delhis-sangam-vihar-crashes-into-wall-5-rushed-to-aiims/articleshow/136916200.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/what-happens-to-your-body-when-you-spend-an-entire-winter-breathing-delhis-polluted-air/articleshow/136911484.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/dtc-electric-bus-ploughs-into-several-people-in-delhis-sangam-vihar-crashes-into-wall-5-rushed-to-aiims/articleshow/136916200.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
    "https://www.hindustantimes.com/cities/delhi-news/16-children-rescued-from-alleged-child-labour-in-southeast-delhi-101798646882471.html",
@@ -8534,7 +8535,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 112,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.business-standard.com/rss/latest.rss": 113
  }
 }
