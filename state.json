@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798658522",
    "https://www.aljazeera.com/?t=1798654361",
    "https://www.aljazeera.com/?t=1798657302",
    "https://www.aljazeera.com/?t=1798652504",
@@ -299,10 +300,10 @@
    "https://www.aljazeera.com/?t=1798344559",
    "https://www.aljazeera.com/?t=1798339849",
    "https://www.aljazeera.com/?t=1798342973",
-   "https://www.aljazeera.com/?t=1798341602",
-   "https://www.aljazeera.com/?t=1798327487"
+   "https://www.aljazeera.com/?t=1798341602"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo#0",
    "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o#0",
    "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo#1",
    "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo#0",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo#0",
    "https://www.bbc.co.uk/news/articles/cq6228l377mdo#0",
    "https://www.bbc.co.uk/news/articles/cw98859qnl0do#0",
-   "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o#0",
-   "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#0"
+   "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
@@ -2132,6 +2132,9 @@
    "article-71869326"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/s-jaishankar-likely-to-visit-jordan-palestine-israel-next-month-report-12532584#publisher=newsstand",
+   "https://www.ndtv.com/india-news/andhra-pradesh-relaxes-liquor-sale-timings-for-new-year-bars-to-remain-open-till-1-am-12532523#publisher=newsstand",
+   "https://www.ndtv.com/india-news/serious-misrepresentation-of-facts-adani-group-rejects-congress-adivasi-land-gift-claim-12531964#publisher=newsstand",
    "https://www.ndtv.com/world-news/snapchat-reaches-deal-with-us-states-over-teen-screen-time-12532469#publisher=newsstand",
    "https://www.ndtv.com/world-news/anthropic-saw-failed-hacks-around-same-time-as-google-ai-breach-report-12532435#publisher=newsstand",
    "https://www.ndtv.com/world-news/how-elon-musks-starlink-has-donald-trump-vladimir-putin-and-volodymyr-zelensky-playing-for-his-favour-12532404#publisher=newsstand",
@@ -2428,10 +2431,7 @@
    "https://www.ndtv.com/world-news/inside-ukraines-12-billion-scam-call-centre-industry-12520794#publisher=newsstand",
    "https://www.ndtv.com/business-news/nse-nifty-50-drops-over-3-in-december-as-ai-and-banking-worries-rise-12521118#publisher=newsstand",
    "https://www.ndtv.com/artificial-intelligence/2027-could-be-the-year-ai-tries-to-take-over-warns-godfather-of-ai-12521101#publisher=newsstand",
-   "https://www.ndtv.com/world-news/singapore-charges-megaspeed-over-diversion-of-nvidia-ai-chips-to-china-12521026#publisher=newsstand",
-   "https://www.ndtv.com/india-news/whatsapp-new-sim-binding-rule-from-january-1-raghav-chadha-raises-5-questions-in-parliament-12520985#publisher=newsstand",
-   "https://www.ndtv.com/world-news/donald-trump-says-china-could-attack-taiwan-over-us-semiconductor-curbs-report-12520051#publisher=newsstand",
-   "https://www.ndtv.com/world-news/us-president-donald-trump-calls-taiwan-part-of-china-sparks-questions-over-us-policy-12520909#publisher=newsstand"
+   "https://www.ndtv.com/world-news/singapore-charges-megaspeed-over-diversion-of-nvidia-ai-chips-to-china-12521026#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/delimitation-commission-formed-to-redraw-lok-sabha-assembly-constituencies-101798657892573.html",
@@ -2736,6 +2736,7 @@
    "https://www.hindustantimes.com/india-news/differences-misunderstandings-may-have-led-to-coimbatore-techies-murder-police-101798365217836.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/japans-smbc-to-take-control-of-yes-bank-in-rs-70000-crore-deal/articleshow/137182283.cms",
    "https://timesofindia.indiatimes.com/india/all-aiims-major-hospitals-to-get-facilities-for-attendants-nadda/articleshow/137182242.cms",
    "https://timesofindia.indiatimes.com/world/australia/a-new-south-wales-father-died-at-100-and-left-his-a2-12-million-net-estate-to-three-of-his-four-sons-his-youngest-had-been-estranged-for-about-18-years-and-a-judge-has-now-rejected-his-inheritance-claim/articleshow/137129596.cms",
    "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-constantly-remind-teenagers-to-study-clean-their-rooms-and-finish-their-work-may-unknowingly-turn-everyday-responsibilities-into-a-source-of-parent-child-conflict/articleshow/137160885.cms",
@@ -3034,8 +3035,7 @@
    "https://timesofindia.indiatimes.com/sports/wwe/top-stories/john-cena-celebrates-aew-star-claudio-castagnolis-birthday-how-the-wwe-icons-unexpected-tribute-highlights-mutual-respect-across-wrestling-promotions/articleshow/137135162.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/follows-me-everywhere-tom-blundell-reveals-cool-story-behind-viral-towel-celebration/articleshow/137140402.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/weeks-after-anthropic-ceo-dario-amodei-called-for-an-ai-speed-limit-uber-co-founder-travis-kalanick-proposes-his-own-rules-the-major-ai-labs-have-mostly-lost-their-way-in-/articleshow/137142015.cms",
-   "https://timesofindia.indiatimes.com/world/us/he-got-a-taste-for-blood-the-strategy-backroom-talks-behind-trumps-cuba-attack/articleshow/137146146.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/lost-in-rajkot-returned-in-pune-sri-lankan-cricketer-janith-liyanage-thanks-stranger-for-finding-his-wallet/articleshow/137146699.cms"
+   "https://timesofindia.indiatimes.com/world/us/he-got-a-taste-for-blood-the-strategy-backroom-talks-behind-trumps-cuba-attack/articleshow/137146146.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/the-neta-everyone-wants-to-catch-up-with-akhilesh-yadav/articleshow/137180907.cms",
@@ -8536,8 +8536,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 126,
-  "https://www.hollywoodreporterindia.com/feed/": 10,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
+  "https://www.business-standard.com/rss/latest.rss": 127,
+  "https://www.hollywoodreporterindia.com/feed/": 11,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
  }
 }
