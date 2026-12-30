@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798608990",
    "https://www.aljazeera.com/?t=1798521424",
    "https://www.aljazeera.com/?t=1798590678",
    "https://www.aljazeera.com/?t=1798521544",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1798038492",
    "https://www.aljazeera.com/?t=1798223881",
    "https://www.aljazeera.com/?t=1798265565",
-   "https://www.aljazeera.com/?t=1798115792",
-   "https://www.aljazeera.com/?t=1798261500"
+   "https://www.aljazeera.com/?t=1798115792"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo#2",
+   "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo#2",
    "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo#1",
    "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo#3",
    "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
    "https://www.bbc.co.uk/news/articles/cvglrr7804rro#1",
    "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#3",
-   "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#0",
-   "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#1",
-   "https://www.bbc.co.uk/news/articles/cm8686eyen6vo#0"
+   "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
@@ -1820,6 +1820,9 @@
    "7714c166-fd10-11f1-beb6-b5b90a969cff"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71868357",
+   "article-71871510",
+   "article-71871612",
    "article-71871518",
    "article-71871520",
    "article-71835770",
@@ -2116,10 +2119,7 @@
    "article-71866036",
    "article-71866275",
    "article-71866125",
-   "article-71864788",
-   "article-71866145",
-   "article-71866103",
-   "article-71866455"
+   "article-71864788"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/delhi-high-court-sets-guidelines-for-ai-use-in-trial-courts-12528778#publisher=newsstand",
@@ -2424,6 +2424,10 @@
    "https://www.ndtv.com/india-news/delhi-3rd-warmest-december-morning-in-15-years-in-this-month-mercury-at-15-2-12518332#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/priyanka-gandhi-expects-breakthrough-in-sp-congress-seat-sharing-talks-after-akhilesh-meet-today-101798610901393.html",
+   "https://www.hindustantimes.com/india-news/tn-urges-centre-to-find-permanent-solution-for-fishermen-s-problems-create-sustainable-income-101798612032410.html",
+   "https://www.hindustantimes.com/india-news/secret-maoist-arms-factory-busted-in-andhra-chhattisgarh-telangana-trijunction-101798610705024.html",
+   "https://www.hindustantimes.com/india-news/no-ending-without-climax-akhilesh-yadav-cryptic-remark-on-sp-congress-up-elections-seat-talks-101798610895912.html",
    "https://www.hindustantimes.com/india-news/congress-mallikarjun-kharge-s-misconceptions-in-hinduism-remark-triggers-political-row-bjp-hits-back-rajya-sabha-lop-101798610949909.html",
    "https://www.hindustantimes.com/india-news/sp-leader-ram-gopal-yadav-criticises-shami-for-joining-anti-muslim-party-s-ally-101798610159537.html",
    "https://www.hindustantimes.com/india-news/us-ambassador-sergio-gor-hails-india-partnership-progress-looks-to-bigger-gains-in-2027-101798608628357.html",
@@ -2719,13 +2723,12 @@
    "https://www.hindustantimes.com/india-news/bjp-alleges-vip-treatment-for-kerala-minister-at-sabarimala-pilgrimage-thousands-of-devotees-suffered-101798272884275.html",
    "https://www.hindustantimes.com/india-news/bjp-congress-big-gains-chandigarh-municipal-corporation-election-result-aap-setback-punjab-elections-101798274610737.html",
    "https://www.hindustantimes.com/india-news/shots-fired-outside-aslam-chicken-shop-near-delhi-s-jama-masjid-cops-say-probe-underway-101798274846464.html",
-   "https://www.hindustantimes.com/india-news/us-man-who-escaped-police-custody-in-tamil-nadu-held-again-says-he-was-kidnapped-during-mahakumbh-mela-101798269485743.html",
-   "https://www.hindustantimes.com/india-news/ht-interview-multi-headed-monster-arnold-dix-on-challenges-in-asansol-mine-rescue-101798274574304.html",
-   "https://www.hindustantimes.com/india-news/after-dtc-rampage-private-bus-runs-over-several-people-in-delhis-kalkaji-3-injured-101798273506317.html",
-   "https://www.hindustantimes.com/india-news/phone-call-to-family-from-goa-helped-cops-track-coimbatore-techie-s-murder-accused-101798271423116.html",
-   "https://www.hindustantimes.com/india-news/bangladeshs-j-10ce-deal-with-china-puts-renewed-focus-on-indias-eastern-border-101798264265983.html"
+   "https://www.hindustantimes.com/india-news/us-man-who-escaped-police-custody-in-tamil-nadu-held-again-says-he-was-kidnapped-during-mahakumbh-mela-101798269485743.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/legal/news/paid-rs-40000-for-sons-marriage-proposals-hyderabad-consumer-court-finds-matrimonial-site-guilty-of-unfair-trade-practice-orders-rs-50000-compensation-and-rs-15000-costs-for-customer/articleshow/137160705.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-waffle-house-waitress-received-a-10-million-lottery-ticket-from-a-regular-customer-a-day-after-the-draw-alabama-supreme-court-later-rejected-a-lawsuit-challenging-her-right-to-keep-the-prize/articleshow/137131723.cms",
+   "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-parents-in-law-who-repeatedly-visit-without-informing-their-married-children-may-have-difficulty-recognising-personal-boundaries-why-closeness-can-sometimes-turn-into-unwanted-interference/articleshow/137130496.cms",
    "https://timesofindia.indiatimes.com/city/noida/noida-girl-kidnapped-from-school-bus-by-estranged-mom-rescued/articleshow/137151256.cms",
    "https://timesofindia.indiatimes.com/world/us/random-musing-2026-the-year-trump-out-trumped-trump-and-destroyed-maga/articleshow/137157918.cms",
    "https://timesofindia.indiatimes.com/science/space/the-first-big-meteor-shower-of-2027-peaks-on-the-night-of-january-3-to-4-under-a-thin-crescent-moon-but-its-burst-of-fast-bright-meteors-lasts-only-about-six-hours-so-heres-when-to-look-up/articleshow/137134889.cms",
@@ -3022,10 +3025,7 @@
    "https://timesofindia.indiatimes.com/city/bengaluru/they-paid-extra-for-premium-economy-seats-on-emirates-were-downgraded-to-economy-after-flight-cancellation-bengaluru-couple-moves-consumer-commission-which-orders-rs-1-1-lakh-for-mental-agony/articleshow/137126735.cms",
    "https://timesofindia.indiatimes.com/legal/news/swiggy-customer-paid-rs-720-for-3-full-plates-but-received-half-portions-delhi-consumer-commission-holds-platform-responsible-for-failing-to-fix-his-complaint-orders-full-refund-with-interest-and-rs-20000-compensation-for-harassment/articleshow/137126991.cms",
    "https://timesofindia.indiatimes.com/life-style/people/have-hit-rock-bottom-2023-computer-science-graduate-makes-emotional-plea-for-help-after-years-of-job-struggles-family-responsibilities-and-failed-attempts-to-enter-the-tech-industry/articleshow/137109294.cms",
-   "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/of-course-its-a-surprise-world-no-1-magnus-carlsen-reacts-after-pranav-v-wins-2026-world-rapid-championship/articleshow/137126650.cms",
-   "https://timesofindia.indiatimes.com/world/south-asia/ex-bangladesh-cricket-captain-mashrafe-mortaza-arrested-awami-league-condemns-action/articleshow/137126499.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/landlord-dies-during-eviction-case-tenant-says-proceedings-cannot-continue-without-widow-being-included-in-case-he-also-questions-why-a-family-of-17-needs-more-space-when-a-fourth-floor-exists-but-delhi-high-court-rejects-his-challenge/articleshow/137107312.cms"
+   "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/foreign-trade/azerbaijans-oil-exports-to-india-surge-3-3-times-as-ties-thaw/articleshow/137150610.cms",
@@ -7017,6 +7017,7 @@
    "https://www.dawn.com/news/2053181"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/a-faridabad-man-was-denied-rs-1-95-lakh-in-hospital-claims-over-fraud-consumer-commission-orders-hdfc-ergo-to-pay-rs-97826-half-the-claimed-amount/articleshow/137160001.cms",
    "https://timesofindia.indiatimes.com/city/delhi/at-2-8c-palam-records-delhis-lowest-minimum-temperature-cold-wave-likely-to-persist-for-2-more-days-says-imd/articleshow/137158553.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-to-get-1300-women-driven-pink-rickshaws-under-durga-scheme-cm-rekha-gupta-announces-100-autos-for-each-of-13-districts-promising-new-jobs-and-financial-independence-for-women/articleshow/137157611.cms",
    "https://timesofindia.indiatimes.com/city/delhi/quote-of-the-day-by-chanakya-education-is-the-best-friend-what-his-words-teach-us-about-knowledge-wisdom-and-lifelong-learning/articleshow/137155746.cms",
@@ -7315,8 +7316,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/coming-up-tomorrow-years-longest-night/articleshow/136901346.cms",
    "https://timesofindia.indiatimes.com/city/delhi/inter-state-narcotics-syndicate-busted-five-held/articleshow/136901351.cms",
    "https://timesofindia.indiatimes.com/city/delhi/cash-strapped-mcd-eyes-pvt-route-to-revamp-8-crumbling-colonies/articleshow/136901283.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/duac-flags-parking-crunch-design-issues-in-proposed-safdarjung-enclave-police-station/articleshow/136901290.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/air-quality-worsens-to-very-poor-again-mercury-rises-a-bit/articleshow/136901238.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/duac-flags-parking-crunch-design-issues-in-proposed-safdarjung-enclave-police-station/articleshow/136901290.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
    "https://www.hindustantimes.com/cities/delhi-news/board-considers-raising-yamuna-ecological-flow-to-23-cumecs-from-hathnikund-barrage-101798601604892.html",
@@ -7793,6 +7793,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kriti-sanon-to-star-in-dinesh-vijans-psychological-horror-film-amit-sharma-to-direct-sadia-khateeb-writes-story-report/articleshow/137161006.cms",
+   "https://timesofindia.indiatimes.com/entertainment/punjabi/movies/news/arshdeep-singh-shares-romantic-post-with-fiance-samreen-kaur-cricketer-writes-all-ill-ever-need-fans-call-duo-rab-ne-bana-di-jodi/articleshow/137160715.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/supreme-court-extends-status-quo-order-in-sridevis-chennai-property-dispute-boney-kapoor-janhvi-and-khushi-kapoor-face-legal-challenge/articleshow/137160449.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kangana-ranaut-and-r-madhavan-reunite-after-decade-for-psychological-thriller-circle-the-vijay-directorial-is-set-to-release-on-january-29-2027-new-poster-out/articleshow/137159971.cms",
    "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/did-you-know-rishab-shettys-kirik-party-completed-365-day-run-rakshit-shetty-shared-25-percent-of-profits-with-crew/articleshow/137159868.cms",
@@ -8090,9 +8092,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/excuse-me-main-itna-aap-logon-se-request-kar-raha-hoon-govinda-loses-his-cool-as-paparazzi-keep-filming-him-video/articleshow/137033234.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/when-ram-charan-and-upasana-celebrated-christmas-with-allu-arjun-varun-tej-and-the-mega-family/articleshow/137033144.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/thagappan-twitter-review-jiiva-gets-praises-for-his-emotional-performance-fans-call-the-film-beautiful-father-son-drama/articleshow/137033064.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emma-heming-willis-shares-a-heartbreaking-update-about-bruce-willis-can-no-longer-say-the-line-that-made-him-globally-famous-/articleshow/137032579.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dalip-tahil-breaks-silence-on-naseeruddin-shahs-statement-about-aditya-dhars-film-dhurandhar-this-is-a-passing-phase-we-hope/articleshow/137032280.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/music/news/singer-keke-wyatts-4-year-old-son-kezyah-passes-away-she-expressed-gratitude-towards-people-who-supported-the-artist-and-her-family-during-this-difficult-time/articleshow/137031714.cms"
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emma-heming-willis-shares-a-heartbreaking-update-about-bruce-willis-can-no-longer-say-the-line-that-made-him-globally-famous-/articleshow/137032579.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71867981",
@@ -8482,7 +8482,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 67,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 15
+  "https://www.business-standard.com/rss/latest.rss": 68,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 16
  }
 }
