@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798620107",
    "https://www.aljazeera.com/?t=1798549192",
    "https://www.aljazeera.com/?t=1798613056",
    "https://www.aljazeera.com/?t=1798610440",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1798274432",
    "https://www.aljazeera.com/?t=1798280235",
    "https://www.aljazeera.com/?t=1798272737",
-   "https://www.aljazeera.com/?t=1798269559",
-   "https://www.aljazeera.com/?t=1798267956"
+   "https://www.aljazeera.com/?t=1798269559"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cqkggzx1818ro#0",
+   "https://www.bbc.co.uk/news/articles/cme33450xl04o#1",
    "https://www.bbc.co.uk/news/articles/cqkggzx1818ro#1",
    "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo#2",
    "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo#2",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/crgj3p62pw05o#3",
    "https://www.bbc.co.uk/news/articles/cjy5x549lenro#3",
    "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#3",
-   "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1",
-   "https://www.bbc.co.uk/news/articles/cvglrr7804rro#1",
-   "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#3"
+   "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-all-1573-rdf",
@@ -1043,6 +1043,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
    "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
    "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
    "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
@@ -1341,8 +1342,7 @@
    "https://www.theguardian.com/us-news/2026/dec/23/republican-kansas-mayor-joe-ceballos-pardoned-non-citizen-voting",
    "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
    "https://www.theguardian.com/uk-news/2026/dec/23/mark-tyrrell-police-jailed-raping-vulnerable-woman",
-   "https://www.theguardian.com/society/2026/dec/23/concerns-raised-nhs-trust-royal-oldham-hospital-diabetic-man-death",
-   "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right"
+   "https://www.theguardian.com/society/2026/dec/23/concerns-raised-nhs-trust-royal-oldham-hospital-diabetic-man-death"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
@@ -1820,6 +1820,7 @@
    "80b0c718-fd17-11f1-bf4f-b3d63cb3a981"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71871723",
    "article-71871916",
    "article-71871861",
    "article-71871812",
@@ -2118,10 +2119,18 @@
    "article-71867512",
    "article-71867352",
    "article-71865719",
-   "article-71867476",
-   "article-71862980"
+   "article-71867476"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/jnu-third-year-engineering-student-found-murdered-inside-hostel-12529901#publisher=newsstand",
+   "https://www.ndtv.com/opinion/akhilesh-yadavs-ahir-prime-minister-pitch-a-message-to-rahul-gandhi-or-something-more-12529864#publisher=newsstand",
+   "https://www.ndtv.com/india-news/congress-office-damaged-in-assam-over-post-insulting-indigenous-community-12529858#publisher=newsstand",
+   "https://www.ndtv.com/india-news/india-proposes-5-green-fuel-blend-on-international-flights-by-2030-12529850#publisher=newsstand",
+   "https://www.ndtv.com/world-news/chinas-dam-pak-support-soured-thaw-in-ties-with-india-us-defence-report-12529779#publisher=newsstand",
+   "https://www.ndtv.com/business-news/bank-of-india-hit-by-cyberattack-hackers-drain-67-accounts-of-rs-5-22-crore-12529771#publisher=newsstand",
+   "https://www.ndtv.com/india-news/bjp-akali-dal-cross-chandigarh-mayor-poll-mark-with-independent-councillor-karam-singhs-entry-12529746#publisher=newsstand",
+   "https://www.ndtv.com/india-news/amid-rift-in-telangana-congress-brings-revanth-reddy-under-review-panel-12529739#publisher=newsstand",
+   "https://www.ndtv.com/india-news/no-more-toll-plaza-stops-nitin-gadkari-announces-big-highway-plan-12529690#publisher=newsstand",
    "https://www.ndtv.com/noida-news/greater-noida-murder-infants-cries-anger-drunk-father-he-beats-32-year-old-wife-to-death-12529447#publisher=newsstand",
    "https://www.ndtv.com/india-news/kashmir-snowfall-chillai-i-kalan-in-kashmir-kashmir-winter-blackouts-avalanches-frozen-lives-dark-reality-of-kashmirs-bright-snow-12529646#publisher=newsstand",
    "https://www.ndtv.com/world-news/indian-origin-nurse-neeraj-datta-stabbed-to-death-at-canada-ottawa-mental-health-centre-12529610#publisher=newsstand",
@@ -2412,18 +2421,12 @@
    "https://www.ndtv.com/india-news/punjab-and-haryana-hc-quashes-amritpal-singhs-custody-parole-bars-him-from-attending-parliament-session-12519137#publisher=newsstand",
    "https://www.ndtv.com/india-news/bjp-likely-to-field-only-tribal-mps-for-adivasi-debate-on-monday-12519112#publisher=newsstand",
    "https://www.ndtv.com/india-news/pm-modi-calls-chief-secretaries-meet-fruitful-lists-roadmap-for-viksit-bharat-12519066#publisher=newsstand",
-   "https://www.ndtv.com/india-news/murder-in-cold-blood-is-not-justice-rahul-on-truck-drivers-death-in-bengal-police-firing-12518978#publisher=newsstand",
-   "https://www.ndtv.com/world-news/vodafone-uk-hit-by-cyberattack-but-says-limited-customer-data-was-accessed-12519069#publisher=newsstand",
-   "https://www.ndtv.com/india-news/conrad-sangma-orders-strict-action-in-jaintia-hills-mine-blast-case-12519057#publisher=newsstand",
-   "https://www.ndtv.com/india-news/15-tourists-rescued-from-snowbound-guldanda-in-daring-police-operation-12519060#publisher=newsstand",
-   "https://www.ndtv.com/india-news/j-ks-only-floating-post-office-submerges-in-dal-lake-tourists-rescued-to-safer-places-in-srinagar-12518060#publisher=newsstand",
-   "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
-   "https://www.ndtv.com/india-news/action-not-mere-imagination-gets-work-done-rss-chief-mohan-bhagwat-12518896#publisher=newsstand",
-   "https://www.ndtv.com/world-news/iran-plans-13-budget-increase-for-military-expansion-despite-economic-strains-12519032#publisher=newsstand",
-   "https://www.ndtv.com/india-news/protests-across-bengal-over-truck-drivers-death-in-encounter-12518979#publisher=newsstand",
-   "https://www.ndtv.com/india-news/karnataka-cm-shivakumar-finalises-congress-alliance-with-goa-forward-party-revolutionary-goans-party-12518830#publisher=newsstand"
+   "https://www.ndtv.com/india-news/murder-in-cold-blood-is-not-justice-rahul-on-truck-drivers-death-in-bengal-police-firing-12518978#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/karnataka-cop-suspended-for-singing-devotional-song-on-hanuman-jayanti-duty-bjp-alleges-anti-hindu-bias-101798619379666.html",
+   "https://www.hindustantimes.com/india-news/national-medical-commission-proposes-raises-faculty-age-limit-to-75-years-101798619881490.html",
+   "https://www.hindustantimes.com/india-news/lok-sabha-rajya-sabha-adjourn-sine-die-om-birla-says-lower-house-saw-141-productivity-101798619581619.html",
    "https://www.hindustantimes.com/india-news/sharad-pawar-biopic-to-hit-screens-by-december-2027-supriya-sule-shares-poster-101798617862586.html",
    "https://www.hindustantimes.com/india-news/india-illegal-mining-crackdown-authorities-seize-4-045-cr-recover-only-900-cr-in-fines-101798617949480.html",
    "https://www.hindustantimes.com/india-news/nine-years-on-panel-probing-2018-bhima-koregaon-violence-says-it-aims-to-submit-report-by-march-31-101798612596571.html",
@@ -2720,10 +2723,7 @@
    "https://www.hindustantimes.com/india-news/assam-launches-fourth-edition-of-mission-basundhara-with-14-new-land-services-101798289056956.html",
    "https://www.hindustantimes.com/india-news/when-chandigarh-speaks-impact-travels-far-and-wide-pm-modi-thanks-voters-as-bjp-sad-alliance-secures-majority-in-civic-polls-101798287502402.html",
    "https://www.hindustantimes.com/india-news/special-court-in-raipur-grants-cbi-10-day-custody-of-accused-in-mahadev-betting-app-case-101798287057174.html",
-   "https://www.hindustantimes.com/india-news/severed-head-of-woman-techie-recovered-from-valankulam-lake-in-coimbatore-says-police-101798285533267.html",
-   "https://www.hindustantimes.com/india-news/tension-outside-asansol-mine-in-bengal-as-families-protest-delay-in-dewatering-101798284924594.html",
-   "https://www.hindustantimes.com/india-news/for-first-time-such-a-big-incident-happened-says-jama-masjid-shahi-imam-after-multiple-rounds-fired-outside-restaurants-delhi-101798284416385.html",
-   "https://www.hindustantimes.com/india-news/odisha-bjd-will-fight-form-government-in-2029-says-naveen-patnaik-101798284536350.html"
+   "https://www.hindustantimes.com/india-news/severed-head-of-woman-techie-recovered-from-valankulam-lake-in-coimbatore-says-police-101798285533267.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/india/india-bloc-divide-on-display-at-om-birlas-tea-party-congress-stays-away-akhilesh-supriya-sule-kanimozhi-attend/articleshow/137163556.cms",
@@ -3649,6 +3649,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568862.html",
    "https://www.cricinfo.com/ci/content/story/1568855.html",
    "https://www.cricinfo.com/ci/content/story/1568850.html",
    "https://www.cricinfo.com/ci/content/story/1568845.html",
@@ -3947,8 +3948,7 @@
    "https://www.cricinfo.com/ci/content/story/1566163.html",
    "https://www.cricinfo.com/ci/content/story/1566203.html",
    "https://www.cricinfo.com/ci/content/story/1566197.html",
-   "https://www.cricinfo.com/ci/content/story/1566189.html",
-   "https://www.cricinfo.com/ci/content/story/1566166.html"
+   "https://www.cricinfo.com/ci/content/story/1566189.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -7797,6 +7797,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-7-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-touches-rs-200-crore-net-in-india/articleshow/137163843.cms",
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/when-amala-paul-revealed-why-she-didnt-like-ramkumars-narration-before-ratsasan-became-hit-i-didnt-like-the-story/articleshow/137164296.cms",
    "https://timesofindia.indiatimes.com/web-series/news/english/anna-cathcart-addresses-xo-kitty-getting-cancelled-after-three-seasons-feeling-grateful-for-everything-this-franchise-has-given-me/articleshow/137163695.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/after-dhurandhar-success-aditya-dhars-b62-studios-leases-3-bandra-units-for-rs-23-81-lakh-monthly-rent-5-year-deal-worth-rs-15-79-crore/articleshow/137163623.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/kollywood-controversies-2026-jana-nayagan-censor-row-makkal-kaavalan-name-dispute-sandiyar-backlash-parasakthi-row-and-dhanush-anirudh-buzz/photostory/136825678.cms",
@@ -8094,9 +8096,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/remember-dj-frankie-from-kal-ho-naa-ho-hes-back-with-shah-rukh-khan-in-king-with-suhana-khan-in-scene/articleshow/137035341.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-twitter-review-fans-call-vishnu-vishal-and-mamitha-baijus-romantic-drama-the-best-film-of-2026/articleshow/137035088.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/sri-sri-new-poster-dulquer-salmaan-and-pooja-hegde-share-romantic-bicycle-ride-in-christmas-update-makers-tease-release-date-announcement-soon/articleshow/137034992.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-eyes-bakrid-2027-release-salman-khan-and-nayanthara-actioner-pushed-by-two-months-may-arrive-before-akshay-kumars-samuk-reports/articleshow/137034557.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jiiva-leaves-seat-for-his-late-father-rb-choudary-at-thagappan-screening-gets-emotional-after-watching-the-film/articleshow/137034397.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/an-attack-on-culture-shah-rukh-khans-durga-puja-fight-scene-in-king-leaves-social-media-sharply-divided/articleshow/137033652.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/monster-eyes-bakrid-2027-release-salman-khan-and-nayanthara-actioner-pushed-by-two-months-may-arrive-before-akshay-kumars-samuk-reports/articleshow/137034557.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71871622",
@@ -8255,6 +8255,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28842",
    "https://varietyindia.com/?p=28838",
    "https://varietyindia.com/?p=28833",
    "https://varietyindia.com/?p=28800",
@@ -8378,6 +8379,7 @@
    "https://varietyindia.com/?p=28150"
   ],
   "https://www.hollywoodreporterindia.com/feed/": [
+   "f9e4a245-67a2-4d7f-878d-1a3a5bc115f8",
    "d69b1aff-7c78-467c-82dc-5e3007b5d911",
    "c00f3fd8-1aa9-43ce-98a2-163c42f2d9ea",
    "1a4c2ee9-68ea-4b29-b3fd-7d78741e1d99",
@@ -8490,6 +8492,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 77
+  "https://www.business-standard.com/rss/latest.rss": 78
  }
 }
