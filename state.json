@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1798287094"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo#0",
+   "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#1",
    "https://www.bbc.co.uk/news/articles/cmgee132pp40o#0",
    "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo#3",
    "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o#3",
@@ -600,11 +602,11 @@
    "https://www.bbc.co.uk/news/articles/c933g3k08dd7o#0",
    "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#1",
    "https://www.bbc.co.uk/news/videos/c6x292zylee7o#2",
-   "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o#0",
-   "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo#0",
-   "https://www.bbc.co.uk/news/articles/crgj3p62pw05o#3"
+   "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/the-battles-of-a-female-hijab-wearing-referee-in-germany/a-80316027?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/germany-women-s-handball-is-on-a-run-but-lack-vital-league-structures/a-80270441?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/uk-man-receiving-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/german-firms-eye-africa-as-global-trade-shocks-hit-traditional-markets/a-80047671?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/german-auto-workers-on-back-foot-as-costs-competition-bite/a-80036111?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/climate-loss-and-damage-fund-exists-but-the-money-doesn-t/a-80035620?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169086",
@@ -1822,6 +1822,7 @@
    "baa9ce6e-fd22-11f1-9c04-4bebb79f19aa"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71872573",
    "article-71872358",
    "article-71872538",
    "article-71872527",
@@ -2120,10 +2121,13 @@
    "article-71867716",
    "article-71867627",
    "article-71867636",
-   "article-71867878",
-   "article-71867735"
+   "article-71867878"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/rubel-sheikh-encounter-calcutta-high-court-forms-3-member-medical-team-to-examine-autopsy-report-of-bengal-truck-driver-killed-in-encounter-12530717#publisher=newsstand",
+   "https://www.ndtv.com/india-news/81-searches-in-6-months-aap-flags-misuse-of-central-agencies-to-election-commission-in-punjab-12530621#publisher=newsstand",
+   "https://www.ndtv.com/business-news/income-tax-return-deadline-why-filing-late-could-prove-expensive-12530465#publisher=newsstand",
+   "https://www.ndtv.com/opinion/earn-more-keep-less-how-inflation-is-eating-into-your-salary-hikes-12530520#publisher=newsstand",
    "https://www.ndtv.com/india-news/eyeing-women-voters-shiromani-akali-dal-announces-separate-maghi-conference-12530496#publisher=newsstand",
    "https://www.ndtv.com/world-news/flydubai-co-pilot-who-attacked-smit-machchhar-to-face-trial-in-uae-for-attempted-murder-hijacking-12530374#publisher=newsstand",
    "https://www.ndtv.com/india-news/in-dhubri-assam-congress-workers-clash-over-district-president-selection-12530200#publisher=newsstand",
@@ -2419,13 +2423,11 @@
    "https://www.ndtv.com/world-news/california-gurdwara-shooting-7-injured-in-shooting-at-california-gurdwara-suspect-arrested-12519730#publisher=newsstand",
    "https://www.ndtv.com/india-news/3-arrested-in-meghalaya-coal-mine-blast-case-2-bodies-exhumed-in-assam-12519779#publisher=newsstand",
    "https://www.ndtv.com/andhra-pradesh-news/father-son-among-6-cricketers-killed-in-andhra-pradesh-road-accident-12519662#publisher=newsstand",
-   "https://www.ndtv.com/world-news/at-least-3-dead-in-fresh-bangladesh-violence-as-sheikh-hasina-eyes-risky-return-12519706#publisher=newsstand",
-   "https://www.ndtv.com/india-news/flydubai-hero-captain-smit-machchhar-receives-gujarat-bravery-award-vishisht-gujarat-garima-samman-12519589#publisher=newsstand",
-   "https://www.ndtv.com/business-news/yes-bank-set-for-takeover-japanese-giant-eyes-60-stake-in-8-1-billion-deal-12519677#publisher=newsstand",
-   "https://www.ndtv.com/delhi-news/delhi-fire-woman-among-2-killed-in-fire-at-delhi-guest-house-12519587#publisher=newsstand",
-   "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-28-december-oil-prices-12519520#publisher=newsstand"
+   "https://www.ndtv.com/world-news/at-least-3-dead-in-fresh-bangladesh-violence-as-sheikh-hasina-eyes-risky-return-12519706#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/uttarakhand-govt-transfers-10-000-each-to-5-50-lakh-women-under-baini-bhuli-scheme-101798630205010.html",
+   "https://www.hindustantimes.com/india-news/new-year-s-dances-and-anglo-indian-cuisine-101798629783450.html",
    "https://www.hindustantimes.com/india-news/delhi-hc-grants-bail-to-lawyer-accused-of-disrupting-cji-s-court-in-november-101798629303053.html",
    "https://www.hindustantimes.com/india-news/meity-to-hold-multi-city-outreach-on-online-harms-paper-starting-with-kolkata-101798629242867.html",
    "https://www.hindustantimes.com/india-news/which-bangalore-membership-club-has-good-food-101798629063818.html",
@@ -2723,11 +2725,12 @@
    "https://www.hindustantimes.com/india-news/coimbatore-murder-case-victim-s-head-recovered-from-valankulam-lake-after-10-hour-search-101798312563752.html",
    "https://www.hindustantimes.com/india-news/droupadi-murmu-annapurna-devi-who-died-while-saving-lives-who-scaled-mt-elbrus-among-awarded-top-kids-honour-101798335096753.html",
    "https://www.hindustantimes.com/india-news/bodies-taken-to-assam-after-meghalaya-coal-mine-blast-ndrf-national-disaster-response-force-search-operations-101798334568311.html",
-   "https://www.hindustantimes.com/india-news/prompts-visible-dates-mismatch-hc-fines-lawyer-10-000-for-plea-generated-by-ai-101798334157252.html",
-   "https://www.hindustantimes.com/india-news/9-opposition-mps-voted-for-delimitation-linked-bills-via-paper-slips-101798333909426.html",
-   "https://www.hindustantimes.com/india-news/bsf-tightens-security-at-petrapole-border-amid-sheikh-hasina-return-speculation-on-december-28-101798333698871.html"
+   "https://www.hindustantimes.com/india-news/prompts-visible-dates-mismatch-hc-fines-lawyer-10-000-for-plea-generated-by-ai-101798334157252.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/more-sports/athletics/surgery-on-hold-gold-in-sight-how-suvarna-raj-battled-scoliosis-and-severe-pain-for-asian-para-games-glory/articleshow/137168002.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-montana-woman-inherited-563-acres-of-her-familys-ranch-from-her-mother-and-after-her-divorce-a-judge-told-her-to-pay-her-ex-husband-320000-over-ten-years-the-states-top-court-has-now-ordered-the-sums-to-be-redone/articleshow/137166253.cms",
+   "https://timesofindia.indiatimes.com/life-style/parenting/moments/michelle-obama-says-there-were-10-years-when-i-couldnt-stand-my-husband-opens-up-about-how-raising-children-strained-her-marriage-to-barack-obama-and-why-she-would-still-choose-30-years-together/articleshow/137161766.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/watch-tanveer-sangha-pulls-off-freakish-reflex-catch-to-dismiss-cooper-connolly-in-bbl/articleshow/137167340.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-buyout-offer-to-60000-employees-and-ibms-relocate-or-resign-ultimatum-thousands-of-tech-workers-exit-on-december-31-and-what-they-get-on-the-way-out/articleshow/137168039.cms",
    "https://timesofindia.indiatimes.com/life-style/people/bengaluru-woman-walks-away-from-rs-24-lpa-job-to-rebuild-her-100-year-old-ancestral-home-in-himachal-now-her-homestay-earns-rs-22-lakh-in-a-year-as-she-chooses-mountain-life-over-corporate-deadlines/articleshow/137162256.cms",
@@ -3024,10 +3027,7 @@
    "https://timesofindia.indiatimes.com/city/rajkot/bizarre-booze-bunker-gujarat-bootlegger-hides-2492-bottles-beneath-bathroom-video-viral/articleshow/137134747.cms",
    "https://timesofindia.indiatimes.com/world/us/a-utah-couple-sued-the-builder-of-their-443800-custom-home-over-1500-of-unfinished-work-then-said-the-real-losses-were-above-300000-the-states-top-court-ruled-the-bigger-claims-were-never-in-the-lawsuit/articleshow/137107419.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/government-updates-lok-sabha-on-sbi-data-breach-shares-all-that-bank-shares-with-impacted-customers/articleshow/137132683.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-woman-in-england-wanted-to-cut-hair-in-part-of-her-garage-from-10am-to-3pm-on-weekdays-an-inspector-found-it-would-not-disturb-the-neighbours-but-refused-it-for-being-outside-the-local-shopping-centre/articleshow/137133682.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-whale-skull-spotted-in-the-oregon-shore-about-20-years-ago-had-to-be-freed-from-about-600-pounds-of-sandstone-it-is-about-9-million-years-old-had-clams-and-leaves-preserved-with-it-and-is-now-on-show-nearby/articleshow/137104304.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/inflation-outlook-2027-will-your-grocery-bills-get-lighter-what-to-expect-in-the-new-year/articleshow/137132445.cms",
-   "https://timesofindia.indiatimes.com/india/pmo-rattled-told-editors-not-to-report-rahul-gandhis-fresh-claims-on-pm-modis-secret-meeting-during-us-trip/articleshow/137133571.cms"
+   "https://timesofindia.indiatimes.com/world/uk/a-woman-in-england-wanted-to-cut-hair-in-part-of-her-garage-from-10am-to-3pm-on-weekdays-an-inspector-found-it-would-not-disturb-the-neighbours-but-refused-it-for-being-outside-the-local-shopping-centre/articleshow/137133682.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/indicators/indias-economy-stands-firm-amid-global-turmoil-but-ai-cyber-threats-and-geopolitical-shocks-worry-rbi/articleshow/137168567.cms",
@@ -4255,6 +4255,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71872608",
    "article-71872530",
    "article-71872535",
    "article-71872318",
@@ -4553,8 +4554,7 @@
    "article-71851420",
    "article-71851385",
    "article-71851403",
-   "article-71851371",
-   "article-71850272"
+   "article-71851371"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7804,6 +7804,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/debutant-meerra-chopraa-questions-suhana-khans-best-debutant-of-2026-praise-for-king-netizens-defend-the-young-star/articleshow/137168609.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kaveri-says-parents-shekhar-kapur-and-suchitra-krishnamoorthis-marriage-was-a-disaster-it-fcked-me-up-divorce-was-a-godsend-reveals-putting-mom-on-bumble-to-start-dating/articleshow/137167330.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amid-jalsa-ownership-controversy-find-out-who-owns-amitabh-bachchans-first-home-prateeksha-with-rerpoted-worth-of-rs-50-63-crore-where-abhishek-bachchan-and-aishwarya-got-married/articleshow/137168175.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/raees-director-rahul-dholakia-takes-dig-at-shah-rukh-khans-king-controversy-dharam-ka-dhandha-nahi-karta/articleshow/137167522.cms",
@@ -8102,8 +8103,7 @@
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-2000-candice-bergen-and-her-late-husband-marshall-rose-moved-into-their-35-million-new-york-city-apartment-26-years-later-theyve-finally-found-buyer-for-their-grand-space/articleshow/137037663.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-august-2026-scott-eastwood-had-spoken-about-his-fears-surrounding-his-father-clint-eastwoods-passing-being-on-a-film-set-and-having-to-deal-with-that/articleshow/137037335.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/music/news/new-travis-kelce-taylor-swift-pregnancy-rumors-come-to-light-after-nfl-broadcast-slips-in-baby-reference-during-musical-bit/articleshow/137036820.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/clint-was-a-genius-but-also-was-a-serial-offender-who-everyone-loved-kangana-ranaut-pays-tribute-to-late-hollywood-legend-hails-his-journey-from-rejection-to-success/articleshow/137037060.cms",
-   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/lalu-alex-upset-as-censor-board-removes-his-comedy-scene-from-mohanlals-athimanoharam/articleshow/137037119.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/clint-was-a-genius-but-also-was-a-serial-offender-who-everyone-loved-kangana-ranaut-pays-tribute-to-late-hollywood-legend-hails-his-journey-from-rejection-to-success/articleshow/137037060.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71868542",
@@ -8512,6 +8512,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 88
+  "https://www.business-standard.com/rss/latest.rss": 89
  }
 }
