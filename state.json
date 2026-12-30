@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798582293",
+   "https://www.aljazeera.com/?t=1798587360",
    "https://www.aljazeera.com/?t=1797599082",
    "https://www.aljazeera.com/?t=1798354411",
    "https://www.aljazeera.com/?t=1798585725",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1798244730",
    "https://www.aljazeera.com/?t=1798255709",
    "https://www.aljazeera.com/?t=1798255528",
-   "https://www.aljazeera.com/?t=1798253217",
-   "https://www.aljazeera.com/?t=1798250428",
-   "https://www.aljazeera.com/?t=1798241048"
+   "https://www.aljazeera.com/?t=1798253217"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cw3dd82971jgo#0",
+   "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o#1",
    "https://www.bbc.co.uk/news/articles/cme33450xl04o#0",
    "https://www.bbc.co.uk/news/articles/cw300l7240gdo#0",
    "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#0",
    "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#0",
    "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#1",
-   "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#1",
-   "https://www.bbc.co.uk/news/articles/credq33yx69vo#1",
-   "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0"
+   "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
@@ -1820,6 +1820,9 @@
    "db5c3ab8-facd-11f1-86de-119423f2390f"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71869963",
+   "article-71871117",
+   "article-71866681",
    "article-71869455",
    "article-71868996",
    "article-71869394",
@@ -2116,10 +2119,7 @@
    "article-71865923",
    "article-71865934",
    "article-71865550",
-   "article-71865614",
-   "article-71865649",
-   "article-71865770",
-   "article-71866101"
+   "article-71865614"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rajya-sabha-passes-gi-bill-to-protect-indian-products-boost-global-recognition-12528379#publisher=newsstand",
@@ -2726,6 +2726,7 @@
    "https://www.hindustantimes.com/india-news/delhi-sees-massive-traffic-congestion-as-christmas-revellers-step-out-to-celebrate-101798215486163.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/indian-seafarer-killed-in-drone-attack-on-vessel-in-strait-of-hormuz/articleshow/137154683.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-sooryavanshi-led-bihar-relegated-to-plate-division-after-seven-consecutive-defeats-in-vijay-hazare-trophy/articleshow/137146407.cms",
    "https://timesofindia.indiatimes.com/business/india-business/government-eyes-foreign-asset-disclosures-of-rs-25000-crore/articleshow/137155235.cms",
    "https://timesofindia.indiatimes.com/world/canada/a-canadian-family-bought-35-acres-on-an-island-in-1964-that-can-be-reached-only-by-boat-the-lodge-owner-on-the-mainland-disputed-their-right-to-park-and-launch-there-but-a-judge-found-the-answer-in-a-1952-deed/articleshow/137108890.cms",
@@ -3024,10 +3025,11 @@
    "https://timesofindia.indiatimes.com/world/south-asia/deaths-arson-and-political-violence-bangladesh-in-turmoil-after-hasinas-failed-return-bid-3-killed/articleshow/137109980.cms",
    "https://timesofindia.indiatimes.com/sports/international-sports/andre-agassi-shares-a-heartwarming-christmas-moment-with-steffi-graf-as-he-reflects-on-the-love-that-changed-his-life/articleshow/137070348.cms",
    "https://timesofindia.indiatimes.com/world/us/us-strikes-on-cuba-thousands-rally-in-havana-as-democrats-move-to-block-further-military-action-key-points/articleshow/137121594.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-iowa-couples-2008-wills-let-their-son-buy-80-acres-of-the-family-farm-at-its-farm-use-value-of-207042-instead-of-the-400000-estate-price-and-an-appeals-court-has-ruled-he-can-still-buy-it-at-that-price/articleshow/137075816.cms",
-   "https://timesofindia.indiatimes.com/world/uk/an-apprentice-watchmaker-paid-10-for-a-box-of-spare-parts-at-a-london-flea-market-in-1987-one-of-the-pieces-may-be-the-oldest-wearable-watch-in-the-world-and-it-still-runs/articleshow/137101743.cms"
+   "https://timesofindia.indiatimes.com/world/us/an-iowa-couples-2008-wills-let-their-son-buy-80-acres-of-the-family-farm-at-its-farm-use-value-of-207042-instead-of-the-400000-estate-price-and-an-appeals-court-has-ruled-he-can-still-buy-it-at-that-price/articleshow/137075816.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/mexico-would-consider-refuge-for-cuban-officials-sources-say/articleshow/137155343.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/trump-says-he-wants-a-free-cuba-its-not-clear-if-the-country-has-a-leader-who-agrees-with-him/articleshow/137155272.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/two-f-16-fighter-jets-collide-at-arizona-airport-report/articleshow/137155221.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/trump-says-us-patience-with-cuba-is-not-unlimited/articleshow/137155154.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/some-big-let-downs-a-few-winners-behind-niftys-muted-show-in-2026/articleshow/137154857.cms",
@@ -3325,9 +3327,7 @@
    "https://economictimes.indiatimes.com/news/defence/capturing-cuba-wave-of-us-military-aircraft-positioned-in-florida/articleshow/137073603.cms",
    "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/generics-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/articleshow/137075912.cms",
    "https://economictimes.indiatimes.com/industry/auto/auto-news/pre-loved-luxury-wheels-lose-some-love-to-fta-allure-price-slide-up-to-30/articleshow/137069753.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/ravi-shankar-prasad-questions-arnab-goswamis-arrest/articleshow/79035225.cms",
-   "https://economictimes.indiatimes.com/jobs/government-jobs/delhi-govt-to-recruit-15000-more-home-guard-personnel-lg/articleshow/115980286.cms",
-   "https://economictimes.indiatimes.com/news/defence/a-surprise-2026-unicorn-could-be-the-start-of-something-much-bigger-india-defence-tech-sector-raphe-mphibr-unicorn-growth-2027/articleshow/137075585.cms"
+   "https://economictimes.indiatimes.com/news/politics-and-nation/ravi-shankar-prasad-questions-arnab-goswamis-arrest/articleshow/79035225.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -7767,6 +7767,9 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-shah-rukh-khan-and-suhana-khan-starrer-worldwide-gross-reaches-rs-383-68-cr-tuesday-net-drops-13-4-to-rs-13-30-cr/articleshow/137154832.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dhindora-season-2-director-sneha-shetty-kohli-credits-shah-rukh-khan-for-key-career-push-chennai-express-christmas-dinner-sparked-her-commercial-cinema-dream-i-still-carry-that-conversation-in-my-heart/articleshow/137155397.cms",
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-box-office-collection-day-6-nandamuri-balakrishna-starrer-trails-veera-simha-reddy-six-day-run-tuesday-net-drops-18-3-to-rs-98-l/articleshow/137155280.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/music/news/kanye-wests-record-sampling-mishap-resulted-in-a-440k-damages-verdict-from-a-lawsuit-the-news-comes-only-days-after-the-rapper-and-bianca-censori-tied-the-knot/articleshow/137155263.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/robert-eggers-werwulf-to-skip-indian-theatrical-release-cbfc-refuses-to-certify-aaron-taylor-johnsons-horror-film-reports/articleshow/137154927.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-box-office-collection-day-5-mamitha-baiju-and-vishnu-vishal-starrer-worldwide-gross-hits-rs-54-00-cr-overseas-total-reaches-rs-3-75-cr/articleshow/137154860.cms",
@@ -8063,10 +8066,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sukesh-chandrashekhar-claims-he-gifted-jacqueline-fernandez-a-necklace-once-owned-by-queen-victoria-says-he-bought-90-percent-of-her-charity-sale-collection-including-yimmy-yimmy-song-outfit/articleshow/137015161.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-says-she-stopped-making-movies-and-became-a-youtuber-i-dont-have-the-patience-to-tolerate-fools-anymore-the-industry-is-filled-with-them-their-managers-their-entourage/articleshow/137014412.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/sivakarthikeyan-trusted-my-creative-process-completely-director-sivakumar-murugesan-praises-actors-trust-in-his-vision-in-seyon/articleshow/137013886.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchan-pens-cryptic-note-about-peoples-true-colours-jab-kaam-nikla-dost-banaa-liya-aukaat-badalna-mumkin-nahi/articleshow/137012185.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/chill-dude-hansal-mehta-calls-the-outrage-over-naseeruddin-shahs-dhurandhar-remarks-nothing-but-noise/articleshow/137011628.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-july-2026-the-hunting-wives-star-malin-akerman-relocated-from-la-to-connecticut-now-shes-ready-to-welcome-the-holiday-cheer-for-the-first-time/articleshow/137011230.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/brittany-snow-on-getting-fired-from-harrys-law-and-the-pressure-in-her-early-years-as-an-actress-i-was-not-ready-to-be-back-on-a-show/articleshow/137011381.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchan-pens-cryptic-note-about-peoples-true-colours-jab-kaam-nikla-dost-banaa-liya-aukaat-badalna-mumkin-nahi/articleshow/137012185.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71867764",
@@ -8445,7 +8445,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 46,
-  "https://www.hollywoodreporterindia.com/feed/": 28
+  "https://www.business-standard.com/rss/latest.rss": 47,
+  "https://www.hollywoodreporterindia.com/feed/": 29,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
