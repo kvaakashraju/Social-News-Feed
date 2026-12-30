@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798521424",
+   "https://www.aljazeera.com/?t=1798590678",
    "https://www.aljazeera.com/?t=1798521544",
    "https://www.aljazeera.com/?t=1798606518",
    "https://www.aljazeera.com/?t=1798607443",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1798223881",
    "https://www.aljazeera.com/?t=1798265565",
    "https://www.aljazeera.com/?t=1798115792",
-   "https://www.aljazeera.com/?t=1798261500",
-   "https://www.aljazeera.com/?t=1798258183",
-   "https://www.aljazeera.com/?t=1798262130"
+   "https://www.aljazeera.com/?t=1798261500"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo#1",
+   "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo#3",
    "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo#1",
    "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo#3",
    "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo#3",
    "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#0",
    "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#1",
-   "https://www.bbc.co.uk/news/articles/cm8686eyen6vo#0",
-   "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#1",
-   "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#0"
+   "https://www.bbc.co.uk/news/articles/cm8686eyen6vo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
@@ -1820,6 +1820,7 @@
    "7714c166-fd10-11f1-beb6-b5b90a969cff"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71871518",
    "article-71871520",
    "article-71835770",
    "article-71871250",
@@ -2118,10 +2119,18 @@
    "article-71864788",
    "article-71866145",
    "article-71866103",
-   "article-71866455",
-   "article-71866309"
+   "article-71866455"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/delhi-news/delhi-high-court-sets-guidelines-for-ai-use-in-trial-courts-12528778#publisher=newsstand",
+   "https://www.ndtv.com/world-news/opinion-hint-of-rebellion-the-hidden-message-behind-openais-agent-group-wedding-12529265#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-cuba-tensions-president-donald-trump-finds-uneven-support-for-cuba-strike-among-his-own-allies-12529229#publisher=newsstand",
+   "https://www.ndtv.com/opinion/chinas-new-mystery-stealth-jet-could-be-a-headache-for-india-12529232#publisher=newsstand",
+   "https://www.ndtv.com/world-news/bangladeshs-ruling-party-leader-ariful-islam-arif-seen-with-gun-while-sheikh-hasina-was-at-bangladesh-border-12529222#publisher=newsstand",
+   "https://www.ndtv.com/india-news/helicopter-pilot-take-us-with-you-stranded-locals-plea-amid-j-k-snowfall-bandipora-snow-avalanches-12529179#publisher=newsstand",
+   "https://www.ndtv.com/business-news/pharma-booms-it-bleeds-indias-stock-market-winners-and-losers-of-2026-12529208#publisher=newsstand",
+   "https://www.ndtv.com/india-news/karnataka-cop-on-duty-sings-hymn-at-hanuman-jayanti-procession-suspended-12529144#publisher=newsstand",
+   "https://www.ndtv.com/business-news/new-year-new-rules-whatsapp-banking-and-tax-rules-set-for-big-changes-12529098#publisher=newsstand",
    "https://www.ndtv.com/india-news/gujarat-man-stabs-parents-and-brother-over-marriage-dispute-then-kills-self-12529078#publisher=newsstand",
    "https://www.ndtv.com/world-news/meta-ai-chief-alexandr-wang-apologises-for-calling-humans-stupid-says-it-was-totally-dumb-12529070#publisher=newsstand",
    "https://www.ndtv.com/india-news/parliament-winter-session-live-final-day-key-bills-bjp-congress-row-last-day-of-parliament-winter-session-today-lok-sabha-to-take-up-tobacco-bill-12528766#publisher=newsstand",
@@ -2412,18 +2421,10 @@
    "https://www.ndtv.com/world-news/standoff-arrest-or-a-video-call-what-could-happen-when-sheikh-hasina-reaches-bangladesh-border-12518619#publisher=newsstand",
    "https://www.ndtv.com/india-news/bad-weather-hits-road-transport-jammu-srinagar-highway-shut-for-3-days-12518453#publisher=newsstand",
    "https://www.ndtv.com/india-news/boyfriends-misunderstanding-defence-for-murdering-coimbatore-techie-12518013#publisher=newsstand",
-   "https://www.ndtv.com/india-news/delhi-3rd-warmest-december-morning-in-15-years-in-this-month-mercury-at-15-2-12518332#publisher=newsstand",
-   "https://www.ndtv.com/india-news/punjab-government-to-challenge-jailed-mp-amritpal-singhs-parole-to-attend-lok-sabha-session-12518346#publisher=newsstand",
-   "https://www.ndtv.com/world-news/sheikh-hasina-return-bangladesh-live-updates-awami-league-india-bangladesh-border-dhaka-news-12518197#publisher=newsstand",
-   "https://www.ndtv.com/india-news/cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-up-polls-12518084#publisher=newsstand",
-   "https://www.ndtv.com/world-news/sheikh-hasina-plans-to-walk-into-bangladesh-via-petrapole-land-border-tells-supporters-on-call-come-to-benapole-12518156#publisher=newsstand",
-   "https://www.ndtv.com/india-news/us-man-arrested-in-india-over-fake-papers-fought-2024-presidential-polls-12518094#publisher=newsstand",
-   "https://www.ndtv.com/india-news/rti-activist-shot-dead-while-returning-from-gym-by-bike-borne-men-in-delhi-12517864#publisher=newsstand",
-   "https://www.ndtv.com/world-news/kim-jong-uns-daughter-ju-ae-skis-at-new-north-korea-resort-opening-12517901#publisher=newsstand",
-   "https://www.ndtv.com/telangana-news/telangana-congress-leader-grandmother-named-in-tribal-youth-death-case-12517885#publisher=newsstand",
-   "https://www.ndtv.com/india-news/no-power-in-jammu-kashmir-sonamarg-hotel-tourist-charges-phone-in-car-snow-buries-him-12517652#publisher=newsstand"
+   "https://www.ndtv.com/india-news/delhi-3rd-warmest-december-morning-in-15-years-in-this-month-mercury-at-15-2-12518332#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/congress-mallikarjun-kharge-s-misconceptions-in-hinduism-remark-triggers-political-row-bjp-hits-back-rajya-sabha-lop-101798610949909.html",
    "https://www.hindustantimes.com/india-news/sp-leader-ram-gopal-yadav-criticises-shami-for-joining-anti-muslim-party-s-ally-101798610159537.html",
    "https://www.hindustantimes.com/india-news/us-ambassador-sergio-gor-hails-india-partnership-progress-looks-to-bigger-gains-in-2027-101798608628357.html",
    "https://www.hindustantimes.com/india-news/keralam-to-launch-operation-weed-out-to-detect-cannabis-cultivation-in-forest-areas-101798609470422.html",
@@ -2722,10 +2723,13 @@
    "https://www.hindustantimes.com/india-news/ht-interview-multi-headed-monster-arnold-dix-on-challenges-in-asansol-mine-rescue-101798274574304.html",
    "https://www.hindustantimes.com/india-news/after-dtc-rampage-private-bus-runs-over-several-people-in-delhis-kalkaji-3-injured-101798273506317.html",
    "https://www.hindustantimes.com/india-news/phone-call-to-family-from-goa-helped-cops-track-coimbatore-techie-s-murder-accused-101798271423116.html",
-   "https://www.hindustantimes.com/india-news/bangladeshs-j-10ce-deal-with-china-puts-renewed-focus-on-indias-eastern-border-101798264265983.html",
-   "https://www.hindustantimes.com/india-news/rohit-pawar-calls-meeting-of-ncp-sp-leaders-who-quit-party-over-delimitation-bill-101798267155913.html"
+   "https://www.hindustantimes.com/india-news/bangladeshs-j-10ce-deal-with-china-puts-renewed-focus-on-indias-eastern-border-101798264265983.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/noida/noida-girl-kidnapped-from-school-bus-by-estranged-mom-rescued/articleshow/137151256.cms",
+   "https://timesofindia.indiatimes.com/world/us/random-musing-2026-the-year-trump-out-trumped-trump-and-destroyed-maga/articleshow/137157918.cms",
+   "https://timesofindia.indiatimes.com/science/space/the-first-big-meteor-shower-of-2027-peaks-on-the-night-of-january-3-to-4-under-a-thin-crescent-moon-but-its-burst-of-fast-bright-meteors-lasts-only-about-six-hours-so-heres-when-to-look-up/articleshow/137134889.cms",
+   "https://timesofindia.indiatimes.com/city/bhopal/a-minor-toe-wound-led-to-gangrene-multiple-surgeries-and-the-loss-of-a-mans-left-foot-mp-consumer-commission-upholds-rs-5-11-lakh-compensation-against-indore-doctor-and-hospital-over-medical-negligence/articleshow/137158019.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/sexual-assault-drink-spiking-allegations-former-england-cricketer-faces-possible-charges/articleshow/137159771.cms",
    "https://timesofindia.indiatimes.com/business/india-business/swipe-less-scan-more-upi-merchant-payments-hit-rs-9-6-trillion-outpace-credit-cards-in-november/articleshow/137157412.cms",
    "https://timesofindia.indiatimes.com/business/india-business/salaried-employee-faces-rs-2-58-crore-tax-addition-after-cash-deposits-are-linked-to-his-pan-he-says-the-bank-account-belongs-to-his-employer-and-itat-jaipur-upholds-deletion-after-finding-he-was-only-an-authorised-signatory/articleshow/137145172.cms",
@@ -3021,13 +3025,12 @@
    "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
    "https://timesofindia.indiatimes.com/sports/chess/of-course-its-a-surprise-world-no-1-magnus-carlsen-reacts-after-pranav-v-wins-2026-world-rapid-championship/articleshow/137126650.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/ex-bangladesh-cricket-captain-mashrafe-mortaza-arrested-awami-league-condemns-action/articleshow/137126499.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/landlord-dies-during-eviction-case-tenant-says-proceedings-cannot-continue-without-widow-being-included-in-case-he-also-questions-why-a-family-of-17-needs-more-space-when-a-fourth-floor-exists-but-delhi-high-court-rejects-his-challenge/articleshow/137107312.cms",
-   "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-fitted-a-roller-door-to-an-open-carport-and-the-council-refused-permission-fearing-more-cars-on-the-street-an-inspector-has-let-the-door-stay-but-the-space-must-be-kept-free-for-one-family-car/articleshow/137104013.cms",
-   "https://timesofindia.indiatimes.com/city/chennai/he-quit-his-zoho-job-sold-his-familys-car-still-under-emi-and-invested-rs-50000-in-business-he-barely-understood-nearly-a-decade-later-his-dairy-venture-earns-rs-3-5-crore-a-month-and-collects-milk-from-5500-farmers-across-110-villages/articleshow/137126037.cms",
-   "https://timesofindia.indiatimes.com/india/train-services-disrupted-in-delhi-amid-dense-fog-imd-issues-alert-across-north-india/articleshow/137126191.cms",
-   "https://timesofindia.indiatimes.com/india/steady-erosion-of-indias-global-stature-congress-questions-pm-modi-over-indias-response-to-cuba-strikes/articleshow/137126259.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/landlord-dies-during-eviction-case-tenant-says-proceedings-cannot-continue-without-widow-being-included-in-case-he-also-questions-why-a-family-of-17-needs-more-space-when-a-fourth-floor-exists-but-delhi-high-court-rejects-his-challenge/articleshow/137107312.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/azerbaijans-oil-exports-to-india-surge-3-3-times-as-ties-thaw/articleshow/137150610.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/chandigarh-sanitation-worker-quit-his-job-to-fight-municipal-elections-while-a-tea-seller-shut-her-two-shops-to-go-door-to-door-seeking-votes-both-win-from-their-wards-to-become-elected-councillors/articleshow/137159479.cms",
+   "https://economictimes.indiatimes.com/wealth/tax/revised-itr-deadline-december-31-2026-miss-it-and-pay-up-to-5000-fee-who-should-file/articleshow/137138805.cms",
    "https://economictimes.indiatimes.com/news/india/india-bangladesh-ties-hit-low-over-sheikh-hasina-return-bid/articleshow/137151176.cms",
    "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-30-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137159510.cms",
    "https://economictimes.indiatimes.com/news/new-updates/uday-kotak-has-a-new-year-2027-warning-about-ai-as-machines-get-smarter-banker-says-humans-must-keep-final-levers-of-control/articleshow/137159550.cms",
@@ -3324,10 +3327,7 @@
    "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/mohammed-shami-joins-rld-ahead-of-2027-uttar-pradesh-assembly-elections/articleshow/137078872.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon/articleshow/137080708.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/switzerlands-railway-tracks-have-solar-panels-trains-can-run-right-over-them-internet-says-us-could-create-around-27000-well-paying-jobs-if-it-adopted-same-idea/articleshow/137084272.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-on-alert-ahead-of-hasinas-planned-return-from-india/articleshow/137084319.cms",
-   "https://economictimes.indiatimes.com/world/money/her-parents-gave-her-10-gold-coins-for-her-1999-wedding-theyre-now-worth-about-36500-14-times-what-they-paid/articleshow/137081879.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-issues-three-line-whip-to-lok-sabha-mps-asks-them-to-remain-present-on-december-28/articleshow/137083481.cms",
-   "https://economictimes.indiatimes.com/world/business/wall-streets-fear-gauge-just-fell-to-its-lowest-since-september-what-the-vix-is-and-why-calm-markets-can-turn-quickly/articleshow/137081678.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-on-alert-ahead-of-hasinas-planned-return-from-india/articleshow/137084319.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -3649,6 +3649,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568850.html",
    "https://www.cricinfo.com/ci/content/story/1568845.html",
    "https://www.cricinfo.com/ci/content/story/1568838.html",
    "https://www.cricinfo.com/ci/content/story/1568835.html",
@@ -3947,8 +3948,7 @@
    "https://www.cricinfo.com/ci/content/story/1566197.html",
    "https://www.cricinfo.com/ci/content/story/1566189.html",
    "https://www.cricinfo.com/ci/content/story/1566166.html",
-   "https://www.cricinfo.com/ci/content/story/1566182.html",
-   "https://www.cricinfo.com/ci/content/story/1566072.html"
+   "https://www.cricinfo.com/ci/content/story/1566182.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -4253,6 +4253,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71871585",
    "article-71871393",
    "article-71871511",
    "article-71871485",
@@ -4551,8 +4552,7 @@
    "article-71849779",
    "article-71849753",
    "article-71849663",
-   "article-71849370",
-   "article-71849545"
+   "article-71849370"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7572,6 +7572,8 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/mens-test-xi-of-2026-beyond-runs-and-wickets-picking-the-players-who-made-the-biggest-difference-throughout-the-year-101798293587378.html",
+   "https://www.hindustantimes.com/cricket/he-wasnt-listening-to-me-yuvraj-singh-recalls-abhishek-sharmas-late-night-escapes-reveals-90-run-punishment-101798610832058.html",
    "https://www.hindustantimes.com/cricket/nasser-hussain-tears-into-englands-batting-after-south-africa-loss-takes-a-swipe-at-bazball-era-101798606540833.html",
    "https://www.hindustantimes.com/cricket/former-indian-international-umpire-shyam-kumar-bansal-who-officiated-2001-eden-gardens-test-dies-at-86-101798605602725.html",
    "https://www.hindustantimes.com/cricket/its-his-likes-and-dislikes-mohammed-shami-hints-at-gautam-gambhirs-role-in-his-india-snub-101798602451563.html",
@@ -8248,6 +8250,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28800",
    "https://varietyindia.com/?p=28821",
    "https://varietyindia.com/?p=28809",
    "https://varietyindia.com/?p=28803",
@@ -8368,6 +8371,7 @@
    "https://varietyindia.com/?p=28150"
   ],
   "https://www.hollywoodreporterindia.com/feed/": [
+   "c00f3fd8-1aa9-43ce-98a2-163c42f2d9ea",
    "1a4c2ee9-68ea-4b29-b3fd-7d78741e1d99",
    "ae2fed92-ac49-4935-9b9a-b51d93b16691",
    "00ce43a3-65f6-4c07-8f54-1843ffadb2cf",
@@ -8478,7 +8482,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 66,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 14
+  "https://www.business-standard.com/rss/latest.rss": 67,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 15
  }
 }
