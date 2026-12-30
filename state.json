@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798622779",
+   "https://www.aljazeera.com/?t=1798630788",
    "https://www.aljazeera.com/?t=1798632869",
    "https://www.aljazeera.com/?t=1798614043",
    "https://www.aljazeera.com/?t=1798632955",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798299801",
    "https://www.aljazeera.com/?t=1798296512",
    "https://www.aljazeera.com/?t=1798299125",
-   "https://www.aljazeera.com/?t=1797628928",
-   "https://www.aljazeera.com/?t=1798297743",
-   "https://www.aljazeera.com/?t=1798297397"
+   "https://www.aljazeera.com/?t=1797628928"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cxvggedm53j8o#0",
@@ -1043,6 +1043,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+   "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
    "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
    "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
    "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
@@ -1339,10 +1342,7 @@
    "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
    "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
    "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-   "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
-   "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
-   "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
-   "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban"
+   "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
@@ -1825,6 +1825,14 @@
    "275fe796-fd41-11f1-8869-c5055deeb694"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71872741",
+   "article-71872881",
+   "article-71871926",
+   "article-71872724",
+   "article-71872333",
+   "article-71872302",
+   "article-71872610",
+   "article-71872816",
    "article-71872678",
    "article-71872203",
    "article-71872698",
@@ -2116,15 +2124,7 @@
    "article-71868260",
    "article-71866268",
    "article-71868261",
-   "article-71868225",
-   "article-71868256",
-   "article-71867503",
-   "article-71865299",
-   "article-71868182",
-   "article-71868097",
-   "article-71867887",
-   "article-71868153",
-   "article-71835499"
+   "article-71868225"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/fourth-arrest-in-meghalaya-coal-mine-blast-case-search-ops-continue-12531008#publisher=newsstand",
@@ -2429,6 +2429,7 @@
    "https://www.ndtv.com/india-news/vaishno-devi-yatra-resumes-after-3-day-pause-due-to-heavy-rain-12519801#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/21st-rozgar-mela-modi-to-distribute-71-000-appointment-letters-3-900-cr-employment-incentives-on-jan-2-101798630319211.html",
    "https://www.hindustantimes.com/india-news/assamnine-tokay-geckos-worth-5-4-crore-rescued-two-held-in-cachar-district-101798633925570.html",
    "https://www.hindustantimes.com/india-news/avalanche-alert-in-5-uttarakhand-districts-imd-warns-of-dense-fog-in-plains-101798633924975.html",
    "https://www.hindustantimes.com/india-news/over-1-000-stranded-in-snowbound-sonamarg-rescued-in-24-hours-operations-conclude-officials-jammu-and-kashmir-101798628446532.html",
@@ -2727,10 +2728,12 @@
    "https://www.hindustantimes.com/india-news/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-cards-seized-101798348960810.html",
    "https://www.hindustantimes.com/india-news/kolkata-man-with-pakistan-links-arrested-in-rs-2-5000-crore-cyber-scam-assam-stf-101798346959991.html",
    "https://www.hindustantimes.com/india-news/anbumani-urges-tn-govt-to-announce-pongal-gift-package-procure-sugarcane-at-rs-50-per-stick-101798347191619.html",
-   "https://www.hindustantimes.com/india-news/coupleswapping-party-busted-in-keralam-4-arrested-101798345558867.html",
-   "https://www.hindustantimes.com/india-news/chhattisgarh-civic-polls-results-live-counting-of-votes-for-17-urban-local-bodies-on-december-27-municipal-corporation-101798339990474.html"
+   "https://www.hindustantimes.com/india-news/coupleswapping-party-busted-in-keralam-4-arrested-101798345558867.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/chess/hes-not-rude-just-expressing-himself-chief-arbiter-backs-magnus-carlsen-in-swearing-row-with-hans-niemann/articleshow/137171343.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/kansas-city-chiefs-could-lose-travis-kelce-as-retirement-speculation-raises-questions-about-his-next-move/articleshow/137164376.cms",
+   "https://timesofindia.indiatimes.com/sports/mlb/news/how-did-derek-jeters-journey-from-new-york-yankees-legend-to-business-investor-take-shape/articleshow/137169693.cms",
    "https://timesofindia.indiatimes.com/world/us/no-money-no-oil-yet-a-target-cia-plots-fidel-castro-and-americas-long-obsession-with-cuba/articleshow/137170051.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-woman-fights-for-her-late-fathers-rs-5-lakh-hdfc-life-death-claim-after-insurer-rejects-it-over-diabetes-concealment-consumer-commission-finds-no-proof-of-pre-existing-disease-and-directs-payout-with-7-interest/articleshow/137168542.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/no-indian-in-top-20-travis-head-finishes-2026-ahead-of-world-no-1-joe-root-as-highest-test-run-scorer-devdutt-padikkal-leads-indias-batting-charts/articleshow/137169490.cms",
@@ -3027,10 +3030,7 @@
    "https://timesofindia.indiatimes.com/legal/news/delhi-skin-clinic-ordered-to-pay-rs-50000-after-brides-acne-scar-treatment-caused-pain-swelling-and-itching-forcing-her-to-postpone-her-pre-wedding-photoshoot-commission-cites-deficiency-in-service/articleshow/137138186.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/former-bangladesh-cricketer-and-sheikh-hasinas-party-mp-mashrafe-mortaza-sent-to-six-day-remand-in-anti-terrorism-case/articleshow/137137692.cms",
    "https://timesofindia.indiatimes.com/india/continuous-efforts-on-centre-in-ls-as-561-km-of-bengal-stretch-along-india-bangladesh-remains-unfenced/articleshow/137136326.cms",
-   "https://timesofindia.indiatimes.com/world/us/are-cuba-weapons-really-a-threat-to-us-visual-analyses-contradicts-trump-claims-flags-gaps-in-evidence/articleshow/137134454.cms",
-   "https://timesofindia.indiatimes.com/india/former-goa-minister-alina-saldanha-rejoins-bjp-months-after-quitting-aap/articleshow/137136962.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-hawaii-man-looked-out-of-his-window-and-saw-a-woman-spraying-a-liquid-through-the-fence-at-his-neighbours-plants-he-filmed-it-the-lemon-tree-slowly-died-and-a-court-has-upheld-her-conviction/articleshow/137136333.cms",
-   "https://timesofindia.indiatimes.com/world/canada/a-huge-boulder-left-behind-by-melting-ice-thousands-of-years-ago-sat-balanced-on-a-much-smaller-rock-on-a-british-columbia-shore-a-storm-with-gusts-above-100-km/h-has-now-knocked-it-off-its-perch/articleshow/137135342.cms"
+   "https://timesofindia.indiatimes.com/world/us/are-cuba-weapons-really-a-threat-to-us-visual-analyses-contradicts-trump-claims-flags-gaps-in-evidence/articleshow/137134454.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/policy/seven-in-ten-small-ticket-personal-loan-borrowers-already-have-three-or-more-loans-rbi/articleshow/137170491.cms",
@@ -4258,6 +4258,9 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71872760",
+   "article-71872907",
+   "article-71872883",
    "article-71872761",
    "article-71872688",
    "article-71872641",
@@ -4554,10 +4557,7 @@
    "article-71851776",
    "article-71851696",
    "article-71851685",
-   "article-71851613",
-   "article-71851588",
-   "article-71851482",
-   "article-71851452"
+   "article-71851613"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7581,6 +7581,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/ajit-agarkars-big-2027-wish-for-india-5-0-border-gavaskar-trophy-whitewash-against-australia-101798632099919.html",
    "https://www.hindustantimes.com/cricket/vaibhav-sooryavanshi-breaks-into-icc-t20i-top-15-after-27-place-jump-temba-bavuma-rises-to-career-best-no-2-in-test-101798627534684.html",
    "https://www.hindustantimes.com/cricket/66-runs-in-a-single-over-himachal-pradesh-youngster-pulls-off-astonishing-feat-in-u14-tournament-101798631124068.html",
    "https://www.hindustantimes.com/cricket/ryan-rickelton-on-repaying-mi-cape-towns-faith-they-stuck-by-me-through-hard-seasons-101798625352395.html",
@@ -8519,6 +8520,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 94
+  "https://www.business-standard.com/rss/latest.rss": 95,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://www.france24.com/en/rss": 1
  }
 }
