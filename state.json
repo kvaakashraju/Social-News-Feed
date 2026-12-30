@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798625304",
+   "https://www.aljazeera.com/?t=1798629657",
    "https://www.aljazeera.com/?t=1798624062",
    "https://www.aljazeera.com/?t=1798623099",
    "https://www.aljazeera.com/?t=1798621268",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1798296579",
    "https://www.aljazeera.com/?t=1798295240",
    "https://www.aljazeera.com/?t=1798292276",
-   "https://www.aljazeera.com/?t=1798286763",
-   "https://www.aljazeera.com/?t=1798286366",
-   "https://www.aljazeera.com/?t=1798287094"
+   "https://www.aljazeera.com/?t=1798286763"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko#1",
+   "https://www.bbc.co.uk/news/articles/cxvggedm53j8o#1",
    "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo#0",
    "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#1",
    "https://www.bbc.co.uk/news/articles/cmgee132pp40o#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cm8686eyen6vo#1",
    "https://www.bbc.co.uk/news/articles/cqp8686d0k52o#0",
    "https://www.bbc.co.uk/news/articles/c933g3k08dd7o#0",
-   "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#1",
-   "https://www.bbc.co.uk/news/videos/c6x292zylee7o#2",
-   "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o#0"
+   "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf",
@@ -1520,6 +1520,13 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "a0d35b7a-0445-11f2-9c93-57dd2b77ce32",
+   "044b9902-0445-11f2-9007-2f1005953f01",
+   "8f205212-0444-11f2-ad64-afb2fc994c41",
+   "ffb90b82-0443-11f2-802d-31ca04372f69",
+   "3d6397b8-0444-11f2-9a2a-afb2fc994c41",
+   "a91fedae-0443-11f2-804d-d1518c780f00",
+   "6d8d1f8c-0443-11f2-a9ea-bf7cce13cf4f",
    "28cda016-043d-11f2-a7a9-0d5bdf54b42a",
    "38c6240c-0433-11f2-86bc-cda1e7e4cb80",
    "775da956-0433-11f2-a5dd-4d98748c40c9",
@@ -1812,16 +1819,12 @@
    "6dfed59a-fd41-11f1-ac83-55614f9d0eb9",
    "275fe796-fd41-11f1-8869-c5055deeb694",
    "d604c29a-fd40-11f1-9d4e-eb49298ff17d",
-   "40f560da-fd34-11f1-bb83-7d484aa4d3d0",
-   "c089a342-fd39-11f1-b9ac-63e676e33cec",
-   "759684c4-fd3c-11f1-8a5e-496d8df76349",
-   "662d16ce-fd3c-11f1-b45a-496d8df76349",
-   "43ac296e-fd23-11f1-9465-53246501de8c",
-   "433ed3e8-fd30-11f1-aa44-4d56b306c13f",
-   "9e230eb8-fd2c-11f1-af1d-b762b1cc3fab",
-   "baa9ce6e-fd22-11f1-9c04-4bebb79f19aa"
+   "40f560da-fd34-11f1-bb83-7d484aa4d3d0"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71872598",
+   "article-71872182",
+   "article-71432282",
    "article-71872573",
    "article-71872358",
    "article-71872538",
@@ -2118,10 +2121,7 @@
    "article-71835232",
    "article-71867811",
    "article-71867899",
-   "article-71867716",
-   "article-71867627",
-   "article-71867636",
-   "article-71867878"
+   "article-71867716"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/rubel-sheikh-encounter-calcutta-high-court-forms-3-member-medical-team-to-examine-autopsy-report-of-bengal-truck-driver-killed-in-encounter-12530717#publisher=newsstand",
@@ -2728,6 +2728,12 @@
    "https://www.hindustantimes.com/india-news/prompts-visible-dates-mismatch-hc-fines-lawyer-10-000-for-plea-generated-by-ai-101798334157252.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/watch-asked-about-akhilesh-priyankas-up-seat-talks-rahul-gandhi-walks-away-whistling/articleshow/137167592.cms",
+   "https://timesofindia.indiatimes.com/india/our-relationship-not-defined-by-single-tweet-youth-congress-clarifies-post-hits-back-at-himanta/articleshow/137167732.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/lalit-modi-finds-love-again-ipl-founder-goes-public-with-girlfriend-shares-maldives-holiday-pictures/articleshow/137168581.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/chhattisgarh-brothers-left-their-family-steel-business-to-build-a-rs-100-crore-empire-how-akash-and-ashish-agrawal-turned-a-spice-brand-into-a-shark-tank-success-with-aman-guptas-rs-1-crore-investment/articleshow/137168089.cms",
+   "https://timesofindia.indiatimes.com/world/europe/russia-launches-55-missiles-nearly-350-drones-at-ukraine-ahead-of-new-year-ceasefire/articleshow/137169116.cms",
+   "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-consumer-commission-orders-pnb-metlife-to-pay-widow-rs-8-77-lakh-with-9-interest-after-insurer-rejected-husbands-death-claim-over-alleged-fraud-and-impersonation-without-producing-credible-evidence-calls-allegations-unsubstantiated/articleshow/137168415.cms",
    "https://timesofindia.indiatimes.com/sports/more-sports/athletics/surgery-on-hold-gold-in-sight-how-suvarna-raj-battled-scoliosis-and-severe-pain-for-asian-para-games-glory/articleshow/137168002.cms",
    "https://timesofindia.indiatimes.com/world/us/a-montana-woman-inherited-563-acres-of-her-familys-ranch-from-her-mother-and-after-her-divorce-a-judge-told-her-to-pay-her-ex-husband-320000-over-ten-years-the-states-top-court-has-now-ordered-the-sums-to-be-redone/articleshow/137166253.cms",
    "https://timesofindia.indiatimes.com/life-style/parenting/moments/michelle-obama-says-there-were-10-years-when-i-couldnt-stand-my-husband-opens-up-about-how-raising-children-strained-her-marriage-to-barack-obama-and-why-she-would-still-choose-30-years-together/articleshow/137161766.cms",
@@ -3021,15 +3027,12 @@
    "https://timesofindia.indiatimes.com/defence/news/army-expands-mobile-mortar-plans-seeks-heavier-120mm-system/articleshow/137131367.cms",
    "https://timesofindia.indiatimes.com/city/srinagar/19-dead-as-avalanches-ravage-jk-7-year-old-girls-body-recovered-in-gurez-4-missing/articleshow/137135406.cms",
    "https://timesofindia.indiatimes.com/sports/chess/a-new-world-champion-pm-modi-congratulates-pranav-v-after-historic-world-rapid-championship-triumph/articleshow/137135822.cms",
-   "https://timesofindia.indiatimes.com/city/gurgaon/a-haryana-man-was-denied-a-plot-settlement-scheme-after-hsvp-wrongly-shifted-rs-1261-to-land-enhancement-charges-consumer-commission-awards-him-rs-25000/articleshow/137133939.cms",
-   "https://timesofindia.indiatimes.com/world/us/we-cant-support-us-allies-oppose-cuba-strikes-urge-restraint-and-diplomacy/articleshow/137135064.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/info-edge-confirms-jeevansathi-hit-by-cybersecurity-incident-in-bse-exchange-filing-company-says-incidents-involved-unauthorised-access-to-certain-systems-and-information-pertaining-to-/articleshow/137133753.cms",
-   "https://timesofindia.indiatimes.com/city/rajkot/bizarre-booze-bunker-gujarat-bootlegger-hides-2492-bottles-beneath-bathroom-video-viral/articleshow/137134747.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-utah-couple-sued-the-builder-of-their-443800-custom-home-over-1500-of-unfinished-work-then-said-the-real-losses-were-above-300000-the-states-top-court-ruled-the-bigger-claims-were-never-in-the-lawsuit/articleshow/137107419.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/government-updates-lok-sabha-on-sbi-data-breach-shares-all-that-bank-shares-with-impacted-customers/articleshow/137132683.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-woman-in-england-wanted-to-cut-hair-in-part-of-her-garage-from-10am-to-3pm-on-weekdays-an-inspector-found-it-would-not-disturb-the-neighbours-but-refused-it-for-being-outside-the-local-shopping-centre/articleshow/137133682.cms"
+   "https://timesofindia.indiatimes.com/city/gurgaon/a-haryana-man-was-denied-a-plot-settlement-scheme-after-hsvp-wrongly-shifted-rs-1261-to-land-enhancement-charges-consumer-commission-awards-him-rs-25000/articleshow/137133939.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/markets/stocks/news/why-is-the-stock-market-down-today-sensex-crashes-over-1350-points-from-days-high-nifty-plunges-nearly-2-what-went-wrong-on-dalal-street/articleshow/137164309.cms",
+   "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/negotiation-nears-finalisation-between-sp-congress-alliance-decision-lies-with-top-brass/articleshow/137164165.cms",
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-unleashes-new-trade-action-fresh-duty-structure-rolled-out-pace-of-unfair-import-probes-quickened/articleshow/137168482.cms",
    "https://economictimes.indiatimes.com/news/economy/indicators/indias-economy-stands-firm-amid-global-turmoil-but-ai-cyber-threats-and-geopolitical-shocks-worry-rbi/articleshow/137168567.cms",
    "https://economictimes.indiatimes.com/news/new-updates/maharashtra-footwear-sellers-daughter-wins-first-prize-at-national-painting-competition-while-preparing-for-class-10-board-exams-15-year-olds-artwork-inspired-by-swami-vivekananda-travels-to-kolkata/articleshow/137165759.cms",
    "https://economictimes.indiatimes.com/wealth/tax/have-undisclosed-foreign-assets-you-have-time-until-december-31-2026-to-declare-under-fast-ds-2026-scheme/articleshow/137167818.cms",
@@ -3326,10 +3329,7 @@
    "https://economictimes.indiatimes.com/wealth/tax/employer-gifts-1700-grams-of-gold-in-coins-weighing-5-grams-and-10-grams-on-diwali-income-tax-dept-sends-notice-employer-wins-case-in-itat-mumbai/articleshow/137098116.cms",
    "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-28-2026-in-delhi-hyderabad-chennai-bengaluru-at-ibja-tanishq-joyalukkas-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137097233.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/food/spices-co-pushps-ipo-deferred-investors-weigh-secondary-sale/articleshow/137090496.cms",
-   "https://economictimes.indiatimes.com/news/economy/policy/india-plans-to-make-fdi-paperwork-easier-for-foreign-investors-wants-to-use-existing-company-data-to-cut-repeated-submissions-and-compliance-burden/articleshow/137089430.cms",
-   "https://economictimes.indiatimes.com/wealth/legal/will/divorced-daughter-denied-fathers-family-pension-she-fought-back-for-her-rights-madhya-pradesh-hc-rules-in-her-favour-for-this-reason/articleshow/137097511.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/mumbai-swiggy-delivery-partner-earns-rs-40-per-order-while-pursuing-physics-honours-viral-video-reveals-why-he-is-saving-money-for-exams/articleshow/137097190.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/info-edge-shares-fall-3-as-trumps-offshoring-review-risks-indias-100-billion-gcc-industry-what-may-be-at-stake/articleshow/137097513.cms"
+   "https://economictimes.indiatimes.com/news/economy/policy/india-plans-to-make-fdi-paperwork-easier-for-foreign-investors-wants-to-use-existing-company-data-to-cut-repeated-submissions-and-compliance-burden/articleshow/137089430.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -3651,6 +3651,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568870.html",
    "https://www.cricinfo.com/ci/content/story/1568865.html",
    "https://www.cricinfo.com/ci/content/story/1568868.html",
    "https://www.cricinfo.com/ci/content/story/1568862.html",
@@ -3949,8 +3950,7 @@
    "https://www.cricinfo.com/ci/content/story/1566239.html",
    "https://www.cricinfo.com/ci/content/story/1566224.html",
    "https://www.cricinfo.com/ci/content/story/1566232.html",
-   "https://www.cricinfo.com/ci/content/story/1566163.html",
-   "https://www.cricinfo.com/ci/content/story/1566203.html"
+   "https://www.cricinfo.com/ci/content/story/1566163.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -4255,6 +4255,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71872637",
+   "article-71872482",
    "article-71872608",
    "article-71872530",
    "article-71872535",
@@ -4552,9 +4554,7 @@
    "article-71851452",
    "article-71851433",
    "article-71851420",
-   "article-71851385",
-   "article-71851403",
-   "article-71851371"
+   "article-71851385"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7804,6 +7804,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/johnny-lever-recalls-selling-pens-by-mimicking-amitabh-bachchan-dev-anand-and-shammi-kapoor-as-teenager-reveals-childhood-struggles-says-kabhi-socha-nahi-tha-ki-yeh-aage-jaake-mera-profession-banega/articleshow/137169504.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/debutant-meerra-chopraa-questions-suhana-khans-best-debutant-of-2026-praise-for-king-netizens-defend-the-young-star/articleshow/137168609.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kaveri-says-parents-shekhar-kapur-and-suchitra-krishnamoorthis-marriage-was-a-disaster-it-fcked-me-up-divorce-was-a-godsend-reveals-putting-mom-on-bumble-to-start-dating/articleshow/137167330.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amid-jalsa-ownership-controversy-find-out-who-owns-amitabh-bachchans-first-home-prateeksha-with-rerpoted-worth-of-rs-50-63-crore-where-abhishek-bachchan-and-aishwarya-got-married/articleshow/137168175.cms",
@@ -8102,8 +8103,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/naseeruddin-shah-reacts-to-dhurandhar-controversy-refuses-to-apologise-and-takes-a-dig-at-karan-johars-seniority-deserves-respect-post-propaganda-will-sooner-or-later-be-exposed/articleshow/137038005.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-2000-candice-bergen-and-her-late-husband-marshall-rose-moved-into-their-35-million-new-york-city-apartment-26-years-later-theyve-finally-found-buyer-for-their-grand-space/articleshow/137037663.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-august-2026-scott-eastwood-had-spoken-about-his-fears-surrounding-his-father-clint-eastwoods-passing-being-on-a-film-set-and-having-to-deal-with-that/articleshow/137037335.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/music/news/new-travis-kelce-taylor-swift-pregnancy-rumors-come-to-light-after-nfl-broadcast-slips-in-baby-reference-during-musical-bit/articleshow/137036820.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/clint-was-a-genius-but-also-was-a-serial-offender-who-everyone-loved-kangana-ranaut-pays-tribute-to-late-hollywood-legend-hails-his-journey-from-rejection-to-success/articleshow/137037060.cms"
+   "https://timesofindia.indiatimes.com/entertainment/english/music/news/new-travis-kelce-taylor-swift-pregnancy-rumors-come-to-light-after-nfl-broadcast-slips-in-baby-reference-during-musical-bit/articleshow/137036820.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71868542",
@@ -8512,6 +8512,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 89
+  "https://www.business-standard.com/rss/latest.rss": 90
  }
 }
