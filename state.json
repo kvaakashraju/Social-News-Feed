@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798669243",
+   "https://www.aljazeera.com/?t=1798654043",
    "https://www.aljazeera.com/?t=1798665344",
    "https://www.aljazeera.com/?t=1798659947",
    "https://www.aljazeera.com/?t=1798662395",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798295950",
    "https://www.aljazeera.com/?t=1798354661",
    "https://www.aljazeera.com/?t=1798302633",
-   "https://www.aljazeera.com/?t=1798351314",
-   "https://www.aljazeera.com/?t=1798347901",
-   "https://www.aljazeera.com/?t=1798344559"
+   "https://www.aljazeera.com/?t=1798351314"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cw98859qnl0do#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins/live-80321708?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/indian-workers-fill-germany-s-labor-gaps-but-face-hurdles-and-risks/a-80072882?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169090",
@@ -1349,6 +1349,7 @@
    "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
+   "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
    "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
    "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
    "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
@@ -1830,6 +1831,7 @@
    "7881c94c-fd59-11f1-aa01-47dee3002de3"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71873884",
    "article-71873604",
    "article-71873475",
    "article-71872696",
@@ -2128,8 +2130,7 @@
    "article-71869939",
    "article-71847849",
    "article-71869818",
-   "article-71869981",
-   "article-71869399"
+   "article-71869981"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-begins-12532622#publisher=newsstand",
@@ -8536,7 +8537,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 135,
-  "https://www.hollywoodreporterindia.com/feed/": 19
+  "https://www.business-standard.com/rss/latest.rss": 136,
+  "https://www.hollywoodreporterindia.com/feed/": 20
  }
 }
