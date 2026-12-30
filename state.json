@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cw144zz42exeo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-\u2015-despite-gender-bias/a-80062393?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/kanal-centre-pompidou-brussels-most-anticipated-new-art-museum-opens-its-doors/a-80001444?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169089",
@@ -1046,6 +1046,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
    "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
    "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
    "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
@@ -1344,8 +1345,7 @@
    "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
    "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
    "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-   "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
-   "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire"
+   "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
@@ -1526,6 +1526,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "990c015c-046e-11f2-ba50-0d5aff7c8a58",
+   "3cd7f454-0469-11f2-a6eb-f123b207814c",
    "f347d4b2-046d-11f2-8f04-43f941f8fb25",
    "3e1cabb8-046c-11f2-877b-0da944182403",
    "3733aae6-0461-11f2-870b-9baad542c92e",
@@ -1823,11 +1825,13 @@
    "42eb4982-fd83-11f1-a6ee-d72002e4b9e5",
    "bbe76966-fd82-11f1-9095-c968bf34f682",
    "654ae61e-fd82-11f1-a02f-1184db05012b",
-   "265ff376-fd5b-11f1-8691-65239dc666cf",
-   "c86368e8-fd64-11f1-9625-2de2289bccbf",
-   "d09690ee-fd64-11f1-9aff-eb39fa3b1884"
+   "265ff376-fd5b-11f1-8691-65239dc666cf"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71873913",
+   "article-71873529",
+   "article-71873897",
+   "article-71873689",
    "article-71873591",
    "article-71873882",
    "article-71873846",
@@ -2123,11 +2127,7 @@
    "article-71869377",
    "article-71869597",
    "article-71869469",
-   "article-71869344",
-   "article-71865626",
-   "article-71869245",
-   "article-71869235",
-   "article-71869594"
+   "article-71869344"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/on-camera-firing-outside-chandigarh-club-ahead-of-punjabi-singers-concert-12532050#publisher=newsstand",
@@ -2734,6 +2734,9 @@
    "https://www.hindustantimes.com/india-news/mumbai-based-saraswat-bank-temporarily-suspends-banking-services-after-cyber-incident-101798361927568.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/at-a-new-hampshire-auction-a-1958-rolex-chronograph-that-had-been-sitting-on-its-original-owners-garage-workbench-among-tools-and-car-parts-emerged-as-a-barn-find-the-overlooked-watch-sold-for-29000-after-its-discovery-in-an-estate/articleshow/137134963.cms",
+   "https://timesofindia.indiatimes.com/world/us/michigan-widow-discovers-husband-left-her-with-no-savings-after-his-death-now-she-takes-his-ashes-to-drag-brunches-gay-bars-and-places-he-hated/articleshow/137158713.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/15-hong-kong-government-employees-pooled-money-to-win-a-hk33-million-lottery-jackpot-but-one-colleague-refused-to-share-the-prize-police-arrested-him-on-suspicion-of-theft/articleshow/137158372.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/most-wickets-in-2026-arshdeep-singh-axar-patel-in-top-10-as-sandeep-lamichhane-finishes-as-the-leading-wicket-taker/articleshow/137176292.cms",
    "https://timesofindia.indiatimes.com/india/hormuz-drone-attack-indian-sailor-in-icu-in-oman-family-appeals-to-pm-modi/articleshow/137176412.cms",
    "https://timesofindia.indiatimes.com/business/india-business/india-launches-first-overseas-lithium-exploration-project-in-argentina/articleshow/137176016.cms",
@@ -3030,10 +3033,7 @@
    "https://timesofindia.indiatimes.com/sports/nfl/news/the-employee-benefits-must-be-incredible-travis-kelcenick-bosa-drama-takes-a-dark-turn-amid-controversial-remarks/articleshow/137135132.cms",
    "https://timesofindia.indiatimes.com/world/us/hawaiis-kilauea-volcano-erupts-again-sends-lava-shooting-650-feet-into-the-air-watch-video/articleshow/137140408.cms",
    "https://timesofindia.indiatimes.com/home/environment/global-warming/the-year-earths-warning-signs-flashed-red-a-planet-under-pressure-in-2026/articleshow/137139150.cms",
-   "https://timesofindia.indiatimes.com/world/us/bets-n-bombs-war-wagers-fuel-suspicion-about-cuba-strikes/articleshow/137143288.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/steve-smith-equals-ricky-pontings-mcg-record-with-gritty-half-century-against-new-zealand/articleshow/137140279.cms",
-   "https://timesofindia.indiatimes.com/india/congress-owes-its-presence-in-bihar-to-my-father-tej-pratap-hits-back-over-lalu-house-arrest-remark/articleshow/137141532.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/reel-sam-altman-invites-openai-employees-to-a-screening-of-artificial-andrew-garfield-who-plays-the-openai-ceo-in-the-film-says-we-have-some-questions-to-/articleshow/137142269.cms"
+   "https://timesofindia.indiatimes.com/world/us/bets-n-bombs-war-wagers-fuel-suspicion-about-cuba-strikes/articleshow/137143288.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/sheikh-hasina-assassination-attempt-awami-league-alleges-plot-to-kill-ex-bangladesh-pm-at-india-bangladesh-border-claims-bgb-shielded-armed-men/articleshow/137176763.cms",
@@ -7819,6 +7819,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/not-saying-but-saying-karan-johar-drops-a-big-hint-about-the-three-surprise-guests-including-shah-rukh-khan-on-koffee-with-karan-9-finale/articleshow/137176792.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/vishal-and-tamannaah-bhatias-purushan-confirms-pongal-2027-release-with-a-playful-new-poster-the-entertainment-goes-global/articleshow/137175921.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/they-want-your-money-sonakshi-sinha-and-zaheer-iqbal-face-backlash-for-attending-pakistani-singer-rahat-fateh-ali-khans-dubai-qawwali-night/articleshow/137175481.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/how-painful-is-the-situation-reality-actor-kiran-abbavaram-questions-lack-of-screens-for-his-film-in-kukatpally-while-tamil-movie-irandu-vaanam-better-theatre-space/articleshow/137174397.cms",
@@ -8117,10 +8118,10 @@
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-box-office-collection-day-2-nandamuri-balakrishnas-film-sees-57-6-drop-earns-rs-5-30-cr-india-net-reaches-rs-17-80-cr/articleshow/137051289.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/jim-carrey-sells-oceanfront-maui-home-for-30-million-as-buyer-who-waited-almost-10-years-finally-gets-the-property/articleshow/137040336.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-box-office-collections-day-2-shah-rukh-khan-and-suhana-khan-thriller-sees-8-1-dip-worldwide-gross-reaches-rs-188-30-cr/articleshow/137051161.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-box-office-collection-day-9-vs-dune-part-three-day-7-marvel-film-records-51-7-growth-earns-rs-17-75-cr-denis-villeneuves-epic-collects-rs-1-85-cr/articleshow/137051197.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-box-office-collections-day-1-mamitha-baiju-and-vishnu-vishal-film-opens-to-rs-3-20-cr-india-gross-ram-kumar-directorial-peaks-at-70-69-in-night-shows/articleshow/137051175.cms"
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-box-office-collection-day-9-vs-dune-part-three-day-7-marvel-film-records-51-7-growth-earns-rs-17-75-cr-denis-villeneuves-epic-collects-rs-1-85-cr/articleshow/137051197.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71867624",
    "article-71868542",
    "article-71871802",
    "article-71871980",
@@ -8531,7 +8532,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 109,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.business-standard.com/rss/latest.rss": 110,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
  }
 }
