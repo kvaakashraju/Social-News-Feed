@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798616112",
+   "https://www.aljazeera.com/?t=1797514646",
    "https://www.aljazeera.com/?t=1798564719",
    "https://www.aljazeera.com/?t=1798613820",
    "https://www.aljazeera.com/?t=1798615135",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798270514",
    "https://www.aljazeera.com/?t=1798268132",
    "https://www.aljazeera.com/?t=1798269566",
-   "https://www.aljazeera.com/?t=1798103248",
-   "https://www.aljazeera.com/?t=1798263149",
-   "https://www.aljazeera.com/?t=1798188436"
+   "https://www.aljazeera.com/?t=1798103248"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo#2",
@@ -1820,6 +1820,7 @@
    "702f997e-fd1b-11f1-955c-83121e0a1b08"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71871615",
    "article-71871831",
    "article-71871804",
    "article-71871727",
@@ -2118,8 +2119,7 @@
    "article-71867365",
    "article-71863622",
    "article-71862390",
-   "article-71865910",
-   "article-71866264"
+   "article-71865910"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/cubas-reliance-on-chinese-clean-technology-under-threat-after-us-strikes-12529469#publisher=newsstand",
@@ -2424,6 +2424,8 @@
    "https://www.ndtv.com/india-news/shoes-thrown-shows-halted-as-hindu-group-protests-king-screening-in-assam-12518771#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/man-nephew-found-dead-in-flat-at-ghaziabads-raj-nagar-extension-after-holiday-in-mussoorie-101798615723774.html",
+   "https://www.hindustantimes.com/india-news/supreme-court-cautions-lawyers-against-casual-conduct-improper-filings-101798616041253.html",
    "https://www.hindustantimes.com/india-news/trainee-pilot-dies-friend-survives-after-suv-plunges-into-ditch-in-aligarh-family-suspects-foul-play-101798610329477.html",
    "https://www.hindustantimes.com/india-news/newborn-dies-after-ambulance-driver-cuts-off-oxygen-supply-amid-dispute-in-ups-bareilly-101798614939497.html",
    "https://www.hindustantimes.com/india-news/hspcb-intensifies-drive-against-banned-plastic-seizes-375-kg-in-latest-raid-101798615140741.html",
@@ -2721,11 +2723,12 @@
    "https://www.hindustantimes.com/india-news/union-minister-harsh-malhotra-urges-people-to-buy-swadeshi-goods-shun-smuggled-products-101798282439896.html",
    "https://www.hindustantimes.com/india-news/gauhati-hc-sets-aside-tribunal-order-declaring-82-year-old-assam-man-a-foreigner-101798282196396.html",
    "https://www.hindustantimes.com/india-news/himachal-cm-launches-online-portals-to-strengthen-digital-governance-improve-efficiency-101798282062203.html",
-   "https://www.hindustantimes.com/india-news/they-chose-coal-mafia-over-workers-lives-rahul-gandhi-as-7-workers-killed-in-meghalaya-rat-hole-mine-101798280568842.html",
-   "https://www.hindustantimes.com/india-news/woman-killed-14-injured-after-bus-rams-into-sleeper-coach-on-mumbai-pune-expressway-101798279615110.html",
-   "https://www.hindustantimes.com/india-news/ghaziabad-man-22-dies-after-allegedly-consuming-counterfeit-supplements-to-build-muscles-shopkeeper-booked-101798278371414.html"
+   "https://www.hindustantimes.com/india-news/they-chose-coal-mafia-over-workers-lives-rahul-gandhi-as-7-workers-killed-in-meghalaya-rat-hole-mine-101798280568842.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/no-ending-without-climax-akhilesh-keeps-suspense-alive-as-priyanka-back-at-negotiating-table-for-congress-sp-seat-sharing-talks/articleshow/137162323.cms",
+   "https://timesofindia.indiatimes.com/india/remove-flaws-untouchability-kharge-defends-remarks-on-hinduism-after-uproar-in-rajya-sabha/articleshow/137162095.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/as-cyberattacks-go-up-rbi-issues-urgent-call-to-banks-on-ai-threats-announces-new-rules-to-protect-customers/articleshow/137162463.cms",
    "https://timesofindia.indiatimes.com/city/srinagar/23-dead-flights-cancelled-lakes-freezing-winter-puts-kashmir-on-ice/articleshow/137161892.cms",
    "https://timesofindia.indiatimes.com/city/agra/trainee-pilot-from-raj-dies-after-car-overturns-into-drain-in-aligarh/articleshow/137117604.cms",
    "https://timesofindia.indiatimes.com/india/delhi-police-uncovers-rs-8000-crore-crypto-trail-arrests-23-in-pan-india-cyber-fraud-crackdown/articleshow/137161533.cms",
@@ -3022,10 +3025,7 @@
    "https://timesofindia.indiatimes.com/india/indian-seafarer-killed-after-drone-attack-on-vessel-near-uae/articleshow/137127831.cms",
    "https://timesofindia.indiatimes.com/world/uk/the-owner-of-a-17th-century-somerset-farmhouse-replaced-a-failed-roof-window-but-the-council-objected-because-the-new-one-sat-slightly-above-the-slates-an-inspector-has-now-ruled-that-the-window-can-stay-where-it-is/articleshow/137102636.cms",
    "https://timesofindia.indiatimes.com/world/canada/indian-origin-entrepreneur-vijay-thomas-started-a-company-from-his-one-bedroom-toronto-apartment-in-2003-tangentia-now-serves-1000-customers-in-36-countries-including-13-fortune-500-companies/articleshow/137095971.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-18-year-old-horse-named-charlotte-bonded-with-a-surrendered-mare-named-maddie-after-being-rescued-from-severe-neglect-when-separation-distressed-them-both-a-california-sanctuary-adopted-the-pair/articleshow/137036626.cms",
-   "https://timesofindia.indiatimes.com/india/answer-about-your-own-leadership-first-tej-pratap-hits-back-after-congress-claims-lalu-yadav-under-house-arrest/articleshow/137126558.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/from-magnus-carlsens-buddy-to-indias-new-world-champion-how-pranav-v-ended-his-coachs-regret/articleshow/137126925.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/bandhan-bank-reports-cybersecurity-incident-says-operations-and-banking-services-remain-unaffected/articleshow/137127319.cms"
+   "https://timesofindia.indiatimes.com/world/us/an-18-year-old-horse-named-charlotte-bonded-with-a-surrendered-mare-named-maddie-after-being-rescued-from-severe-neglect-when-separation-distressed-them-both-a-california-sanctuary-adopted-the-pair/articleshow/137036626.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/lok-sabha-winter-session-ends-with-141-productivity-seven-bills-cleared/articleshow/137162276.cms",
@@ -3649,6 +3649,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1568855.html",
    "https://www.cricinfo.com/ci/content/story/1568850.html",
    "https://www.cricinfo.com/ci/content/story/1568845.html",
    "https://www.cricinfo.com/ci/content/story/1568838.html",
@@ -3947,8 +3948,7 @@
    "https://www.cricinfo.com/ci/content/story/1566203.html",
    "https://www.cricinfo.com/ci/content/story/1566197.html",
    "https://www.cricinfo.com/ci/content/story/1566189.html",
-   "https://www.cricinfo.com/ci/content/story/1566166.html",
-   "https://www.cricinfo.com/ci/content/story/1566182.html"
+   "https://www.cricinfo.com/ci/content/story/1566166.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -4253,6 +4253,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71871855",
    "article-71871845",
    "article-71871660",
    "article-71871742",
@@ -4551,8 +4552,7 @@
    "article-71850059",
    "article-71850048",
    "article-71849850",
-   "article-71849722",
-   "article-71849779"
+   "article-71849722"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7319,6 +7319,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/inter-state-narcotics-syndicate-busted-five-held/articleshow/136901351.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-govt-to-focus-on-waste-management-air-pollution-and-youth-in-2027-rekha-gupta-101798616576827.html",
    "https://www.hindustantimes.com/cities/delhi-news/board-considers-raising-yamuna-ecological-flow-to-23-cumecs-from-hathnikund-barrage-101798601604892.html",
    "https://www.hindustantimes.com/cities/delhi-news/2-killed-2-injured-as-bike-carrying-4-crashes-into-tree-in-delhis-dwarka-101798597811265.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-govt-orders-to-set-up-grievance-cells-over-auto-fare-complaints-101798571328425.html",
@@ -8488,7 +8489,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 73,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 21
+  "https://www.business-standard.com/rss/latest.rss": 74,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
