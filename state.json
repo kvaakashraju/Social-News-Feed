@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798648950",
    "https://www.aljazeera.com/?t=1798569851",
    "https://www.aljazeera.com/?t=1798646547",
    "https://www.aljazeera.com/?t=1798639416",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798320707",
    "https://www.aljazeera.com/?t=1798320456",
    "https://www.aljazeera.com/?t=1798323695",
-   "https://www.aljazeera.com/?t=1798319013",
-   "https://www.aljazeera.com/?t=1798312788"
+   "https://www.aljazeera.com/?t=1798319013"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no#0",
@@ -1047,6 +1047,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
    "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
    "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home",
    "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
@@ -1345,8 +1346,7 @@
    "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
    "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
    "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-   "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-   "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb"
+   "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
@@ -1528,6 +1528,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "a21bff84-0475-11f2-a58b-85e28f2c7210",
    "fd52868e-0475-11f2-b901-599d5f1322b6",
    "c185c54e-0461-11f2-ac3b-6159183ed62d",
    "990c015c-046e-11f2-ba50-0d5aff7c8a58",
@@ -1826,10 +1827,10 @@
    "000000a2-fd8f-11f1-92a9-958f49ad1a7d",
    "441179ea-fd7d-11f1-9159-8fac62ad0517",
    "7881c94c-fd59-11f1-aa01-47dee3002de3",
-   "42eb4982-fd83-11f1-a6ee-d72002e4b9e5",
-   "bbe76966-fd82-11f1-9095-c968bf34f682"
+   "42eb4982-fd83-11f1-a6ee-d72002e4b9e5"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71872370",
    "article-71874031",
    "article-71874022",
    "article-71873487",
@@ -2128,8 +2129,7 @@
    "article-71869674",
    "article-71869025",
    "article-71869601",
-   "article-71868940",
-   "article-71869653"
+   "article-71868940"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/2-killed-as-cng-tank-explodes-while-refuelling-car-in-gujarats-chhota-udepur-12532206#publisher=newsstand",
@@ -2736,6 +2736,11 @@
    "https://www.hindustantimes.com/india-news/palaniswami-hits-out-at-defectors-says-loyalty-matters-more-than-positions-101798366378598.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-finds-out-spacex-was-using-claude-to-train-grok-a-complaint-to-spacex-leaders-access-cut-at-tesla-too-and-grok-projects-shut-down/articleshow/137178840.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-california-woman-asked-to-work-from-home-while-undergoing-cancer-treatment-and-later-lost-her-job-at-a-clothing-brand-co-founded-by-khlo-kardashian-a-jury-has-now-awarded-her-9-million-in-damages/articleshow/137131836.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-north-carolina-homeowner-came-back-from-holiday-to-find-a-stump-where-a-pine-had-stood-for-over-30-years-the-city-says-he-agreed-to-its-removal-and-was-paid-70000-but-he-says-the-fight-cost-him-far-more/articleshow/137176217.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-us-marine-woke-up-to-a-mothers-cries-for-help-and-found-her-infant-unresponsive-eduardo-garcia-lopez-performed-cpr-until-the-baby-began-breathing-again-and-has-now-received-the-red-crosss-certificate-of-merit/articleshow/137167643.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/cristiano-ronaldo-was-ordered-to-demolish-part-of-his-luxury-portugal-mansion-over-planning-violations-he-offered-building-materials-and-household-belongings-from-the-property-to-needy-families/articleshow/137157846.cms",
    "https://timesofindia.indiatimes.com/sports/off-the-field/he-couldnt-even-look-after-his-own-wife-and-child-hasin-jahan-takes-swipe-at-mohammed-shami-over-political-move/articleshow/137176035.cms",
    "https://timesofindia.indiatimes.com/business/international-business/milk-them-like-cows-gucci-parent-kering-faces-heat-after-remarks-on-customers-go-viral/articleshow/137177221.cms",
    "https://timesofindia.indiatimes.com/city/ahmedabad/days-before-his-wedding-gujarat-groom-to-be-stabs-parents-and-brother-before-dying-by-suicide-over-dispute-mother-critical/articleshow/137177376.cms",
@@ -3030,12 +3035,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/a-delhi-couple-will-receive-rs-3-85-lakh-after-a-consumer-commission-pulled-up-an-insurer-for-rejecting-their-claim-over-a-1-25-carat-solitaire-diamond-worth-rs-3-70-lakh-that-slipped-off-the-womans-ring-at-a-noida-exhibition-and-went-missing/articleshow/137144582.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/netflix-walked-away-from-warner-bros-discovery-in-february-days-after-co-ceo-ted-sarandos-sent-a-company-wide-email-saying-why-they-want-to-buy-warner-bros-now-american-biggest-investor-michael-burrys-big-worry-about-the-company-is-that-it-may-be-dumb-enough-to-/articleshow/137137501.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/dont-fear-the-ai-takeover-as-yet-as-robots-are-just-creative-monkeys-for-now-says-one-of-americas-most-popular-michio-kaku-and-why-he-is-not-worried/articleshow/137142605.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/sugar-stockholding-limit-extended-by-three-months-new-rules-take-effect-from-january-1/articleshow/137144235.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/passenger-alleges-chicken-served-on-vaishno-devi-bound-shri-shakti-express-irctc-orders-probe/articleshow/137143596.cms",
-   "https://timesofindia.indiatimes.com/india/i-have-already-fathered-five-children-mallikarjun-kharge-takes-dig-at-rss-chiefs-remark-on-hindu-population/articleshow/137142705.cms",
-   "https://timesofindia.indiatimes.com/india/vijays-blockbuster-debut-bhajan-clubbing-cockroaches-more-10-things-that-got-india-talking-in-2026/articleshow/137110733.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/overwhelming-for-us-steve-waugh-spells-out-why-australia-struggle-to-win-in-india/articleshow/137143212.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-challenged-a-110000-bank-deposit-he-said-his-brothers-arranged-while-their-mother-was-ill-he-sued-four-brothers-and-a-sister-in-law-but-judges-have-now-upheld-the-dismissal-of-his-civil-lawsuit/articleshow/137140644.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/sugar-stockholding-limit-extended-by-three-months-new-rules-take-effect-from-january-1/articleshow/137144235.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/us/google-gemini-ai-hack-could-china-or-russia-get-googles-latest-ai-technology-were-gemini-4-models-and-users-personal-data-compromised/articleshow/137176174.cms",
@@ -4263,6 +4263,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71874037",
    "article-71873858",
    "article-71873691",
    "article-71873732",
@@ -4561,8 +4562,7 @@
    "article-71852682",
    "article-71852591",
    "article-71852632",
-   "article-71851790",
-   "article-71852283"
+   "article-71851790"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7027,6 +7027,10 @@
    "https://www.dawn.com/news/2053254"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/1089-delhi-govt-schools-to-get-dedicated-caretakers-for-campus-safety-hygiene/articleshow/137178251.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/23-held-in-rs-50cr-cyber-fraud-cases-rs-8000cr-crypto-trail-uncovered/articleshow/137178246.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-records-warmest-dec-minimum-temp-in-at-least-16-years/articleshow/137178186.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-sees-coldest-morning-of-season-cold-wave-in-some-parts/articleshow/137178195.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-records-lowest-dec-aqi-since-2015/articleshow/137178164.cms",
    "https://timesofindia.indiatimes.com/city/delhi/hc-declines-urgent-hearing-of-sukeshs-plea-to-stop-documentary/articleshow/137175268.cms",
    "https://timesofindia.indiatimes.com/city/delhi/he-had-no-disputes-with-anyone-family-of-jnu-student-found-dead-with-head-injuries-awaits-post-mortem-report-brother-says-they-have-received-different-accounts-of-what-happened-inside-the-hostel/articleshow/137173989.cms",
@@ -7322,11 +7326,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/hc-posts-cbis-revision-against-excise-case-for-day-to-day-hearing-jan-4-onwards/articleshow/136927531.cms",
    "https://timesofindia.indiatimes.com/city/delhi/cctv-captures-the-moment-out-of-control-dtc-bus-crashes-into-vehicles-stopped-at-red-light-crossing-in-sangam-vihar-leaving-8-dead-and-35-injured/articleshow/136924325.cms",
    "https://timesofindia.indiatimes.com/city/delhi/rammed-into-everything-that-came-in-its-way-father-searches-for-missing-son-with-photograph-as-crushed-vehicles-and-bloodied-road-paint-grim-picture-at-sangam-vihar-dtc-bus-crash-site/articleshow/136922239.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/no-room-to-breathe-life-in-shadow-of-towering-garbage-dumps/articleshow/136921389.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/kofta-tempered-with-anger-management-secret-behind-old-delhis-breakfast-legend/articleshow/136919589.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/a-rs-1499-pair-of-shoes-a-rs-6-bag-and-a-three-year-fight-delhi-shopper-gets-rs-10000-as-consumer-commission-directs-bata-to-ensure-all-its-stores-and-dealers-follow-the-national-commissions-carry-bag-rules/articleshow/136919670.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/sangam-vihar-tragedy-5-videos-show-dtc-bus-carnage-6-dead-30-injured-pm-expresses-grief-delhi-govt-orders-probe-as-brake-failure-suspected/articleshow/136918944.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/dtc-electric-bus-ploughs-into-several-people-in-delhis-sangam-vihar-crashes-into-wall-5-rushed-to-aiims/articleshow/136916200.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/no-room-to-breathe-life-in-shadow-of-towering-garbage-dumps/articleshow/136921389.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
    "https://www.hindustantimes.com/cities/delhi-news/16-children-rescued-from-alleged-child-labour-in-southeast-delhi-101798646882471.html",
@@ -7822,6 +7822,9 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bollywood-movies-to-look-forward-to-in-2027-from-love-war-and-salman-khans-monster-to-tumbbad-2/articleshow/137178728.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/im-proud-of-my-decision-karan-johar-reveals-why-he-refused-to-cut-kangana-ranauts-nepotism-remark-from-koffee-with-karan-says-he-would-still-not-edit-it/articleshow/137177924.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwoods-ex-wife-dina-ruiz-remembers-their-marriage-calls-it-incredibly-magical-in-a-moving-tribute-to-the-late-hollywood-legend/articleshow/137177235.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/not-saying-but-saying-karan-johar-drops-a-big-hint-about-the-three-surprise-guests-including-shah-rukh-khan-on-koffee-with-karan-9-finale/articleshow/137176792.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/vishal-and-tamannaah-bhatias-purushan-confirms-pongal-2027-release-with-a-playful-new-poster-the-entertainment-goes-global/articleshow/137175921.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/they-want-your-money-sonakshi-sinha-and-zaheer-iqbal-face-backlash-for-attending-pakistani-singer-rahat-fateh-ali-khans-dubai-qawwali-night/articleshow/137175481.cms",
@@ -8118,10 +8121,7 @@
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/i-practiced-all-my-romantic-scenes-with-my-sister-in-law-kamal-haasan-recalls-childhood-acting-memories/articleshow/137051479.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/ted-grossman-passes-away-at-95-jaws-actor-and-roy-scheiders-stunt-double-also-appeared-in-star-wars-indiana-jones-and-more/articleshow/137051355.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/francesca-eastwood-calls-clint-eastwood-the-best-dad-in-the-world-in-christmas-tribute-as-scott-shares-heartfelt-message/articleshow/137051253.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-box-office-collection-day-2-nandamuri-balakrishnas-film-sees-57-6-drop-earns-rs-5-30-cr-india-net-reaches-rs-17-80-cr/articleshow/137051289.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/jim-carrey-sells-oceanfront-maui-home-for-30-million-as-buyer-who-waited-almost-10-years-finally-gets-the-property/articleshow/137040336.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-box-office-collections-day-2-shah-rukh-khan-and-suhana-khan-thriller-sees-8-1-dip-worldwide-gross-reaches-rs-188-30-cr/articleshow/137051161.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-box-office-collection-day-9-vs-dune-part-three-day-7-marvel-film-records-51-7-growth-earns-rs-17-75-cr-denis-villeneuves-epic-collects-rs-1-85-cr/articleshow/137051197.cms"
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-box-office-collection-day-2-nandamuri-balakrishnas-film-sees-57-6-drop-earns-rs-5-30-cr-india-net-reaches-rs-17-80-cr/articleshow/137051289.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71867624",
@@ -8535,6 +8535,9 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 113
+  "https://www.business-standard.com/rss/latest.rss": 114,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://www.dawn.com/feeds/home": 1,
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
