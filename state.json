@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798636606",
    "https://www.aljazeera.com/?t=1798644563",
    "https://www.aljazeera.com/?t=1798638529",
    "https://www.aljazeera.com/?t=1798640477",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798320923",
    "https://www.aljazeera.com/?t=1798316307",
    "https://www.aljazeera.com/?t=1798319428",
-   "https://www.aljazeera.com/?t=1798315070",
-   "https://www.aljazeera.com/?t=1798316324"
+   "https://www.aljazeera.com/?t=1798315070"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6877pgrel7jo#0",
@@ -605,6 +605,9 @@
    "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-\u2015-despite-gender-bias/a-80062393?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-a-new-generation-of-bird-watchers-is-helping-science/a-79808781?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
@@ -901,10 +904,7 @@
    "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ai-goes-from-math-dunce-to-genius/a-80067691?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/russia-sports-ban-ukraine-s-heraskevych-hails-eu-pushback/a-80074375?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169089",
@@ -1046,6 +1046,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
    "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
    "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
    "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups",
@@ -1343,9 +1345,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
    "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
    "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
-   "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
-   "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
-   "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+   "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
@@ -1526,6 +1526,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "8d1a89d8-0467-11f2-ada1-491041754a6d",
    "f592a3d0-0465-11f2-80e6-e5d936c27fe6",
    "2058caaa-045b-11f2-b8f6-0946c4db8477",
    "037fedca-0459-11f2-8e6e-33a5936a2084",
@@ -1824,10 +1825,15 @@
    "d09690ee-fd64-11f1-9aff-eb39fa3b1884",
    "3b8022ce-fd62-11f1-8225-db3dff79edc7",
    "6dbc09e4-fd5b-11f1-bfda-ddaf4048f7c8",
-   "6f6f4066-fd48-11f1-83cf-cd9104a51362",
-   "c188f5b6-fd4f-11f1-a1bf-67316cf2e3e5"
+   "6f6f4066-fd48-11f1-83cf-cd9104a51362"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71873381",
+   "article-71873282",
+   "article-71873699",
+   "article-71873612",
+   "article-71824495",
+   "article-71873085",
    "article-71873512",
    "article-71872977",
    "article-71872843",
@@ -2121,13 +2127,7 @@
    "article-71869297",
    "article-71869024",
    "article-71869294",
-   "article-71869283",
-   "article-71869161",
-   "article-71869110",
-   "article-71868978",
-   "article-71869305",
-   "article-71869069",
-   "article-71868601"
+   "article-71869283"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/800-kg-beef-found-in-truck-on-gujarat-highway-driver-arrests-5-on-the-run-12531613#publisher=newsstand",
@@ -2432,6 +2432,9 @@
    "https://www.ndtv.com/kerala-news/2-arrested-for-sexually-harassing-uk-tourist-in-keralam-12519931#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/calcutta-high-court-orders-review-of-autopsy-report-of-bengal-nadia-truck-driver-killed-in-police-firing-101798646192989.html",
+   "https://www.hindustantimes.com/india-news/tribal-students-walk-out-of-jharkhand-hostel-allege-harassment-by-warden-teachers-101798646105990.html",
+   "https://www.hindustantimes.com/india-news/students-asking-questions-met-with-batons-rahul-gandhi-slams-up-govt-over-protests-ai-generated-teaching-aspirants-101798638160412.html",
    "https://www.hindustantimes.com/india-news/sc-extends-enhanced-accident-compensation-to-older-cases-with-pending-appeals-101798645026027.html",
    "https://www.hindustantimes.com/india-news/srinagar-authorities-warn-against-venturing-over-frozen-water-bodies-caution-of-fragile-ice-cover-101798640290565.html",
    "https://www.hindustantimes.com/india-news/toddler-dies-after-slipping-through-gap-in-third-floor-railing-in-faridabad-101798642784164.html",
@@ -2728,12 +2731,12 @@
    "https://www.hindustantimes.com/india-news/had-virat-kohli-informed-us-adequate-security-would-have-been-provided-karnataka-cm-dk-shivakumar-on-privacy-appeal-101798361385765.html",
    "https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html",
    "https://www.hindustantimes.com/india-news/mumbai-based-saraswat-bank-temporarily-suspends-banking-services-after-cyber-incident-101798361927568.html",
-   "https://www.hindustantimes.com/india-news/cricketer-mohammed-shami-joins-rld-in-presence-of-party-chief-jayant-chaudhary-in-up-amroha-101798361467839.html",
-   "https://www.hindustantimes.com/india-news/theyll-be-confined-to-saifai-uttar-pradesh-deputy-cm-keshav-prasad-maurya-jibes-samajwadi-party-ahead-of-state-elections-101798360700629.html",
-   "https://www.hindustantimes.com/india-news/karnataka-minister-warns-of-legal-action-for-singing-vande-mataram-beyond-2-stanzas-amid-row-101798355539171.html",
-   "https://www.hindustantimes.com/india-news/online-abuse-paper-industry-groups-and-activists-flag-concerns-meity-ashwini-vaishnaw-101798359653484.html"
+   "https://www.hindustantimes.com/india-news/cricketer-mohammed-shami-joins-rld-in-presence-of-party-chief-jayant-chaudhary-in-up-amroha-101798361467839.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/chandigarh/8-rounds-fired-outside-chandigarh-nightclub-ahead-of-singer-prem-dhillons-performance-assailants-escape-despite-police-naka-100-metres-away-lawrence-bishnoi-gang-associate-ritik-boxer-claims-responsibility-police-probe-possible-gangster-links/articleshow/137175670.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelces-backed-six-flags-announces-plans-to-demolish-infamous-ride-x2-after-permanent-shutdown-amid-safety-concerns/articleshow/137173038.cms",
+   "https://timesofindia.indiatimes.com/sports/nfl/news/from-co-founding-a-50-million-venture-fund-to-backing-a-brooklyn-footwear-startup-how-aaron-rodgers-expanded-his-business-interests-into-sustainable-fashion/articleshow/137156458.cms",
    "https://timesofindia.indiatimes.com/business/india-business/nitin-gadkari-sets-six-month-deadline-for-barrier-less-tolls-big-ambitious-project-on-all-national-highways-in-india-toll-from-your-fastag-will-be-deducted-automatically-without-stopping-at-toll-plazas-saving-time-and-fuel/articleshow/137160999.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-york-buyer-put-down-18000-on-a-360000-apartment-and-was-approved-for-a-mortgage-but-the-lender-then-pulled-out-a-judge-ruled-the-deposit-was-lost-and-appeals-judges-have-now-ordered-it-back-into-escrow/articleshow/137167831.cms",
    "https://timesofindia.indiatimes.com/world/us/in-dekalb-county-georgia-a-father-of-seven-who-teaches-young-people-to-use-chess-to-resolve-conflict-won-the-first-national-super-dad-competition-orrin-hudson-has-mentored-120000-young-people-through-his-nonprofit-and-will-receive-a-25000-prize/articleshow/137158577.cms",
@@ -3030,12 +3033,10 @@
    "https://timesofindia.indiatimes.com/world/canada/a-canadian-mother-and-son-sued-neighbours-for-stopping-on-a-small-triangle-of-their-land-while-building-a-house-judges-have-ruled-that-five-minute-stops-are-allowed-and-the-pair-must-pay-5000-for-their-own-conduct/articleshow/137100958.cms",
    "https://timesofindia.indiatimes.com/relationships/psychology-says-wives-who-feel-the-need-to-know-every-detail-of-their-husbands-lives-may-be-dealing-with-relationship-insecurity-when-concern-turns-into-excessive-checking/articleshow/137114973.cms",
    "https://timesofindia.indiatimes.com/world/us/a-texas-man-gave-two-weeks-notice-in-2020-moved-to-nebraska-and-later-found-a-500000-judgment-against-him-during-a-background-check-appeals-judges-have-now-set-it-aside-and-sent-the-dispute-back-to-court/articleshow/137140417.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/paaji-it-wont-happen-again-yuvraj-singh-reveals-how-he-punished-abhishek-sharma-for-sneaking-out-at-night/articleshow/137141294.cms",
-   "https://timesofindia.indiatimes.com/india/protect-your-own-dignity-shami-hits-back-at-azam-khan-after-remark-on-divorce/articleshow/137140244.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/kill-me-if-they-try-to-capture-me-alive-former-cuban-prez-tells-family-not-to-let-us-take-him-alive-report/articleshow/137141282.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/christmas-may-be-over-but-gracie-hunt-isnt-giving-up-on-the-chiefs-yet-as-owners-daughter-sends-timely-message-to-nfl-rivals/articleshow/137131909.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/paaji-it-wont-happen-again-yuvraj-singh-reveals-how-he-punished-abhishek-sharma-for-sneaking-out-at-night/articleshow/137141294.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/charity-commissioner-seeks-full-records-of-sdtt-meeting-in-neville-tata-appointment-dispute/articleshow/137168691.cms",
    "https://economictimes.indiatimes.com/world/money/is-your-money-safe-in-the-bank-a-fed-official-warns-ai-apps-linked-to-your-account-could-trigger-bank-runs-think-before-connecting-them/articleshow/137169451.cms",
    "https://economictimes.indiatimes.com/news/india/gujarat-high-court-orders-axis-bank-to-unfreeze-12-lakh-account-frozen-over-suspicious-1-transaction/articleshow/137175732.cms",
    "https://economictimes.indiatimes.com/world/us/u-s-changes-three-federal-holiday-dates-in-2027-when-are-juneteenth-july-4-and-christmas-observed-and-which-other-holidays-fall-on-monday-or-friday/articleshow/137171750.cms",
@@ -3334,8 +3335,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/will-face-the-consequences-sheikh-hasina-reveals-reason-to-go-back-to-bangladesh-despite-death-threat/articleshow/137097779.cms",
    "https://economictimes.indiatimes.com/wealth/invest/small-caps-large-caps-sifs-what-worked-and-what-didnt-for-mutual-fund-investors-in-2026/articleshow/137046400.cms",
    "https://economictimes.indiatimes.com/news/new-updates/kashmir-snowfall-tragedy-22-year-old-meerut-tourist-sits-inside-car-to-charge-phone-after-hotel-power-cut-dies-as-vehicle-gets-buried-under-snow/articleshow/137098675.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/new-income-tax-law-higher-tax-free-allowances-5-big-changes-that-marked-2026/articleshow/137046134.cms",
-   "https://economictimes.indiatimes.com/wealth/insure/insurance-reforms-in-2026-buying-policies-got-easier-but-why-did-claims-remain-a-struggle/articleshow/137045824.cms"
+   "https://economictimes.indiatimes.com/wealth/tax/new-income-tax-law-higher-tax-free-allowances-5-big-changes-that-marked-2026/articleshow/137046134.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6723,6 +6723,7 @@
    "https://www.business-standard.com/india-news/japan-has-agreed-to-open-source-tech-in-bullet-train-signalling-vaishnaw-126122700801_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054788",
    "https://www.dawn.com/news/2054794",
    "https://www.dawn.com/news/2054790",
    "https://www.dawn.com/news/2054785",
@@ -7021,8 +7022,7 @@
    "https://www.dawn.com/news/2053254",
    "https://www.dawn.com/news/2053248",
    "https://www.dawn.com/news/2052147",
-   "https://www.dawn.com/news/2053244",
-   "https://www.dawn.com/news/2053242"
+   "https://www.dawn.com/news/2053244"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/hc-declines-urgent-hearing-of-sukeshs-plea-to-stop-documentary/articleshow/137175268.cms",
@@ -7327,6 +7327,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/what-happens-to-your-body-when-you-spend-an-entire-winter-breathing-delhis-polluted-air/articleshow/136911484.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/16-children-rescued-from-alleged-child-labour-in-southeast-delhi-101798646882471.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-restrains-johnson-johnson-from-using-erzl-mark-101798627409124.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-court-acquits-man-accused-of-shooting-club-patron-cites-lapses-in-police-probe-101798627100421.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-45-flying-squads-drunken-driving-checks-planned-for-new-year-s-eve-celebrations-101798618041033.html",
@@ -8529,6 +8530,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 106
+  "https://www.business-standard.com/rss/latest.rss": 107,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
