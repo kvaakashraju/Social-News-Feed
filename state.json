@@ -1538,6 +1538,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "56817f7c-0547-11f2-b67e-b5cf02e76207",
    "2dcedbc8-0543-11f2-a39f-5df54270889c",
    "cd8a13f8-0520-11f2-8f94-2d30b08d1a4c",
    "1154f816-0538-11f2-861e-09275c58d471",
@@ -1836,10 +1837,11 @@
    "4be180c0-fe45-11f1-a7f3-b30db70da5a9",
    "a7277fc6-fe44-11f1-a753-dd2ef445132d",
    "53d8bc54-fe30-11f1-b106-ad7e3cd7a637",
-   "807b4b68-fe36-11f1-8828-6f8d8ae17f1b",
-   "30795632-fe27-11f1-889d-c7efe5a03c34"
+   "807b4b68-fe36-11f1-8828-6f8d8ae17f1b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71877775",
+   "article-71877728",
    "article-71877182",
    "article-71877651",
    "article-71876885",
@@ -2137,9 +2139,7 @@
    "article-71873282",
    "article-71873699",
    "article-71873612",
-   "article-71824495",
-   "article-71873085",
-   "article-71873512"
+   "article-71824495"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/no-otp-24-transactions-rs-8-13-crore-stolen-from-bandhan-bank-account-in-cyberfraud-12536270#publisher=newsstand",
@@ -2746,6 +2746,8 @@
    "https://www.hindustantimes.com/india-news/mahanadi-dispute-amit-shah-leads-talks-with-odisha-chhattisgarh-cms-101798509049880.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/nfl/news/will-joe-burrow-play-against-the-baltimore-ravens-today-latest-injury-update-on-the-cincinnati-bengals-star-player/articleshow/137207624.cms",
+   "https://timesofindia.indiatimes.com/sports/wwe/top-stories/triple-h-looks-back-at-wwes-magical-attitude-era-why-the-companys-chief-content-officer-still-considers-the-iconic-period-unforgettable/articleshow/137191645.cms",
    "https://timesofindia.indiatimes.com/india/we-heard-cries-for-help-how-neighbouring-villagers-discovered-gurez-avalanche-tragedy/articleshow/137207527.cms",
    "https://timesofindia.indiatimes.com/india/inko-kya-pata-hai-akhileshs-cheeky-reply-as-dimple-dodges-sp-cong-seat-alliance-question/articleshow/137207193.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-paid-nz52000-for-a-job-in-new-zealand-through-his-cousin-an-employment-authority-has-now-ordered-the-cousin-and-his-company-to-pay-nz170000-in-penalties-for-exploiting-two-workers/articleshow/137161877.cms",
@@ -3043,9 +3045,7 @@
    "https://timesofindia.indiatimes.com/world/us/from-us-uk-to-new-horizons-how-2026-reshaped-the-indian-dream-of-going-abroad/articleshow/137170233.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/hasina-return-row-awami-league-alleges-journalists-attacked-media-vehicles-vandalised-at-border/articleshow/137173159.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/i-dont-owe-everyone-the-same-version-of-me-patrick-mahomes-wife-brittany-opens-up-about-the-changes-motherhood-has-brought-as-she-prepares-for-baby-number-four/articleshow/137162742.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/sam-darnold-silences-benching-debate-with-eight-touchdowns-and-zero-interceptions-in-four-games-as-seattle-seahawks-close-in-on-nfl-playoffs/articleshow/137171664.cms",
-   "https://timesofindia.indiatimes.com/city/kochi/a-kerala-man-books-two-tickets-for-a-malayalam-show-of-thangalaan-but-finds-the-film-playing-in-tamil-without-prior-notice-wayanad-consumer-commission-orders-theatre-to-pay-over-rs-25000/articleshow/137170310.cms",
-   "https://timesofindia.indiatimes.com/world/pakistan/pakistani-woman-kills-5-year-old-son-to-complete-dark-web-game-punishment-task/articleshow/137173148.cms"
+   "https://timesofindia.indiatimes.com/sports/nfl/news/sam-darnold-silences-benching-debate-with-eight-touchdowns-and-zero-interceptions-in-four-games-as-seattle-seahawks-close-in-on-nfl-playoffs/articleshow/137171664.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/money/elon-musk-gives-9-2-million-children-300-in-spacex-shares-these-other-companies-are-also-joining-the-potential-20-billion-trump-accounts-giveaway/articleshow/137202679.cms",
@@ -8626,7 +8626,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 17,
-  "https://www.hollywoodreporterindia.com/feed/": 15
+  "https://www.business-standard.com/rss/latest.rss": 18,
+  "https://www.hollywoodreporterindia.com/feed/": 16
  }
 }
