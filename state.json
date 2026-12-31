@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798694167",
+   "https://www.aljazeera.com/?t=1798636750",
+   "https://www.aljazeera.com/?t=1798695826",
    "https://www.aljazeera.com/?t=1798693887",
    "https://www.aljazeera.com/?t=1798673437",
    "https://www.aljazeera.com/?t=1798692659",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1798343530",
    "https://www.aljazeera.com/?t=1798369354",
    "https://www.aljazeera.com/?t=1798362102",
-   "https://www.aljazeera.com/?t=1797593106",
-   "https://www.aljazeera.com/?t=1798370861",
-   "https://www.aljazeera.com/?t=1798369209",
-   "https://www.aljazeera.com/?t=1798365677"
+   "https://www.aljazeera.com/?t=1797593106"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o#0",
@@ -1048,6 +1048,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+   "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+   "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
    "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
    "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
    "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
@@ -1344,10 +1347,7 @@
    "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
    "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
    "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
-   "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
-   "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
-   "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
-   "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+   "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
@@ -2436,6 +2436,7 @@
    "https://www.ndtv.com/india-news/samajwadi-party-not-serious-congress-imran-masood-on-up-alliance-talks-12523434#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/merit-scholarship-counts-fall-10-9-over-six-years-after-2024-25-peak-data-101798695794628.html",
    "https://www.hindustantimes.com/india-news/govt-to-order-judicial-inquiry-into-illegal-oocyte-collection-racket-revanth-reddy-101798695314525.html",
    "https://www.hindustantimes.com/india-news/khadi-sales-cross-32-500-crore-in-5-years-support-500-000-artisans-msme-ministry-101798692854731.html",
    "https://www.hindustantimes.com/india-news/delhi-has-over-2-06-lakh-registered-e-rickshaws-outer-north-leads-tally-govt-data-101798691329032.html",
@@ -2734,8 +2735,7 @@
    "https://www.hindustantimes.com/india-news/mata-vaishno-devi-pilgrimage-resumes-after-remaining-suspended-for-3-days-due-to-inclement-weather-101798433036055.html",
    "https://www.hindustantimes.com/india-news/parliament-session-live-updates-tribal-adivasi-issues-debate-bjp-congress-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-101798427753069.html",
    "https://www.hindustantimes.com/india-news/road-map-for-cleaner-air-after-a-crucial-year-101798428199765.html",
-   "https://www.hindustantimes.com/india-news/four-women-among-five-of-family-killed-after-car-rams-into-truck-in-gujarat-s-kutch-101798427801429.html",
-   "https://www.hindustantimes.com/india-news/environment-panel-seeks-state-board-inputs-on-waste-projects-101798427403416.html"
+   "https://www.hindustantimes.com/india-news/four-women-among-five-of-family-killed-after-car-rams-into-truck-in-gujarat-s-kutch-101798427801429.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/business/india-business/husband-sold-his-inherited-property-and-built-a-new-house-on-land-that-was-in-his-wifes-name-and-claims-rs-66-47-lakh-capital-gains-exemption-under-section-54-but-gets-a-tax-notice-itat-allows-rs-63-04-lakh-deduction-but-denies-exemption-on-the-rs-12-37-lakh-plot-cost/articleshow/137175690.cms",
@@ -3040,6 +3040,10 @@
    "https://timesofindia.indiatimes.com/business/international-business/oil-prices-slip-despite-fresh-tensions-in-middle-east-wti-tumbles-below-80-brent-crude-trades-below-90/articleshow/137155846.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/invest/6-smart-money-resolutions-for-2027-prepare-for-ai-job-uncertainty-repay-loans-rebalance-investments-and-more/articleshow/137188805.cms",
+   "https://economictimes.indiatimes.com/industry/renewables/india-proposes-local-battery-storage-equipment-rules-would-allow-imported-cells/articleshow/137188565.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/how-to-send-happy-new-year-2027-whatsapp-wishes-to-hundreds-of-people-without-creating-a-group-on-android-and-iphone/articleshow/137188844.cms",
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/infosys-cybersecurity-business-crosses-1-billion-overtakes-tcs-as-cyber-threats-drive-it-spending/articleshow/137179092.cms",
    "https://economictimes.indiatimes.com/news/politics-and-nation/akhilesh-yadav-questions-up-exam-panel-over-alleged-ai-generated-tgt-pgt-and-assistant-professor-papers/articleshow/137188033.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/freight-train-crosses-bridge-35-metres-taller-than-eiffel-tower-chenab-bridge-video-captures-engineering-spectacle-in-jammu-and-kashmir/articleshow/137188245.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/mobile-phone-prices-in-2027-latest-price-the-ai-boom-is-making-your-next-smartphone-even-more-expensive-in-2027/articleshow/136912231.cms",
@@ -3335,11 +3339,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/china-condemns-us-strikes-on-cuba-calls-for-halt-to-military-action/articleshow/137109523.cms",
    "https://economictimes.indiatimes.com/news/economy/finance/average-monthly-gst-collections-more-than-double-to-rs-1-85-lakh-crore-in-2025-26-from-rs-89000-crore-in-2017-18-fm-sitharaman/articleshow/137109522.cms",
    "https://economictimes.indiatimes.com/news/defence/trump-claims-us-carried-out-precision-strike-on-cuba-destroying-havana-military-facility-naval-shipyard/articleshow/137101132.cms",
-   "https://economictimes.indiatimes.com/industry/auto/auto-news/pv-wholesales-to-grow-11-13-in-fy27-on-sustained-demand-icra/articleshow/137108818.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/bank-of-baroda-to-pay-rs-73-5-lakh-to-14-customers-over-navi-mumbai-bank-heist-strong-room-was-just-an-ordinary-room-says-ncdrc/articleshow/137107969.cms",
-   "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhis-adivasi-vs-vanvasi-remarks-spark-uproar-in-lok-sabha-during-tribal-rights-debate/articleshow/137108362.cms",
-   "https://economictimes.indiatimes.com/news/economy/indicators/2026-dealt-india-a-tough-hand-the-years-biggest-numbers-in-five-cards/articleshow/137102736.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/guns-glory-ouster-the-politics-of-exile-and-return-of-leaders-from-sheikh-hasina-to-benazir-bhutto/articleshow/137107296.cms"
+   "https://economictimes.indiatimes.com/industry/auto/auto-news/pv-wholesales-to-grow-11-13-in-fy27-on-sustained-demand-icra/articleshow/137108818.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -8446,6 +8446,7 @@
    "https://varietyindia.com/?p=28150"
   ],
   "https://www.hollywoodreporterindia.com/feed/": [
+   "a91d9da7-1782-49fd-8760-98f911feed33",
    "460b52fc-2f52-44ca-9baf-90f1c927682f",
    "bb18a4da-1cfa-4cf1-9ef6-ed0304d33f63",
    "3da5df93-5ee6-427f-a79a-0ad6bb7677f9",
@@ -8565,7 +8566,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 164,
-  "https://www.hollywoodreporterindia.com/feed/": 2
+  "https://www.business-standard.com/rss/latest.rss": 165,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
