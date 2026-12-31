@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1798397032"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c39ww88kpjpro#0",
+   "https://www.bbc.co.uk/news/articles/crpddzjznj4yo#1",
    "https://www.bbc.co.uk/news/articles/crpddzjznj4yo#0",
    "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no#3",
    "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
@@ -600,11 +602,11 @@
    "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
    "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#1",
    "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#0",
-   "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1",
-   "https://www.bbc.co.uk/news/articles/cw98859qnl0do#1",
-   "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0"
+   "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169091",
@@ -1833,6 +1833,9 @@
    "d1efb554-fdc0-11f1-9798-77701055ee4a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71876160",
+   "article-71868234",
+   "article-71876141",
    "article-71876190",
    "article-71876113",
    "article-71876204",
@@ -2129,10 +2132,7 @@
    "article-71871723",
    "article-71871916",
    "article-71871861",
-   "article-71871812",
-   "article-71871853",
-   "article-71871862",
-   "article-71871890"
+   "article-71871812"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-intelligence-contradicts-trumps-cuba-developing-missiles-claim-report-12533480#publisher=newsstand",
@@ -2437,6 +2437,7 @@
    "https://www.ndtv.com/world-news/us-cuba-tensions-was-president-donald-trumps-cuba-strike-legal-what-us-law-and-un-charter-say-12524170#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/two-cattle-smugglers-killed-as-suv-overturns-while-fleeing-police-checking-in-haryanas-nuh-101798711239510.html",
    "https://www.hindustantimes.com/india-news/punjab-trekker-goes-missing-on-kedarkantha-route-in-uttarkashi-search-operation-launched-101798711158927.html",
    "https://www.hindustantimes.com/india-news/heavy-snowfall-difficult-terrain-hamper-rescue-after-gurez-avalanche-101798710587265.html",
    "https://www.hindustantimes.com/india-news/deeply-saddened-pm-modi-expresses-grief-over-j-k-avalanche-announces-ex-gratia-of-rs-2-lakh-101798709772315.html",
@@ -2735,10 +2736,10 @@
    "https://www.hindustantimes.com/india-news/social-justice-ministry-consulting-expert-panel-on-product-accessibility-rules-athawale-101798454071390.html",
    "https://www.hindustantimes.com/india-news/lucknow-fire-tragedy-up-stf-arrests-building-s-co-owner-who-was-absconding-in-indirapuram-101798452091023.html",
    "https://www.hindustantimes.com/india-news/three-bills-to-amend-laws-on-designs-trademarks-gis-introduced-in-rajya-sabha-101798451916511.html",
-   "https://www.hindustantimes.com/india-news/6575-million-pending-cases-in-high-courts-govt-tells-rajya-sabha-101798451790801.html",
-   "https://www.hindustantimes.com/india-news/listen-to-everyones-opinion-take-the-right-decision-stalin-as-cm-vijay-holds-all-party-meet-on-mekedatu-dam-101798448256122.html"
+   "https://www.hindustantimes.com/india-news/6575-million-pending-cases-in-high-courts-govt-tells-rajya-sabha-101798451790801.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/gurgaon/he-spent-rs-7-lakh-repairing-his-accident-damaged-truck-in-gurgaon-but-the-insurer-refused-to-pay-claiming-he-had-sold-it-to-his-driver-now-a-consumer-commission-has-ordered-the-company-to-pay-over-rs-5-lakh-with-9-interest/articleshow/137191580.cms",
    "https://timesofindia.indiatimes.com/legal/news/lic-denied-rs-15-lakh-accidental-death-benefit-despite-husbands-acquittal-in-wifes-murder-case-hyderabad-consumer-forum-orders-payout-to-husband-and-two-children-with-their-shares-in-fixed-deposits/articleshow/137195104.cms",
    "https://timesofindia.indiatimes.com/india/28-dead-dozens-missing-mobile-connectivity-cut-what-we-know-about-massive-gurez-avalanche/articleshow/137194241.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/ball-tampering-at-mcg-new-zealand-cricket-breaks-silence-on-viral-nathan-smith-devon-conway-video/articleshow/137195613.cms",
@@ -3037,10 +3038,12 @@
    "https://timesofindia.indiatimes.com/india/remove-flaws-untouchability-kharge-defends-remarks-on-hinduism-after-uproar-in-rajya-sabha/articleshow/137162095.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/as-cyberattacks-go-up-rbi-issues-urgent-call-to-banks-on-ai-threats-announces-new-rules-to-protect-customers/articleshow/137162463.cms",
    "https://timesofindia.indiatimes.com/city/srinagar/23-dead-flights-cancelled-lakes-freezing-winter-puts-kashmir-on-ice/articleshow/137161892.cms",
-   "https://timesofindia.indiatimes.com/city/agra/trainee-pilot-from-raj-dies-after-car-overturns-into-drain-in-aligarh/articleshow/137117604.cms",
-   "https://timesofindia.indiatimes.com/india/delhi-police-uncovers-rs-8000-crore-crypto-trail-arrests-23-in-pan-india-cyber-fraud-crackdown/articleshow/137161533.cms"
+   "https://timesofindia.indiatimes.com/city/agra/trainee-pilot-from-raj-dies-after-car-overturns-into-drain-in-aligarh/articleshow/137117604.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/transportation/railways/visit-3-dhams-11-jyotirlingas-in-19-days-irctc-announces-bharat-gaurav-train-from-delhi-to-rameshwaram-puri-and-dwarka-hotel-stays-meals-and-sightseeing-included-check-ticket-price/articleshow/137194523.cms",
+   "https://economictimes.indiatimes.com/wealth/save/epf-wage-limit-of-rs-25000-check-how-many-employees-earning-rs-15001-25000-have-joined-epf/articleshow/137194429.cms",
+   "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/glp-1-weight-loss-drugs-are-expanding-fitness-industry-not-replacing-it-say-doctors/articleshow/137195207.cms",
    "https://economictimes.indiatimes.com/wealth/save/8th-pay-commission-latest-news-announces-andaman-nicobar-meeting-schedule-announced-for-february-2-2027-wont-report-be-submitted-before-may-2027/articleshow/137190324.cms",
    "https://economictimes.indiatimes.com/wealth/tax/wood-trader-faces-rs-24-lakh-income-tax-notice-over-unexplained-expenses-she-fights-back-and-wins-the-case-in-itat-delhi-due-to-this-gst-record/articleshow/137191431.cms",
    "https://economictimes.indiatimes.com/news/new-updates/kolkata-woman-went-to-cambridge-to-study-law-at-22-but-became-a-chef-now-king-charles-iii-is-honouring-darjeeling-express-owner-asma-khan-in-new-years-honours-list-2027/articleshow/137192576.cms",
@@ -3337,10 +3340,7 @@
    "https://economictimes.indiatimes.com/news/international/world-news/one-dead-five-wounded-after-california-gurudwara-shooting-police-say-no-evidence-of-faith-based-hate-crime/articleshow/137125438.cms",
    "https://economictimes.indiatimes.com/nri/latest-updates/us-strikes-on-cuba-disrupt-flights-across-americas-faa-extends-airspace-restrictions-till-tuesday/articleshow/137125305.cms",
    "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/18-udan-airports-have-no-flights-191-routes-discontinued-govt/articleshow/137116630.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/violence-erupts-in-dhaka-after-sheikh-hasinas-failed-return-bid-ncp-activists-vandalise-awami-league-jatiya-party-offices/articleshow/137125173.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/d-street-poised-for-positive-start-as-gift-nifty-signals-gains/articleshow/137125148.cms",
-   "https://economictimes.indiatimes.com/news/india/fm-sitharaman-hosts-women-mps-across-party-lines-at-official-residence-pm-modi-attends-gathering/articleshow/137125065.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/cuba-president-joins-havana-protest-against-us-strikes-rules-out-dialogue-with-washington/articleshow/137125031.cms"
+   "https://economictimes.indiatimes.com/news/international/world-news/violence-erupts-in-dhaka-after-sheikh-hasinas-failed-return-bid-ncp-activists-vandalise-awami-league-jatiya-party-offices/articleshow/137125173.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6426,6 +6426,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/economy/news/india-efta-trade-deal-third-tranche-tariff-concessions-january-2027-tepa-126123100619_1.html",
+   "https://www.business-standard.com/india-news/gulab-chand-kataria-to-take-additional-charge-as-haryana-governor-126123100498_1.html",
    "https://www.business-standard.com/india-news/gurez-avalanche-jammu-kashmir-deadliest-snow-disasters-history-126123100595_1.html",
    "https://www.business-standard.com/industry/news/us-refined-copper-tariffs-15-per-cent-january-2027-india-exports-trade-deal-impact-126123100600_1.html",
    "https://www.business-standard.com/industry/news/mumbai-property-registrations-rise-5-per-cent-2026-hit-14-year-high-knight-frank-126123100592_1.html",
@@ -6723,11 +6725,11 @@
    "https://www.business-standard.com/economy/news/corporate-tax-cuts-cost-exchequer-5-39-trillion-over-six-years-centre-126122801135_1.html",
    "https://www.business-standard.com/external-affairs-defence-security/news/india-expresses-concern-over-us-strikes-on-cuba-calls-for-restraint-126122801084_1.html",
    "https://www.business-standard.com/industry/news/govt-introduces-bills-to-strengthen-protection-of-gis-trademarks-designs-126122801107_1.html",
-   "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html",
-   "https://www.business-standard.com/industry/aviation/ajay-singh-offers-to-step-down-as-spicejet-staff-storm-airline-headquarters-126122801088_1.html",
-   "https://www.business-standard.com/finance/news/ltcg-tax-collections-rise-nearly-tenfold-since-fy17-to-1-81-trn-in-fy26-126122801064_1.html"
+   "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054979",
+   "https://www.dawn.com/news/2052784",
    "https://www.dawn.com/news/2054977",
    "https://www.dawn.com/news/2054905",
    "https://www.dawn.com/news/2054974",
@@ -7025,11 +7027,10 @@
    "https://www.dawn.com/news/2053455",
    "https://www.dawn.com/news/2053453",
    "https://www.dawn.com/news/2053447",
-   "https://www.dawn.com/news/2053269",
-   "https://www.dawn.com/news/2052772",
-   "https://www.dawn.com/news/2053444"
+   "https://www.dawn.com/news/2053269"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-traffic-police-record-6-74-lakh-wrong-side-driving-cases-in-2026-a-new-entry-in-top-5-violations-as-helmet-less-riding-jumps-32-1-to-19-9-lakh-improper-parking-tops-list-at-27-6-lakh/articleshow/137195885.cms",
    "https://timesofindia.indiatimes.com/city/delhi/built-to-work-house-and-move-people-in-2026-cities-failed-at-all-3/articleshow/137192448.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-cosmic-way-to-ring-in-2027/articleshow/137192619.cms",
    "https://timesofindia.indiatimes.com/city/delhi/jnu-student-ravi-tejas-murder-i-spent-so-much-on-him-yet-he-mentally-harassed-and-assaulted-me-accused-tells-police/articleshow/137187329.cms",
@@ -7328,8 +7329,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/driver-blames-brakes-police-suspect-speed-how-dtc-bus-turned-delhi-signal-into-death-trap-killing-8/articleshow/136936187.cms",
    "https://timesofindia.indiatimes.com/city/delhi/bill-introduced-in-rs-to-extend-protection-for-certain-encroachments-in-capital/articleshow/136930784.cms",
    "https://timesofindia.indiatimes.com/city/delhi/when-age-is-just-a-number-mother-85-donates-kidney-to-son/articleshow/136930834.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/delhi-house-moves-bill-to-repeal-1873-canal-drainage-law/articleshow/136930809.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/delhi-gst-bill-proposes-faster-refunds-simpler-rules-for-traders/articleshow/136930795.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-house-moves-bill-to-repeal-1873-canal-drainage-law/articleshow/136930809.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
    "https://www.hindustantimes.com/cities/delhi-news/capital-new-delhi-was-named-so-exactly-100-yrs-ago-1926-built-railway-station-partially-demolished-101798709069252.html",
@@ -7848,6 +7848,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/rashmika-mandanna-is-jammed-with-emotions-ahead-of-mysaa-release-shares-video-expressing-excitement-and-nervousness/articleshow/137196186.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kusha-kapila-reacts-to-her-viral-pair-dhone-hai-comment-and-belitting-two-waiters-that-created-controversy-i-will-give-the-apology-it-deserves/articleshow/137196067.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/arijit-singhs-viral-scooter-ride-reminds-goa-entrepreneur-of-singers-simplicity-recalls-him-enjoying-ice-cream-with-wife-and-walking-to-beach-without-being-recognised/articleshow/137195610.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/enter-the-year-of-the-dragon-jr-ntr-and-prashanth-neels-film-gets-a-new-poster-on-january-1-2027/articleshow/137195534.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/is-karan-johar-bringing-diljit-dosanjh-and-vicky-kaushal-together-for-the-koffee-with-karan-9-finale-leaked-picture-sets-fans-talking/articleshow/137195295.cms",
@@ -8145,9 +8147,7 @@
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/we-both-deserve-two-biscuits-each-kamal-haasan-reveals-why-he-and-rajinikanth-avoided-acting-together-for-45-years/articleshow/137073543.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/did-siddharth-anand-convince-aryan-khan-to-surprise-shah-rukh-khan-in-king-heres-how-the-secret-cameo-happened/articleshow/137073514.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-box-office-collection-day-3-nandamuri-balakrishnas-film-records-rs-3-cr-india-net-sees-43-4-drop/articleshow/137073426.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emma-watson-completes-her-masters-degree-decade-after-her-bachelors-degree-harry-potter-star-talks-about-stepping-away-from-acting/articleshow/137073396.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-box-office-collections-day-2-mamitha-baiju-and-vishnu-vishal-film-jumps-106-6-india-gross-reaches-rs-10-85-cr/articleshow/137073353.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/whoever-gets-a-chance-should-take-it-laxman-utekar-recalls-working-with-shah-rukh-khan-in-dear-zindagi/articleshow/137073238.cms"
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emma-watson-completes-her-masters-degree-decade-after-her-bachelors-degree-harry-potter-star-talks-about-stepping-away-from-acting/articleshow/137073396.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71875346",
@@ -8584,6 +8584,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
