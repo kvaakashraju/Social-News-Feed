@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798746168",
    "https://www.aljazeera.com/?t=1798740746",
    "https://www.aljazeera.com/?t=1798748507",
    "https://www.aljazeera.com/?t=1798747814",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798437975",
    "https://www.aljazeera.com/?t=1798443962",
    "https://www.aljazeera.com/?t=1798450341",
-   "https://www.aljazeera.com/?t=1798442196",
-   "https://www.aljazeera.com/?t=1798447906"
+   "https://www.aljazeera.com/?t=1798442196"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go#0",
@@ -1840,6 +1840,7 @@
    "53d8bc54-fe30-11f1-b106-ad7e3cd7a637"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71877365",
    "article-71877759",
    "article-71877481",
    "article-71877860",
@@ -2138,8 +2139,7 @@
    "article-71873355",
    "article-71872270",
    "article-71873831",
-   "article-71873832",
-   "article-71872719"
+   "article-71873832"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/government-plans-200-more-trains-for-delhi-region-over-next-4-years-12536395#publisher=newsstand",
@@ -2746,6 +2746,7 @@
    "https://www.hindustantimes.com/india-news/mahanadi-dispute-amit-shah-leads-talks-with-odisha-chhattisgarh-cms-101798509049880.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/id-be-repulsed-trump-denies-receiving-graphic-war-videos-to-spur-iran-strikes/articleshow/137210271.cms",
    "https://timesofindia.indiatimes.com/india/january-to-march-to-see-normal-rain-to-be-favourable-for-rabi-crops/articleshow/137210144.cms",
    "https://timesofindia.indiatimes.com/india/bangladesh-pm-tarique-rahman-greets-pm-modi-and-other-saarc-leaders-sends-new-years-gift/articleshow/137210099.cms",
    "https://timesofindia.indiatimes.com/india/raising-faculty-age-limit-wont-hit-young-doctors-careers-officials/articleshow/137210047.cms",
@@ -3044,8 +3045,7 @@
    "https://timesofindia.indiatimes.com/sports/nfl/news/the-guys-never-made-excuses-andy-reid-makes-history-with-the-chiefs-as-he-reflects-on-their-recent-losses-ahead-of-facing-the-chargers/articleshow/137163409.cms",
    "https://timesofindia.indiatimes.com/business/india-business/is-your-money-plan-ready-for-2027-10-simple-ways-to-reset-your-finances-in-the-new-year/articleshow/137165222.cms",
    "https://timesofindia.indiatimes.com/india/sikkim-to-launch-unified-online-permit-system-from-january-1-what-tourists-need-to-know/articleshow/137172372.cms",
-   "https://timesofindia.indiatimes.com/city/lucknow/new-year-rush-hotels-in-ups-temple-towns-outprice-thailand-singapore/articleshow/137144092.cms",
-   "https://timesofindia.indiatimes.com/india/meri-jaroorat-ho-mujhe-bulao-rahul-gandhi-offers-to-join-student-protests-anywhere-in-country/articleshow/137173524.cms"
+   "https://timesofindia.indiatimes.com/city/lucknow/new-year-rush-hotels-in-ups-temple-towns-outprice-thailand-singapore/articleshow/137144092.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/money/elon-musk-gives-9-2-million-children-300-in-spacex-shares-these-other-companies-are-also-joining-the-potential-20-billion-trump-accounts-giveaway/articleshow/137202679.cms",
@@ -8626,7 +8626,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 25,
-  "https://www.hollywoodreporterindia.com/feed/": 23
+  "https://www.business-standard.com/rss/latest.rss": 26,
+  "https://www.hollywoodreporterindia.com/feed/": 24
  }
 }
