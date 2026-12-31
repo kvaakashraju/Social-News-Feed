@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798699740",
+   "https://www.aljazeera.com/?t=1798702140",
    "https://www.aljazeera.com/?t=1798705696",
    "https://www.aljazeera.com/?t=1798704312",
    "https://www.aljazeera.com/?t=1798675503",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1798385427",
    "https://www.aljazeera.com/?t=1798381971",
    "https://www.aljazeera.com/?t=1798385457",
-   "https://www.aljazeera.com/?t=1798376924",
-   "https://www.aljazeera.com/?t=1798388961",
-   "https://www.aljazeera.com/?t=1798378375"
+   "https://www.aljazeera.com/?t=1798376924"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
+   "https://www.bbc.co.uk/news/articles/c68jj04n48meo#1",
    "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo#0",
    "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko#3",
    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cw98859qnl0do#1",
    "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
    "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
-   "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0",
-   "https://www.bbc.co.uk/news/articles/cq6228l377mdo#1",
-   "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o#1"
+   "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
@@ -1832,6 +1832,8 @@
    "a63756dc-fdad-11f1-896f-773793a78cb9"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71875977",
+   "article-71872429",
    "article-71875950",
    "article-71875680",
    "article-71875858",
@@ -2129,11 +2131,13 @@
    "article-71871618",
    "article-71871622",
    "article-71871697",
-   "article-71871726",
-   "article-71871564",
-   "article-71871729"
+   "article-71871726"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/delimitation-panel-set-to-redraw-indias-electoral-map-how-it-will-be-done-by-satish-chandra-sharma-gyanesh-kumar-12534182#publisher=newsstand",
+   "https://www.ndtv.com/delhi-news/chilly-countdown-fog-traffic-diversions-delhis-new-years-eve-guide-12534186#publisher=newsstand",
+   "https://www.ndtv.com/business-news/joint-home-loan-vs-shared-rent-money-decision-young-couples-must-get-right-12534137#publisher=newsstand",
+   "https://www.ndtv.com/bangalore-news/drones-ai-cams-women-islands-20-000-bengaluru-cops-deployed-for-new-year-12533987#publisher=newsstand",
    "https://www.ndtv.com/world-news/indian-28-convicted-of-child-cruelty-sexual-battery-faces-detention-in-us-12534065#publisher=newsstand",
    "https://www.ndtv.com/world-news/indian-defence-in-2026-military-modernisation-indigenous-weapons-warships-12534089#publisher=newsstand",
    "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
@@ -2429,11 +2433,7 @@
    "https://www.ndtv.com/world-news/just-phase-one-may-go-all-the-way-trumps-new-cuba-threat-havana-replies-12524132#publisher=newsstand",
    "https://www.ndtv.com/world-news/gaza-war-death-count-reaches-75-000-since-october-2023-12524125#publisher=newsstand",
    "https://www.ndtv.com/india-news/contractual-service-not-valid-for-multiple-promotions-of-professors-allahabad-high-court-12524114#publisher=newsstand",
-   "https://www.ndtv.com/india-news/uttarakhand-congress-targets-bjp-seeks-faster-cbi-probe-in-ankita-bhandari-case-12524096#publisher=newsstand",
-   "https://www.ndtv.com/delhi-news/delhi-man-drives-suv-into-police-station-to-escape-chasing-attackers-12524067#publisher=newsstand",
-   "https://www.ndtv.com/business-news/tata-sons-tata-trusts-dispute-noel-tata-chandrasekaran-agm-charity-commissioner-january-15-deadline-12524061#publisher=newsstand",
-   "https://www.ndtv.com/world-news/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint-12523983#publisher=newsstand",
-   "https://www.ndtv.com/world-news/brazil-canada-mexico-urge-us-to-avoid-further-military-action-against-cuba-12524011#publisher=newsstand"
+   "https://www.ndtv.com/india-news/uttarakhand-congress-targets-bjp-seeks-faster-cbi-probe-in-ankita-bhandari-case-12524096#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/delhi-to-focus-on-introduction-of-uniform-civil-code-next-year-cm-rekha-gupta-101798706066202.html",
@@ -2738,6 +2738,11 @@
    "https://www.hindustantimes.com/india-news/carpenter-arrested-for-killing-damoh-trader-over-stock-market-losses-4-others-held-police-101798444589887.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/international-business/leaked-video-ceos-apology-and-billions-in-market-value-lost-how-guccis-milk-them-like-cows-controversy-unfolded/articleshow/137193581.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/in-2026-uttar-pradesh-saw-opening-of-big-infrastructure-projects-ganga-expressway-cuts-meerut-prayagraj-travel-time-from-10-12-hours-to-six-noida-airport-starts-operations-and-lucknow-kanpur-journey-falls-to-40-minutes/articleshow/137174199.cms",
+   "https://timesofindia.indiatimes.com/world/us/two-brothers-turned-down-more-than-30-million-for-their-familys-21-acre-new-jersey-farm-now-surrounded-by-warehouses-the-state-has-paid-them-12-3-million-so-that-it-can-never-be-developed/articleshow/137137202.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/in-2020-an-iim-bangalore-graduate-quit-her-rs-1-crore-a-year-job-as-uber-indias-marketing-chief-to-live-on-a-farm-near-panchkula-she-says-years-of-planning-helped-her-build-eight-different-sources-of-income/articleshow/137189638.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/as-rbi-issues-urgent-call-to-banks-after-bank-of-india-axis-bank-bandhan-bank-saraswat-bank-bank-of-maharashtra-announced-cyber-incidents-here-are-two-simple-things-that-every-bank-user-needs-to-do-to-protect-their-account/articleshow/137190760.cms",
    "https://timesofindia.indiatimes.com/business/india-business/zoho-reports-security-incident-says-two-of-its-employees-fell-victim-to-a-social-engineering-attack/articleshow/137192837.cms",
    "https://timesofindia.indiatimes.com/india/ex-sc-judge-sc-sharma-takes-charge-as-delimitation-panel-chief-in-presence-of-cec-amid-flak-from-congress/articleshow/137192791.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-down-thousands-of-users-say-unable-to-login-share-screenshot-with-message-ddos-attack-detected-from-/articleshow/137192747.cms",
@@ -3032,12 +3037,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/swipe-less-scan-more-upi-merchant-payments-hit-rs-9-6-trillion-outpace-credit-cards-in-november/articleshow/137157412.cms",
    "https://timesofindia.indiatimes.com/business/india-business/salaried-employee-faces-rs-2-58-crore-tax-addition-after-cash-deposits-are-linked-to-his-pan-he-says-the-bank-account-belongs-to-his-employer-and-itat-jaipur-upholds-deletion-after-finding-he-was-only-an-authorised-signatory/articleshow/137145172.cms",
    "https://timesofindia.indiatimes.com/world/canada/indian-origin-entrepreneur-rajkumar-padmawar-began-training-as-a-toolmaker-at-16-his-company-in-victoria-canada-has-since-helped-deploy-millions-of-power-line-insulators-across-21-countries/articleshow/137135798.cms",
-   "https://timesofindia.indiatimes.com/world/us/florida-homeowners-sued-their-hoa-after-it-approved-a-neighbours-shed-they-believed-broke-community-rules-a-nassau-county-court-sided-with-the-association-finding-its-decision-not-to-enforce-the-rules-reasonable/articleshow/137141280.cms",
-   "https://timesofindia.indiatimes.com/india/beijings-india-outreach-took-a-hit-after-op-sindoor-pentagon-flags-china-pakistan-ties-in-new-report/articleshow/137159006.cms",
-   "https://timesofindia.indiatimes.com/india/doesnt-have-enough-sense-sp-mp-ram-gopal-yadav-targets-shami-for-joining-ally-of-anti-muslim-party/articleshow/137159359.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/nathan-smith-with-another-fifer-overtakes-pakistans-mohammad-abbas-in-2026-test-wicket-race/articleshow/137158678.cms",
-   "https://timesofindia.indiatimes.com/city/bareilly/10-year-old-delhi-girl-sold-by-mother-to-55yo-man-raped-by-him-and-his-teen-son-forced-to-beg-and-steal/articleshow/137158548.cms",
-   "https://timesofindia.indiatimes.com/india/oppositions-lies-exposed-pm-modi-reacts-to-high-voltage-parliament-debate-on-tribal-welfare/articleshow/137158937.cms"
+   "https://timesofindia.indiatimes.com/world/us/florida-homeowners-sued-their-hoa-after-it-approved-a-neighbours-shed-they-believed-broke-community-rules-a-nassau-county-court-sided-with-the-association-finding-its-decision-not-to-enforce-the-rules-reasonable/articleshow/137141280.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/jammu-kashmir-avalanche-28-killed-over-60-people-missing-in-gurez-rescue-efforts-underway/articleshow/137192458.cms",
@@ -6425,6 +6425,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/banking/icici-bank-internet-mobile-banking-outage-imobile-app-service-disruptions-cybersecurity-126123100480_1.html",
    "https://www.business-standard.com/india-news/india-natural-gas-consumption-falls-11-per-cent-november-2026-spot-lng-prices-power-demand-126123100461_1.html",
    "https://www.business-standard.com/companies/news/flipkart-group-cfo-sriram-venkataraman-to-continue-in-role-reverses-planned-exit-126123100453_1.html",
    "https://www.business-standard.com/markets/news/ugro-capital-zooms-8-on-strong-volume-stock-down-60-in-2026-126123100452_1.html",
@@ -6723,8 +6724,7 @@
    "https://www.business-standard.com/finance/personal-finance/new-car-owners-face-31-claim-rate-ev-payouts-average-rs-48-057-report-126122800840_1.html",
    "https://www.business-standard.com/finance/personal-finance/rbi-s-2026-banking-changes-7-new-rules-customers-should-know-for-2027-126122800834_1.html",
    "https://www.business-standard.com/markets/news/cyient-dlm-s-profit-warning-weighs-on-ems-stocks-amid-supply-disruptions-126122800816_1.html",
-   "https://www.business-standard.com/industry/news/panel-urges-fssai-to-set-added-sugar-limits-for-children-s-packaged-food-126122800795_1.html",
-   "https://www.business-standard.com/india-news/rahul-gandhi-s-vanvasi-remark-triggers-uproar-during-debate-in-lok-sabha-126122800779_1.html"
+   "https://www.business-standard.com/industry/news/panel-urges-fssai-to-set-added-sugar-limits-for-children-s-packaged-food-126122800795_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2054969",
@@ -8146,6 +8146,7 @@
    "https://timesofindia.indiatimes.com/entertainment/marathi/movies/news/marathi-actor-atish-harel-of-devmanus-madhla-adhyay-fame-passes-away-after-suffering-a-cardiac-arrest/articleshow/137068396.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71875346",
    "article-71875887",
    "article-70564852",
    "article-71861499",
