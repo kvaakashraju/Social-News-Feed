@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798733450",
+   "https://www.aljazeera.com/?t=1798727676",
    "https://www.aljazeera.com/?t=1798729364",
    "https://www.aljazeera.com/?t=1798732260",
    "https://www.aljazeera.com/?t=1798726916",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798418311",
    "https://www.aljazeera.com/?t=1798422868",
    "https://www.aljazeera.com/?t=1798427544",
-   "https://www.aljazeera.com/?t=1798423894",
-   "https://www.aljazeera.com/?t=1797896978",
-   "https://www.aljazeera.com/?t=1798376941"
+   "https://www.aljazeera.com/?t=1798423894"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o#3",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/a-lesson-for-netflix-why-ancient-statues-have-small-penises/a-65151780?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/nba-s-\u20ac10-billion-european-bet-will-it-pay-off/a-80095886?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169094",
@@ -1536,6 +1536,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "e44f7dd6-0524-11f2-8020-a19123d2d106",
+   "32b81dda-0533-11f2-bb1c-072beea51361",
    "025d17e2-052b-11f2-ba6c-f93fce4115cb",
    "338dfa34-052b-11f2-aa88-896508f2d386",
    "75dea480-0529-11f2-b68d-c9619d660bde",
@@ -1833,11 +1835,12 @@
    "30795632-fe27-11f1-889d-c7efe5a03c34",
    "3287468c-fe27-11f1-97be-cf89bba47663",
    "0c34e4bc-fe1d-11f1-be0d-a3aa896d1689",
-   "15278618-fdfc-11f1-b4dc-a1d71d2f71b0",
-   "e45d1450-fe21-11f1-8356-7b4dcc56b0bf",
-   "80d78848-fdea-11f1-8a2d-9760f3fd586c"
+   "15278618-fdfc-11f1-b4dc-a1d71d2f71b0"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71877027",
+   "article-71877447",
+   "article-71876920",
    "article-71877256",
    "article-71876913",
    "article-71877346",
@@ -2134,10 +2137,7 @@
    "article-71873446",
    "article-71873490",
    "article-71872752",
-   "article-71873377",
-   "article-71873425",
-   "article-71873466",
-   "article-71873086"
+   "article-71873377"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/9-bjp-3-samajwadi-party-candidates-elected-unopposed-in-uttar-pradesh-legislative-council-polls-12535420#publisher=newsstand",
@@ -2744,6 +2744,8 @@
    "https://www.hindustantimes.com/india-news/pm-modi-may-discuss-trade-deals-with-ministers-on-dec-30-101798507068375.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/nba/top-stories/i-find-my-identity-in-christ-sophie-cunningham-on-how-her-faith-has-helped-her-not-let-basketball-and-public-opinion-define-her/articleshow/137192965.cms",
+   "https://timesofindia.indiatimes.com/sports/nhl/news/connor-mcdavid-and-wife-lauren-expecting-their-first-baby-how-the-edmonton-oilers-captain-is-preparing-for-an-exciting-new-chapter-beyond-hockey/articleshow/137191226.cms",
    "https://timesofindia.indiatimes.com/world/us/a-maryland-homeowner-says-a-ruptured-county-sewer-pipe-flooded-his-basement-again-and-again-leaving-him-with-black-mould-rats-and-a-sinking-house-a-federal-judge-has-now-dismissed-his-lawsuit-against-the-county/articleshow/137159764.cms",
    "https://timesofindia.indiatimes.com/world/us/italian-immigrants-raphael-and-frances-verdile-opened-a-restaurant-in-troy-new-york-in-1943-83-years-later-their-grandson-has-served-its-last-meal-not-because-of-money-trouble-but-to-spend-time-with-his-children/articleshow/137162924.cms",
    "https://timesofindia.indiatimes.com/world/us/in-1966-schoolgirls-in-hue-vietnam-mailed-christmas-cards-to-an-american-navy-medic-the-locals-called-crazy-doc-jake-and-60-years-later-his-son-is-trying-to-find-them-to-say-thank-you/articleshow/137163501.cms",
@@ -3041,11 +3043,10 @@
    "https://timesofindia.indiatimes.com/technology/technology-news/google-has-good-news-and-bad-news-for-gmail-users-the-good-news-send-as-is-staying-the-bad-news-from-january-2027-you-will-no-longer-/articleshow/137169676.cms",
    "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-people-who-always-push-their-chairs-back-after-leaving-may-display-these-subtle-behaviours-in-love-and-relationships-that-make-them-a-good-partner/articleshow/137128277.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-swiggy-delivery-partner-throws-customers-food-order-on-road-after-claiming-he-waited-outside-house-for-an-hour-says-he-travelled-12km-and-paid-rs-317-himself-sparking-debate-over-delivery-delays-and-food-wastage/articleshow/137170034.cms",
-   "https://timesofindia.indiatimes.com/india/punjab-polls-will-be-peaceful-and-fear-free-cec-gyanesh-kumar-warns-against-voter-intimidation/articleshow/137169904.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-nfl-career-may-not-be-over-as-nfc-contender-emerges-as-potential-emergency-landing-spot/articleshow/137164770.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/jnu-btech-student-found-dead-in-hostel-room-with-blunt-force-injury-to-head-fsl-team-examines-scene-police-record-statements-as-abvp-demands-time-bound-probe-and-university-appeals-for-calm-what-we-know-so-far/articleshow/137169481.cms"
+   "https://timesofindia.indiatimes.com/india/punjab-polls-will-be-peaceful-and-fear-free-cec-gyanesh-kumar-warns-against-voter-intimidation/articleshow/137169904.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-extends-customs-duty-exemption-on-cotton-imports-till-june-30-2027/articleshow/137205386.cms",
    "https://economictimes.indiatimes.com/world/us/is-mcdonalds-open-on-new-years-day-2027-check-starbucks-dunkin-and-chick-fil-a-hours-for-breakfast-coffee-and-fast-food/articleshow/137199170.cms",
    "https://economictimes.indiatimes.com/news/defence/armed-military-vehicles-soldiers-posted-in-cubas-capital/articleshow/137204218.cms",
    "https://economictimes.indiatimes.com/news/economy/indicators/indias-fiscal-deficit-at-rs-10-71-lakh-crore-in-april-november-widens-to-63-2-of-fy27-target/articleshow/137197023.cms",
@@ -3344,8 +3345,7 @@
    "https://economictimes.indiatimes.com/news/india/sheikh-hasina-row-bangladesh-accuses-india-of-facilitating-staged-event-at-border/articleshow/137129083.cms",
    "https://economictimes.indiatimes.com/news/new-updates/jammu-kashmir-weather-today-fresh-snowfall-and-dense-fog-disrupt-normal-life-as-temperatures-drop-below-zero-check-latest-updates-on-flights-trains-and-road-connectivity/articleshow/137129114.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/us-strikes-cuba-canada-brazil-mexico-eu-and-african-union-urge-restraint/articleshow/137127356.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/star-trek-actress-dies-death-reason-eve-brenner-who-began-acting-at-16-and-appeared-in-the-great-mouse-detective-several-hit-tv-shows-dies-at-101/articleshow/137128506.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/bandhan-bank-detects-cyber-security-incident-says-banking-services-unaffected/articleshow/137125123.cms"
+   "https://economictimes.indiatimes.com/news/new-updates/star-trek-actress-dies-death-reason-eve-brenner-who-began-acting-at-16-and-appeared-in-the-great-mouse-detective-several-hit-tv-shows-dies-at-101/articleshow/137128506.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -7337,6 +7337,20 @@
    "https://timesofindia.indiatimes.com/city/delhi/paying-home-loan-emis-and-income-tax-cannot-be-an-excuse-to-deny-an-estranged-wife-and-3-children-adequate-maintenance-rules-supreme-court-raises-monthly-payout-from-rs-9500-to-rs-25000/articleshow/136939063.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-conducted-nine-cloud-seeding-sorties-in-nov-dec-minister-101798734557339.html",
+   "https://www.hindustantimes.com/cities/delhi-news/sharat-chauhan-set-to-take-charge-as-delhi-chief-secy-today-101798734457797.html",
+   "https://www.hindustantimes.com/cities/delhi-news/18yearold-dies-by-suicide-in-delhi-husband-in-laws-arrested-101798734451999.html",
+   "https://www.hindustantimes.com/cities/delhi-news/telangana-hc-judge-p-sam-koshy-to-be-next-delhi-hc-chief-justice-101798734447754.html",
+   "https://www.hindustantimes.com/cities/delhi-news/as-chill-rises-in-delhi-night-shelters-try-to-fill-housing-gap-101798734442768.html",
+   "https://www.hindustantimes.com/cities/delhi-news/jnu-murder-roommates-were-close-shared-daily-routine-say-friends-101798734443450.html",
+   "https://www.hindustantimes.com/cities/delhi-news/mcd-clears-new-3rd-party-building-safety-certification-plan-101798734436969.html",
+   "https://www.hindustantimes.com/cities/delhi-news/1-delhi-to-implement-uniform-civil-code-in-2027-rekha-gupta-101798734437112.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-to-launch-four-schemes-targeting-children-women-and-youth-101798734390151.html",
+   "https://www.hindustantimes.com/cities/delhi-news/teen-held-for-killing-6-year-old-girl-in-chandni-chowk-101798734377413.html",
+   "https://www.hindustantimes.com/cities/delhi-news/police-expect-100-000-visitors-at-india-gate-today-101798734376997.html",
+   "https://www.hindustantimes.com/cities/delhi-news/djb-plans-decentralised-sewage-units-for-unauthorised-colonies-on-forest-land-101798734324021.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-agency-surpasses-flat-sales-of-2025-26-fiscal-with-3-months-to-go-101798734317673.html",
+   "https://www.hindustantimes.com/cities/delhi-news/delhiwale-in-2027-do-look-up-101798734317912.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-high-court-gets-new-chief-justice-as-centre-appoints-justice-p-sam-koshy-101798732114434.html",
    "https://www.hindustantimes.com/cities/delhi-news/man-stabbed-to-death-in-east-delhi-s-jagatpuri-police-suspect-old-rivalry-behind-dispute-101798717731386.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-building-clearance-to-cost-up-to-rs-30-000-in-private-inspection-fees-under-new-mcd-rules-101798716687863.html",
@@ -7863,6 +7877,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/how-suhana-khan-trained-for-two-years-refused-a-body-double-and-impressed-the-hollywood-stunt-team-of-king-reveals-her-action-coach/articleshow/137205233.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/producer-distributor-nv-prasad-hits-back-at-kiran-abbavaram-over-reality-screen-row-says-actor-should-not-have-singled-out-rendu-aakashalu/articleshow/137205148.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vishwak-sens-legacy-teaser-out-the-film-showcases-political-power-struggle-and-family-drama-kay-kay-menon-joins-the-cast/articleshow/137205035.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-am-deeply-sorry-kusha-kapila-breaks-silence-after-backlash-over-asking-male-staff-serving-water-to-wash-her-feet-admits-her-joke-was-in-terrible-taste/articleshow/137204400.cms",
@@ -8161,8 +8176,7 @@
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/person-who-supported-me-the-most-was-rimi-chechi-muktha-opens-up-about-post-marriage-struggles-and-depression/articleshow/137075759.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/matthew-mcconaugheys-daughter-vida-alves-mcconaughey-refuses-to-watch-how-to-lose-a-guy-in-10-days-low-key-pretty-uncomfortable/articleshow/137075695.cms",
    "https://timesofindia.indiatimes.com/web-series/news/english/supernanny-star-jo-frost-calls-out-nick-cannon-for-comments-on-raising-12-kids-says-a-narcissistic-man-becomes-the-center-of-the-story/articleshow/137075597.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/after-sukumars-rc17-is-ram-charan-set-to-team-up-with-nag-ashwin-for-rc18-heres-what-we-know/articleshow/137075456.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/s-ve-shekhers-wife-uma-maheswari-passes-away-at-66-mk-stalin-pays-last-respects/articleshow/137075444.cms"
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/after-sukumars-rc17-is-ram-charan-set-to-team-up-with-nag-ashwin-for-rc18-heres-what-we-know/articleshow/137075456.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71876533",
@@ -8608,7 +8622,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 6,
-  "https://www.hollywoodreporterindia.com/feed/": 4
+  "https://www.business-standard.com/rss/latest.rss": 7,
+  "https://www.hollywoodreporterindia.com/feed/": 5,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
