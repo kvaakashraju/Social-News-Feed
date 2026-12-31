@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798738584",
+   "https://www.aljazeera.com/?t=1798738709",
+   "https://www.aljazeera.com/?t=1798737535",
    "https://www.aljazeera.com/?t=1798738422",
    "https://www.aljazeera.com/?t=1798733001",
    "https://www.aljazeera.com/?t=1798740900",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1798410133",
    "https://www.aljazeera.com/?t=1798386772",
    "https://www.aljazeera.com/?t=1798442286",
-   "https://www.aljazeera.com/?t=1798441916",
-   "https://www.aljazeera.com/?t=1798441841",
-   "https://www.aljazeera.com/?t=1798441470",
-   "https://www.aljazeera.com/?t=1798441824"
+   "https://www.aljazeera.com/?t=1798441916"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go#0",
@@ -1052,6 +1052,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
    "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
    "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
    "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
@@ -1350,8 +1351,7 @@
    "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
    "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
    "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-   "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-   "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+   "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
@@ -1840,6 +1840,8 @@
    "807b4b68-fe36-11f1-8828-6f8d8ae17f1b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71877860",
+   "article-71877811",
    "article-71876642",
    "article-71876553",
    "article-71876556",
@@ -2137,9 +2139,7 @@
    "article-71873832",
    "article-71872719",
    "article-71873112",
-   "article-71873509",
-   "article-71873381",
-   "article-71873282"
+   "article-71873509"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/jnu-murder-case-court-sends-accused-to-judicial-custody-in-b-tech-student-ravi-teja-murder-case-12536325#publisher=newsstand",
@@ -2746,6 +2746,7 @@
    "https://www.hindustantimes.com/india-news/mahanadi-dispute-amit-shah-leads-talks-with-odisha-chhattisgarh-cms-101798509049880.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/after-deadly-gurez-avalanche-24-hours-red-alert-issued-for-jk-ladakh-warnings-across-himachal-uttarakhand/articleshow/137200159.cms",
    "https://timesofindia.indiatimes.com/india/31-dead-as-december-27-avalanche-buries-gurez-village-along-loc-jk-ladakh-snow-toll-60/articleshow/137209517.cms",
    "https://timesofindia.indiatimes.com/world/us/a-south-carolina-doctors-father-began-buying-woodland-in-the-1960s-he-and-his-wife-have-now-donated-a-conservation-easement-over-1100-acres-of-family-land-protecting-forests-and-4700ft-of-river-frontage/articleshow/137157596.cms",
    "https://timesofindia.indiatimes.com/relationships/toxic-people-in-your-life-are-ageing-you-faster-new-study-finds-each-toxic-person-could-add-nine-months-to-your-biological-age/articleshow/137166807.cms",
@@ -3044,8 +3045,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/jpmorgan-chase-ceo-jamie-dimon-agrees-that-ai-will-eliminate-jobs-but-says-that-does-not-mean-people-wont-have-other-jobs-my-advice-to-people-is-/articleshow/137173693.cms",
    "https://timesofindia.indiatimes.com/world/us/a-texas-collector-spotted-a-gold-medal-in-a-local-thrift-shop-and-knew-it-was-special-made-to-mark-queen-elizabeth-iis-1965-visit-to-west-germany-it-holds-about-100-grams-of-gold-worth-more-than-11700/articleshow/137118566.cms",
    "https://timesofindia.indiatimes.com/world/us/trump-said-what-10-remarks-that-had-you-raising-your-eyebrows-in-2026/articleshow/137171318.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/blinkits-6-minute-coca-cola-delivery-leaves-an-american-man-impressed-as-he-marvels-at-indias-quick-commerce-revolution-saying-he-has-never-experienced-such-convenience-anywhere-else-in-the-world-and-is-amazed-by-how-quickly-everyday-essentials-reach-customers/articleshow/137173919.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/a-delhi-woman-pays-a-contractor-rs-7-8-lakh-to-build-a-floor-of-her-house-but-is-left-with-unfinished-flooring-plumbing-and-kitchen-work-consumer-commission-orders-him-to-refund-rs-3-9-lakh-and-pay-compensation/articleshow/137172188.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/blinkits-6-minute-coca-cola-delivery-leaves-an-american-man-impressed-as-he-marvels-at-indias-quick-commerce-revolution-saying-he-has-never-experienced-such-convenience-anywhere-else-in-the-world-and-is-amazed-by-how-quickly-everyday-essentials-reach-customers/articleshow/137173919.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/money/elon-musk-gives-9-2-million-children-300-in-spacex-shares-these-other-companies-are-also-joining-the-potential-20-billion-trump-accounts-giveaway/articleshow/137202679.cms",
@@ -8626,7 +8626,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 20,
-  "https://www.hollywoodreporterindia.com/feed/": 18
+  "https://www.business-standard.com/rss/latest.rss": 21,
+  "https://www.hollywoodreporterindia.com/feed/": 19
  }
 }
