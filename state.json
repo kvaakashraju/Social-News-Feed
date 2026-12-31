@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798664243",
+   "https://www.aljazeera.com/?t=1798716692",
    "https://www.aljazeera.com/?t=1798641772",
    "https://www.aljazeera.com/?t=1798712992",
    "https://www.aljazeera.com/?t=1798699908",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798402052",
    "https://www.aljazeera.com/?t=1798410409",
    "https://www.aljazeera.com/?t=1798413042",
-   "https://www.aljazeera.com/?t=1798407122",
-   "https://www.aljazeera.com/?t=1798405843",
-   "https://www.aljazeera.com/?t=1798408002"
+   "https://www.aljazeera.com/?t=1798407122"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko#0",
@@ -1049,6 +1049,11 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+   "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
+   "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
+   "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+   "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
    "https://www.theguardian.com/society/2026/dec/31/nhs-patients-urgent-care-hospital-taxi",
    "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
    "https://www.theguardian.com/world/2026/dec/31/never-break-love-into-crumbs-an-extraordinary-letter-from-a-mother-to-her-daughter-on-the-eve-of-her-execution",
@@ -1343,12 +1348,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
    "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
    "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-   "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-   "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-   "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-   "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
-   "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-   "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+   "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
@@ -1836,6 +1836,11 @@
    "87e70b4a-fdea-11f1-8fca-d7472c890b4e"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71876640",
+   "article-71876213",
+   "article-71876708",
+   "article-71876513",
+   "article-71873403",
    "article-71876547",
    "article-71876668",
    "article-71876584",
@@ -2130,14 +2135,14 @@
    "article-71872597",
    "article-71872692",
    "article-71872017",
-   "article-71872602",
-   "article-71872517",
-   "article-71871513",
-   "article-71872465",
-   "article-71872598",
-   "article-71872182"
+   "article-71872602"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/mom-im-hugging-you-russian-soldiers-call-home-after-massive-prisoner-swap-12535371#publisher=newsstand",
+   "https://www.ndtv.com/india-news/gurez-gg-village-avalanche-jammu-and-kashmir-chief-minister-busy-making-reels-in-srinagar-bjp-as-65-dead-12535314#publisher=newsstand",
+   "https://www.ndtv.com/india-news/j-k-village-buried-in-snow-omar-abdullah-seeks-centres-urgent-help-12535292#publisher=newsstand",
+   "https://www.ndtv.com/india-news/1-lakh-online-followers-just-three-on-the-ground-protest-against-gujarat-liquor-ban-wraps-up-in-10-minutes-12535222#publisher=newsstand",
+   "https://www.ndtv.com/business-news/bigger-spaces-better-amenities-what-indias-rich-want-from-homes-12535149#publisher=newsstand",
    "https://www.ndtv.com/india-news/another-bomb-threat-to-amitabh-bachchans-jalsa-bungalow-12535124#publisher=newsstand",
    "https://www.ndtv.com/business-news/deepfake-videos-fake-trading-apps-how-scammers-are-building-an-entire-web-of-trust-to-cheat-you-12535111#publisher=newsstand",
    "https://www.ndtv.com/india-news/7-killed-4-injured-as-sumo-plunges-into-gorge-in-arunachals-west-kameng-12535093#publisher=newsstand",
@@ -2432,14 +2437,10 @@
    "https://www.ndtv.com/andhra-pradesh-news/no-ambulance-pregnant-woman-carried-7-km-on-makeshift-stretcher-in-andhra-12524680#publisher=newsstand",
    "https://www.ndtv.com/india-news/uttar-pradesh-chief-minister-yogi-adityanaths-india-does-not-need-kabristan-remark-sparks-row-12524752#publisher=newsstand",
    "https://www.ndtv.com/lucknow-news/drishyam-style-cover-up-6-arrested-in-lucknow-models-murder-12524751#publisher=newsstand",
-   "https://www.ndtv.com/world-news/video-mob-threw-stones-waved-swords-at-hasina-as-she-tried-to-cross-border-12524647#publisher=newsstand",
-   "https://www.ndtv.com/business-news/bandhan-bank-cybersecurity-incident-cyberattack-banking-services-customers-12524614#publisher=newsstand",
-   "https://www.ndtv.com/world-news/british-couple-craig-foreman-and-lindsay-foreman-on-hunger-strike-in-iran-jail-plead-for-help-in-a-letter-12524395#publisher=newsstand",
-   "https://www.ndtv.com/jaipur-news/ndtv-probe-reveals-ngo-links-of-us-couple-accused-in-jaipur-child-abuse-case-12524561#publisher=newsstand",
-   "https://www.ndtv.com/world-news/sailor-killed-in-drone-attack-on-vessel-carrying-17-indian-seafarers-12524483#publisher=newsstand",
-   "https://www.ndtv.com/business-news/infosys-employees-may-get-long-awaited-salary-hike-but-not-everyone-will-qualify-heres-why-12524521#publisher=newsstand"
+   "https://www.ndtv.com/world-news/video-mob-threw-stones-waved-swords-at-hasina-as-she-tried-to-cross-border-12524647#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-metro-services-delayed-on-violet-line-after-passenger-found-on-track-at-mandi-house-dmrc-101798721832336.html",
    "https://www.hindustantimes.com/india-news/girl-bludgeoned-to-death-in-delhi-accused-teen-wanted-to-avenge-slap-from-her-father-police-chandni-chowk-101798720219015.html",
    "https://www.hindustantimes.com/india-news/bengals-chinakuri-coal-mine-blast-rescue-enters-day-19-36-bodies-recovered-19-miners-remain-missing-101798719111412.html",
    "https://www.hindustantimes.com/india-news/jnu-students-seek-cctv-cameras-tighter-security-at-hostel-after-btech-student-s-murder-101798718032894.html",
@@ -2738,10 +2739,14 @@
    "https://www.hindustantimes.com/india-news/acs-officer-arrested-in-rs-7-85cr-civic-body-irregularity-case-assam-police-101798470635345.html",
    "https://www.hindustantimes.com/india-news/brs-seeks-ed-probe-into-links-between-sale-of-hospital-chain-and-cm-reddy-s-family-101798469074506.html",
    "https://www.hindustantimes.com/india-news/three-killed-three-injured-as-car-rams-into-stationary-truck-on-indore-ichhapur-highway-in-mp-101798460111732.html",
-   "https://www.hindustantimes.com/india-news/himachal-cold-wave-schools-shut-in-parts-of-chamba-lahaul-spiti-over-200-roads-blocked-101798467038684.html",
-   "https://www.hindustantimes.com/india-news/government-flags-metas-automated-content-takedowns-on-facebook-and-instagram-seeks-manual-reviews-101798463550060.html"
+   "https://www.hindustantimes.com/india-news/himachal-cold-wave-schools-shut-in-parts-of-chamba-lahaul-spiti-over-200-roads-blocked-101798467038684.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/hell-be-there-for-a-little-while-longer-ajit-agarkar-backs-shubman-gill-to-retain-no-1-odi-ranking-hails-vaibhav-sooryavanshis-rise/articleshow/137200852.cms",
+   "https://timesofindia.indiatimes.com/city/ahmedabad/ahmedabad-mother-alleges-son-14-was-wrongly-diagnosed-with-cancer-given-4-rounds-of-chemo-boy-faced-amputation/articleshow/137180788.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-metro-extends-new-years-eve-services-till-1am-on-most-lines-trains-to-run-every-20-minutes-during-extra-hours/articleshow/137201111.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/sensex-nifty-end-2026-in-red-after-first-annual-fall-in-11-years-what-drove-markets-and-what-lies-ahead/articleshow/137200339.cms",
+   "https://timesofindia.indiatimes.com/sports/international-sports/how-much-more-money-does-she-need-jessica-pegulas-reported-adidas-fallout-raises-eyebrows-as-fans-question-billionaire-tennis-stars-sponsorship-demands/articleshow/137192507.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/most-t20i-runs-in-2026-ishan-kishan-abhishek-sharma-script-history-as-india-dominate-shortest-format/articleshow/137199230.cms",
    "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-best-messages-quotes-wishes-pictures-greetings-card-facebook-story-and-images-to-share-on-new-years-eve/articleshow/137166105.cms",
    "https://timesofindia.indiatimes.com/world/us/an-orphaned-moose-calf-in-grand-teton-began-following-a-giant-bull-like-a-puppy-he-nudges-it-away-when-it-tries-to-nurse-and-now-an-ageing-bull-with-a-limp-has-joined-them/articleshow/137199472.cms",
@@ -3036,12 +3041,7 @@
    "https://timesofindia.indiatimes.com/defence/international/china-helps-pakistan-improve-satellite-navigation-accuracy-to-an-incredible-40-centimetres/articleshow/137165322.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/havana-after-us-strikes-satellite-images-show-buildings-reduced-to-rubble-near-port/articleshow/137160704.cms",
    "https://timesofindia.indiatimes.com/business/india-business/indian-aviation-in-2027-spicejets-troubles-fuel-blending-new-rules-and-more-on-radar/articleshow/137164932.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/revised-itr-filing-deadline-is-now-march-31-2027-instead-of-december-31-2026-but-taxpayers-who-wait-will-have-to-pay-up-to-rs-5000-to-correct-their-tax-filing-errors-who-needs-to-revise-their-return-and-which-income-or-ais-mismatches-should-you-check/articleshow/137164511.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/149-sixes-abhishek-sharma-tops-2026s-t20-chart-but-falls-short-of-elusive-calendar-year-record/articleshow/137161672.cms",
-   "https://timesofindia.indiatimes.com/world/uk/in-staffordshire-england-a-house-clearance-uncovered-an-18th-century-clock-by-london-maker-william-dutton-and-a-french-musical-automaton-the-historic-clock-sold-for-17500-while-the-mandolin-playing-figure-fetched-3200-at-auction/articleshow/137164366.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-georgia-woman-says-she-broke-a-tooth-on-something-hard-in-a-bowl-of-restaurant-soup-it-was-a-baby-tooth-she-had-kept-into-adulthood-and-a-federal-judge-has-now-ruled-that-a-jury-can-decide-who-is-to-blame/articleshow/137165168.cms",
-   "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-wives-who-stop-asking-their-husbands-for-help-may-have-reached-a-point-of-emotional-exhaustion-how-repeated-unmet-expectations-can-change-behaviour-in-marriage/articleshow/137129591.cms",
-   "https://timesofindia.indiatimes.com/city/allahabad/she-is-married-to-a-senior-ias-officer-has-authored-16-books-and-co-created-a-t-series-devotional-song-how-dr-ankita-raj-is-carving-her-own-identity-after-finishing-fourth-runner-up-at-mrs-india-2026/articleshow/137163887.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/revised-itr-filing-deadline-is-now-march-31-2027-instead-of-december-31-2026-but-taxpayers-who-wait-will-have-to-pay-up-to-rs-5000-to-correct-their-tax-filing-errors-who-needs-to-revise-their-return-and-which-income-or-ais-mismatches-should-you-check/articleshow/137164511.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/us/whats-open-and-closed-on-new-years-day-2027-walmart-target-costco-restaurants-banks/articleshow/137198230.cms",
@@ -4269,6 +4269,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71876727",
+   "article-71876723",
    "article-71876686",
    "article-71876639",
    "article-71858323",
@@ -4566,9 +4568,7 @@
    "article-71856291",
    "article-71856150",
    "article-71856053",
-   "article-71855998",
-   "article-71855925",
-   "article-71855918"
+   "article-71855998"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7857,6 +7857,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/amitabh-bachchans-jalsa-named-in-fresh-bomb-threat-email-ahead-of-new-year-mumbai-police-launch-probe/articleshow/137201630.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sanjay-dutt-vivek-oberoi-madhur-bhandarkar-and-others-also-attended-pakistani-singer-rahat-fateh-ali-khans-dubai-qawwali-night-apart-from-neetu-kapoor-and-sonakshi-sinha/articleshow/137200579.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/throwback-when-v-k-sreeraman-recalled-how-mammootty-accidentally-hit-schoolboy-with-his-car-in-ooty/articleshow/137200848.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/this-was-really-unkind-and-highly-unnecessary-chinmayi-sripaada-slams-kusha-kapila-and-swati-sachdeva-over-jokes-on-serving-staff/articleshow/137198620.cms",
@@ -8155,8 +8156,7 @@
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/harry-potter-records-highest-viewership-for-hbo-since-game-of-thrones-finale-j-k-rowling-says-this-time-we-did-it-right/articleshow/137073877.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/bruce-willis-daughter-shares-details-about-family-holiday-tradition-we-all-open-one-present-and-that-is-matching-pajamas/articleshow/137074004.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/rrr-singer-kaala-bhairava-ties-the-knot-with-actress-kavya-kalyanram-newlyweds-share-first-wedding-pictures/articleshow/137074113.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hbd-salman-khan-from-rs-75-first-paycheck-to-bollywood-dominance-actor-celebrates-61st-birthday-decades-after-maine-pyar-kiya-launch/articleshow/137074110.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/akhil-akkineni-faces-backlash-after-saying-he-might-have-rejected-nivin-pauly-and-mamitha-baijus-bethlehem-kudumba-unit-netizens-call-it-poor-judgement/articleshow/137074035.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hbd-salman-khan-from-rs-75-first-paycheck-to-bollywood-dominance-actor-celebrates-61st-birthday-decades-after-maine-pyar-kiya-launch/articleshow/137074110.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71876533",
@@ -8601,6 +8601,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
