@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798528478",
+   "https://www.aljazeera.com/?t=1798690314",
    "https://www.aljazeera.com/?t=1798677413",
    "https://www.aljazeera.com/?t=1798699390",
    "https://www.aljazeera.com/?t=1798638413",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798383538",
    "https://www.aljazeera.com/?t=1798358557",
    "https://www.aljazeera.com/?t=1798382786",
-   "https://www.aljazeera.com/?t=1798367195",
-   "https://www.aljazeera.com/?t=1798370420",
-   "https://www.aljazeera.com/?t=1798369568"
+   "https://www.aljazeera.com/?t=1798367195"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o#0",
@@ -1048,6 +1048,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+   "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+   "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
    "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
    "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
    "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
@@ -1344,10 +1347,7 @@
    "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
    "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
    "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
-   "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018",
-   "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
-   "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
-   "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop"
+   "https://www.theguardian.com/science/2026/dec/24/supermoon-cold-moon-christmas-eve-sky-largest-since-2018"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
@@ -1530,6 +1530,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "e8a80322-04e2-11f2-8d87-15284c223cc5",
+   "9143751e-04c7-11f2-8315-2fc42a9e6e03",
    "a857a2c4-049b-11f2-9a71-89420fd25713",
    "b683c7a0-0474-11f2-98ac-61d7798a2c7c",
    "a21bff84-0475-11f2-a58b-85e28f2c7210",
@@ -1827,11 +1829,14 @@
    "ed4853a0-fdb7-11f1-a4be-038010afd2cd",
    "a63756dc-fdad-11f1-896f-773793a78cb9",
    "23e9cb0c-fdac-11f1-ae90-817510cc7e7a",
-   "c0671f2a-fd9d-11f1-bf9c-af9005bbcfd7",
-   "000000a2-fd8f-11f1-92a9-958f49ad1a7d",
-   "441179ea-fd7d-11f1-9159-8fac62ad0517"
+   "c0671f2a-fd9d-11f1-bf9c-af9005bbcfd7"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71875400",
+   "article-71875643",
+   "article-71875600",
+   "article-71875562",
+   "article-71875520",
    "article-71875369",
    "article-71875653",
    "article-71875466",
@@ -2126,12 +2131,7 @@
    "article-71868950",
    "article-71871116",
    "article-71871252",
-   "article-71871254",
-   "article-71871175",
-   "article-71871204",
-   "article-71871202",
-   "article-71871162",
-   "article-71871170"
+   "article-71871254"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/donald-trump-asked-for-picture-of-chinese-spy-alice-huang-after-nvidia-ceo-jensen-huang-affair-briefing-report-12533664#publisher=newsstand",
@@ -2436,6 +2436,8 @@
    "https://www.ndtv.com/india-news/driving-licence-to-vehicle-permits-centre-plans-overhaul-in-road-transport-rules-12523561#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/karnataka-constable-under-probe-over-singing-devotional-song-on-duty-seeks-suspension-withdrawal-101798700656978.html",
+   "https://www.hindustantimes.com/india-news/sanjay-raut-demands-ban-on-bunch-of-thoughts-asks-rss-bjp-to-condemn-golwalkar-s-remarks-on-sambhaji-101798699532783.html",
    "https://www.hindustantimes.com/india-news/why-shot-in-chest-twice-after-hitting-his-thigh-asks-calcutta-high-court-on-trucker-s-encounter-101798700237348.html",
    "https://www.hindustantimes.com/india-news/khandu-calls-for-preserving-indigenous-faith-donyi-polo-ancestral-wisdom-101798699908289.html",
    "https://www.hindustantimes.com/india-news/civil-services-aspirant-sets-himself-on-fire-near-dgp-office-in-hyderabad-dies-101798697834987.html",
@@ -2733,11 +2735,13 @@
    "https://www.hindustantimes.com/india-news/sheikh-hasina-exile-extradition-request-ganga-waters-how-india-bangladesh-ties-have-evolved-since-august-2024-101798440071666.html",
    "https://www.hindustantimes.com/india-news/avoid-protests-restrict-movement-india-s-advisory-for-nationals-in-bangladesh-amid-hasina-s-return-bid-101798439296154.html",
    "https://www.hindustantimes.com/india-news/two-killed-five-injured-after-car-falls-into-gorge-in-uttarakhands-mussoorie-101798437874660.html",
-   "https://www.hindustantimes.com/india-news/sheikh-hasina-return-news-petrapole-benapole-india-bangladesh-awami-league-west-bengal-101798436580069.html",
-   "https://www.hindustantimes.com/india-news/parliamentary-panel-reiterates-call-for-real-time-spend-tracker-at-skill-ministry-101798436067825.html",
-   "https://www.hindustantimes.com/india-news/bnp-leader-among-3-arrested-in-bengal-over-alleged-plan-to-assassinate-sheikh-hasina-police-101798431208372.html"
+   "https://www.hindustantimes.com/india-news/sheikh-hasina-return-news-petrapole-benapole-india-bangladesh-awami-league-west-bengal-101798436580069.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/imran-khans-signed-bat-fetches-whopping-rs-6-1-crore-at-charity-auction/articleshow/137190937.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/indian-embassy-in-the-us-has-important-update-on-fresh-oci-applications-announces-effective-january-1-it-is-mandatory-to-/articleshow/137187694.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/gold-silver-price-prediction-today-what-is-the-gold-rate-outlook-for-december-31-2026-should-you-buy-or-sell-mcx-gold-mcx-silver/articleshow/137191267.cms",
+   "https://timesofindia.indiatimes.com/legal/news/customer-alerted-indusind-bank-to-rs-39000-credit-card-fraud-on-same-day-but-transactions-were-not-reversed-delhi-consumer-commission-orders-refund-with-rs-30000-compensation/articleshow/137190562.cms",
    "https://timesofindia.indiatimes.com/life-style/people/an-air-india-employee-was-told-he-needed-a-fine-arts-degree-to-pursue-commercial-art-seven-decades-later-self-taught-artist-95-year-old-k-k-venkateswaran-held-his-first-solo-exhibition-now-his-new-show-features-over-80-scratchboard-artworks-in-mumbai/articleshow/137174870.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/udaipur-files-maker-amit-jani-alleges-death-threats-names-pakistan-based-gangster-shehzad-bhatti-files-police-complaint-in-baran/articleshow/137190974.cms",
    "https://timesofindia.indiatimes.com/world/pakistan/will-get-my-hand-severed-but-wont-sign-pakistan-president-amid-asim-munirs-reported-plan-to-split-provinces/articleshow/137190294.cms",
@@ -3033,13 +3037,10 @@
    "https://timesofindia.indiatimes.com/legal/news/a-76-year-old-man-reported-a-rs-2-91-lakh-credit-card-fraud-within-7-minutes-but-axis-bank-demanded-rs-2-33-lakh-from-him-hyderabad-consumer-court-orders-bank-not-to-recover-the-amount-awards-rs-25000-compensation/articleshow/137157973.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/in-2027-several-states-across-the-us-will-require-smartphone-users-setting-up-their-devices-to-prove-their-age/articleshow/137157706.cms",
    "https://timesofindia.indiatimes.com/business/india-business/charity-office-lifts-ban-on-tata-trust-board-meets-orders-revamp/articleshow/137155500.cms",
-   "https://timesofindia.indiatimes.com/city/noida/man-irritated-by-sons-cries-batters-wife-to-death-with-log-in-dankaur/articleshow/137151073.cms",
-   "https://timesofindia.indiatimes.com/world/us/watch-moment-when-us-struck-cuba-havana-gym-cctv-captures-explosions-hitting-shipyard/articleshow/137157193.cms",
-   "https://timesofindia.indiatimes.com/world/us/rare-rift-at-un-uk-france-refuse-to-back-uss-cuba-strikes-as-washington-defends-bombing/articleshow/137157294.cms",
-   "https://timesofindia.indiatimes.com/city/hyderabad/a-hyderabad-man-reported-a-suspicious-credit-card-transaction-within-seven-minutes-but-the-bank-still-demanded-rs-2-33-lakh-from-him-consumer-commission-orders-it-to-waive-dues-and-pay-rs-35000/articleshow/137156202.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/ex-israel-pm-netanyahu-delays-exit-from-official-residence-eisenkot-stays-in-hotel/articleshow/137157120.cms"
+   "https://timesofindia.indiatimes.com/city/noida/man-irritated-by-sons-cries-batters-wife-to-death-with-log-in-dankaur/articleshow/137151073.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/new-updates/new-year-eve-2027-delhi-ncr-traffic-advisory-road-closures-diversions-and-parking-restrictions-in-delhi-noida-and-gurugram-check-full-details/articleshow/137190079.cms",
    "https://economictimes.indiatimes.com/wealth/plan/financial-checklist-for-year-end-7-important-money-tasks-you-must-complete-before-december-31-2026/articleshow/136977287.cms",
    "https://economictimes.indiatimes.com/news/new-updates/from-10-a-day-to-5-crore-chennai-mechanic-who-lost-his-father-at-5-reveals-how-he-achieved-financial-freedom-and-why-he-still-rides-a-bullet-not-a-car/articleshow/137189697.cms",
    "https://economictimes.indiatimes.com/news/india/the-year-in-things-10-objects-that-tell-the-story-of-india-in-2026/articleshow/137190184.cms",
@@ -3338,8 +3339,7 @@
    "https://economictimes.indiatimes.com/world/money/jeff-bezos-ex-wife-mackenzie-scott-got-38-billion-in-amazon-stock-that-cost-about-1600-it-shows-a-tax-rule-every-divorcing-couple-should-know/articleshow/137109604.cms",
    "https://economictimes.indiatimes.com/nri/migrate/a-ticket-to-a-better-future-but-not-for-everyone-indias-visa-dilemma-in-2026/articleshow/137097306.cms",
    "https://economictimes.indiatimes.com/news/india/indias-climate-adaptation-costs-could-touch-rs-72-trillion-by-2030-govt/articleshow/137113681.cms",
-   "https://economictimes.indiatimes.com/news/india/india-calls-for-restraint-dialogue-after-us-strikes-on-cuba-says-developments-deeply-concerning/articleshow/137112727.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-raises-freight-reimbursement-limit-for-micro-small-exporters-to-40-under-lift-intervention/articleshow/137113238.cms"
+   "https://economictimes.indiatimes.com/news/india/india-calls-for-restraint-dialogue-after-us-strikes-on-cuba-says-developments-deeply-concerning/articleshow/137112727.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4265,6 +4265,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71875726",
    "article-71873676",
    "article-71772202",
    "article-71852373",
@@ -4563,8 +4564,7 @@
    "article-71854046",
    "article-71853896",
    "article-71853948",
-   "article-71853911",
-   "article-71853825"
+   "article-71853911"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7842,6 +7842,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/is-harris-jayaraj-replacing-santhosh-narayanan-for-vikram-and-anand-shankars-power-house-heres-what-we-know-exclusive/articleshow/137189076.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/you-cant-buy-word-of-mouth-actress-shraddha-kapoor-celebrates-eetha-box-office-success/articleshow/137190893.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/udaipur-files-maker-amit-jani-alleges-death-threats-names-pakistan-based-gangster-shehzad-bhatti-files-police-complaint-in-baran/articleshow/137190974.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dil-chahta-hai-the-holiday-yeh-jawaani-hai-deewani-and-other-films-to-watch-on-ott-on-new-years-eve/articleshow/137191004.cms",
@@ -8140,8 +8141,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-trimmed-by-8-minutes-and-54-seconds-undergoes-8-cuts-including-durga-puja-sequence-and-deepika-padukones-death-scene-revised-version-to-hit-theatres-on-december-27/articleshow/137064162.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/jackie-shroff-attends-bishnoi-communitys-event-after-firing-incident-on-tiger-shroff-aap-jaise-bolo-apna-dil-saaf-rakho/articleshow/137065012.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/how-ranveer-singh-got-hanumankind-into-dhurandhar-composer-shashwat-sachdev-reveals/articleshow/137062010.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/saying-sorry-is-not-sign-of-weakness-khushbu-sundar-criticises-naseeruddin-shah-over-remarks-on-aditya-dhars-dhurandhar-urges-him-to-apologise/articleshow/137061612.cms",
-   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/i-dont-feel-i-have-changed-mamitha-baiju-says-she-remains-the-same-despite-sharing-screen-space-with-big-stars-and-delivering-hits/articleshow/137060943.cms"
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/saying-sorry-is-not-sign-of-weakness-khushbu-sundar-criticises-naseeruddin-shah-over-remarks-on-aditya-dhars-dhurandhar-urges-him-to-apologise/articleshow/137061612.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71861499",
@@ -8567,7 +8567,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 168,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
+  "https://www.business-standard.com/rss/latest.rss": 169,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
