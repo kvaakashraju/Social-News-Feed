@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-severe-cold-wave-disrupt-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/berliners-celebrate-christmas-in-many-languages/a-80271164?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169091",
@@ -1832,6 +1832,10 @@
    "441179ea-fd7d-11f1-9159-8fac62ad0517"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71875479",
+   "article-71875435",
+   "article-71872314",
+   "article-71875404",
    "article-71875375",
    "article-71872004",
    "article-71872972",
@@ -2127,11 +2131,7 @@
    "article-71871117",
    "article-71866681",
    "article-71869455",
-   "article-71868996",
-   "article-71869394",
-   "article-71869451",
-   "article-71870246",
-   "article-71870176"
+   "article-71868996"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/once-feared-by-us-cubas-military-is-now-struggling-to-stay-operational-12533394#publisher=newsstand",
@@ -2436,6 +2436,7 @@
    "https://www.ndtv.com/india-news/samajwadi-party-not-serious-congress-imran-masood-on-up-alliance-talks-12523434#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/govt-to-order-judicial-inquiry-into-illegal-oocyte-collection-racket-revanth-reddy-101798695314525.html",
    "https://www.hindustantimes.com/india-news/khadi-sales-cross-32-500-crore-in-5-years-support-500-000-artisans-msme-ministry-101798692854731.html",
    "https://www.hindustantimes.com/india-news/delhi-has-over-2-06-lakh-registered-e-rickshaws-outer-north-leads-tally-govt-data-101798691329032.html",
    "https://www.hindustantimes.com/india-news/jnu-student-s-roommate-says-alleged-mental-harassment-frequent-fights-led-to-hostel-murder-police-101798689682994.html",
@@ -2734,10 +2735,12 @@
    "https://www.hindustantimes.com/india-news/parliament-session-live-updates-tribal-adivasi-issues-debate-bjp-congress-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-101798427753069.html",
    "https://www.hindustantimes.com/india-news/road-map-for-cleaner-air-after-a-crucial-year-101798428199765.html",
    "https://www.hindustantimes.com/india-news/four-women-among-five-of-family-killed-after-car-rams-into-truck-in-gujarat-s-kutch-101798427801429.html",
-   "https://www.hindustantimes.com/india-news/environment-panel-seeks-state-board-inputs-on-waste-projects-101798427403416.html",
-   "https://www.hindustantimes.com/india-news/forest-panel-recommends-clearance-for-chhattisgarh-dam-near-tiger-corridor-101798427368594.html"
+   "https://www.hindustantimes.com/india-news/environment-panel-seeks-state-board-inputs-on-waste-projects-101798427403416.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/business/india-business/husband-sold-his-inherited-property-and-built-a-new-house-on-land-that-was-in-his-wifes-name-and-claims-rs-66-47-lakh-capital-gains-exemption-under-section-54-but-gets-a-tax-notice-itat-allows-rs-63-04-lakh-deduction-but-denies-exemption-on-the-rs-12-37-lakh-plot-cost/articleshow/137175690.cms",
+   "https://timesofindia.indiatimes.com/science/archaeology/a-couple-clearing-brush-in-their-kent-ohio-backyard-found-a-6-5-inch-stone-spear-point-that-archaeologists-dated-to-about-9000-years-ago-researchers-say-it-is-among-the-largest-examples-of-its-type-and-may-have-been-a-prestige-object/articleshow/137170775.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/a-maharashtra-farmers-son-once-imitated-birds-for-fun-and-worked-as-a-gatekeeper-at-tadoba-now-he-is-know-as-birdman-of-tadoba-and-can-mimic-over-200-bird-and-animal-sounds-his-video-with-a-bbc-presenter-has-drawn-nearly-12-million-views/articleshow/137188894.cms",
    "https://timesofindia.indiatimes.com/world/us/trump-signs-law-to-keep-chinese-cars-off-us-roads-for-at-least-15-years/articleshow/137187998.cms",
    "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-50-heartfelt-wishes-messages-images-pictures-facebook-instagram-story-and-quotes-to-share-with-friends-and-family/articleshow/137187850.cms",
    "https://timesofindia.indiatimes.com/city/delhi/jnu-student-ravi-tejas-murder-i-spent-so-much-on-him-yet-he-mentally-harassed-and-assaulted-me-accused-tells-police/articleshow/137187329.cms",
@@ -3034,10 +3037,7 @@
    "https://timesofindia.indiatimes.com/city/bengaluru/their-husbands-left-them-brother-supported-them-karnataka-hc-upholds-rs-23-23-lakh-accident-compensation-to-2-married-sisters-in-bengaluru-says-they-qualify-as-dependants-despite-living-separately-from-spouses/articleshow/137155454.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/as-spacex-seeks-fcc-permission-to-launch-a-network-of-605-satellites-on-moon-elon-musk-explains-why-spacex-wants-to-give-moon-its-own-starlink/articleshow/137152098.cms",
    "https://timesofindia.indiatimes.com/world/uk/indian-origin-chef-avi-shashidhara-trained-in-european-kitchens-after-moving-to-britain-in-2005-he-and-his-business-partner-have-transformed-a-120-year-old-london-pub-into-an-indian-dining-destination/articleshow/137126906.cms",
-   "https://timesofindia.indiatimes.com/business/international-business/oil-prices-slip-despite-fresh-tensions-in-middle-east-wti-tumbles-below-80-brent-crude-trades-below-90/articleshow/137155846.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/us-government-is-probing-3-7-million-teslas-over-what-has-been-one-of-its-signature-design-feature-and-now-complaints-term-it-as-potential-safety-defect/articleshow/137151808.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-6-shah-rukh-khan-and-suhana-khan-starrer-worldwide-gross-reaches-rs-383-68-cr-tuesday-net-drops-13-4-to-rs-13-30-cr/articleshow/137154832.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-expect-older-children-to-sacrifice-more-for-younger-siblings-may-create-hidden-resentment-how-unequal-family-responsibilities-affect-sibling-relationships/articleshow/137132599.cms"
+   "https://timesofindia.indiatimes.com/business/international-business/oil-prices-slip-despite-fresh-tensions-in-middle-east-wti-tumbles-below-80-brent-crude-trades-below-90/articleshow/137155846.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/akhilesh-yadav-questions-up-exam-panel-over-alleged-ai-generated-tgt-pgt-and-assistant-professor-papers/articleshow/137188033.cms",
@@ -4265,6 +4265,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71875480",
    "article-71875418",
    "article-71875401",
    "article-71875379",
@@ -4563,8 +4564,7 @@
    "article-71853718",
    "article-71853501",
    "article-71853591",
-   "article-71853400",
-   "article-71853465"
+   "article-71853400"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7842,6 +7842,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/jiivas-thagappan-director-ra-venkats-ex-wife-files-police-complaint-demands-public-apology-he-has-portrayed-me-and-my-mother-in-a-defamatory-manner/articleshow/137189075.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/if-you-get-botox-and-run-out-of-work-wont-your-skin-sag-shwetha-menon-opens-up-on-cosmetic-treatments/articleshow/137189137.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-community-screening-draws-3000-people-in-bihar-village-exhibitor-says-he-fulfilled-familys-dream-watch/articleshow/137187475.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/love-today-actress-ivana-gets-engaged-to-longtime-partner-rijin-sam-who-is-her-fianc/articleshow/137187769.cms",
@@ -8140,8 +8141,7 @@
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/i-dont-feel-i-have-changed-mamitha-baiju-says-she-remains-the-same-despite-sharing-screen-space-with-big-stars-and-delivering-hits/articleshow/137060943.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khans-61st-birthday-to-bring-big-svc63-reveal-director-teases-fans/articleshow/137060578.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mahesh-babus-wife-namrata-shirodkar-and-daughter-sitara-seek-blessings-at-tirumala-temple-during-vaikuntha-dwara-darshan-festival/articleshow/137060476.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/neha-dhupia-questions-scrutiny-over-pregnancy-before-marriage-recalls-being-clubbed-with-neena-gupta-alia-bhatt-asks-how-about-male-actors/articleshow/137059954.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-mahesh-bhatt-revealed-how-daughter-shaheens-reaction-after-her-birth-made-him-quit-drinking-she-turned-her-face-away-from-me-i-sensed-deep-sense-of-rejection/articleshow/137059754.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/neha-dhupia-questions-scrutiny-over-pregnancy-before-marriage-recalls-being-clubbed-with-neena-gupta-alia-bhatt-asks-how-about-male-actors/articleshow/137059954.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71861499",
@@ -8565,7 +8565,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 163,
-  "https://www.hollywoodreporterindia.com/feed/": 1
+  "https://www.business-standard.com/rss/latest.rss": 164,
+  "https://www.hollywoodreporterindia.com/feed/": 2
  }
 }
