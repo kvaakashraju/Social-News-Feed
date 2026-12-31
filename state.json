@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798641772",
    "https://www.aljazeera.com/?t=1798712992",
    "https://www.aljazeera.com/?t=1798699908",
    "https://www.aljazeera.com/?t=1798710819",
@@ -299,10 +300,11 @@
    "https://www.aljazeera.com/?t=1798413042",
    "https://www.aljazeera.com/?t=1798407122",
    "https://www.aljazeera.com/?t=1798405843",
-   "https://www.aljazeera.com/?t=1798408002",
-   "https://www.aljazeera.com/?t=1798410958"
+   "https://www.aljazeera.com/?t=1798408002"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko#0",
+   "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o#1",
    "https://www.bbc.co.uk/news/articles/cxg55q0zp831o#0",
    "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o#1",
    "https://www.bbc.co.uk/news/articles/c39ww88kpjpro#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c8y5542lpp35o#1",
    "https://www.bbc.co.uk/news/videos/ckn887pp9090o#2",
    "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko#1",
-   "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo#1",
-   "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
-   "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#1"
+   "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
@@ -1836,6 +1836,11 @@
    "d2969dcc-fdea-11f1-b378-c7a65a96fe64"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71876352",
+   "article-71876392",
+   "article-71872890",
+   "article-71876467",
+   "article-71872868",
    "article-71876442",
    "article-71876133",
    "article-71872863",
@@ -2130,12 +2135,7 @@
    "article-71872358",
    "article-71872538",
    "article-71872527",
-   "article-71868542",
-   "article-71872406",
-   "article-71872283",
-   "article-71872364",
-   "article-71867981",
-   "article-71872233"
+   "article-71868542"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/another-bomb-threat-to-amitabh-bachchans-jalsa-bungalow-12535124#publisher=newsstand",
@@ -4269,6 +4269,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71858754",
    "article-71844311",
    "article-71876600",
    "article-71876450",
@@ -4567,8 +4568,7 @@
    "article-71855918",
    "article-71855877",
    "article-71855824",
-   "article-71855785",
-   "article-71855748"
+   "article-71855785"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6429,6 +6429,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/2026-the-rise-and-fall-of-nifty-50-amid-oil-shocks-and-geopolitical-risks-126123100847_1.html",
+   "https://www.business-standard.com/economy/news/centre-releases-1-52-trillion-in-food-subsidy-to-fci-states-in-fy27-126123100789_1.html",
    "https://www.business-standard.com/companies/news/casio-india-revenue-crosses-1-000-crore-in-fy26-profit-dips-4-126123100767_1.html",
    "https://www.business-standard.com/world-news/new-year-2027-7-countries-that-will-welcome-january-1-before-india-nc-126122800742_1.html",
    "https://www.business-standard.com/industry/news/bdr-targets-30-35-share-of-ibrutinib-market-with-low-cost-generic-launch-126123100763_1.html",
@@ -6726,11 +6728,10 @@
    "https://www.business-standard.com/world-news/china-s-top-banks-to-raise-cyber-spending-by-up-to-15-in-2027-report-126122801299_1.html",
    "https://www.business-standard.com/world-news/pak-can-sustain-growth-without-crisis-if-it-boosts-exports-central-bank-126122800279_1.html",
    "https://www.business-standard.com/world-news/singapore-charges-megaspeed-over-alleged-162-million-nvidia-chip-smuggling-126122801277_1.html",
-   "https://www.business-standard.com/india-news/rajya-sabha-passes-railways-amendment-bill-paving-way-for-hsr-framework-126122801273_1.html",
-   "https://www.business-standard.com/industry/banking/banks-outpace-nbfcs-in-gold-loan-growth-market-share-rises-to-55-6-rbi-126122801270_1.html",
-   "https://www.business-standard.com/world-news/disasters-2026-a-year-of-nature-s-fury-and-the-cost-of-human-negligence-126122801269_1.html"
+   "https://www.business-standard.com/india-news/rajya-sabha-passes-railways-amendment-bill-paving-way-for-hsr-framework-126122801273_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054992",
    "https://www.dawn.com/news/2054985",
    "https://www.dawn.com/news/2054979",
    "https://www.dawn.com/news/2052784",
@@ -7029,8 +7030,7 @@
    "https://www.dawn.com/news/2053463",
    "https://www.dawn.com/news/2053454",
    "https://www.dawn.com/news/2053455",
-   "https://www.dawn.com/news/2053453",
-   "https://www.dawn.com/news/2053447"
+   "https://www.dawn.com/news/2053453"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/a-lasting-legacy-kathak-dancers-honour-guru-kundanlal-gangani-two-day-festival-unites-students-and-artistes/articleshow/137198361.cms",
@@ -7609,6 +7609,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/sixty-years-ago-eden-s-day-of-infamy-101798720090532.html",
    "https://www.hindustantimes.com/cricket/dont-want-to-be-pigeonholed-as-subcontinent-bowler-murphy-after-proving-a-point-at-mcg-101798703656781.html",
    "https://www.hindustantimes.com/cricket/captain-sikandar-raza-eyes-better-show-in-india-as-zimbabwe-begin-rebuilding-phase-101798706826437.html",
    "https://www.hindustantimes.com/cricket/new-zealand-address-speculation-over-viral-footage-of-nathan-smith-devon-conway-during-australia-test-101798700501008.html",
@@ -7855,6 +7856,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/throwback-when-v-k-sreeraman-recalled-how-mammootty-accidentally-hit-schoolboy-with-his-car-in-ooty/articleshow/137200848.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/this-was-really-unkind-and-highly-unnecessary-chinmayi-sripaada-slams-kusha-kapila-and-swati-sachdeva-over-jokes-on-serving-staff/articleshow/137198620.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/is-tu-aa-bhi-ja-the-title-of-ahaan-panday-and-aneet-paddas-next/articleshow/137198921.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/allu-arjun-and-atlees-raaka-faces-further-delays-films-shoot-reportedly-pushed-to-may-2027-amid-vfx-work-report/articleshow/137198546.cms",
@@ -8153,8 +8155,7 @@
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/rrr-singer-kaala-bhairava-ties-the-knot-with-actress-kavya-kalyanram-newlyweds-share-first-wedding-pictures/articleshow/137074113.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hbd-salman-khan-from-rs-75-first-paycheck-to-bollywood-dominance-actor-celebrates-61st-birthday-decades-after-maine-pyar-kiya-launch/articleshow/137074110.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/akhil-akkineni-faces-backlash-after-saying-he-might-have-rejected-nivin-pauly-and-mamitha-baijus-bethlehem-kudumba-unit-netizens-call-it-poor-judgement/articleshow/137074035.cms",
-   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/dhurandhar-composer-shashwat-sachdev-praises-scale-of-mohanlals-operation-ganga-they-are-making-a-big-blockbuster-level-film/articleshow/137073864.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/spider-man-thanos-wolverine-on-doctor-dooms-christmas-list-robert-downey-jr-s-post-fuels-speculation-about-characters-comeback-in-avengers-secret-wars/articleshow/137070974.cms"
+   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/dhurandhar-composer-shashwat-sachdev-praises-scale-of-mohanlals-operation-ganga-they-are-making-a-big-blockbuster-level-film/articleshow/137073864.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71867648",
