@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798646706",
    "https://www.aljazeera.com/?t=1798685769",
    "https://www.aljazeera.com/?t=1798672148",
    "https://www.aljazeera.com/?t=1798682393",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798365677",
    "https://www.aljazeera.com/?t=1798369878",
    "https://www.aljazeera.com/?t=1798354960",
-   "https://www.aljazeera.com/?t=1798350129",
-   "https://www.aljazeera.com/?t=1798367329"
+   "https://www.aljazeera.com/?t=1798350129"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o#0",
@@ -1832,6 +1832,8 @@
    "441179ea-fd7d-11f1-9159-8fac62ad0517"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71875133",
+   "article-71875348",
    "article-71875284",
    "article-71875319",
    "article-71872821",
@@ -2129,9 +2131,7 @@
    "article-71870260",
    "article-71869915",
    "article-71869753",
-   "article-71870123",
-   "article-71869184",
-   "article-71869097"
+   "article-71870123"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/bangalore-news/inspector-among-4-bengaluru-cops-suspended-for-allegedly-assaulting-advocates-12533152#publisher=newsstand",
@@ -2436,6 +2436,8 @@
    "https://www.ndtv.com/world-news/trump-on-cuba-strikes-cuba-became-a-base-for-foreign-powers-trump-says-in-first-briefing-after-overnight-strikes-12522886#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/khadi-sales-cross-32-500-crore-in-5-years-support-500-000-artisans-msme-ministry-101798692854731.html",
+   "https://www.hindustantimes.com/india-news/delhi-has-over-2-06-lakh-registered-e-rickshaws-outer-north-leads-tally-govt-data-101798691329032.html",
    "https://www.hindustantimes.com/india-news/jnu-student-s-roommate-says-alleged-mental-harassment-frequent-fights-led-to-hostel-murder-police-101798689682994.html",
    "https://www.hindustantimes.com/india-news/punjab-drone-drug-smuggling-cases-plunge-in-2026-after-6-year-high-in-2025-govt-tells-parliament-101798691234638.html",
    "https://www.hindustantimes.com/india-news/pooja-kapur-touted-touted-to-be-india-next-high-commissioner-to-canada-101798690050416.html",
@@ -2733,11 +2735,14 @@
    "https://www.hindustantimes.com/india-news/road-map-for-cleaner-air-after-a-crucial-year-101798428199765.html",
    "https://www.hindustantimes.com/india-news/four-women-among-five-of-family-killed-after-car-rams-into-truck-in-gujarat-s-kutch-101798427801429.html",
    "https://www.hindustantimes.com/india-news/environment-panel-seeks-state-board-inputs-on-waste-projects-101798427403416.html",
-   "https://www.hindustantimes.com/india-news/forest-panel-recommends-clearance-for-chhattisgarh-dam-near-tiger-corridor-101798427368594.html",
-   "https://www.hindustantimes.com/india-news/held-in-jharkhand-jamtara-for-duping-sbi-credit-cardholders-state-bank-of-india-101798427112712.html",
-   "https://www.hindustantimes.com/india-news/bjpset-to-launch-new-cell-to-focus-on-students-and-young-adults-bharatiya-janata-party-101798426796701.html"
+   "https://www.hindustantimes.com/india-news/forest-panel-recommends-clearance-for-chhattisgarh-dam-near-tiger-corridor-101798427368594.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/bengaluru/watch-bengaluru-cops-advocates-trade-blows-over-fir-delay-4-police-personnel-suspended/articleshow/137187933.cms",
+   "https://timesofindia.indiatimes.com/legal/news/customer-paid-rs-1-02-lakh-for-a-sony-tv-but-repeated-remote-failures-left-it-unusable-after-sony-blamed-him-without-a-technical-report-delhi-consumer-forum-ordered-refund-and-rs-15000-compensation/articleshow/137187961.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/indias-rupee-payments-for-imports-jump-nearly-4-times-to-rs-3-29-lakh-crore-in-april-october-how-russian-oil-uae-gold-trade-and-bangladeshs-use-of-rupees-are-driving-local-currency-settlements/articleshow/137164504.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/sir-kane-williamson-former-new-zealand-captain-receives-knighthood/articleshow/137187696.cms",
+   "https://timesofindia.indiatimes.com/world/uk/an-english-couples-2-million-home-is-built-around-an-old-water-tank-a-water-company-offered-50-for-the-ground-below-and-they-fear-losing-the-lower-floor/articleshow/137132516.cms",
    "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/he-should-not-have-that-power-ashwins-blunt-take-on-jasprit-bumrahs-workload-management/articleshow/137187648.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/zoho-hacked-company-wants-everyone-to-read-its-full-security-notice-says-two-employees-/articleshow/137187886.cms",
@@ -3032,12 +3037,7 @@
    "https://timesofindia.indiatimes.com/city/hyderabad/woman-gets-11-yr-old-to-kill-toddler-over-affair-suspicion-cops/articleshow/137150937.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/jasprit-bumrah-likely-to-play-at-least-three-tests-against-australia/articleshow/137144021.cms",
    "https://timesofindia.indiatimes.com/world/us/us-will-never-seek-permission-to-defend-itself-never-apologise-for-using-force-trump-on-cuba-strikes/articleshow/137155558.cms",
-   "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-couple-earning-rs-7-8-lakh-monthly-spends-nearly-rs-3-8-lakh-on-rent-household-help-childcare-shopping-and-holidays-while-setting-aside-rs-3-crore-for-a-house-and-rs-1-7-crore-for-retirement-37-year-old-man-asks-if-they-are-spending-too-much/articleshow/137155511.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-on-cloud-mine-over-mondays-rain-experts-disagree/articleshow/137155538.cms",
-   "https://timesofindia.indiatimes.com/sports/chess/he-swore-quite-loudly-hans-niemann-accuses-magnus-carlsen-of-breaking-rules-during-world-rapid-and-blitz-chess-championship/articleshow/137155567.cms",
-   "https://timesofindia.indiatimes.com/city/pune/four-pune-cops-suspended-as-teens-suicide-sparks-probe-family-vandalises-police-chowkey/articleshow/137151567.cms",
-   "https://timesofindia.indiatimes.com/world/canada/a-canadian-man-was-putting-up-a-small-fence-in-his-front-yard-when-his-neighbour-started-a-lawn-mower-and-pushed-it-towards-him-without-a-word-it-never-touched-him-but-a-judge-called-it-assault-and-awarded-50000/articleshow/137104775.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-husbands-who-avoid-discussing-money-with-their-wives-may-associate-financial-decisions-with-control-or-personal-identity-why-conversations-about-spending-can-become-uncomfortable/articleshow/137148862.cms"
+   "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-couple-earning-rs-7-8-lakh-monthly-spends-nearly-rs-3-8-lakh-on-rent-household-help-childcare-shopping-and-holidays-while-setting-aside-rs-3-crore-for-a-house-and-rs-1-7-crore-for-retirement-37-year-old-man-asks-if-they-are-spending-too-much/articleshow/137155511.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/transportation/railways/delhi-to-get-hydrogen-train-soon-ashwini-vaishnaw-says-worlds-most-powerful-hydrogen-powered-train-completes-testing-on-sonipat-delhi-section/articleshow/137187841.cms",
@@ -4265,6 +4265,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71875358",
    "article-71875321",
    "article-71875303",
    "article-71875279",
@@ -4563,8 +4564,7 @@
    "article-71853421",
    "article-71853343",
    "article-71853285",
-   "article-71853242",
-   "article-71853195"
+   "article-71853242"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6727,6 +6727,8 @@
    "https://www.business-standard.com/india-news/japan-has-agreed-to-open-source-tech-in-bullet-train-signalling-vaishnaw-126122700801_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2054860",
+   "https://www.dawn.com/news/2054912",
    "https://www.dawn.com/news/2054910",
    "https://www.dawn.com/news/2054922",
    "https://www.dawn.com/news/2054887",
@@ -7024,9 +7026,7 @@
    "https://www.dawn.com/news/2053408",
    "https://www.dawn.com/news/2053309",
    "https://www.dawn.com/news/2053324",
-   "https://www.dawn.com/news/2053326",
-   "https://www.dawn.com/news/2053384",
-   "https://www.dawn.com/news/2053385"
+   "https://www.dawn.com/news/2053326"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/jnu-student-ravi-tejas-murder-i-spent-so-much-on-him-yet-he-mentally-harassed-and-assaulted-me-accused-tells-police/articleshow/137187329.cms",
@@ -7840,6 +7840,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/love-today-actress-ivana-gets-engaged-to-longtime-partner-rijin-sam-who-is-her-fianc/articleshow/137187769.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/selvaraghavan-confirms-split-from-gitanjali-raman-a-look-back-at-major-south-indian-celebrity-separations-of-2026/articleshow/137185941.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/priyanka-chopra-and-nick-jonas-spotted-on-new-years-getaway-with-daughter-malti-marie-and-family-in-mexico/articleshow/137185884.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/dhanush-unveils-root-teaser-bollywood-actor-aparshakti-khurana-makes-tamil-debut-with-gautham-ram-karthiks-film/articleshow/137187280.cms",
@@ -8138,8 +8139,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/neha-dhupia-questions-scrutiny-over-pregnancy-before-marriage-recalls-being-clubbed-with-neena-gupta-alia-bhatt-asks-how-about-male-actors/articleshow/137059954.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/when-mahesh-bhatt-revealed-how-daughter-shaheens-reaction-after-her-birth-made-him-quit-drinking-she-turned-her-face-away-from-me-i-sensed-deep-sense-of-rejection/articleshow/137059754.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-shah-rukh-khans-film-to-remove-controversial-durga-puja-scene-after-legal-row-amita-sachdeva-had-served-notice/articleshow/137058249.cms",
-   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/athimanoharam-will-always-be-special-prarthana-sandeep-calls-working-with-mohanlal-and-meera-jasmine-a-dream-come-true/articleshow/137058899.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/why-doesnt-bollywood-speak-filmmaker-anubhav-sinha-hits-out-amid-naseeruddin-shah-controversy/articleshow/137058150.cms"
+   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/athimanoharam-will-always-be-special-prarthana-sandeep-calls-working-with-mohanlal-and-meera-jasmine-a-dream-come-true/articleshow/137058899.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71861499",
@@ -8308,6 +8308,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28868",
    "https://varietyindia.com/?p=28881",
    "https://varietyindia.com/?p=28867",
    "https://varietyindia.com/?p=28757",
@@ -8560,6 +8561,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 159
+  "https://www.business-standard.com/rss/latest.rss": 160,
+  "https://www.france24.com/en/rss": 1
  }
 }
