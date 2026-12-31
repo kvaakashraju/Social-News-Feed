@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798729364",
+   "https://www.aljazeera.com/?t=1798732260",
+   "https://www.aljazeera.com/?t=1798726916",
+   "https://www.aljazeera.com/?t=1798724972",
    "https://www.aljazeera.com/?t=1798713148",
    "https://www.aljazeera.com/?t=1798724736",
    "https://www.aljazeera.com/?t=1798707337",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1798427544",
    "https://www.aljazeera.com/?t=1798423894",
    "https://www.aljazeera.com/?t=1797896978",
-   "https://www.aljazeera.com/?t=1798376941",
-   "https://www.aljazeera.com/?t=1798417844",
-   "https://www.aljazeera.com/?t=1798415460",
-   "https://www.aljazeera.com/?t=1798407141",
-   "https://www.aljazeera.com/?t=1798418003"
+   "https://www.aljazeera.com/?t=1798376941"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o#3",
@@ -1838,6 +1838,10 @@
    "80d78848-fdea-11f1-8a2d-9760f3fd586c"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71877256",
+   "article-71876913",
+   "article-71877346",
+   "article-71877347",
    "article-71877281",
    "article-71876841",
    "article-71876254",
@@ -2133,13 +2137,10 @@
    "article-71873377",
    "article-71873425",
    "article-71873466",
-   "article-71873086",
-   "article-71873482",
-   "article-71873383",
-   "article-71872822",
-   "article-71873373"
+   "article-71873086"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/9-bjp-3-samajwadi-party-candidates-elected-unopposed-in-uttar-pradesh-legislative-council-polls-12535420#publisher=newsstand",
    "https://www.ndtv.com/world-news/russia-ukraine-swap-350-prisoners-of-war-each-in-latest-exchange-12535811#publisher=newsstand",
    "https://www.ndtv.com/world-news/xi-says-historic-meeting-with-trump-putin-positive-for-global-stability-12535786#publisher=newsstand",
    "https://www.ndtv.com/india-news/delhi-metro-to-run-till-1-am-on-new-years-eve-12535421#publisher=newsstand",
@@ -2438,8 +2439,7 @@
    "https://www.ndtv.com/india-news/chandigarh-civic-polls-bjps-mayor-bid-faces-congress-2-rebels-aaps-challenge-in-chandigarh-12525195#publisher=newsstand",
    "https://www.ndtv.com/artificial-intelligence/claude-makers-engineer-said-ai-should-be-allowed-to-kill-anthropic-reacts-12524779#publisher=newsstand",
    "https://www.ndtv.com/world-news/india-use-your-powers-sheikh-hasinas-son-sajeeb-wazed-on-bangladesh-turning-into-pakistan-12525060#publisher=newsstand",
-   "https://www.ndtv.com/opinion/bangladeshs-2-3-billion-china-gamble-and-why-its-so-confused-about-its-enemies-12525028#publisher=newsstand",
-   "https://www.ndtv.com/business-news/tvs-family-dispute-lakshmi-venu-sudarshan-venu-stpl-trading-rs-530-crore-deal-madras-high-court-12524968#publisher=newsstand"
+   "https://www.ndtv.com/opinion/bangladeshs-2-3-billion-china-gamble-and-why-its-so-confused-about-its-enemies-12525028#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/cpim-accuses-keralam-cm-vd-satheesan-of-giving-sree-narayana-gurus-philosophy-a-religious-colour-101798731249343.html",
@@ -6733,6 +6733,7 @@
    "https://www.business-standard.com/markets/ipo/ipo-mopup-hits-record-1-98-trillion-in-2026-led-by-jio-platforms-nse-126122801017_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055009",
    "https://www.dawn.com/news/2054998",
    "https://www.dawn.com/news/2055000",
    "https://www.dawn.com/news/2054989",
@@ -7031,8 +7032,7 @@
    "https://www.dawn.com/news/2053468",
    "https://www.dawn.com/news/2053467",
    "https://www.dawn.com/news/2053469",
-   "https://www.dawn.com/news/2053464",
-   "https://www.dawn.com/news/2053463"
+   "https://www.dawn.com/news/2053464"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/delhi-kolkata-airfares-jump-86-2-as-domestic-flight-tickets-remain-24-4-costlier-than-in-april-while-only-three-of-54-routes-are-now-cheaper/articleshow/137203135.cms",
@@ -7337,6 +7337,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/paying-home-loan-emis-and-income-tax-cannot-be-an-excuse-to-deny-an-estranged-wife-and-3-children-adequate-maintenance-rules-supreme-court-raises-monthly-payout-from-rs-9500-to-rs-25000/articleshow/136939063.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-high-court-gets-new-chief-justice-as-centre-appoints-justice-p-sam-koshy-101798732114434.html",
    "https://www.hindustantimes.com/cities/delhi-news/man-stabbed-to-death-in-east-delhi-s-jagatpuri-police-suspect-old-rivalry-behind-dispute-101798717731386.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-building-clearance-to-cost-up-to-rs-30-000-in-private-inspection-fees-under-new-mcd-rules-101798716687863.html",
    "https://www.hindustantimes.com/cities/delhi-news/jnu-students-seek-cctv-cameras-tighter-security-at-hostel-after-btech-student-s-murder-101798715860184.html",
@@ -8607,7 +8608,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 5,
-  "https://www.hollywoodreporterindia.com/feed/": 3
+  "https://www.business-standard.com/rss/latest.rss": 6,
+  "https://www.hollywoodreporterindia.com/feed/": 4
  }
 }
