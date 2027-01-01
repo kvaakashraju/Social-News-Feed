@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798763592",
+   "https://www.aljazeera.com/?t=1798759979",
    "https://www.aljazeera.com/?t=1798732698",
    "https://www.aljazeera.com/?t=1798356842",
    "https://www.aljazeera.com/?t=1798754921",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1798455012",
    "https://www.aljazeera.com/?t=1798463335",
    "https://www.aljazeera.com/?t=1798457150",
-   "https://www.aljazeera.com/?t=1798460241",
-   "https://www.aljazeera.com/?t=1798460945",
-   "https://www.aljazeera.com/?t=1798441750"
+   "https://www.aljazeera.com/?t=1798460241"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cw0778394981o#0",
+   "https://www.bbc.co.uk/news/articles/cwj33n44y14zo#3",
    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#0",
    "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko#1",
    "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo#3",
    "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1",
    "https://www.bbc.co.uk/news/articles/cqkgr84npymno#3",
-   "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#1",
-   "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0",
-   "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#0"
+   "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/germany-news-revelers-and-police-out-in-force-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-rdf",
@@ -1842,6 +1842,7 @@
    "a7277fc6-fe44-11f1-a753-dd2ef445132d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71877589",
    "article-71877132",
    "article-71877313",
    "article-71877538",
@@ -2140,8 +2141,7 @@
    "article-71873744",
    "article-71873810",
    "article-71872370",
-   "article-71874031",
-   "article-71874022"
+   "article-71874031"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/26-year-old-man-dies-after-jumping-in-front-of-delhi-metro-train-cops-12536644#publisher=newsstand",
@@ -2446,6 +2446,8 @@
    "https://www.ndtv.com/india-news/they-planned-terror-camp-in-gujarat-anti-terror-agency-chargesheets-13-in-jaish-e-mohammad-module-case-nia-12526941#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/samajwadi-party-may-offer-10-12-more-seats-to-congress-in-48-hours-for-up-2027-polls-101798766751185.html",
+   "https://www.hindustantimes.com/india-news/preview-2027-india-s-foreign-policy-navigates-turbulence-on-multiple-fronts-101798766641054.html",
    "https://www.hindustantimes.com/india-news/defence-ministry-clears-sudarshan-chakra-missile-shield-project-101798765556014.html",
    "https://www.hindustantimes.com/india-news/india-rings-in-2027-with-fireworks-and-new-year-celebrations-across-the-country-101798740155214.html",
    "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html",
@@ -2743,11 +2745,12 @@
    "https://www.hindustantimes.com/india-news/59-domestic-coal-based-power-plants-had-low-fuel-stocks-as-of-dec-20-govt-tells-rajya-sabha-101798514142893.html",
    "https://www.hindustantimes.com/india-news/214-mining-proposals-on-forest-land-cleared-in-5-years-odisha-tops-list-centre-in-lok-sabha-101798512595892.html",
    "https://www.hindustantimes.com/india-news/delhi-police-to-seek-electrical-probe-of-e-rickshaws-parked-below-guesthouse-after-2-killed-in-fire-kabir-nagar-101798511194009.html",
-   "https://www.hindustantimes.com/india-news/motor-vehicle-amendment-bill-pushes-for-graded-fines-ease-of-doing-living-101798485637099.html",
-   "https://www.hindustantimes.com/india-news/nadda-hits-out-at-opposition-for-hijacking-rs-proceedings-101798485336283.html",
-   "https://www.hindustantimes.com/india-news/no-scheduled-flights-at-18-udan-airports-191-rcs-routes-discontinued-after-3-yr-tenure-aviation-minister-tells-rajya-sabha-101798508838049.html"
+   "https://www.hindustantimes.com/india-news/motor-vehicle-amendment-bill-pushes-for-graded-fines-ease-of-doing-living-101798485637099.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/kane-williamson-becomes-second-kiwi-cricketer-to-receive-knighthood-reveals-he-initally-though-it-was-a-scam/articleshow/137213606.cms",
+   "https://timesofindia.indiatimes.com/world/us/an-ohio-couple-bought-about-76-acres-and-went-to-court-to-stop-two-neighbouring-households-using-a-60-foot-section-of-their-driveway-a-1964-map-has-now-cost-them-the-case-and-the-neighbours-can-even-park-there/articleshow/137164883.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-men-who-keep-old-receipts-bills-and-transaction-records-long-after-they-are-needed-may-have-a-deeper-need-for-financial-security-how-the-fear-of-losing-control-influences-everyday-habits/articleshow/137198935.cms",
    "https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/third-summer-on-the-trot-it-felt-like-an-away-series-australia-cricket-great-worried-about-lack-of-local-support/articleshow/137213498.cms",
    "https://timesofindia.indiatimes.com/etimes/trending/75-happy-new-year-messages-greetings-wishes-greetings-card-instagram-whatsapp-story-and-quotes-for-2027/articleshow/137197244.cms",
@@ -3044,12 +3047,11 @@
    "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms",
    "https://timesofindia.indiatimes.com/sports/mlb/news/juan-sotos-765-million-mets-contract-and-growing-sponsorship-portfolio-how-the-mlb-superstar-is-building-his-financial-empire-beyond-baseball/articleshow/137173111.cms",
    "https://timesofindia.indiatimes.com/sports/wwe/top-stories/michael-cole-reflects-on-helping-cody-rhodes-during-his-wwe-struggles-how-the-veteran-commentator-supported-the-american-nightmare-before-his-breakthrough/articleshow/137172944.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/ai-may-replace-up-to-20-lakh-indian-tech-jobs-but-generate-40-lakh-new-opportunities-by-2031/articleshow/137178358.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-finds-out-spacex-was-using-claude-to-train-grok-a-complaint-to-spacex-leaders-access-cut-at-tesla-too-and-grok-projects-shut-down/articleshow/137178840.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-california-woman-asked-to-work-from-home-while-undergoing-cancer-treatment-and-later-lost-her-job-at-a-clothing-brand-co-founded-by-khlo-kardashian-a-jury-has-now-awarded-her-9-million-in-damages/articleshow/137131836.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-north-carolina-homeowner-came-back-from-holiday-to-find-a-stump-where-a-pine-had-stood-for-over-30-years-the-city-says-he-agreed-to-its-removal-and-was-paid-70000-but-he-says-the-fight-cost-him-far-more/articleshow/137176217.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/ai-may-replace-up-to-20-lakh-indian-tech-jobs-but-generate-40-lakh-new-opportunities-by-2031/articleshow/137178358.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/media/entertainment/veteran-bollywood-stars-now-bank-on-south-directors-for-a-comeback-salman-khan-maatrubhumi-aamir-khan-ghajini-ranbir-kapoor-shahid-kapoor-tamil-cinema/articleshow/137213341.cms",
+   "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/volatile-gold-prices-dampen-2027-outlook-for-jewellers/articleshow/137213599.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/india-secure-direct-entry-to-la28-olympics-as-cricket-makes-historic-return-after-128-years/articleshow/137201852.cms",
    "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/mumbais-property-market-hits-a-new-high-homes-keep-finding-buyers/articleshow/137213348.cms",
    "https://economictimes.indiatimes.com/jobs/hr-policies-trends/india-incs-2027-target-hire-higher-create-greater-value-with-ai/articleshow/137213189.cms",
@@ -3347,9 +3349,7 @@
    "https://economictimes.indiatimes.com/news/india/india-economic-resilience-2026-iran-war-strait-of-hormuz-russian-oil-energy-security-forex-reserves-us-tariffs/articleshow/137128737.cms",
    "https://economictimes.indiatimes.com/news/new-updates/2026-in-memes-from-melodi-toffee-to-sonam-its-done-bro-jaldi-the-late-5-political-moments-politicians-that-gave-indias-internet-a-field-day/articleshow/137129977.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/food/coca-cola-indias-fizz-fades-as-profit-falls-to-rs-524-crore-revenue-slips-to-rs-4877-crore/articleshow/137130059.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/meta-and-oracle-layoff-emails-in-2026-what-employees-were-told-about-job-cuts-severance-and-system-access/articleshow/137129145.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/meerut-man-bathes-on-roof-of-moving-hyundai-aura-in-freezing-cold-to-win-rs-5100-bet-with-nephew-video-goes-viral/articleshow/137130407.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-probe-borrowers-face-recovery-agents-delayed-property-papers-credit-score-trouble-even-after-loan-closure/articleshow/137128433.cms"
+   "https://economictimes.indiatimes.com/news/company/corporate-trends/meta-and-oracle-layoff-emails-in-2026-what-employees-were-told-about-job-cuts-severance-and-system-access/articleshow/137129145.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4275,6 +4275,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71878849",
    "article-71848345",
    "article-71877368",
    "article-71851933",
@@ -4573,8 +4574,7 @@
    "article-71857385",
    "article-71857384",
    "article-71856260",
-   "article-71857199",
-   "article-71856997"
+   "article-71857199"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7039,6 +7039,8 @@
    "https://www.dawn.com/news/2053473"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/from-unnecessary-honking-to-wrong-side-driving-delhi-traffic-police-and-commuters-list-the-road-habits-they-want-gone-in-2027-including-illegal-parking-signal-jumping-encroachments-and-abrupt-pick-ups/articleshow/137213643.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/once-best-friend-now-accused-of-roommates-murder-how-female-friend-came-between-jnu-students-ravi-teja-and-narendhar/articleshow/137213635.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-sees-gloomy-chilly-weather-minimum-temp-rises-slightly/articleshow/137208108.cms",
    "https://timesofindia.indiatimes.com/city/delhi/cleanest-air-in-20-years-claims-sirsa/articleshow/137208098.cms",
    "https://timesofindia.indiatimes.com/city/delhi/cleaner-air-in-2026-but-still-not-enough/articleshow/137208077.cms",
@@ -7336,9 +7338,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-to-implement-10-point-road-safety-plan-aap-calls-devi-bus-accidents-acts-of-murder/articleshow/136960012.cms",
    "https://timesofindia.indiatimes.com/city/delhi/cbse-starts-monthly-open-house-to-resolve-schools-affiliation-issues/articleshow/136959990.cms",
    "https://timesofindia.indiatimes.com/city/delhi/temporary-protection-to-unregularised-colonies-draws-questions/articleshow/136959976.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/things-fall-apart-as-four-families-grapple-with-sudden-deaths/articleshow/136959981.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/why-no-challan-proper-papers-dont-make-bus-safe/articleshow/136959978.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/delhi-assembly-passes-private-university-bill-provides-25-quota-for-local-students/articleshow/136959462.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/things-fall-apart-as-four-families-grapple-with-sudden-deaths/articleshow/136959981.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
    "https://www.hindustantimes.com/cities/delhi-news/delhi-conducted-nine-cloud-seeding-sorties-in-nov-dec-minister-101798734557339.html",
@@ -7883,6 +7883,9 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mysaa-movie-review-release-live-update-rashmika-mandanna-eswari-rao-mysaa-review-and-box-office-collection/liveblog/137213649.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/caroline-thompson-screenwriter-known-for-edward-scissorhands-passes-away-at-70/articleshow/137213727.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/music/news/soulja-boy-was-arrested-before-christmas-slapped-with-two-felony-drug-charges/articleshow/137213698.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-8-shah-rukh-khan-starrer-crosses-rs-220-56-cr-net-worldwide-gross-hits-rs-432-51-cr/articleshow/137213210.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-box-office-collection-day-8-nandamuri-balakrishnas-film-earns-rs-75-l-ticket-sales-cross-20-lakh-worldwide-gross-stands-at-rs-38-12-cr/articleshow/137213586.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kusha-kapila-apologizes-for-viral-event-remark-says-if-youre-watching-that-clip-in-the-context-of-kanjak-even-then-your-anger-is-justified/articleshow/137213545.cms",
@@ -8179,10 +8182,7 @@
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/first-single-maaraani-from-sambarala-yeti-gattu-sai-durgha-tejs-pan-india-action-drama-is-out/articleshow/137078665.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/virat-kohli-slams-fans-after-they-banged-on-car-carrying-him-anushka-sharma-and-kids-during-karnataka-wildlife-trip-people-stopped-our-car-hung-on-to-it-kids-were-scared-and-confused/articleshow/137078505.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ramayana-actress-sai-pallavi-attends-family-deitys-temple-festival-and-helps-with-annadanam-in-kotagiri/articleshow/137078542.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/gwyneth-paltrow-and-chris-martins-daughter-apple-shares-a-rare-glimpse-of-the-holiday-season-with-brother-moses-martin-merry-xmas-featuring-moses/articleshow/137077571.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/chiranjeevi-wishes-salman-khan-on-his-61st-birthday-calls-him-his-dearest-brother-and-celebrates-their-special-bond/articleshow/137077482.cms",
-   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/harihar-nagar-4-confirmed-jagadish-reveals-director-lal-is-working-on-fourth-instalment-of-malayalam-comedy-franchise/articleshow/137077002.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/shazam-and-the-brady-bunch-star-michael-grays-cause-of-death-confirmed-veteran-actor-passed-away-after-battling-dementia/articleshow/137076557.cms"
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/gwyneth-paltrow-and-chris-martins-daughter-apple-shares-a-rare-glimpse-of-the-holiday-season-with-brother-moses-martin-merry-xmas-featuring-moses/articleshow/137077571.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71871981",
@@ -8629,7 +8629,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 46,
-  "https://www.hollywoodreporterindia.com/feed/": 44
+  "https://www.business-standard.com/rss/latest.rss": 47,
+  "https://www.hollywoodreporterindia.com/feed/": 45
  }
 }
