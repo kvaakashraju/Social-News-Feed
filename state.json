@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798776102",
    "https://www.aljazeera.com/?t=1798764666",
    "https://www.aljazeera.com/?t=1798754757",
    "https://www.aljazeera.com/?t=1798762788",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798463583",
    "https://www.aljazeera.com/?t=1798467297",
    "https://www.aljazeera.com/?t=1798466880",
-   "https://www.aljazeera.com/?t=1798456932",
-   "https://www.aljazeera.com/?t=1798460611"
+   "https://www.aljazeera.com/?t=1798456932"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/india-news-scores-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-news-revelers-and-police-out-in-force-for-nye-celebrations/live-80324353?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/ford-s-long-history-of-car-production-in-germany-comes-to-an-end/a-80118866?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/what-is-looksmaxxing-risks-bonesmashing-and-warning-signs/a-80059034?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/g\u00fcndogan-g\u00f6tze-and-\u00f6zil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/stressed-depressed-watching-a-puppy-live-stream-could-help/a-80120376?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/women-s-bundesliga-struggles-ahead-of-world-cup/a-80114234?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169098",
@@ -1053,6 +1053,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
    "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
    "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
    "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
@@ -1351,8 +1352,7 @@
    "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
    "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
    "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-   "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
-   "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+   "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/31/nx-s1-6097378/one-photojournalists-account-of-the-aftermath-of-the-u-s-strike-on-cuba",
@@ -1842,6 +1842,9 @@
    "a7277fc6-fe44-11f1-a753-dd2ef445132d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71879048",
+   "article-71876951",
+   "article-71879033",
    "article-71879022",
    "article-71878990",
    "article-71878911",
@@ -2138,10 +2141,7 @@
    "article-71874048",
    "article-71873937",
    "article-71852566",
-   "article-71873992",
-   "article-71873989",
-   "article-71873987",
-   "article-71873917"
+   "article-71873992"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/did-plane-hit-pentagon-ex-australian-minister-questions-9-11-attack-12536901#publisher=newsstand",
@@ -2748,6 +2748,9 @@
    "https://www.hindustantimes.com/india-news/ht-interview-bjp-diverting-attention-from-issues-says-sanjay-raut-amid-row-over-sambhaji-maharaj-traitor-remark-maharashtra-101798518877436.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/situation-really-bad-8-army-teams-reach-avalanche-hit-gurez-toll-30-26-missing/articleshow/137215375.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/jnu-student-ravi-teja-murder-accused-narendhar-was-loner-whose-social-life-revolved-around-roommate-say-hostel-residents/articleshow/137214326.cms",
+   "https://timesofindia.indiatimes.com/city/bengaluru/he-attended-just-one-counselling-session-but-study-abroad-firm-refused-to-refund-his-rs-84960-fee-citing-its-no-refund-policy-bengaluru-consumer-commission-calls-the-condition-one-sided-and-orders-the-company-to-return-rs-83464-with-damages-and-costs/articleshow/137215631.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/openais-17-ai-agents-werent-the-only-ones-to-get-married-three-others-made-a-wedding-film-too-they-were-supposed-to-be-studying-how-ai-learns/articleshow/137215639.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/india-cricket-team-full-schedule-2027-tests-odis-ipl-asia-cup-and-world-cup/articleshow/137215399.cms",
    "https://timesofindia.indiatimes.com/world/us/trump-picks-close-ally-lee-zeldin-as-acting-us-envoy-to-united-nations/articleshow/137215491.cms",
@@ -3044,12 +3047,12 @@
    "https://timesofindia.indiatimes.com/etimes/trending/why-is-this-sanitary-pad-dispenser-outside-the-washroom-woman-questions-placement-of-vending-machine-at-delhi-airport-triggering-debate-over-convenience-and-accessibility/articleshow/137163311.cms",
    "https://timesofindia.indiatimes.com/life-style/people/meghalaya-cousins-aged-14-and-10-were-returning-from-a-birthday-party-when-they-spotted-a-toddler-floating-motionless-in-a-river-they-jumped-in-to-save-him-and-now-receive-the-pm-rashtriya-bal-puraskar/articleshow/137135990.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-parents-who-keep-family-income-and-debt-completely-secret-may-leave-children-with-more-questions-about-money-what-research-found-about-financial-silence-at-home/articleshow/137162472.cms",
-   "https://timesofindia.indiatimes.com/india/kirti-azad-asks-speaker-om-birla-to-probe-mahua-moitras-fictitious-invoices/articleshow/137182315.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/japans-smbc-to-take-control-of-yes-bank-in-rs-70000-crore-deal/articleshow/137182283.cms",
-   "https://timesofindia.indiatimes.com/india/all-aiims-major-hospitals-to-get-facilities-for-attendants-nadda/articleshow/137182242.cms",
-   "https://timesofindia.indiatimes.com/world/australia/a-new-south-wales-father-died-at-100-and-left-his-a2-12-million-net-estate-to-three-of-his-four-sons-his-youngest-had-been-estranged-for-about-18-years-and-a-judge-has-now-rejected-his-inheritance-claim/articleshow/137129596.cms"
+   "https://timesofindia.indiatimes.com/india/kirti-azad-asks-speaker-om-birla-to-probe-mahua-moitras-fictitious-invoices/articleshow/137182315.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/maldives-president-muizzus-anti-india-rhetoric-part-of-his-pre-election-campaign-strategy/articleshow/137215443.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/sensex-falls-300-points-starts-2027-on-sour-note-as-oil-rally-rattles-d-street-nifty-below-25200/articleshow/137215219.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/rekha-jhunjhunwala-backed-baazar-style-shares-hit-5-lower-circuit-ahead-of-board-meet-on-fundraising-15-stock-split/articleshow/137215474.cms",
    "https://economictimes.indiatimes.com/wealth/tax/nri-deposits-rs-4-35-lakh-cash-in-nro-account-during-26-day-india-visit-income-tax-dept-issues-unexplained-cash-notice-itat-ahmedabad-gives-relief/articleshow/137169671.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/trump-says-iran-strikes-are-not-imminent-but-warns-tehran-is-misbehaving/articleshow/137214885.cms",
    "https://economictimes.indiatimes.com/news/india/31-killed-as-avalanche-buries-jk-village/articleshow/137214880.cms",
@@ -3346,10 +3349,7 @@
    "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-trusts-likely-to-discuss-charity-commissioners-warning-to-resolve-trustee-differences-at-jan-4-meeting/articleshow/137132484.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-nifty-briefly-spikes-370-points-to-cross-25550-on-last-monthly-expiry-in-2026-closes-above-25270/articleshow/137136733.cms",
    "https://economictimes.indiatimes.com/industry/transportation/roadways/not-america-not-europe-this-is-assam-road-rail-corridor-video-captures-stunning-infrastructure-cutting-through-green-hills-golden-fields/articleshow/137136058.cms",
-   "https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/hcc-bags-a-big-piece-of-adanis-cement-expansion-with-rs-375-crore-order/articleshow/137136104.cms",
-   "https://economictimes.indiatimes.com/news/economy/finance/indias-fdi-inflows-hit-record-60-91-billion-in-first-half-of-fy27/articleshow/137136149.cms",
-   "https://economictimes.indiatimes.com/industry/auto/tyres/yokohama-rubber-to-invest-1000-crore-to-expand-tyre-manufacturing-capacity-in-andhra-pradesh/articleshow/137135773.cms",
-   "https://economictimes.indiatimes.com/industry/auto/mercedes-benz-india-to-showcase-7-cars-unveil-5-models-at-bharat-mobility-expo-2027/articleshow/137135186.cms"
+   "https://economictimes.indiatimes.com/industry/indl-goods/svs/cement/hcc-bags-a-big-piece-of-adanis-cement-expansion-with-rs-375-crore-order/articleshow/137136104.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4275,6 +4275,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71879073",
    "article-71879028",
    "article-71878989",
    "article-71840054",
@@ -4573,8 +4574,7 @@
    "article-71858463",
    "article-71858430",
    "article-71858363",
-   "article-71858361",
-   "article-71858347"
+   "article-71858361"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6737,6 +6737,8 @@
    "https://www.business-standard.com/markets/ipo/ipo-mopup-hits-record-1-98-trillion-in-2026-led-by-jio-platforms-nse-126122801017_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055094",
+   "https://www.dawn.com/news/2055042",
    "https://www.dawn.com/news/2055102",
    "https://www.dawn.com/news/2055062",
    "https://www.dawn.com/news/2055178",
@@ -7034,9 +7036,7 @@
    "https://www.dawn.com/news/2053668",
    "https://www.dawn.com/news/2053611",
    "https://www.dawn.com/news/2053634",
-   "https://www.dawn.com/news/2053645",
-   "https://www.dawn.com/news/2053625",
-   "https://www.dawn.com/news/2053646"
+   "https://www.dawn.com/news/2053645"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/delhi-metro-averages-63-6-lakh-boardings-a-day-in-2026-till-nov-up-from-50-1-lakh-in-2019-record-81-8-lakh-on-sept-17-kashmere-gate-busiest-interchange-at-4-3-lakh-chandni-chowk-top-non-interchange/articleshow/137214995.cms",
@@ -7341,6 +7341,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/weather-cold-mausam-hacked-imd-website-restored-after-week-of-cyberattack/articleshow/136960064.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-welcomes-a-chilly-new-years-day-as-palam-records-4-8-c-aqi-remains-poor-weather-update-101798778157299.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-conducted-nine-cloud-seeding-sorties-in-nov-dec-minister-101798734557339.html",
    "https://www.hindustantimes.com/cities/delhi-news/sharat-chauhan-set-to-take-charge-as-delhi-chief-secy-today-101798734457797.html",
    "https://www.hindustantimes.com/cities/delhi-news/18yearold-dies-by-suicide-in-delhi-husband-in-laws-arrested-101798734451999.html",
@@ -7885,6 +7886,9 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/sandra-bullock-shares-rare-photos-of-son-louis-bardo-in-heartfelt-post-on-his-17th-birthday-i-am-so-grateful-you-were-born/articleshow/137215756.cms",
+   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/from-allu-arjun-to-mammootty-nayanthara-mohanlal-south-indian-stars-ring-in-2027-in-style/articleshow/137215481.cms",
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/raising-the-cannons-star-nick-cannon-facing-a-tax-lien-worth-usd-6-million/articleshow/137215687.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aryan-khan-to-step-down-as-director-of-the-bads-of-bollywood-season-2-for-dad-shah-rukh-khans-next/articleshow/137214871.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/malayalam-cinema-suffers-rs-620-crore-loss-in-2026-154-films-hit-theatres-with-four-industry-hits-kerala-film-chamber-urges-financial-discipline-for-2027/articleshow/137214977.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mysaa-x-review-rashmika-mandanna-starrer-gets-mixed-reactions-netizens-praise-bgm-flag-excessive-violence-and-rushed-ending/articleshow/137214412.cms",
@@ -8181,12 +8185,10 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/devi-ma-ka-role-nhi-ker-re-and-srk-kisi-ko-mara-nahi-king-actor-anjalee-kapoor-rai-defends-deleted-durga-puja-sequence-from-shah-rukh-khan-starrer/articleshow/137081022.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/raj-b-shetty-calls-sivakarthikeyans-seyon-a-wonderful-experience-and-reveals-why-he-initially-hesitated-to-join-thiagarajan-kumararajas-pocket-novel/articleshow/137081104.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-turns-61-cuts-cake-with-fans-hours-after-unveiling-fierce-new-avatar-in-monster-watch/articleshow/137080533.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/premgi-amaren-admits-copying-ilaiyaraajas-devotional-tune-for-vaibhav-starrer-manikanda-nobody-can-find-it/articleshow/137080190.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-4-live-shah-rukh-khan-starrer-is-set-to-cross-rs-155-crore-net-milestone-today-amid-durga-puja-controversy/articleshow/137079549.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-durga-puja-scene-row-cbfc-chief-shashi-shekhar-vempati-denies-watching-every-film-as-shah-rukh-khan-starrer-faces-post-release-cuts/articleshow/137079185.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/was-vishnu-vishal-and-mamitha-baijus-irandu-vaanam-inspired-by-the-kannada-film-murphy-fans-point-out-key-timeline-detail-in-ram-kumars-film/articleshow/137079100.cms"
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/premgi-amaren-admits-copying-ilaiyaraajas-devotional-tune-for-vaibhav-starrer-manikanda-nobody-can-find-it/articleshow/137080190.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71879058",
    "article-71871981",
    "article-71876533",
    "article-71867648",
@@ -8631,8 +8633,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 59,
-  "https://www.hollywoodreporterindia.com/feed/": 57,
-  "https://www.dawn.com/feeds/home": 1
+  "https://www.business-standard.com/rss/latest.rss": 60,
+  "https://www.hollywoodreporterindia.com/feed/": 58
  }
 }
