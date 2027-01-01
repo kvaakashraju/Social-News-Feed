@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798783783",
    "https://www.aljazeera.com/?t=1798784020",
    "https://www.aljazeera.com/?t=1798642962",
    "https://www.aljazeera.com/?t=1798726004",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798467265",
    "https://www.aljazeera.com/?t=1798472982",
    "https://www.aljazeera.com/?t=1798476217",
-   "https://www.aljazeera.com/?t=1798468678",
-   "https://www.aljazeera.com/?t=1798471205"
+   "https://www.aljazeera.com/?t=1798468678"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#0",
@@ -1843,6 +1843,11 @@
    "575a73a2-fe69-11f1-828b-9be53a658a01"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71872394",
+   "article-71879367",
+   "article-71879555",
+   "article-71877111",
+   "article-71879472",
    "article-71879323",
    "article-71879458",
    "article-71879466",
@@ -2137,12 +2142,7 @@
    "article-71875300",
    "article-71875293",
    "article-71844566",
-   "article-71875244",
-   "article-71875151",
-   "article-71864796",
-   "article-71875214",
-   "article-71875204",
-   "article-71872675"
+   "article-71875244"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/real-life-3-idiots-moment-kolkata-nurse-helps-deliver-baby-in-jungle-over-call-12537797#publisher=newsstand",
@@ -2447,6 +2447,9 @@
    "https://www.ndtv.com/delhi-news/2-killed-2-injured-as-bike-carrying-4-crashes-into-tree-in-delhi-cops-12528162#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/bihar-to-introduce-vande-mataram-textbooks-for-students-from-classes-3-to-12-to-promote-awareness-101798791363088.html",
+   "https://www.hindustantimes.com/india-news/cpim-opposes-hike-in-court-fees-stamp-duty-backs-advocates-agitation-101798790376958.html",
+   "https://www.hindustantimes.com/india-news/telangana-government-plans-to-restore-ancient-hyderabad-stepwells-through-hydraa-101798790307506.html",
    "https://www.hindustantimes.com/india-news/two-men-from-meerut-die-after-car-plunges-into-ganga-canal-in-haridwar-101798789162525.html",
    "https://www.hindustantimes.com/india-news/spicejet-informs-bombay-stock-exchange-of-january-30-deadline-to-announce-june-quarter-results-101798787943320.html",
    "https://www.hindustantimes.com/india-news/biren-singh-meets-pm-modi-days-after-being-appointed-bjp-s-campaign-chief-in-manipur-101798788874110.html",
@@ -2743,12 +2746,12 @@
    "https://www.hindustantimes.com/india-news/have-you-reached-heaven-mallikarjun-kharge-hits-back-at-amit-shah-over-ambedkar-remarks-bjp-congress-rajya-sabha-101798533795120.html",
    "https://www.hindustantimes.com/india-news/2-tourists-from-delhi-ncr-killed-as-car-skids-on-black-ice-falls-into-gorge-in-himachal-101798528665448.html",
    "https://www.hindustantimes.com/india-news/revisit-1959-ruling-that-forcibly-undressing-woman-is-not-attempted-rape-supreme-court-told-101798534668592.html",
-   "https://www.hindustantimes.com/india-news/attacks-must-cease-india-condemns-attack-on-vessel-in-strait-of-hormuz-after-seafarer-killed-101798533333425.html",
-   "https://www.hindustantimes.com/india-news/three-of-family-killed-as-car-collides-with-transport-bus-on-mumbai-goa-highway-police-101798527949813.html",
-   "https://www.hindustantimes.com/india-news/ab-danga-nahi-sab-changa-hai-cm-yogi-doubles-down-on-hindutva-pitch-ahead-of-up-polls-101798530247236.html",
-   "https://www.hindustantimes.com/india-news/illegal-oocyte-collection-ktr-admits-buying-sadguru-healthcare-shares-says-he-sold-them-in-2023-101798531605682.html"
+   "https://www.hindustantimes.com/india-news/attacks-must-cease-india-condemns-attack-on-vessel-in-strait-of-hormuz-after-seafarer-killed-101798533333425.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/steve-smith-puts-retirement-rumours-to-rest-keen-to-help-australia-retain-border-gavaskar-trophy-in-india/articleshow/137217333.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/real-king-of-2026-piyush-goyal-hails-indias-trade-deals-in-2026-and-859-billion-exports/articleshow/137218953.cms",
+   "https://timesofindia.indiatimes.com/sports/tennis/top-stories/i-still-wanted-to-play-wimbledon-emma-raducanu-reveals-painful-injury-battle-before-tennis-comeback/articleshow/137217454.cms",
    "https://timesofindia.indiatimes.com/india/jk-avalanche-rescue-ops-iafs-an-32-lands-in-kargil-with-aid-food-supplies/articleshow/137215375.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-london-council-director-lost-her-job-in-2018-after-a-period-of-sick-leave-and-won-4-58-million-for-disability-discrimination-eight-years-after-her-dismissal-a-tribunal-has-ordered-parts-of-the-award-reassessed/articleshow/137160948.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/virginia-becomes-the-fourth-us-state-to-declare-emergency-after-cyberattacks-heres-what-made-the-governor-abigail-spanberger-raise-red-flag-and-announce-stopping-of-all-activities/articleshow/137218371.cms",
@@ -3045,12 +3048,15 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/us-government-passes-death-bets-act-senator-adam-schiff-who-introduced-the-legislation-says-with-this-law-we-are-making-it-clear-that-it-is-illegal-to-/articleshow/137186370.cms",
    "https://timesofindia.indiatimes.com/business/india-business/35-lakh-bedsheets-28-lakh-pillow-covers-and-8-lakh-blankets-stolen-from-trains-in-four-years-says-ashwini-vaishnaw-railways-amendment-bill-allows-for-rs-2000-spot-penalty-for-taking-away-linen-and-rs-3000-for-seat-damage/articleshow/137167170.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collections-day-7-shah-rukh-khan-and-suhana-khan-starrer-breaches-the-rs-200-cr-domestic-milestone-posts-39-81-occupancy-on-wednesday/articleshow/137185099.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-siblings-who-constantly-remind-each-other-of-parental-favouritism-may-still-be-affected-by-childhood-comparisons-why-old-family-labels-can-survive-into-adulthood/articleshow/137168394.cms",
-   "https://timesofindia.indiatimes.com/world/australia/an-indian-origin-army-veteran-came-to-sydney-on-a-visitor-visa-in-2012-nachhatar-singh-has-finally-received-australian-permanent-residency-at-100-after-his-family-spent-nearly-a45000-on-health-insurance/articleshow/137133786.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/deepak-tijori-announces-second-marriage-actor-weds-mandeep-kaur-sandhu-says-giving-myself-a-second-chance-at-marriage/articleshow/137185561.cms",
-   "https://timesofindia.indiatimes.com/science/new-year-could-see-nod-for-500-new-st-posts-in-isro/articleshow/137179977.cms"
+   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-siblings-who-constantly-remind-each-other-of-parental-favouritism-may-still-be-affected-by-childhood-comparisons-why-old-family-labels-can-survive-into-adulthood/articleshow/137168394.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/new-updates/swiggy-new-year-2027-report-india-orders-5-2-lakh-plates-of-biryani-and-3-2-lakh-cakes-mumbai-customer-orders-170-burgers-kolkata-user-spends-19876-on-biryani/articleshow/137218987.cms",
+   "https://economictimes.indiatimes.com/industry/auto/india-car-market-new-rules-2027-cafe-iii-bharat-ncap-safety-fuel-efficiency/articleshow/137218154.cms",
+   "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-mg-motor-india-wholesales-rise-54-to-record-10028-units-in-december/articleshow/137218854.cms",
+   "https://economictimes.indiatimes.com/industry/auto/two-wheelers-three-wheelers/royal-enfield-clocks-record-monthly-sales-of-1-51-lakh-motorcycles-grows-46-in-december/articleshow/137219207.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/ion-exchange-shares-gain-3-after-bagging-rs-162-crore-bpcl-om-order/articleshow/137218124.cms",
    "https://economictimes.indiatimes.com/news/economy/indicators/india-us-eu-canada-trade-deals-challenges-2027-will-test-the-ties-new-delhi-forged-in-2026/articleshow/137218443.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-dilemma-rbi-governor-sanjay-malhotra-says-five-years-was-enough-leaves-little-room-for-delay/articleshow/137217615.cms",
    "https://economictimes.indiatimes.com/news/india/centre-fixes-2026-as-ias-allotment-year-for-officers-covered-by-supreme-court-rulings/articleshow/137218379.cms",
@@ -3344,13 +3350,7 @@
    "https://economictimes.indiatimes.com/news/economy/policy/government-has-no-plans-to-privatise-public-sector-banks-or-pursue-further-mergers/articleshow/137143299.cms",
    "https://economictimes.indiatimes.com/news/india/cybersecurity-incidents-at-rbi-regulated-entities-double-to-384-in-2026-losses-touch-rs-419-crore/articleshow/137144013.cms",
    "https://economictimes.indiatimes.com/world/business/jeff-bezos-ex-wife-mackenzie-scott-said-she-had-no-business-sense-but-she-drove-2000-miles-while-he-wrote-amazons-business-plan-and-helped-scrap-the-name-cadabra/articleshow/137141088.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-extends-flight-suspension-until-at-least-january-20/articleshow/137142461.cms",
-   "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-rs-7280-crore-rare-earth-magnet-bet-takes-shape-as-five-firms-get-nod-to-set-up-plants/articleshow/137135564.cms",
-   "https://economictimes.indiatimes.com/news/economy/agriculture/govt-extends-sugar-stock-limits-for-bulk-consumers-till-march-31-2027/articleshow/137140555.cms",
-   "https://economictimes.indiatimes.com/news/india/explained-how-indias-fight-against-doping-changes-under-the-amended-act/articleshow/137140724.cms",
-   "https://economictimes.indiatimes.com/news/economy/agriculture/el-nio-threat-puts-wheat-mustard-and-lentil-crops-at-risk-this-rabi/articleshow/137140756.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/gujarat-man-hides-nearly-3000-liquor-bottles-under-toilet-madhapar-police-seize-stock-worth-over-rs-10-lakh-ahead-of-new-years-eve/articleshow/137140230.cms",
-   "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/akhilesh-yadav-says-sp-congress-alliance-on-track-bjp-defeat-is-priority/articleshow/137139727.cms"
+   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-extends-flight-suspension-until-at-least-january-20/articleshow/137142461.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4276,6 +4276,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71879530",
    "article-71879507",
    "article-71879402",
    "article-71879299",
@@ -4574,8 +4575,7 @@
    "article-71858759",
    "article-71858703",
    "article-71858691",
-   "article-71858435",
-   "article-71858660"
+   "article-71858435"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6436,6 +6436,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/banking/bank-of-maharashtra-glitch-leaves-govt-staff-with-zero-account-balances-127010100423_1.html",
+   "https://www.business-standard.com/markets/news/nse-nifty-bharat-bond-index-futures-april-2030-corporate-bond-derivatives-127010100422_1.html",
+   "https://www.business-standard.com/economy/news/gst-collections-december-2026-net-revenue-rises-19-9-per-cent-refunds-127010100415_1.html",
    "https://www.business-standard.com/industry/auto/force-motors-posts-28-pc-increase-in-december-sales-at-3-782-units-127010100346_1.html",
    "https://www.business-standard.com/industry/auto/royal-enfield-reports-46-growth-in-december-sales-to-record-151-000-units-127010100347_1.html",
    "https://www.business-standard.com/finance/personal-finance/sukanya-samriddhi-yojana-interest-rate-stays-at-8-2-for-january-march-2027-127010100394_1.html",
@@ -6732,12 +6735,10 @@
    "https://www.business-standard.com/companies/news/ccpa-fines-e-commerce-firms-2-52-crore-for-dark-patterns-in-three-years-126122900830_1.html",
    "https://www.business-standard.com/industry/news/centre-invites-applications-for-trai-chairperson-post-deadline-january-30-126122900809_1.html",
    "https://www.business-standard.com/markets/news/apollo-tyres-faces-near-term-margin-pressure-amid-rising-commodity-costs-126122900797_1.html",
-   "https://www.business-standard.com/industry/news/coai-seeks-affordable-spectrum-predictable-regulations-in-year-end-review-126122900786_1.html",
-   "https://www.business-standard.com/industry/news/india-auto-sector-outlook-stable-in-fy27-revenue-seen-rising-10-3-report-126122900747_1.html",
-   "https://www.business-standard.com/india-news/35-58-km-india-bangladesh-border-fencing-delayed-by-villagers-ngos-govt-126122900661_1.html",
-   "https://www.business-standard.com/india-news/barrier-less-tolling-on-all-national-highways-in-6-months-says-gadkari-126122900662_1.html"
+   "https://www.business-standard.com/industry/news/coai-seeks-affordable-spectrum-predictable-regulations-in-year-end-review-126122900786_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055210",
    "https://www.dawn.com/news/2055202",
    "https://www.dawn.com/news/2055201",
    "https://www.dawn.com/news/2055094",
@@ -7036,8 +7037,7 @@
    "https://www.dawn.com/news/2053614",
    "https://www.dawn.com/news/2053665",
    "https://www.dawn.com/news/2053613",
-   "https://www.dawn.com/news/2053668",
-   "https://www.dawn.com/news/2053611"
+   "https://www.dawn.com/news/2053668"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/a-group-of-men-tied-ropes-between-2-upper-berths-to-create-an-extra-sleeping-space-in-a-crowded-train-coach-a-viral-video-sparked-a-debate-on-passenger-behaviour-and-safety-prompting-railway-seva-to-seek-details/articleshow/137216303.cms",
@@ -8514,6 +8514,7 @@
    "https://varietyindia.com/?p=28150"
   ],
   "https://www.hollywoodreporterindia.com/feed/": [
+   "6b396f48-1dd4-4cfe-be90-92770faf2c08",
    "6c940a7c-8e54-4387-bffd-65873083d5a0",
    "1b5b1403-bff0-44fd-a359-666e9202a532",
    "1a3ca245-a048-450f-ae59-ca6eeeabd66c",
