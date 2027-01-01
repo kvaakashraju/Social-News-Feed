@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798797136",
    "https://www.aljazeera.com/?t=1798791686",
    "https://www.aljazeera.com/?t=1798786052",
    "https://www.aljazeera.com/?t=1798788515",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798479045",
    "https://www.aljazeera.com/?t=1798479235",
    "https://www.aljazeera.com/?t=1798474763",
-   "https://www.aljazeera.com/?t=1798466953",
-   "https://www.aljazeera.com/?t=1798455625"
+   "https://www.aljazeera.com/?t=1798466953"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#0",
@@ -1847,6 +1847,12 @@
    "fee3f17a-fea5-11f1-8a9a-4f5dedd12ede"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71879848",
+   "article-71877518",
+   "article-71879824",
+   "article-71879703",
+   "article-71879680",
+   "article-71705006",
    "article-71879444",
    "article-71879651",
    "article-71879748",
@@ -2140,13 +2146,7 @@
    "article-71875562",
    "article-71875520",
    "article-71875369",
-   "article-71875653",
-   "article-71875466",
-   "article-71875420",
-   "article-71875617",
-   "article-71875315",
-   "article-71873734",
-   "article-71875585"
+   "article-71875653"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/ai-nuclear-energy-gautam-adani-outlines-5-big-bets-for-indias-future-12538008#publisher=newsstand",
@@ -2451,6 +2451,9 @@
    "https://www.ndtv.com/india-news/rajya-sabha-passes-gi-bill-to-protect-indian-products-boost-global-recognition-12528379#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/ktrs-wife-shailima-faces-lookout-notice-in-telangana-oocyte-extraction-racket-report-101798793477763.html",
+   "https://www.hindustantimes.com/india-news/around-20-injured-in-bee-attack-along-pullumedu-forest-route-to-sabarimala-101798794970611.html",
+   "https://www.hindustantimes.com/india-news/flash-floods-kill-4-leave-13-missing-in-indonesia-s-sulawesi-8-bridges-destroyed-village-cut-off-101798795520920.html",
    "https://www.hindustantimes.com/india-news/kumaoni-folk-singer-mother-and-sister-in-law-killed-as-dumper-rams-car-in-uttarakhand-101798795472217.html",
    "https://www.hindustantimes.com/india-news/centre-brings-iron-and-steel-sector-under-carbon-credit-trading-scheme-101798794203171.html",
    "https://www.hindustantimes.com/india-news/indias-new-generation-believes-in-real-over-reel-bjp-president-nitin-nabin-extends-new-years-greetings-101798787764931.html",
@@ -2747,12 +2750,12 @@
    "https://www.hindustantimes.com/india-news/passenger-cargo-movement-at-petrapole-resumes-after-2-day-suspension-over-hasina-return-plan-101798542766900.html",
    "https://www.hindustantimes.com/india-news/madhya-pradesh-rajasthan-top-states-in-mephedrone-seizures-from-illegal-labs-101798542628167.html",
    "https://www.hindustantimes.com/india-news/alliance-with-congress-on-right-track-those-making-statements-do-not-want-pact-akhilesh-yadav-uttar-pradesh-assembly-elections-2027-seat-sharing-101798541375882.html",
-   "https://www.hindustantimes.com/india-news/five-feared-trapped-under-glacier-avalanche-in-himachal-pradeshs-chamba-churah-rescue-teams-rushed-to-spot-101798541005794.html",
-   "https://www.hindustantimes.com/india-news/sonamarg-avalanche-tourists-evacuation-underway-jammu-and-kashmir-cm-omar-abdullah-on-rescue-operation-101798538887962.html",
-   "https://www.hindustantimes.com/india-news/eknath-shinde-steps-in-to-help-rescue-14-mumbai-thane-tourists-stranded-in-kashmir-101798540006668.html",
-   "https://www.hindustantimes.com/india-news/parl-panel-wants-health-ministry-to-lead-medical-travel-flags-no-budget-for-heal-in-india-101798539878644.html"
+   "https://www.hindustantimes.com/india-news/five-feared-trapped-under-glacier-avalanche-in-himachal-pradeshs-chamba-churah-rescue-teams-rushed-to-spot-101798541005794.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/nsa-and-4-other-us-agencies-issue-an-update-to-december-5-cryptography-warning-from-openai-and-anthropic-tells-companies-to-junk-these-algorithms/articleshow/137198243.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/us-bans-chinese-cars-and-related-tech-for-next-15-years-china-calls-it-violation-of-market-economy-and-vows-to/articleshow/137201064.cms",
+   "https://timesofindia.indiatimes.com/city/bhopal/a-tiny-siberian-bird-weighing-just-15-grams-travels-thousands-of-kilometres-to-spend-winter-in-madhya-pradesh-siberian-stonechat-spotted-at-veerangana-durgavati-tiger-reserve-highlights-the-importance-of-grassland-habitats/articleshow/137220353.cms",
    "https://timesofindia.indiatimes.com/city/mumbai/paid-rs-5000-for-new-year-party-got-chaos-instead-scenes-at-mumbais-sahara-star-hotel-as-organisers-fail-to-turn-up-watch/articleshow/137219528.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/4-killed-13-missing-after-flash-floods-sweep-through-villages-in-indonesias-central-sulawesi/articleshow/137221340.cms",
    "https://timesofindia.indiatimes.com/india/india-urges-pakistan-to-release-196-civilian-prisoners-fishermen-who-completed-sentences/articleshow/137221021.cms",
@@ -3049,10 +3052,7 @@
    "https://timesofindia.indiatimes.com/world/south-asia/wants-to-cause-us-harm-maldives-president-muizzu-takes-veiled-swipe-at-a-neighbour/articleshow/137187643.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/uidais-free-offer-for-citizens-to-make-these-changes-on-aadhaar-ends-today-december-31-shares-how-to-and-numbers/articleshow/137187476.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/watch-bengaluru-cops-advocates-trade-blows-over-fir-delay-4-police-personnel-suspended/articleshow/137187933.cms",
-   "https://timesofindia.indiatimes.com/legal/news/customer-paid-rs-1-02-lakh-for-a-sony-tv-but-repeated-remote-failures-left-it-unusable-after-sony-blamed-him-without-a-technical-report-delhi-consumer-forum-ordered-refund-and-rs-15000-compensation/articleshow/137187961.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/indias-rupee-payments-for-imports-jump-nearly-4-times-to-rs-3-29-lakh-crore-in-april-october-how-russian-oil-uae-gold-trade-and-bangladeshs-use-of-rupees-are-driving-local-currency-settlements/articleshow/137164504.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/sir-kane-williamson-former-new-zealand-captain-receives-knighthood/articleshow/137187696.cms",
-   "https://timesofindia.indiatimes.com/world/uk/an-english-couples-2-million-home-is-built-around-an-old-water-tank-a-water-company-offered-50-for-the-ground-below-and-they-fear-losing-the-lower-floor/articleshow/137132516.cms"
+   "https://timesofindia.indiatimes.com/legal/news/customer-paid-rs-1-02-lakh-for-a-sony-tv-but-repeated-remote-failures-left-it-unusable-after-sony-blamed-him-without-a-technical-report-delhi-consumer-forum-ordered-refund-and-rs-15000-compensation/articleshow/137187961.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms",
@@ -6440,6 +6440,10 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/companies/news/acc-merges-with-ambuja-cements-as-adani-group-consolidates-cement-business-127010100454_1.html",
+   "https://www.business-standard.com/industry/auto/maruti-suzuki-sales-hit-record-2-74-million-units-in-2026-rise-17-127010100482_1.html",
+   "https://www.business-standard.com/industry/news/kalpataru-projects-international-bags-new-orders-worth-rs-1-837-crore-127010100453_1.html",
+   "https://www.business-standard.com/india-news/india-adb-sign-200-million-loan-to-upgrade-bihar-s-road-connectivity-127010100560_1.html",
    "https://www.business-standard.com/finance/personal-finance/kvp-interest-rate-retained-at-7-5-for-jan-mar-2027-check-returns-127010100493_1.html",
    "https://www.business-standard.com/industry/news/india-to-get-homegrown-mobile-phone-brand-in-2027-says-ashwini-vaishnaw-127010100537_1.html",
    "https://www.business-standard.com/markets/news/eternal-urban-company-honasa-shares-rally-up-to-5-hit-fresh-highs-127010100494_1.html",
@@ -6735,13 +6739,10 @@
    "https://www.business-standard.com/opinion/editorial/government-must-facilitate-art-ecosystem-not-dictate-their-direction-126123001301_1.html",
    "https://www.business-standard.com/companies/news/blinkit-2026-wrap-noida-user-places-2-922-orders-biggest-bill-3-86-lakh-126123001307_1.html",
    "https://www.business-standard.com/world-news/gucci-owner-kering-ceo-apologises-for-calling-top-customers-crazies-126123001293_1.html",
-   "https://www.business-standard.com/world-news/china-steps-up-naval-and-air-patrols-around-disputed-south-china-sea-shoal-126123001281_1.html",
-   "https://www.business-standard.com/opinion/editorial/india-s-aviation-policy-must-ensure-a-level-playing-field-for-all-airlines-126123001279_1.html",
-   "https://www.business-standard.com/world-news/pakistan-central-bank-warns-of-digital-banking-disruptions-amid-cyber-risks-126123001274_1.html",
-   "https://www.business-standard.com/finance/personal-finance/parliament-panel-seeks-investor-safeguards-in-virtual-digital-asset-space-126122901015_1.html",
-   "https://www.business-standard.com/finance/news/financial-institutions-losses-from-cyber-incidents-rise-over-5x-in-2026-126122901011_1.html"
+   "https://www.business-standard.com/world-news/china-steps-up-naval-and-air-patrols-around-disputed-south-china-sea-shoal-126123001281_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055220",
    "https://www.dawn.com/news/2055217",
    "https://www.dawn.com/news/2055215",
    "https://www.dawn.com/news/2055209",
@@ -7040,10 +7041,10 @@
    "https://www.dawn.com/news/2053643",
    "https://www.dawn.com/news/2053644",
    "https://www.dawn.com/news/2053598",
-   "https://www.dawn.com/news/2053637",
-   "https://www.dawn.com/news/2053619"
+   "https://www.dawn.com/news/2053637"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-police-asi-narendra-khokhar-51-was-killed-after-a-speeding-car-hit-his-motorcycle-from-behind-near-welcome-metro-station-around-2am-as-he-was-returning-home-after-duty/articleshow/137221264.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-breathes-easier-on-paper-but-numbers-still-tell-a-troubling-story/articleshow/137220597.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-to-get-200-additional-trains-over-next-4-years-as-railways-plans-new-coaching-terminals-at-bijwasan-shakurbasti-ghaziabad-delhi-cantt-gurgaon-and-subzi-mandi-to-double-capacity-and-decongest-major-stations/articleshow/137220500.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-group-of-men-tied-ropes-between-2-upper-berths-to-create-an-extra-sleeping-space-in-a-crowded-train-coach-a-viral-video-sparked-a-debate-on-passenger-behaviour-and-safety-prompting-railway-seva-to-seek-details/articleshow/137216303.cms",
@@ -7342,10 +7343,10 @@
    "https://timesofindia.indiatimes.com/city/delhi/201-school-teams-take-part-in-indianoil-science-quiz/articleshow/136960105.cms",
    "https://timesofindia.indiatimes.com/city/delhi/2-bills-proposed-for-cctvs-at-crowded-places-overhaul-of-prisons/articleshow/136960100.cms",
    "https://timesofindia.indiatimes.com/city/delhi/airline-exec-hammers-wife-to-death-then-calls-cops/articleshow/136960094.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/djb-to-deploy-robotic-cameras-to-detect-pipeline-leaks/articleshow/136960080.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/woman-dies-3-hospitalised-after-inhaling-angeethi-fumes/articleshow/136960076.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/djb-to-deploy-robotic-cameras-to-detect-pipeline-leaks/articleshow/136960080.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-police-asi-killed-as-speeding-car-hits-his-bike-near-welcome-metro-station-101798798689522.html",
    "https://www.hindustantimes.com/cities/delhi-news/three-killed-in-delhi-s-rohini-after-car-hits-parked-mini-truck-on-new-year-s-eve-driver-held-police-101798797328789.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-traffic-range-issues-1510-challans-on-new-year-eve-32-for-drunk-driving-101798791351563.html",
    "https://www.hindustantimes.com/cities/delhi-news/devotees-throng-delhi-temples-start-new-year-with-prayers-chants-101798780592519.html",
@@ -8652,6 +8653,7 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1
+  "https://www.espn.com/espn/rss/news": 1,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
