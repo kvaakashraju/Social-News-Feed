@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798791686",
    "https://www.aljazeera.com/?t=1798786052",
    "https://www.aljazeera.com/?t=1798788515",
    "https://www.aljazeera.com/?t=1798790701",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798479235",
    "https://www.aljazeera.com/?t=1798474763",
    "https://www.aljazeera.com/?t=1798466953",
-   "https://www.aljazeera.com/?t=1798455625",
-   "https://www.aljazeera.com/?t=1798467265"
+   "https://www.aljazeera.com/?t=1798455625"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#0",
@@ -1053,6 +1053,10 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+   "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
+   "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
+   "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
    "https://www.theguardian.com/world/2027/jan/01/non-biological-mother-stripped-parental-rights-dangerous-precedent",
    "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
    "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
@@ -1348,11 +1352,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
    "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
    "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
-   "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-   "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-   "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
-   "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
-   "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump"
+   "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan",
@@ -1847,6 +1847,7 @@
    "fee3f17a-fea5-11f1-8a9a-4f5dedd12ede"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71879444",
    "article-71879651",
    "article-71879748",
    "article-71879656",
@@ -2145,8 +2146,7 @@
    "article-71875617",
    "article-71875315",
    "article-71873734",
-   "article-71875585",
-   "article-71875479"
+   "article-71875585"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/ai-nuclear-energy-gautam-adani-outlines-5-big-bets-for-indias-future-12538008#publisher=newsstand",
@@ -2753,6 +2753,8 @@
    "https://www.hindustantimes.com/india-news/parl-panel-wants-health-ministry-to-lead-medical-travel-flags-no-budget-for-heal-in-india-101798539878644.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/mumbai/paid-rs-5000-for-new-year-party-got-chaos-instead-scenes-at-mumbais-sahara-star-hotel-as-organisers-fail-to-turn-up-watch/articleshow/137219528.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/4-killed-13-missing-after-flash-floods-sweep-through-villages-in-indonesias-central-sulawesi/articleshow/137221340.cms",
    "https://timesofindia.indiatimes.com/india/india-urges-pakistan-to-release-196-civilian-prisoners-fishermen-who-completed-sentences/articleshow/137221021.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/11-killed-17-wounded-in-reported-saudi-attack-on-residential-facility-in-yemen/articleshow/137221015.cms",
    "https://timesofindia.indiatimes.com/relationships/psychology-says-people-who-feel-uncomfortable-leaving-a-message-unanswered-may-have-difficulty-tolerating-uncertainty-or-disappointing-others-what-the-urge-to-reply-immediately-reveals-about-boundaries-and-social-pressure/articleshow/137166601.cms",
@@ -3050,9 +3052,7 @@
    "https://timesofindia.indiatimes.com/legal/news/customer-paid-rs-1-02-lakh-for-a-sony-tv-but-repeated-remote-failures-left-it-unusable-after-sony-blamed-him-without-a-technical-report-delhi-consumer-forum-ordered-refund-and-rs-15000-compensation/articleshow/137187961.cms",
    "https://timesofindia.indiatimes.com/business/india-business/indias-rupee-payments-for-imports-jump-nearly-4-times-to-rs-3-29-lakh-crore-in-april-october-how-russian-oil-uae-gold-trade-and-bangladeshs-use-of-rupees-are-driving-local-currency-settlements/articleshow/137164504.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/sir-kane-williamson-former-new-zealand-captain-receives-knighthood/articleshow/137187696.cms",
-   "https://timesofindia.indiatimes.com/world/uk/an-english-couples-2-million-home-is-built-around-an-old-water-tank-a-water-company-offered-50-for-the-ground-below-and-they-fear-losing-the-lower-floor/articleshow/137132516.cms",
-   "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/he-should-not-have-that-power-ashwins-blunt-take-on-jasprit-bumrahs-workload-management/articleshow/137187648.cms"
+   "https://timesofindia.indiatimes.com/world/uk/an-english-couples-2-million-home-is-built-around-an-old-water-tank-a-water-company-offered-50-for-the-ground-below-and-they-fear-losing-the-lower-floor/articleshow/137132516.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms",
@@ -4280,6 +4280,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71879774",
    "article-71879595",
    "article-71879530",
    "article-71879507",
@@ -4578,8 +4579,7 @@
    "article-71858927",
    "article-71858537",
    "article-71858759",
-   "article-71858703",
-   "article-71858691"
+   "article-71858703"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6440,6 +6440,8 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/finance/personal-finance/kvp-interest-rate-retained-at-7-5-for-jan-mar-2027-check-returns-127010100493_1.html",
+   "https://www.business-standard.com/industry/news/india-to-get-homegrown-mobile-phone-brand-in-2027-says-ashwini-vaishnaw-127010100537_1.html",
    "https://www.business-standard.com/markets/news/eternal-urban-company-honasa-shares-rally-up-to-5-hit-fresh-highs-127010100494_1.html",
    "https://www.business-standard.com/markets/news/bccl-shares-jump-11-as-december-coal-production-rises-11-3-127010100510_1.html",
    "https://www.business-standard.com/markets/news/kpi-green-jumps-8-on-order-win-from-ntpc-bccl-still-45-below-52-wk-high-127010100489_1.html",
@@ -6737,11 +6739,10 @@
    "https://www.business-standard.com/opinion/editorial/india-s-aviation-policy-must-ensure-a-level-playing-field-for-all-airlines-126123001279_1.html",
    "https://www.business-standard.com/world-news/pakistan-central-bank-warns-of-digital-banking-disruptions-amid-cyber-risks-126123001274_1.html",
    "https://www.business-standard.com/finance/personal-finance/parliament-panel-seeks-investor-safeguards-in-virtual-digital-asset-space-126122901015_1.html",
-   "https://www.business-standard.com/finance/news/financial-institutions-losses-from-cyber-incidents-rise-over-5x-in-2026-126122901011_1.html",
-   "https://www.business-standard.com/finance/news/rupee-extends-losing-streak-to-ninth-session-longest-run-since-may-126122901008_1.html",
-   "https://www.business-standard.com/economy/news/india-s-proposed-gi-law-overhaul-to-pave-the-way-for-a-pact-with-the-eu-126122901007_1.html"
+   "https://www.business-standard.com/finance/news/financial-institutions-losses-from-cyber-incidents-rise-over-5x-in-2026-126122901011_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055217",
    "https://www.dawn.com/news/2055215",
    "https://www.dawn.com/news/2055209",
    "https://www.dawn.com/news/2055213",
@@ -7040,8 +7041,7 @@
    "https://www.dawn.com/news/2053644",
    "https://www.dawn.com/news/2053598",
    "https://www.dawn.com/news/2053637",
-   "https://www.dawn.com/news/2053619",
-   "https://www.dawn.com/news/2053615"
+   "https://www.dawn.com/news/2053619"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/delhi-breathes-easier-on-paper-but-numbers-still-tell-a-troubling-story/articleshow/137220597.cms",
@@ -8524,6 +8524,7 @@
    "https://varietyindia.com/?p=28150"
   ],
   "https://www.hollywoodreporterindia.com/feed/": [
+   "e73596d3-c3f6-4c20-a61f-94a31fc30bbe",
    "6b396f48-1dd4-4cfe-be90-92770faf2c08",
    "6c940a7c-8e54-4387-bffd-65873083d5a0",
    "1b5b1403-bff0-44fd-a359-666e9202a532",
@@ -8651,7 +8652,6 @@
   "https://indianexpress.com/section/india/feed/": 1,
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
-  "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
+  "https://www.espn.com/espn/rss/news": 1
  }
 }
