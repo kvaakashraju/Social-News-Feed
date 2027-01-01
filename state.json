@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798840137",
+   "https://www.aljazeera.com/?t=1798839069",
    "https://www.aljazeera.com/?t=1798836225",
    "https://www.aljazeera.com/?t=1798835989",
    "https://www.aljazeera.com/?t=1798831851",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798539397",
    "https://www.aljazeera.com/?t=1798454340",
    "https://www.aljazeera.com/?t=1798526825",
-   "https://www.aljazeera.com/?t=1797576441",
-   "https://www.aljazeera.com/?t=1798525131",
-   "https://www.aljazeera.com/?t=1798521155"
+   "https://www.aljazeera.com/?t=1797576441"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cre339210x1ko#1",
@@ -1053,6 +1053,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
    "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
    "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
    "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
@@ -1351,8 +1352,7 @@
    "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
    "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
    "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-   "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
-   "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+   "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/31/nx-s1-6030617/morning-edition-team-2026-behind-the-scenes",
@@ -1548,6 +1548,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "d6e15c48-062b-11f2-9e46-4f4fedfac8cc",
    "fc25b814-061c-11f2-b050-4596f440f370",
    "739bdcaa-060b-11f2-98c8-cd7077350322",
    "233ad1c0-0602-11f2-82dc-ef3e65babd26",
@@ -1846,8 +1847,7 @@
    "befbacbc-feb2-11f1-b6ef-e95dc0339866",
    "c7adf2b8-feec-11f1-9f54-7113a9fcab60",
    "d6ea44c8-fee4-11f1-92fb-a50934663451",
-   "e0663f94-fee3-11f1-a64b-470167b35837",
-   "167d1c54-fee1-11f1-a995-ad92874ae148"
+   "e0663f94-fee3-11f1-a64b-470167b35837"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
    "article-71880870",
@@ -8684,7 +8684,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 29,
-  "https://www.hollywoodreporterindia.com/feed/": 21
+  "https://www.business-standard.com/rss/latest.rss": 30,
+  "https://www.hollywoodreporterindia.com/feed/": 22,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
