@@ -303,6 +303,10 @@
    "https://www.aljazeera.com/?t=1798464429"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/videos/c6pww7z5782ko#0",
+   "https://www.bbc.co.uk/news/articles/c94ggked2rzjo#0",
+   "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o#1",
+   "https://www.bbc.co.uk/news/articles/cxr556j571y1o#1",
    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
    "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o#0",
    "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo#2",
@@ -598,13 +602,10 @@
    "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#1",
    "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#1",
    "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#3",
-   "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
-   "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#0",
-   "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#1",
-   "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#1",
-   "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1"
+   "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169098",
@@ -1053,6 +1053,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
    "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
    "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
    "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
@@ -1351,8 +1352,7 @@
    "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
    "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
    "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
-   "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-   "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"
+   "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -1849,6 +1849,8 @@
    "0a4792e4-fedb-11f1-ae51-cb4f0a09ce47"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71876482",
+   "article-71881157",
    "article-71881338",
    "article-71881283",
    "article-71881449",
@@ -2146,9 +2148,7 @@
    "article-71876563",
    "article-71876550",
    "article-71876250",
-   "article-71877042",
-   "article-71877295",
-   "article-71877309"
+   "article-71877042"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/ayodhya-consecration-day-marked-on-kerala-calendar-probe-ordered-after-row-12539898#publisher=newsstand",
@@ -2755,6 +2755,10 @@
    "https://www.hindustantimes.com/india-news/lok-sabha-passes-anti-doping-bill-adds-criminal-penalties-for-suppliers-101798598496692.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-wisconsin-couple-stopped-paying-their-mortgage-in-2009-and-the-bank-was-so-slow-over-the-foreclosure-that-a-judge-cut-its-legal-fees-to-1-it-later-sought-502323-and-judges-have-now-upheld-about-368000/articleshow/137170502.cms",
+   "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-put-up-a-2-metre-fence-behind-a-stone-wall-an-inspector-said-its-height-was-not-the-problem-but-its-concrete-posts-faced-the-road-and-made-it-look-as-if-it-had-been-built-the-wrong-way-round/articleshow/137188449.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/he-works-as-a-daily-wage-labourer-but-spends-his-earnings-planting-chinar-trees-across-kashmir-meet-abdul-ahad-khan-the-chinar-man-from-kupwara-who-has-planted-thousands-of-trees-and-wants-to-grow-50000-in-his-lifetime/articleshow/137193440.cms",
+   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-get-angry-when-children-ask-too-many-questions-may-struggle-with-losing-authority-why-curiosity-can-sometimes-be-mistaken-for-disobedience/articleshow/137166535.cms",
    "https://timesofindia.indiatimes.com/india/teenager-rescued-after-5-days-buried-under-snow-wreckage-in-north-kashmir/articleshow/137232328.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/brittany-mahomes-and-patrick-mahomes-450000-holiday-giveaway-reveals-the-growing-reach-of-their-15-and-the-mahomies-foundation/articleshow/137207079.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/russell-wilsons-charity-faces-250000-penalty-over-alleged-conflicts-of-interest-and-governance-issues/articleshow/137209812.cms",
@@ -3050,11 +3054,7 @@
    "https://timesofindia.indiatimes.com/world/rest-of-world/iran-to-sudan-5-unresolved-conflicts-that-kept-the-world-on-edge-in-2026/articleshow/137201611.cms",
    "https://timesofindia.indiatimes.com/world/us/a-nevada-man-gave-his-house-to-his-adult-daughter-in-2007-and-she-signed-it-over-to-his-new-wife-soon-after-he-remarried-in-2018-the-marriage-ended-and-judges-have-now-ruled-that-the-home-belongs-to-the-wife-alone/articleshow/137200260.cms",
    "https://timesofindia.indiatimes.com/world/us/a-new-york-homeowner-took-out-a-353000-mortgage-in-2004-and-the-bank-went-to-court-to-foreclose-in-2010-2013-and-2018-judges-have-now-ruled-that-its-third-case-came-too-late-and-that-he-can-claim-his-legal-costs/articleshow/137200637.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/silicon-valleys-newly-rich-ai-founders-and-engineers-from-anthropic-google-and-other-companies-are-splurging-on-luxury-watches-what-they-are-wearing/articleshow/137198292.cms",
-   "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-in-laws-who-expect-to-be-consulted-before-every-major-family-decision-may-struggle-with-changing-family-roles-why-some-parents-find-it-difficult-to-accept-that-their-married-children-have-separate-priorities/articleshow/137159410.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/trade-deals-bring-new-year-cheer-swiss-chocolates-scotch-whisky-british-cars-wines-more-to-get-cheaper-from-january-1-2027-check-full-list/articleshow/137200279.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-florida-restaurant-manager-says-she-was-asked-to-wait-two-football-seasons-before-getting-pregnant-for-a-job-in-a-new-city-she-was-fired-four-weeks-after-sharing-her-news-and-judges-have-now-revived-her-case/articleshow/137200147.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/provident-fund-swp-to-higher-wage-ceiling-7-epfo-changes-in-2026-that-benefit-you-whats-in-store-for-2027/articleshow/137199497.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/silicon-valleys-newly-rich-ai-founders-and-engineers-from-anthropic-google-and-other-companies-are-splurging-on-luxury-watches-what-they-are-wearing/articleshow/137198292.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms",
@@ -7046,6 +7046,9 @@
    "https://www.dawn.com/news/2053479"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/gadkari-seeks-action-on-dnd-loop-jaunapur-mandi-road/articleshow/137231524.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/man-gets-life-term-for-raping-murdering-9-year-old-girl-in-east-delhi/articleshow/137231566.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/they-changed-cities-faces-and-lives-but-couldnt-outrun-their-criminal-past/articleshow/137231501.cms",
    "https://timesofindia.indiatimes.com/city/delhi/dda-signs-pact-to-take-land-pooling-plan-forward/articleshow/137228484.cms",
    "https://timesofindia.indiatimes.com/city/delhi/inter-state-cyber-scam-hc-declines-pre-arrest-bail-to-woman-who-cheated-25-people/articleshow/137228130.cms",
    "https://timesofindia.indiatimes.com/city/delhi/rename-delhi-as-indraprastha-mp-urges-cm/articleshow/137228188.cms",
@@ -7342,10 +7345,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/gurgaon-airline-employee-stabbed-to-death-after-resisting-robbery-bid-in-southwest-delhi/articleshow/136966820.cms",
    "https://timesofindia.indiatimes.com/city/delhi/a-delhi-high-court-order-sends-commissioners-to-lord-of-the-drinks-outlets-in-delhi-mumbai-and-bengaluru-to-check-whether-copyrighted-music-is-being-played-without-licences-and-seize-devices-containing-ppl-recordings/articleshow/136967594.cms",
    "https://timesofindia.indiatimes.com/city/delhi/gurgaon-airline-employee-stabbed-to-death-after-resisting-robbery-bid/articleshow/136966820.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/delhi-dtc-bus-crash-driver-has-prior-case-claims-he-mistook-accelerator-for-brake/articleshow/136966324.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/ground-reporta-tale-of-two-rides-rushed-boarding-packed-buses-sudden-brakes/articleshow/136960001.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/hc-grants-more-time-to-aaps-jain-on-acb-plea-to-cancel-his-bail/articleshow/136960118.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/delivery-agent-loses-phone-in-pit-locals-get-him-one/articleshow/136960108.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-dtc-bus-crash-driver-has-prior-case-claims-he-mistook-accelerator-for-brake/articleshow/136966324.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
    "https://www.hindustantimes.com/cities/delhi-news/speeding-car-rams-into-broken-down-truck-in-rohini-kills-3-101798828382141.html",
@@ -8683,7 +8683,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 16,
-  "https://www.hollywoodreporterindia.com/feed/": 8
+  "https://www.business-standard.com/rss/latest.rss": 17,
+  "https://www.hollywoodreporterindia.com/feed/": 9
  }
 }
