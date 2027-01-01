@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798815383",
+   "https://www.aljazeera.com/?t=1798813478",
    "https://www.aljazeera.com/?t=1798811132",
    "https://www.aljazeera.com/?t=1798813376",
    "https://www.aljazeera.com/?t=1798795839",
@@ -298,11 +300,11 @@
    "https://www.aljazeera.com/?t=1798499694",
    "https://www.aljazeera.com/?t=1798500284",
    "https://www.aljazeera.com/?t=1798503099",
-   "https://www.aljazeera.com/?t=1798462734",
-   "https://www.aljazeera.com/?t=1798502803",
-   "https://www.aljazeera.com/?t=1798499340"
+   "https://www.aljazeera.com/?t=1798462734"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o#0",
+   "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo#2",
    "https://www.bbc.co.uk/news/videos/cwj0092nq370o#2",
    "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#0",
    "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o#2",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#1",
    "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#1",
    "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1",
-   "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#0",
-   "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o#1",
-   "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#1"
+   "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
@@ -1053,6 +1053,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
    "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
    "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
    "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
@@ -1351,8 +1352,7 @@
    "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
    "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
    "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
-   "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
-   "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026"
+   "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -1849,6 +1849,18 @@
    "acfb8c6c-fec6-11f1-b709-832dafa0ac58"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71880753",
+   "article-71880818",
+   "article-71880966",
+   "article-71880989",
+   "article-71880254",
+   "article-71880656",
+   "article-71880875",
+   "article-71880616",
+   "article-71880248",
+   "article-71880982",
+   "article-71881001",
+   "article-71879800",
    "article-71880353",
    "article-71880743",
    "article-71880652",
@@ -2136,21 +2148,15 @@
    "article-71876569",
    "article-71876414",
    "article-71876785",
-   "article-71876939",
-   "article-71876430",
-   "article-71876536",
-   "article-71876494",
-   "article-71873817",
-   "article-71876626",
-   "article-71876813",
-   "article-71876253",
-   "article-71876865",
-   "article-71876351",
-   "article-71876638",
-   "article-71876860",
-   "article-71876751"
+   "article-71876939"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/8-burnt-alive-as-cars-ram-into-truck-on-highway-in-andhra-blow-up-in-flames-hyderabad-bengaluru-telangana-karimnagar-12539280#publisher=newsstand",
+   "https://www.ndtv.com/india-news/pm-modi-responds-to-bangladesh-pm-tarique-rahmans-new-year-greetings-12539390#publisher=newsstand",
+   "https://www.ndtv.com/india-news/please-save-us-mla-of-avalanche-hit-gurez-in-j-k-breaks-down-makes-an-appeal-12539283#publisher=newsstand",
+   "https://www.ndtv.com/india-news/ndtv-exclusive-customer-data-of-indian-banks-sold-for-2-12539271#publisher=newsstand",
+   "https://www.ndtv.com/india-news/as-more-snowfall-expected-why-avalanche-threat-in-himalayas-is-far-from-over-12539239#publisher=newsstand",
+   "https://www.ndtv.com/world-news/ayatollah-ali-khamenei-had-a-plan-for-his-own-assassination-it-was-called-code-110-12539145#publisher=newsstand",
    "https://www.ndtv.com/india-news/3-times-the-usual-snowfall-gurez-kashmir-sees-its-snowiest-december-in-decades-villages-12539019#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-cuba-conflict-cubans-would-rather-die-fighting-than-yield-to-the-us-officials-say-12539078#publisher=newsstand",
    "https://www.ndtv.com/india-news/5-cheetah-cubs-born-at-kuno-national-park-in-madhya-pradesh-on-new-years-day-indias-tally-hits-68-12538977#publisher=newsstand",
@@ -2444,15 +2450,13 @@
    "https://www.ndtv.com/india-news/srinagar-records-coldest-night-at-minus-8-3-degrees-celsius-dal-lake-freezes-jammu-kashmir-snowfall-weather-cold-wave-12529057#publisher=newsstand",
    "https://www.ndtv.com/india-news/house-help-kills-delhi-woman-with-grinding-stone-during-fight-over-chores-hari-nagar-12528921#publisher=newsstand",
    "https://www.ndtv.com/india-news/villagers-carry-patient-on-cot-for-5-km-through-knee-deep-snow-in-jammu-and-kashmis-doda-jammu-kashmir-snowfall-12528877#publisher=newsstand",
-   "https://www.ndtv.com/telangana-news/interstate-airline-job-fraud-racket-busted-thousands-cheated-of-rs-41-crore-12528916#publisher=newsstand",
-   "https://www.ndtv.com/india-news/delhi-winter-delhi-cold-wave-delhi-temperature-delhi-records-coldest-winter-morning-at-2-8-degrees-cold-wave-declared-12528811#publisher=newsstand",
-   "https://www.ndtv.com/business-news/planning-to-buy-shoes-heres-why-you-may-have-to-pay-more-now-12528851#publisher=newsstand",
-   "https://www.ndtv.com/world-news/raul-castro-to-alejandro-espin-cubas-most-powerful-figures-amid-us-conflict-havana-12528426#publisher=newsstand",
-   "https://www.ndtv.com/goa-news/ex-goa-minister-alina-saldanha-rejoins-bjp-months-after-quitting-aap-12526310#publisher=newsstand",
-   "https://www.ndtv.com/delhi-news/delhi-man-21-stabbed-to-death-over-rs-1-500-dispute-12527317#publisher=newsstand",
-   "https://www.ndtv.com/world-news/us-iran-tensions-iran-guards-members-stranded-in-thailands-phuket-as-us-blocks-flights-trump-aide-us-treasury-secretary-scott-bessent-shares-video-12528551#publisher=newsstand"
+   "https://www.ndtv.com/telangana-news/interstate-airline-job-fraud-racket-busted-thousands-cheated-of-rs-41-crore-12528916#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/twin-flowers-two-camps-tmc-marks-foundation-day-amid-bitter-factional-divide-101798815515825.html",
+   "https://www.hindustantimes.com/india-news/driver-held-for-issuing-death-threats-to-cm-suvendu-adhikari-has-pakistan-bangladesh-links-bengal-police-101798813364373.html",
+   "https://www.hindustantimes.com/india-news/delhi-govt-schools-begin-winter-break-238-teams-to-survey-out-of-school-children-till-january-15-101798813304327.html",
+   "https://www.hindustantimes.com/india-news/quickcommerce-delivery-executive-taxi-driver-held-over-phone-snatchings-in-delhi-9-cases-solved-101798811798440.html",
    "https://www.hindustantimes.com/india-news/delhi-uniform-civil-code-implementation-rekha-gupta-panel-supreme-court-ranjana-prakash-desai-101798813955852.html",
    "https://www.hindustantimes.com/india-news/kolkata-couple-found-dead-inside-flat-on-new-years-eve-police-suspect-murdersuicide-101798813266922.html",
    "https://www.hindustantimes.com/india-news/baseless-india-slams-pakistan-over-sheikh-hasina-allegation-101798811931272.html",
@@ -2748,13 +2752,11 @@
    "https://www.hindustantimes.com/india-news/28-dead-as-lethal-blanket-of-snow-covers-hill-states-101798592436986.html",
    "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
    "https://www.hindustantimes.com/india-news/avalanche-alert-in-lahaul-spiti-schools-shut-326-roads-closed-across-himachal-101798571255916.html",
-   "https://www.hindustantimes.com/india-news/india-remains-committed-to-kim-davy-s-extradition-mea-101798571194681.html",
-   "https://www.hindustantimes.com/india-news/india-rejects-bangladesh-allegations-over-hasina-return-bid-urges-dhaka-to-rein-in-elements-vitiating-ties-101798563960504.html",
-   "https://www.hindustantimes.com/india-news/congress-sets-up-coordination-committees-in-4-party-ruled-states-himachal-pradesh-karnataka-telangana-keralam-101798564236587.html",
-   "https://www.hindustantimes.com/india-news/bjp-appoints-ritu-khanduri-bhushan-as-uttarakhand-election-campaign-committee-chairman-ahead-of-2027-assembly-polls-101798563626022.html",
-   "https://www.hindustantimes.com/india-news/parliamentary-panel-pulls-up-mha-for-passing-cybercrime-law-proposal-to-meity-101798562599399.html"
+   "https://www.hindustantimes.com/india-news/india-remains-committed-to-kim-davy-s-extradition-mea-101798571194681.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/oh-siya-what-a-killer-year-the-crimes-that-read-like-fiction-in-2026/articleshow/137008614.cms",
+   "https://timesofindia.indiatimes.com/india/they-want-to-return-akhilesh-takes-dig-at-bjp-allies-says-sp-wont-invite-them-back/articleshow/137227849.cms",
    "https://timesofindia.indiatimes.com/city/aurangabad/watch-attackers-storm-nanded-court-through-main-gate-hack-murder-accused-to-death-with-swords-and-daggers-while-he-is-being-escorted-for-hearing/articleshow/137226754.cms",
    "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-consumer-commission-pulls-up-ola-electric-over-faulty-scooter-battery-orders-repair-within-30-days-or-rs-1-67-lakh-refund-company-told-to-pay-rs-25000-for-deficiency-in-service-and-litigation-costs/articleshow/137227081.cms",
    "https://timesofindia.indiatimes.com/world/us/a-georgia-widow-was-offered-1-million-for-her-husbands-half-of-a-business-but-only-if-she-gave-up-any-other-claims-against-his-partner-judges-have-now-ruled-that-the-offer-may-not-count-and-revived-her-case/articleshow/137166277.cms",
@@ -3052,9 +3054,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/most-odi-runs-in-2026-shubman-gill-leads-charts-with-1158-runs-rohit-sharma-and-virat-kohli-make-it-three-indians-in-top-four/articleshow/137195857.cms",
    "https://timesofindia.indiatimes.com/world/us/dolly-parton-once-called-her-first-martin-guitar-my-treasure-her-uncle-gifted-it-after-recognising-her-musical-passion-but-a-devastating-house-fire-destroyed-the-childhood-instrument-she-had-hoped-to-restore/articleshow/137194311.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/he-spent-rs-7-lakh-repairing-his-accident-damaged-truck-in-gurgaon-but-the-insurer-refused-to-pay-claiming-he-had-sold-it-to-his-driver-now-a-consumer-commission-has-ordered-the-company-to-pay-over-rs-5-lakh-with-9-interest/articleshow/137191580.cms",
-   "https://timesofindia.indiatimes.com/legal/news/lic-denied-rs-15-lakh-accidental-death-benefit-despite-husbands-acquittal-in-wifes-murder-case-hyderabad-consumer-forum-orders-payout-to-husband-and-two-children-with-their-shares-in-fixed-deposits/articleshow/137195104.cms",
-   "https://timesofindia.indiatimes.com/india/28-dead-dozens-missing-mobile-connectivity-cut-what-we-know-about-massive-gurez-avalanche/articleshow/137194241.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/ball-tampering-at-mcg-new-zealand-cricket-breaks-silence-on-viral-nathan-smith-devon-conway-video/articleshow/137195613.cms"
+   "https://timesofindia.indiatimes.com/legal/news/lic-denied-rs-15-lakh-accidental-death-benefit-despite-husbands-acquittal-in-wifes-murder-case-hyderabad-consumer-forum-orders-payout-to-husband-and-two-children-with-their-shares-in-fixed-deposits/articleshow/137195104.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/indicators/post-covid-india-grew-just-shy-of-12-back-series/articleshow/137213264.cms",
@@ -3678,6 +3678,7 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1570034.html",
    "https://www.cricinfo.com/ci/content/story/1570030.html",
    "https://www.cricinfo.com/ci/content/story/1570029.html",
    "https://www.cricinfo.com/ci/content/story/1570017.html",
@@ -3976,8 +3977,7 @@
    "https://www.cricinfo.com/ci/content/story/1566483.html",
    "https://www.cricinfo.com/ci/content/story/1566436.html",
    "https://www.cricinfo.com/ci/content/story/1566387.html",
-   "https://www.cricinfo.com/ci/content/story/1566355.html",
-   "https://www.cricinfo.com/ci/content/story/1566348.html"
+   "https://www.cricinfo.com/ci/content/story/1566355.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -4282,6 +4282,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71880980",
    "article-71880876",
    "article-71880874",
    "article-71880900",
@@ -4580,8 +4581,7 @@
    "article-71860007",
    "article-71859975",
    "article-71859950",
-   "article-71859920",
-   "article-71859731"
+   "article-71859920"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7046,6 +7046,8 @@
    "https://www.dawn.com/news/2053557"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/rename-delhi-as-indraprastha-mp-urges-cm/articleshow/137228188.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-court-awards-rs-3l-to-9-year-old-survivor-sentences-neighbour-to-5-years-in-pocso-case/articleshow/137228106.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-police-asi-narendra-khokhar-51-was-killed-after-a-speeding-car-hit-his-motorcycle-from-behind-near-welcome-metro-station-around-2am-as-he-was-returning-home-after-duty/articleshow/137221264.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-breathes-easier-on-paper-but-numbers-still-tell-a-troubling-story/articleshow/137220597.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delhi-to-get-200-additional-trains-over-next-4-years-as-railways-plans-new-coaching-terminals-at-bijwasan-shakurbasti-ghaziabad-delhi-cantt-gurgaon-and-subzi-mandi-to-double-capacity-and-decongest-major-stations/articleshow/137220500.cms",
@@ -7343,9 +7345,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/hc-grants-more-time-to-aaps-jain-on-acb-plea-to-cancel-his-bail/articleshow/136960118.cms",
    "https://timesofindia.indiatimes.com/city/delhi/delivery-agent-loses-phone-in-pit-locals-get-him-one/articleshow/136960108.cms",
    "https://timesofindia.indiatimes.com/city/delhi/201-school-teams-take-part-in-indianoil-science-quiz/articleshow/136960105.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/2-bills-proposed-for-cctvs-at-crowded-places-overhaul-of-prisons/articleshow/136960100.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/airline-exec-hammers-wife-to-death-then-calls-cops/articleshow/136960094.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/djb-to-deploy-robotic-cameras-to-detect-pipeline-leaks/articleshow/136960080.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/2-bills-proposed-for-cctvs-at-crowded-places-overhaul-of-prisons/articleshow/136960100.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
    "https://www.hindustantimes.com/cities/delhi-news/delhi-set-for-census-phase-ii-self-enumeration-from-january-10-101798810005409.html",
@@ -8680,6 +8680,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 2
+  "https://www.business-standard.com/rss/latest.rss": 3
  }
 }
