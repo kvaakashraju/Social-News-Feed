@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798811132",
+   "https://www.aljazeera.com/?t=1798813376",
    "https://www.aljazeera.com/?t=1798795839",
    "https://www.aljazeera.com/?t=1798811421",
    "https://www.aljazeera.com/?t=1798805487",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798503099",
    "https://www.aljazeera.com/?t=1798462734",
    "https://www.aljazeera.com/?t=1798502803",
-   "https://www.aljazeera.com/?t=1798499340",
-   "https://www.aljazeera.com/?t=1798492812",
-   "https://www.aljazeera.com/?t=1798492659"
+   "https://www.aljazeera.com/?t=1798499340"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cwj0092nq370o#2",
@@ -1053,6 +1053,9 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+   "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
    "https://www.theguardian.com/uk-news/2027/jan/01/hundreds-of-people-in-birmingham-attend-fake-nye-fireworks-for-third-year",
    "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
    "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
@@ -1349,10 +1352,7 @@
    "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
    "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
    "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
-   "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-   "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
-   "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-   "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger"
+   "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -1849,6 +1849,14 @@
    "acfb8c6c-fec6-11f1-b709-832dafa0ac58"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71880353",
+   "article-71880743",
+   "article-71880652",
+   "article-71880007",
+   "article-71880973",
+   "article-71880857",
+   "article-71880600",
+   "article-71880270",
    "article-71880684",
    "article-71880685",
    "article-71880223",
@@ -2140,15 +2148,7 @@
    "article-71876351",
    "article-71876638",
    "article-71876860",
-   "article-71876751",
-   "article-71876357",
-   "article-71876159",
-   "article-71876664",
-   "article-71876795",
-   "article-71876478",
-   "article-71876198",
-   "article-71876172",
-   "article-71876381"
+   "article-71876751"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/3-times-the-usual-snowfall-gurez-kashmir-sees-its-snowiest-december-in-decades-villages-12539019#publisher=newsstand",
@@ -2453,6 +2453,7 @@
    "https://www.ndtv.com/world-news/us-iran-tensions-iran-guards-members-stranded-in-thailands-phuket-as-us-blocks-flights-trump-aide-us-treasury-secretary-scott-bessent-shares-video-12528551#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/delhi-uniform-civil-code-implementation-rekha-gupta-panel-supreme-court-ranjana-prakash-desai-101798813955852.html",
    "https://www.hindustantimes.com/india-news/kolkata-couple-found-dead-inside-flat-on-new-years-eve-police-suspect-murdersuicide-101798813266922.html",
    "https://www.hindustantimes.com/india-news/baseless-india-slams-pakistan-over-sheikh-hasina-allegation-101798811931272.html",
    "https://www.hindustantimes.com/india-news/delimitation-panel-chief-seeks-nomination-of-mps-mlas-as-associate-members-101798807216848.html",
@@ -2751,10 +2752,11 @@
    "https://www.hindustantimes.com/india-news/india-rejects-bangladesh-allegations-over-hasina-return-bid-urges-dhaka-to-rein-in-elements-vitiating-ties-101798563960504.html",
    "https://www.hindustantimes.com/india-news/congress-sets-up-coordination-committees-in-4-party-ruled-states-himachal-pradesh-karnataka-telangana-keralam-101798564236587.html",
    "https://www.hindustantimes.com/india-news/bjp-appoints-ritu-khanduri-bhushan-as-uttarakhand-election-campaign-committee-chairman-ahead-of-2027-assembly-polls-101798563626022.html",
-   "https://www.hindustantimes.com/india-news/parliamentary-panel-pulls-up-mha-for-passing-cybercrime-law-proposal-to-meity-101798562599399.html",
-   "https://www.hindustantimes.com/india-news/from-airlifting-stranded-civilians-to-dropping-supplies-iaf-bolsters-rescue-efforts-as-avalanches-cut-off-parts-of-kashmir-ladakh-101798560008918.html"
+   "https://www.hindustantimes.com/india-news/parliamentary-panel-pulls-up-mha-for-passing-cybercrime-law-proposal-to-meity-101798562599399.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/aurangabad/watch-attackers-storm-nanded-court-through-main-gate-hack-murder-accused-to-death-with-swords-and-daggers-while-he-is-being-escorted-for-hearing/articleshow/137226754.cms",
+   "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-consumer-commission-pulls-up-ola-electric-over-faulty-scooter-battery-orders-repair-within-30-days-or-rs-1-67-lakh-refund-company-told-to-pay-rs-25000-for-deficiency-in-service-and-litigation-costs/articleshow/137227081.cms",
    "https://timesofindia.indiatimes.com/world/us/a-georgia-widow-was-offered-1-million-for-her-husbands-half-of-a-business-but-only-if-she-gave-up-any-other-claims-against-his-partner-judges-have-now-ruled-that-the-offer-may-not-count-and-revived-her-case/articleshow/137166277.cms",
    "https://timesofindia.indiatimes.com/business/india-business/no-stock-market-high-for-over-2-years-will-sensex-finally-break-the-bear-grip-to-hit-1-lakh-in-2027/articleshow/137227032.cms",
    "https://timesofindia.indiatimes.com/world/us/an-ohio-driver-paid-a-dealership-6876-to-fix-a-misfiring-car-but-it-still-misfired-another-garage-repaired-it-for-just-over-3000-yet-he-lost-his-refund-claim-because-he-could-not-prove-the-first-job-was-done-badly/articleshow/137225875.cms",
@@ -3052,9 +3054,7 @@
    "https://timesofindia.indiatimes.com/city/gurgaon/he-spent-rs-7-lakh-repairing-his-accident-damaged-truck-in-gurgaon-but-the-insurer-refused-to-pay-claiming-he-had-sold-it-to-his-driver-now-a-consumer-commission-has-ordered-the-company-to-pay-over-rs-5-lakh-with-9-interest/articleshow/137191580.cms",
    "https://timesofindia.indiatimes.com/legal/news/lic-denied-rs-15-lakh-accidental-death-benefit-despite-husbands-acquittal-in-wifes-murder-case-hyderabad-consumer-forum-orders-payout-to-husband-and-two-children-with-their-shares-in-fixed-deposits/articleshow/137195104.cms",
    "https://timesofindia.indiatimes.com/india/28-dead-dozens-missing-mobile-connectivity-cut-what-we-know-about-massive-gurez-avalanche/articleshow/137194241.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/ball-tampering-at-mcg-new-zealand-cricket-breaks-silence-on-viral-nathan-smith-devon-conway-video/articleshow/137195613.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-nevada-woman-lost-her-property-in-a-foreclosure-sale-she-was-never-told-about-the-company-that-took-it-paid-off-her-loan-then-sought-nearly-315000-back-but-judges-have-rejected-its-bid-to-recover-the-money/articleshow/137193877.cms",
-   "https://timesofindia.indiatimes.com/india/haryana-governor-ashim-kumar-ghosh-ceases-to-hold-office-punjab-governor-gulab-chand-kataria-given-additional-charge/articleshow/137194852.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/ball-tampering-at-mcg-new-zealand-cricket-breaks-silence-on-viral-nathan-smith-devon-conway-video/articleshow/137195613.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/indicators/post-covid-india-grew-just-shy-of-12-back-series/articleshow/137213264.cms",
@@ -4282,6 +4282,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71880876",
    "article-71880874",
    "article-71880900",
    "article-71880700",
@@ -4580,8 +4581,7 @@
    "article-71859975",
    "article-71859950",
    "article-71859920",
-   "article-71859731",
-   "article-71859620"
+   "article-71859731"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7648,6 +7648,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/saim-ayubs-141-ball-264-rewrites-pakistan-list-a-record-puts-him-alongside-rohit-sharma-101798814780809.html",
    "https://www.hindustantimes.com/cricket/ashwin-favours-siraj-bumrah-pairing-for-first-australia-test-suggests-rotation-plan-he-deserves-to-be-there-101798810058580.html",
    "https://www.hindustantimes.com/cricket/have-complete-faith-in-shreyas-iyer-says-kanitkar-101798812955407.html",
    "https://www.hindustantimes.com/cricket/sports-ministry-to-meet-ipl-franchises-in-delhi-101798811537915.html",
@@ -7914,6 +7915,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gauri-khans-restaurant-torii-stops-marathi-creator-over-kolhapuri-chappals-guard-asks-him-to-talk-in-hindi-internet-reacts-highly-disrespectful/articleshow/137227592.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shame-on-this-double-standard-aicwa-slams-anup-jalota-for-defending-bollywood-celebs-at-dubai-gathering-with-pakistani-artistes/articleshow/137226573.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sukesh-chandra-shekar-announces-big-budget-biopic-enigma-in-two-parts-after-ott-documentary-fraudster-scamster-fixer-or-toxic-lover/articleshow/137224352.cms",
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/lets-begin-anirudh-ravichander-joins-ram-charan-and-sukumars-rc17-composer-announces-first-collaboration-with-duo/articleshow/137224233.cms",
@@ -8212,8 +8214,7 @@
    "https://timesofindia.indiatimes.com/entertainment/english/music/news/jennifer-lopez-shares-a-glimpse-of-her-cosy-christmas-with-twins-max-and-emme-from-festive-dinners-to-presents-in-pyjamas-from-our-family-to-yours/articleshow/137101500.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collectiond-ay-5-live-the-shah-rukh-khan-deepika-padukone-abhishek-bachchan-starrer-crosses-rs-200-crore-gross-in-india-monday-shows-may-see-a-drop/articleshow/137101322.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/music/news/michael-jacksons-brother-jackie-jackson-shares-a-rare-glimpse-of-their-mother-katherine-jackson-in-a-video-nothing-beats-spending-the-holidays-with-family/articleshow/137100773.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/gladiators-first-single-theeradhey-is-out-anirudhs-energetic-voice-adds-power-to-ajith-kumars-racing-documentary/articleshow/137100312.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/imran-khan-reveals-daughter-imara-no-longer-wants-him-around-her-friends-this-is-particularly-the-year-when-i-became-very-uncool-for-her/articleshow/137100135.cms"
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/gladiators-first-single-theeradhey-is-out-anirudhs-energetic-voice-adds-power-to-ajith-kumars-racing-documentary/articleshow/137100312.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71879980",
@@ -8679,7 +8680,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 11,
-  "https://www.business-standard.com/rss/latest.rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 2
  }
 }
