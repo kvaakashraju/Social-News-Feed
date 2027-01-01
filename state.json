@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798818442",
+   "https://www.aljazeera.com/?t=1798815523",
    "https://www.aljazeera.com/?t=1798822484",
    "https://www.aljazeera.com/?t=1798817482",
    "https://www.aljazeera.com/?t=1798820591",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798521753",
    "https://www.aljazeera.com/?t=1798518746",
    "https://www.aljazeera.com/?t=1798464429",
-   "https://www.aljazeera.com/?t=1798521565",
-   "https://www.aljazeera.com/?t=1798521438",
-   "https://www.aljazeera.com/?t=1798513810"
+   "https://www.aljazeera.com/?t=1798521565"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
@@ -1849,6 +1849,9 @@
    "7c45d0fa-fed5-11f1-8ab7-25cf1fc35430"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71881372",
+   "article-71880455",
+   "article-71881085",
    "article-71881380",
    "article-71881282",
    "article-71881245",
@@ -2145,10 +2148,7 @@
    "article-71877187",
    "article-71877089",
    "article-71877162",
-   "article-71876883",
-   "article-71876543",
-   "article-71877142",
-   "article-71876441"
+   "article-71876883"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/pm-modi-concerned-over-manipur-situation-assured-steps-to-restore-peace-biren-singh-12539692#publisher=newsstand",
@@ -2755,6 +2755,7 @@
    "https://www.hindustantimes.com/india-news/mns-pune-chief-sainath-babar-arrested-for-molesting-woman-official-obstructing-government-work-101798594758249.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/visakhapatnam/7-charred-to-death-as-container-truck-sparks-massive-inferno-in-andhra-pradesh-two-cars-engulfed-in-flames/articleshow/137230069.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/telling-it-affects-his-life-mohammed-shami-keeps-sooryavanshis-batting-flaws-secret-says-career-should-not-suffer/articleshow/137229107.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/he-knew-he-could-be-killed-khamenei-had-a-secret-plan-called-code-110/articleshow/137229636.cms",
    "https://timesofindia.indiatimes.com/india/from-punch-to-tiger-kumar-the-10-animals-that-lived-rent-free-in-our-heads-in-2026/articleshow/137059110.cms",
@@ -3053,8 +3054,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/sensex-nifty-end-2026-in-red-after-first-annual-fall-in-11-years-what-drove-markets-and-what-lies-ahead/articleshow/137200339.cms",
    "https://timesofindia.indiatimes.com/sports/international-sports/how-much-more-money-does-she-need-jessica-pegulas-reported-adidas-fallout-raises-eyebrows-as-fans-question-billionaire-tennis-stars-sponsorship-demands/articleshow/137192507.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/most-t20i-runs-in-2026-ishan-kishan-abhishek-sharma-script-history-as-india-dominate-shortest-format/articleshow/137199230.cms",
-   "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-best-messages-quotes-wishes-pictures-greetings-card-facebook-story-and-images-to-share-on-new-years-eve/articleshow/137166105.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-orphaned-moose-calf-in-grand-teton-began-following-a-giant-bull-like-a-puppy-he-nudges-it-away-when-it-tries-to-nurse-and-now-an-ageing-bull-with-a-limp-has-joined-them/articleshow/137199472.cms"
+   "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-best-messages-quotes-wishes-pictures-greetings-card-facebook-story-and-images-to-share-on-new-years-eve/articleshow/137166105.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms",
@@ -8682,7 +8682,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 11,
-  "https://www.hollywoodreporterindia.com/feed/": 3
+  "https://www.business-standard.com/rss/latest.rss": 12,
+  "https://www.hollywoodreporterindia.com/feed/": 4,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
