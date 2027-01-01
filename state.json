@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798795475",
    "https://www.aljazeera.com/?t=1798793914",
    "https://www.aljazeera.com/?t=1798783183",
    "https://www.aljazeera.com/?t=1798791329",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798477138",
    "https://www.aljazeera.com/?t=1798483115",
    "https://www.aljazeera.com/?t=1798481715",
-   "https://www.aljazeera.com/?t=1798470357",
-   "https://www.aljazeera.com/?t=1798479045"
+   "https://www.aljazeera.com/?t=1798470357"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#0",
@@ -1847,6 +1847,9 @@
    "fee3f17a-fea5-11f1-8a9a-4f5dedd12ede"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71879987",
+   "article-71879857",
+   "article-71868591",
    "article-71879818",
    "article-71879789",
    "article-71879737",
@@ -2143,10 +2146,7 @@
    "article-71875826",
    "article-71875268",
    "article-71875809",
-   "article-71875807",
-   "article-71875767",
-   "article-71875356",
-   "article-71865064"
+   "article-71875807"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/murder-accused-hacked-to-death-by-men-in-front-of-cops-in-maharashtras-nanded-12538517#publisher=newsstand",
@@ -2451,6 +2451,8 @@
    "https://www.ndtv.com/business-news/personal-finance-3-in-4-borrowers-seeking-debt-relief-are-now-under-age-of-35-12528430#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/four-engineering-students-killed-as-car-hits-motorcycle-rams-tractor-in-andhra-pradesh-s-nandyal-101798802849851.html",
+   "https://www.hindustantimes.com/india-news/858-illegal-immigrants-from-bangladesh-apprehended-in-2026-himanta-101798802795030.html",
    "https://www.hindustantimes.com/india-news/new-year-2027-new-rules-for-whatsapp-banking-farm-loans-10-changes-you-should-know-101798795871956.html",
    "https://www.hindustantimes.com/india-news/jammu-and-kashmir-likely-to-see-heavy-snowfall-on-january-3-due-to-western-disturbances-temp-to-rise-in-nct-delhi-imd-101798795041671.html",
    "https://www.hindustantimes.com/india-news/four-killed-two-injured-as-pickup-truck-collides-with-suv-in-rajasthan-s-jhunjhunu-police-101798800693706.html",
@@ -2748,9 +2750,7 @@
    "https://www.hindustantimes.com/india-news/delhi-hc-spam-folder-no-excuse-for-missing-emails-regarding-fee-deadline-101798548830209.html",
    "https://www.hindustantimes.com/india-news/if-you-want-to-live-in-west-bengal-you-will-have-to-sing-vande-mataram-says-cm-suvendu-adhikari-101798547231213.html",
    "https://www.hindustantimes.com/india-news/opposition-flags-decade-long-gap-in-short-duration-discussions-in-parliament-101798546788723.html",
-   "https://www.hindustantimes.com/india-news/jeevansathi-zwayam-face-cybersecurity-incidents-info-edge-says-user-services-unaffected-101798545888879.html",
-   "https://www.hindustantimes.com/india-news/rss-didn-t-coin-vanvasi-freedom-fighters-did-jp-nadda-hits-back-at-cong-on-tribal-debate-101798544328254.html",
-   "https://www.hindustantimes.com/india-news/mohammad-shami-responds-to-owaisi-unemployment-in-up-remark-says-here-to-work-for-people-101798536367976.html"
+   "https://www.hindustantimes.com/india-news/jeevansathi-zwayam-face-cybersecurity-incidents-info-edge-says-user-services-unaffected-101798545888879.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/india/reject-refute-condemn-india-hits-back-at-pakistan-over-bangladesh-claim/articleshow/137222610.cms",
@@ -3055,6 +3055,9 @@
    "https://timesofindia.indiatimes.com/city/mysuru/i-felt-hurt-when-they-said-lapse-mysuru-cop-suspended-for-making-devotional-reel-during-hanuman-jayanti-procession-breaks-silence/articleshow/137189580.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/industry/banking/finance/sunil-kumar-singh-takes-charge-as-cbdt-chairman-succeeds-agrawal/articleshow/137222941.cms",
+   "https://economictimes.indiatimes.com/news/international/business/binance-suspends-relay-cross-chain-bridge-services-across-networks-after-security-incident/articleshow/137222508.cms",
+   "https://economictimes.indiatimes.com/industry/cons-products/food/dunkin-exits-india-after-jubilant-foodworks-shuts-all-its-stores/articleshow/137223050.cms",
    "https://economictimes.indiatimes.com/news/india/bangladesh-resumes-benapole-train-services-after-six-day-suspension/articleshow/137221984.cms",
    "https://economictimes.indiatimes.com/industry/auto/two-wheelers-three-wheelers/hero-motocorp-domestic-dispatches-grow-22-in-december-exports-fall/articleshow/137222105.cms",
    "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-fraud-woman-allegedly-shared-account-details-with-chinese-contacts-for-crypto/articleshow/137221622.cms",
@@ -3351,10 +3354,7 @@
    "https://economictimes.indiatimes.com/news/sports/chess/praggnanandhaa-beats-carlsen-again-stays-in-world-blitz-title-race/articleshow/137149798.cms",
    "https://economictimes.indiatimes.com/opinion/et-commentary/trumps-cuba-gamble-shows-the-limits-of-us-power/articleshow/137148416.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/parliament-approves-amendments-to-the-railways-act-paving-the-way-for-indias-bullet-train-operations/articleshow/137149616.cms",
-   "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms",
-   "https://economictimes.indiatimes.com/world/us/hacking-a-bank-with-ai-can-now-cost-less-than-a-takeout-dinner-what-that-means-for-your-accounts/articleshow/137146693.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/trumps-un-ambassador-defends-us-strike-on-cuba-says-wont-let-island-become-houthis-of-the-caribbean/articleshow/137146351.cms",
-   "https://economictimes.indiatimes.com/news/company/corporate-trends/charity-commissioner-relaxes-srtt-meeting-curbs-asks-trustees-to-restructure-perpetual-tenures-and-appoint-three-new-trustees-by-jan-15/articleshow/137140607.cms"
+   "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6742,6 +6742,8 @@
    "https://www.business-standard.com/opinion/columns/india-ends-2026-on-a-high-as-global-trade-navigates-fresh-challenges-126123001317_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055222",
+   "https://www.dawn.com/news/2055223",
    "https://www.dawn.com/news/2055218",
    "https://www.dawn.com/news/2055220",
    "https://www.dawn.com/news/2055217",
@@ -7039,9 +7041,7 @@
    "https://www.dawn.com/news/2053595",
    "https://www.dawn.com/news/2053604",
    "https://www.dawn.com/news/2053605",
-   "https://www.dawn.com/news/2053643",
-   "https://www.dawn.com/news/2053644",
-   "https://www.dawn.com/news/2053598"
+   "https://www.dawn.com/news/2053643"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/delhi-police-asi-narendra-khokhar-51-was-killed-after-a-speeding-car-hit-his-motorcycle-from-behind-near-welcome-metro-station-around-2am-as-he-was-returning-home-after-duty/articleshow/137221264.cms",
