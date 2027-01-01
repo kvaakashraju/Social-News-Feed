@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798826078",
    "https://www.aljazeera.com/?t=1798826588",
    "https://www.aljazeera.com/?t=1798819569",
    "https://www.aljazeera.com/?t=1798818442",
@@ -299,10 +300,10 @@
    "https://www.aljazeera.com/?t=1798489195",
    "https://www.aljazeera.com/?t=1798482128",
    "https://www.aljazeera.com/?t=1798523167",
-   "https://www.aljazeera.com/?t=1798521753",
-   "https://www.aljazeera.com/?t=1798518746"
+   "https://www.aljazeera.com/?t=1798521753"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cv4gg681zw37o#0",
    "https://www.bbc.co.uk/news/videos/c6pww7z5782ko#0",
    "https://www.bbc.co.uk/news/articles/c94ggked2rzjo#0",
    "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o#1",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o#0",
    "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o#1",
    "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#1",
-   "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#3",
-   "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0"
+   "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
@@ -1849,6 +1849,11 @@
    "0a4792e4-fedb-11f1-ae51-cb4f0a09ce47"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71880258",
+   "article-71880263",
+   "article-71881248",
+   "article-71881094",
+   "article-71878017",
    "article-71881340",
    "article-71880397",
    "article-71877295",
@@ -2143,12 +2148,7 @@
    "article-71876254",
    "article-71876819",
    "article-71877277",
-   "article-71876603",
-   "article-71875207",
-   "article-71877019",
-   "article-71876720",
-   "article-71877124",
-   "article-71876563"
+   "article-71876603"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/ayodhya-consecration-day-marked-on-kerala-calendar-probe-ordered-after-row-12539898#publisher=newsstand",
@@ -2755,6 +2755,7 @@
    "https://www.hindustantimes.com/india-news/lok-sabha-passes-anti-doping-bill-adds-criminal-penalties-for-suppliers-101798598496692.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/7-burnt-alive-in-andhra-pradesh-as-india-sees-30-road-deaths-on-1st-day-of-year/articleshow/137233264.cms",
    "https://timesofindia.indiatimes.com/india/after-muizzus-attack-delhi-says-maldives-remains-an-important-ally/articleshow/137233144.cms",
    "https://timesofindia.indiatimes.com/india/death-toll-in-avalanche-hit-gurez-valley-rises-to-72-overall-85-one-rescued-alive/articleshow/137232754.cms",
    "https://timesofindia.indiatimes.com/world/us/a-wisconsin-couple-stopped-paying-their-mortgage-in-2009-and-the-bank-was-so-slow-over-the-foreclosure-that-a-judge-cut-its-legal-fees-to-1-it-later-sought-502323-and-judges-have-now-upheld-about-368000/articleshow/137170502.cms",
@@ -3053,8 +3054,7 @@
    "https://timesofindia.indiatimes.com/city/kochi/a-kerala-man-waited-nearly-two-years-after-canara-bank-atm-failed-to-dispense-rs-10000-despite-debiting-his-indian-overseas-bank-account-consumer-commission-orders-two-banks-to-pay-rs-97000-in-refund-and-compensation/articleshow/137198472.cms",
    "https://timesofindia.indiatimes.com/city/srinagar/gurez-avalanche-tragedy-31-bodies-recovered-25-still-missing-child-rescued-alive-as-fresh-snowfall-hampers-operations/articleshow/137201997.cms",
    "https://timesofindia.indiatimes.com/sports/more-sports/shooting/heartbreaking-national-level-shooter-sneha-yadav-dies-in-kinnaur-road-tragedy-leaves-shooting-fraternity-in-shock/articleshow/137201940.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/iran-to-sudan-5-unresolved-conflicts-that-kept-the-world-on-edge-in-2026/articleshow/137201611.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-nevada-man-gave-his-house-to-his-adult-daughter-in-2007-and-she-signed-it-over-to-his-new-wife-soon-after-he-remarried-in-2018-the-marriage-ended-and-judges-have-now-ruled-that-the-home-belongs-to-the-wife-alone/articleshow/137200260.cms"
+   "https://timesofindia.indiatimes.com/world/rest-of-world/iran-to-sudan-5-unresolved-conflicts-that-kept-the-world-on-edge-in-2026/articleshow/137201611.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms",
@@ -8683,7 +8683,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 19,
-  "https://www.hollywoodreporterindia.com/feed/": 11
+  "https://www.business-standard.com/rss/latest.rss": 20,
+  "https://www.hollywoodreporterindia.com/feed/": 12
  }
 }
