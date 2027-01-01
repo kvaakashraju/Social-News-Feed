@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798822484",
+   "https://www.aljazeera.com/?t=1798817482",
    "https://www.aljazeera.com/?t=1798820591",
    "https://www.aljazeera.com/?t=1798820997",
    "https://www.aljazeera.com/?t=1798475958",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798464429",
    "https://www.aljazeera.com/?t=1798521565",
    "https://www.aljazeera.com/?t=1798521438",
-   "https://www.aljazeera.com/?t=1798513810",
-   "https://www.aljazeera.com/?t=1798509319",
-   "https://www.aljazeera.com/?t=1798508783"
+   "https://www.aljazeera.com/?t=1798513810"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
@@ -1053,6 +1053,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
    "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
    "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
    "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
@@ -1351,8 +1352,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
    "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
    "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-   "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-   "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10"
+   "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -1547,6 +1547,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "233ad1c0-0602-11f2-82dc-ef3e65babd26",
+   "f38c2486-05fe-11f2-a6a5-13ee36055680",
+   "75f03062-05f4-11f2-891c-3d4b757259ce",
    "396dab24-05f4-11f2-9ff9-c5380d28c39a",
    "203d4068-05e7-11f2-a2a3-cbd50145cb69",
    "649e4ba8-05e2-11f2-91ec-6f34bb8c5e7d",
@@ -1843,12 +1846,11 @@
    "e0663f94-fee3-11f1-a64b-470167b35837",
    "167d1c54-fee1-11f1-a995-ad92874ae148",
    "0a4792e4-fedb-11f1-ae51-cb4f0a09ce47",
-   "7c45d0fa-fed5-11f1-8ab7-25cf1fc35430",
-   "147dd440-fe67-11f1-8c3a-89d3ce818754",
-   "d211da58-fec9-11f1-933b-2b9bd8eba46c",
-   "a166c6f2-fec9-11f1-bae6-ed5a7c10e3aa"
+   "7c45d0fa-fed5-11f1-8ab7-25cf1fc35430"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71881380",
+   "article-71881282",
    "article-71881245",
    "article-71879893",
    "article-71880947",
@@ -2146,9 +2148,7 @@
    "article-71876883",
    "article-71876543",
    "article-71877142",
-   "article-71876441",
-   "article-71876541",
-   "article-71876897"
+   "article-71876441"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/pm-modi-concerned-over-manipur-situation-assured-steps-to-restore-peace-biren-singh-12539692#publisher=newsstand",
@@ -2453,6 +2453,8 @@
    "https://www.ndtv.com/india-news/helicopter-pilot-take-us-with-you-stranded-locals-plea-amid-j-k-snowfall-bandipora-snow-avalanches-12529179#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/akhilesh-yadav-takes-dig-at-congress-stresses-winnability-as-rift-over-uttar-pradesh-elections-2027-pact-simmers-seat-sharing-101798822925377.html",
+   "https://www.hindustantimes.com/india-news/7-charred-to-death-as-truck-collides-with-two-cars-on-andhra-highway-cm-naidu-condoles-demise-101798822096379.html",
    "https://www.hindustantimes.com/india-news/jammu-and-kashmir-avalanche-in-multiple-villages-of-gurez-and-tulail-death-toll-missing-rescue-ops-police-101798814314253.html",
    "https://www.hindustantimes.com/india-news/rescue-called-off-at-illegal-meghalaya-coal-mine-days-after-blast-killed-13-five-arrested-101798817701862.html",
    "https://www.hindustantimes.com/india-news/sikkim-rolls-out-online-permit-system-for-tourists-visiting-protected-areas-offline-applications-no-longer-accepted-101798812567500.html",
@@ -2750,11 +2752,11 @@
    "https://www.hindustantimes.com/india-news/parl-panel-pulls-up-mha-for-passing-cybercrime-law-proposal-to-meity-101798572472275.html",
    "https://www.hindustantimes.com/india-news/panel-recommends-reducing-proposed-ntse-scheme-outlay-101798571751529.html",
    "https://www.hindustantimes.com/india-news/jugaad-vehicles-smoking-on-duty-and-refusing-to-make-way-for-emergency-vehicles-delhis-lesser-known-traffic-challans-101798595792887.html",
-   "https://www.hindustantimes.com/india-news/mns-pune-chief-sainath-babar-arrested-for-molesting-woman-official-obstructing-government-work-101798594758249.html",
-   "https://www.hindustantimes.com/india-news/indias-only-floating-post-office-in-srinagar-tilts-partially-submerges-in-dal-lake-after-snowfall-101798567727418.html",
-   "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html"
+   "https://www.hindustantimes.com/india-news/mns-pune-chief-sainath-babar-arrested-for-molesting-woman-official-obstructing-government-work-101798594758249.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/telling-it-affects-his-life-mohammed-shami-keeps-sooryavanshis-batting-flaws-secret-says-career-should-not-suffer/articleshow/137229107.cms",
+   "https://timesofindia.indiatimes.com/world/middle-east/he-knew-he-could-be-killed-khamenei-had-a-secret-plan-called-code-110/articleshow/137229636.cms",
    "https://timesofindia.indiatimes.com/india/from-punch-to-tiger-kumar-the-10-animals-that-lived-rent-free-in-our-heads-in-2026/articleshow/137059110.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-indian-origin-man-once-worked-at-a-dentists-clinic-in-india-before-becoming-a-chef-ajay-kumars-glasgow-restaurant-was-named-scotlands-aa-restaurant-of-the-year-and-he-has-now-been-named-for-an-mbe/articleshow/137228691.cms",
    "https://timesofindia.indiatimes.com/world/uk/she-fell-in-love-with-basket-making-in-her-twenties-and-moved-to-rural-north-wales-nearly-40-years-later-mandy-coates-still-grows-her-own-willow-and-makes-baskets-by-hand/articleshow/137228011.cms",
@@ -3052,9 +3054,7 @@
    "https://timesofindia.indiatimes.com/sports/international-sports/how-much-more-money-does-she-need-jessica-pegulas-reported-adidas-fallout-raises-eyebrows-as-fans-question-billionaire-tennis-stars-sponsorship-demands/articleshow/137192507.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/most-t20i-runs-in-2026-ishan-kishan-abhishek-sharma-script-history-as-india-dominate-shortest-format/articleshow/137199230.cms",
    "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-best-messages-quotes-wishes-pictures-greetings-card-facebook-story-and-images-to-share-on-new-years-eve/articleshow/137166105.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-orphaned-moose-calf-in-grand-teton-began-following-a-giant-bull-like-a-puppy-he-nudges-it-away-when-it-tries-to-nurse-and-now-an-ageing-bull-with-a-limp-has-joined-them/articleshow/137199472.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-colorado-couple-asked-a-navy-museum-in-florida-if-it-had-a-fighter-jet-it-didnt-want-it-did-and-the-f-14-rode-a-truck-2700-miles-through-12-states-about-twice-the-normal-drive-because-it-was-22-feet-wide/articleshow/137200006.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-headless-roman-goddess-statue-kept-by-one-family-since-before-the-1980s-has-sold-for-82550-at-a-maryland-auction-beating-its-top-estimate-of-60000/articleshow/137159227.cms"
+   "https://timesofindia.indiatimes.com/world/us/an-orphaned-moose-calf-in-grand-teton-began-following-a-giant-bull-like-a-puppy-he-nudges-it-away-when-it-tries-to-nurse-and-now-an-ageing-bull-with-a-limp-has-joined-them/articleshow/137199472.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms",
@@ -4282,6 +4282,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71881304",
    "article-71881276",
    "article-71881210",
    "article-71881090",
@@ -4580,8 +4581,7 @@
    "article-71860131",
    "article-71860147",
    "article-71860097",
-   "article-71860095",
-   "article-71860007"
+   "article-71860095"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -8682,7 +8682,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 10,
-  "https://www.hollywoodreporterindia.com/feed/": 2
+  "https://www.business-standard.com/rss/latest.rss": 11,
+  "https://www.hollywoodreporterindia.com/feed/": 3
  }
 }
