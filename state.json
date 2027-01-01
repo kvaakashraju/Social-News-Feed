@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798764666",
+   "https://www.aljazeera.com/?t=1798754757",
    "https://www.aljazeera.com/?t=1798762788",
    "https://www.aljazeera.com/?t=1798764020",
    "https://www.aljazeera.com/?t=1798763592",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798467297",
    "https://www.aljazeera.com/?t=1798466880",
    "https://www.aljazeera.com/?t=1798456932",
-   "https://www.aljazeera.com/?t=1798460611",
-   "https://www.aljazeera.com/?t=1798455012",
-   "https://www.aljazeera.com/?t=1798463335"
+   "https://www.aljazeera.com/?t=1798460611"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#0",
@@ -1842,6 +1842,9 @@
    "a7277fc6-fe44-11f1-a753-dd2ef445132d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71878879",
+   "article-71876500",
+   "article-71876509",
    "article-71878862",
    "article-71877713",
    "article-71878842",
@@ -2138,10 +2141,7 @@
    "article-71873984",
    "article-71873237",
    "article-71872879",
-   "article-71873256",
-   "article-71871641",
-   "article-71874093",
-   "article-71873193"
+   "article-71873256"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/boy-found-alive-in-avalanche-hit-gurez-valley-6-days-after-tragedy-hit-jammu-and-kashmirs-gund-gul-sheikh-village-12536846#publisher=newsstand",
@@ -2748,6 +2748,7 @@
    "https://www.hindustantimes.com/india-news/dense-fog-disrupts-train-services-in-delhi-several-trains-delayed-by-over-2-hours-101798513956678.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/pm-modi-rings-in-2027-with-new-year-wishes-shares-rigvedic-verse-on-wisdom-resolve/articleshow/137214564.cms",
    "https://timesofindia.indiatimes.com/city/delhi/once-best-friend-now-accused-of-roommates-murder-how-female-friend-came-between-jnu-students-ravi-teja-and-narendhar/articleshow/137213635.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-cook-food-kept-in-the-refrigerator-for-several-days-may-be-influenced-by-a-deep-reluctance-to-waste-things-how-scarcity-thinking-and-childhood-conditioning-shape-food-habits/articleshow/137200619.cms",
    "https://timesofindia.indiatimes.com/india/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-near-strait-of-hormuz/articleshow/137214297.cms",
@@ -3046,10 +3047,19 @@
    "https://timesofindia.indiatimes.com/world/canada/an-alberta-man-used-a-mountain-road-to-reach-his-land-for-more-than-20-years-then-a-mining-company-bought-land-along-it-and-put-up-a-locked-gate-and-a-judge-rejected-his-claim-that-the-road-was-public/articleshow/137133084.cms",
    "https://timesofindia.indiatimes.com/world/us/an-oklahoma-school-secretary-served-students-for-38-years-before-facing-a-condemned-home-built-by-her-father-local-police-officers-businesses-and-volunteers-built-her-a-new-house-at-no-cost-in-just-33-days/articleshow/137159780.cms",
    "https://timesofindia.indiatimes.com/life-style/people/her-husband-earned-around-rs-500-to-rs-1000-a-nine-day-sewing-course-gave-himachal-pradeshs-suman-dhiman-a-new-start-and-she-now-earns-up-to-rs-35000-a-month-and-has-trained-more-than-200-women/articleshow/137132268.cms",
-   "https://timesofindia.indiatimes.com/world/australia/australian-businessman-wins-lengthy-court-battle-to-build-six-tiny-homes-but-must-plant-20600-seedlings-before-construction-begins/articleshow/137161400.cms",
-   "https://timesofindia.indiatimes.com/sports/international-sports/eugenie-genie-bouchard-opens-up-about-life-after-professional-tennis-how-the-former-wimbledon-finalist-is-embracing-a-new-chapter-through-a-new-hobby/articleshow/137135363.cms"
+   "https://timesofindia.indiatimes.com/world/australia/australian-businessman-wins-lengthy-court-battle-to-build-six-tiny-homes-but-must-plant-20600-seedlings-before-construction-begins/articleshow/137161400.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/economy/policy/rbis-new-rules-on-fraud-misselling-kick-in-today/articleshow/137214211.cms",
+   "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/articleshow/137213746.cms",
+   "https://economictimes.indiatimes.com/industry/banking/finance/gold-loans-surge-60-to-nearly-rs-9-8-lakh-crore/articleshow/137213574.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/delhi-head-constables-daughter-quits-corporate-job-to-become-ips-officer-failed-upsc-in-her-first-attempt-but-cleared-it-with-air-187-in-the-second-now-leads-muzaffarpur-police/articleshow/137213955.cms",
+   "https://economictimes.indiatimes.com/industry/banking/finance/banks-raise-deposit-rates-faster-than-lending-rates/articleshow/137213784.cms",
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-stops-export-of-top-grade-baryte-as-reserves-deplete/articleshow/137214300.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/jammu-and-kashmir-avalanche-warning-12-districts-on-high-medium-and-low-alert-imd-predicts-more-snowfall-from-january-1-to-8-check-district-wise-details/articleshow/137213866.cms",
+   "https://economictimes.indiatimes.com/news/defence/iran-says-loaded-locked-against-threat-of-renewed-us-attacks/articleshow/137213640.cms",
+   "https://economictimes.indiatimes.com/wealth/tax/non-resident-indians-investing-in-india-needs-to-file-amended-form-41-with-trc-in-order-to-claim-beneficial-dtaa-benefits-know-what-changed/articleshow/137172609.cms",
+   "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/corporate-india-builds-in-house-muscle-to-handle-ma-deals-arcelormittal-adani-mahindra-ev-business-mergers-and-acquisitions/articleshow/137213344.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/crashes-floods-mudslides-new-years-storms-cause-chaos-across-california/articleshow/137213948.cms",
    "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-trusts-shares-feedback-with-rbi-on-proposed-changes-to-trusts-led-nbfcs/articleshow/137205214.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/articleshow/137213803.cms",
@@ -3339,17 +3349,7 @@
    "https://economictimes.indiatimes.com/nri/latest-updates/after-us-strikes-india-asks-citizens-in-cuba-to-avoid-non-essential-travel/articleshow/137135279.cms",
    "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-says-factories-battery-storage-drug-discovery-agriculture-will-see-ai-revolution-identifies-8-industries-headed-for-major-shake-up/articleshow/137134158.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-price-gap-leaves-oil-firms-with-rs-74000-crore-bill-despite-govt-aid/articleshow/137134241.cms",
-   "https://economictimes.indiatimes.com/wealth/legal/will/swiggy-delivers-half-plates-of-food-instead-of-3-full-plates-order-customer-wins-rs-20000-compensation-in-consumer-commission-after-not-being-satisfied-with-a-nominal-refund-from-the-app/articleshow/137130293.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/anand-mahindra-praises-20-year-old-pranav-venkatesh-after-world-rapid-chess-championship-win-who-is-indias-new-chess-star-who-defeated-praggnanandhaa/articleshow/137134101.cms",
-   "https://economictimes.indiatimes.com/industry/energy/oil-gas/jet-set-pay-oil-firms-foot-rs-5323-crore-bill-to-shield-airlines/articleshow/137133964.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/maharashtra-man-makes-crorepati-village-out-of-drought-hit-region-how-padma-shri-popatrao-pawar-revived-hiware-bazar-into-a-model-for-rural-india/articleshow/137132767.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/im-21-can-i-build-rs-50-lakh-corpus-in-10-years-with-sips-stocks-gold-and-silver-etfs/articleshow/137133322.cms",
-   "https://economictimes.indiatimes.com/news/india/census-2027-first-phase-completed-across-india-except-manipur/articleshow/137133307.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/mumbai-mom-with-no-job-earns-rs-2-3-lakh-a-month-by-turning-2-spare-bedrooms-into-airbnb-internet-user-calls-it-such-an-insane-idea/articleshow/137131062.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/railways/delhi-metro-golden-line-completion-update-two-tbms-break-through-together-at-mahipalpur-after-digging-1-4-km-tunnels-check-what-dmrc-said/articleshow/137132381.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/new-covid-19-variant-pj-2-1-explained-what-is-perijove-what-are-its-symptoms-how-dangerous-is-it-and-has-it-reached-india/articleshow/137132788.cms",
-   "https://economictimes.indiatimes.com/wealth/save/epfo-mis-3-0-launch-for-portal-member-after-a-year-of-major-pf-reforms-will-epfo-roll-out-its-digital-transformation-in-early-2027/articleshow/137132090.cms",
-   "https://economictimes.indiatimes.com/wealth/personal-finance-news/up-to-rs-4000-fine-for-speeding-quick-interim-accident-compensation-points-based-dl-system-5-changes-for-you-in-motor-vehicles-bill-2026/articleshow/137131711.cms"
+   "https://economictimes.indiatimes.com/wealth/legal/will/swiggy-delivers-half-plates-of-food-instead-of-3-full-plates-order-customer-wins-rs-20000-compensation-in-consumer-commission-after-not-being-satisfied-with-a-nominal-refund-from-the-app/articleshow/137130293.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -6737,6 +6737,8 @@
    "https://www.business-standard.com/markets/ipo/ipo-mopup-hits-record-1-98-trillion-in-2026-led-by-jio-platforms-nse-126122801017_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055160",
+   "https://www.dawn.com/news/2055153",
    "https://www.dawn.com/news/2055107",
    "https://www.dawn.com/news/2055086",
    "https://www.dawn.com/news/2055108",
@@ -7034,9 +7036,7 @@
    "https://www.dawn.com/news/2053508",
    "https://www.dawn.com/news/2053501",
    "https://www.dawn.com/news/2053500",
-   "https://www.dawn.com/news/2053493",
-   "https://www.dawn.com/news/2052145",
-   "https://www.dawn.com/news/2053499"
+   "https://www.dawn.com/news/2053493"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/jnu-student-ravi-teja-murder-accused-narendhar-was-loner-whose-social-life-revolved-around-roommate-say-hostel-residents/articleshow/137214326.cms",
@@ -8630,7 +8630,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 51,
-  "https://www.hollywoodreporterindia.com/feed/": 49
+  "https://www.business-standard.com/rss/latest.rss": 52,
+  "https://www.hollywoodreporterindia.com/feed/": 50
  }
 }
