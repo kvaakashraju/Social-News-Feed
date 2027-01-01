@@ -303,6 +303,7 @@
    "https://www.aljazeera.com/?t=1798485159"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#0",
    "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o#2",
    "https://www.bbc.co.uk/news/articles/crgjj845g0ewo#0",
    "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#0",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#0",
    "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o#1",
    "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#1",
-   "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#3",
-   "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo#0"
+   "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#3"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
@@ -1547,6 +1547,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "b5782a84-05e3-11f2-b184-ef4227a2d16d",
    "18763320-05e3-11f2-ae05-4fbde3b9daed",
    "0e9c50fc-05e1-11f2-94e6-c3e367682d39",
    "7bce93dc-05d8-11f2-a536-393be87776b9",
@@ -1845,10 +1846,13 @@
    "acfb8c6c-fec6-11f1-b709-832dafa0ac58",
    "4e935342-feb4-11f1-85dd-39ace1b78309",
    "7b9440e0-feb4-11f1-a8a6-d57bd94ab106",
-   "d1d0fba4-feb1-11f1-b7d5-158ed390072a",
-   "43fbfeaa-feb1-11f1-be76-156d14d67dae"
+   "d1d0fba4-feb1-11f1-b7d5-158ed390072a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71879859",
+   "article-71879850",
+   "article-71880338",
+   "article-71876057",
    "article-71879904",
    "article-71879684",
    "article-71880055",
@@ -2144,11 +2148,7 @@
    "article-71866455",
    "article-71871781",
    "article-71876046",
-   "article-71876098",
-   "article-71875914",
-   "article-71876003",
-   "article-71876086",
-   "article-71875929"
+   "article-71876098"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/delimitation-panel-begins-work-seeks-names-of-associate-members-12538754#publisher=newsstand",
@@ -2453,6 +2453,8 @@
    "https://www.ndtv.com/world-news/video-moment-us-strikes-hit-cubas-naval-shipyard-in-havana-12528553#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/look-forward-to-advancing-shared-aspirations-for-peace-modi-on-bangladesh-pm-s-new-year-wish-101798809161579.html",
+   "https://www.hindustantimes.com/india-news/reeny-ajith-appointed-as-rbis-executive-director-to-look-after-two-departments-101798808116948.html",
    "https://www.hindustantimes.com/india-news/locals-protest-seek-urgent-evacuation-in-gurez-as-bad-weather-hits-avalanche-search-ops-cm-heckled-101798802553918.html",
    "https://www.hindustantimes.com/india-news/assam-at-top-for-second-consecutive-year-in-implementing-new-criminal-laws-himanta-101798808532973.html",
    "https://www.hindustantimes.com/india-news/vijayan-accuses-udf-government-of-promoting-private-sector-yielding-to-centre-101798807853789.html",
@@ -2750,11 +2752,12 @@
    "https://www.hindustantimes.com/india-news/coimbatore-murder-accused-r-sanjay-s-parents-shifted-to-salem-police-department-101798562396693.html",
    "https://www.hindustantimes.com/india-news/eam-jaishankar-praises-vikram-misris-tenure-as-foreign-secretary-101798561940791.html",
    "https://www.hindustantimes.com/india-news/maldivian-presidential-aide-denied-entry-to-india-mea-says-govt-looking-into-the-matter-101798561802972.html",
-   "https://www.hindustantimes.com/india-news/assam-cm-demands-apology-from-congress-over-derogatory-comment-on-indigenous-community-101798559270200.html",
-   "https://www.hindustantimes.com/india-news/22yearold-arrested-in-up-for-kidnapping-repeatedly-raping-minor-girl-over-days-101798552040318.html",
-   "https://www.hindustantimes.com/india-news/mla-sapam-ranjan-appointed-new-bjp-chief-of-manipur-101798552608792.html"
+   "https://www.hindustantimes.com/india-news/assam-cm-demands-apology-from-congress-over-derogatory-comment-on-indigenous-community-101798559270200.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/committed-to-friendly-ties-with-maldives-mea-responds-to-muizzus-neighbour-remarks/articleshow/137222502.cms",
+   "https://timesofindia.indiatimes.com/india/pm-modi-responds-to-tarique-rahmans-new-year-greetings-calls-for-stronger-india-bangladesh-ties-amid-hasina-return-row/articleshow/137224864.cms",
+   "https://timesofindia.indiatimes.com/world/us/new-year-shooting-in-maryland-1-killed-several-injured-at-us-shopping-plaza-during-celebrations/articleshow/137225331.cms",
    "https://timesofindia.indiatimes.com/city/ludhiana/diljit-dosanjhs-big-new-year-gift-to-punjab-donates-rs-2-crore-to-agricultural-university-at-ludhiana-event-announces-free-concerts-in-state-for-rest-of-his-life/articleshow/137224081.cms",
    "https://timesofindia.indiatimes.com/world/canada/a-canadian-couple-bought-a-rental-property-as-equal-owners-in-1989-and-split-up-a-year-later-he-paid-the-deposit-and-ran-it-for-decades-and-an-appeals-court-has-now-ruled-that-his-former-partner-owns-none-of-it/articleshow/137223975.cms",
    "https://timesofindia.indiatimes.com/world/uk/the-owner-of-a-run-down-victorian-house-in-england-covered-its-red-brick-in-render-and-gave-it-a-slate-roof-calling-it-a-crisp-clean-finish-an-inspector-found-the-result-sterile-and-has-now-refused-permission/articleshow/137224369.cms",
@@ -3051,10 +3054,7 @@
    "https://timesofindia.indiatimes.com/india/ex-sc-judge-sc-sharma-takes-charge-as-delimitation-panel-chief-in-presence-of-cec-amid-flak-from-congress/articleshow/137192791.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-down-thousands-of-users-say-unable-to-login-share-screenshot-with-message-ddos-attack-detected-from-/articleshow/137192747.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/someone-else-has-had-to-take-the-pressure-because-of-him-ashwins-explosive-criticism-of-rishabh-pant/articleshow/137190283.cms",
-   "https://timesofindia.indiatimes.com/india/massive-avalanche-strikes-gurez-area-of-jammu-and-kashmir/articleshow/137192064.cms",
-   "https://timesofindia.indiatimes.com/world/us/indian-man-held-by-ice-after-release-from-california-jail-in-child-cruelty-sexual-battery-case/articleshow/137192335.cms",
-   "https://timesofindia.indiatimes.com/legal/news/indias-proposed-sentencing-framework-what-the-law-commission-has-recommended-and-what-it-means/articleshow/137192188.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-sussex-homeowner-asked-to-keep-using-a-piece-of-former-farmland-as-garden-an-inspector-refused-saying-childrens-toys-furniture-and-drying-racks-could-make-the-protected-countryside-look-suburban/articleshow/137134927.cms"
+   "https://timesofindia.indiatimes.com/india/massive-avalanche-strikes-gurez-area-of-jammu-and-kashmir/articleshow/137192064.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/we-reject-refute-and-condemn-india-slams-pakistan-over-allegations-of-meddling-in-bangladesh-fuelling-instability/articleshow/137224390.cms",
@@ -4282,6 +4282,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71880151",
    "article-71880256",
    "article-71880204",
    "article-71880103",
@@ -4580,8 +4581,7 @@
    "article-71859500",
    "article-71859483",
    "article-71858985",
-   "article-71859241",
-   "article-71859251"
+   "article-71859241"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6442,6 +6442,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/industry/banking/banks-insured-deposits-grow-9-2-in-fy26-as-coverage-ratio-falls-127010100823_1.html",
+   "https://www.business-standard.com/finance/news/rbi-to-enhance-security-of-10-20-notes-improve-durability-of-100-notes-127010100814_1.html",
+   "https://www.business-standard.com/industry/banking/bcrc-seeks-inflation-linked-payouts-higher-commissions-for-bc-agents-127010100813_1.html",
    "https://www.business-standard.com/india-news/army-team-finds-another-avalanche-hit-village-in-gurez-13-bodies-found-127010100773_1.html",
    "https://www.business-standard.com/companies/news/rajneesh-pandey-takes-charge-as-chief-executive-officer-of-iffco-ebazar-127010100772_1.html",
    "https://www.business-standard.com/markets/news/qsf-settles-sebi-case-over-alleged-delay-in-fpi-disclosure-for-27-63-lakh-127010100764_1.html",
@@ -6738,10 +6741,7 @@
    "https://www.business-standard.com/technology/tech-news/cybersecurity-market-may-reach-26-65-bn-in-27-as-agentic-ai-attacks-rise-126123001016_1.html",
    "https://www.business-standard.com/companies/news/charity-commissioner-seeks-records-on-neville-tata-s-induction-into-sdtt-126123001399_1.html",
    "https://www.business-standard.com/industry/news/auto-sales-take-the-fast-lane-past-30-mn-one-in-10-vehicles-electric-126123000815_1.html",
-   "https://www.business-standard.com/finance/personal-finance/gold-loans-in-2027-how-to-borrow-safely-and-manage-risks-as-prices-fall-126123001394_1.html",
-   "https://www.business-standard.com/industry/news/the-remains-of-the-year-six-standout-india-inc-stories-that-shaped-2026-126123001239_1.html",
-   "https://www.business-standard.com/politics/one-of-parliament-s-shortest-sessions-ends-after-just-seven-sittings-126123001092_1.html",
-   "https://www.business-standard.com/economy/news/all-five-southern-chief-ministers-likely-to-head-to-davos-for-summit-126123001243_1.html"
+   "https://www.business-standard.com/finance/personal-finance/gold-loans-in-2027-how-to-borrow-safely-and-manage-risks-as-prices-fall-126123001394_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2055228",
@@ -8391,6 +8391,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28952",
    "https://varietyindia.com/?p=28956",
    "https://varietyindia.com/?p=28945",
    "https://varietyindia.com/?p=28927",
@@ -8672,6 +8673,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 4
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 5
  }
 }
