@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798811421",
+   "https://www.aljazeera.com/?t=1798805487",
    "https://www.aljazeera.com/?t=1798809895",
    "https://www.aljazeera.com/?t=1798643060",
    "https://www.aljazeera.com/?t=1798809173",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798499340",
    "https://www.aljazeera.com/?t=1798492812",
    "https://www.aljazeera.com/?t=1798492659",
-   "https://www.aljazeera.com/?t=1798470391",
-   "https://www.aljazeera.com/?t=1798494347",
-   "https://www.aljazeera.com/?t=1798477244"
+   "https://www.aljazeera.com/?t=1798470391"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#0",
@@ -1053,6 +1053,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
    "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
    "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
    "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
@@ -1350,9 +1352,7 @@
    "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
    "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
    "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
-   "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-   "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
-   "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+   "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -1849,6 +1849,14 @@
    "7b9440e0-feb4-11f1-a8a6-d57bd94ab106"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71879690",
+   "article-71880189",
+   "article-71880385",
+   "article-71879864",
+   "article-71880360",
+   "article-71880279",
+   "article-71880278",
+   "article-71876204",
    "article-71880323",
    "article-71877101",
    "article-71879982",
@@ -2140,15 +2148,7 @@
    "article-71871890",
    "article-71876218",
    "article-71872087",
-   "article-71876269",
-   "article-71876189",
-   "article-71876142",
-   "article-71876208",
-   "article-71835770",
-   "article-71875588",
-   "article-71840395",
-   "article-71876265",
-   "article-71876167"
+   "article-71876269"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/delimitation-panel-begins-work-seeks-names-of-associate-members-12538754#publisher=newsstand",
@@ -2755,6 +2755,13 @@
    "https://www.hindustantimes.com/india-news/eam-jaishankar-praises-vikram-misris-tenure-as-foreign-secretary-101798561940791.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/technology/tech-news/five-states-across-america-have-declared-emergency-after-increase-in-ai-driven-cyber-attacks-what-these-disaster-declarations-mean-services-disrupted-and-emergency-powers-mean/articleshow/137224601.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-california-woman-gave-a-man-25000-for-a-house-she-thought-they-would-share-as-husband-and-wife-he-said-they-were-only-co-workers-and-it-was-a-gift-then-repaid-her-after-she-sued-and-judges-have-sided-with-him/articleshow/137225429.cms",
+   "https://timesofindia.indiatimes.com/india/terrorism-turns-against-you-indias-pointed-swipe-at-pakistan-amid-fresh-militant-attacks/articleshow/137225939.cms",
+   "https://timesofindia.indiatimes.com/india/bullet-train-trials-new-flight-routes-and-shorter-drives-how-india-could-move-in-2027/articleshow/137223295.cms",
+   "https://timesofindia.indiatimes.com/world/uk/an-indian-origin-man-arrived-in-britain-in-1966-with-400-bought-the-company-where-he-worked-and-built-a-group-employing-over-3000-people-philanthropist-nat-puri-has-died-at-the-age-of-87/articleshow/137225076.cms",
+   "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-in-auckland-helped-provide-free-meals-to-500000-people-during-the-pandemic-and-opened-a-gurdwara-for-vaccinations-ranvir-singh-lali-has-been-named-in-new-zealands-new-year-honours/articleshow/137225325.cms",
+   "https://timesofindia.indiatimes.com/city/mumbai/a-push-to-unlock-20-4gw-of-wind-power-through-20-transmission-substations-takes-centre-stage-at-pune-meeting-centre-and-industry-flag-land-disputes-grid-connectivity-and-approval-delays-threatening-indias-2030-target/articleshow/137223762.cms",
    "https://timesofindia.indiatimes.com/city/thiruvananthapuram/vivek-ramaswamys-india-visit-takes-him-from-kashis-ganga-aarti-to-guruvayurs-thulabharam-as-the-ohio-politician-seeks-blessings-with-family-after-an-election-loss-and-a-campaign-ad-row-that-angered-fellow-republicans/articleshow/137224240.cms",
    "https://timesofindia.indiatimes.com/city/kanpur/he-was-showing-a-czech-friend-around-kanpur-when-a-question-about-the-polluted-ganga-changed-ankit-agarwals-life-today-he-runs-a-growing-green-business-that-turns-discarded-temple-flowers-into-incense-and-sustainable-materials/articleshow/137224610.cms",
    "https://timesofindia.indiatimes.com/india/committed-to-friendly-ties-with-maldives-mea-responds-to-muizzus-neighbour-remarks/articleshow/137222502.cms",
@@ -3047,14 +3054,7 @@
    "https://timesofindia.indiatimes.com/india/who-is-satish-chandra-sharma-retired-sc-judge-heading-the-delimitation-commission/articleshow/137194513.cms",
    "https://timesofindia.indiatimes.com/world/south-asia/she-came-home-despite-death-sentence-hasinas-spokesperson-accuses-rahman-government-of-blocking-return/articleshow/137194338.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/do-even-50-per-cent-of-what-virat-did-ashwins-earnest-request-to-shubman-gill-ahead-of-bgt/articleshow/137192845.cms",
-   "https://timesofindia.indiatimes.com/business/international-business/leaked-video-ceos-apology-and-billions-in-market-value-lost-how-guccis-milk-them-like-cows-controversy-unfolded/articleshow/137193581.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/in-2026-uttar-pradesh-saw-opening-of-big-infrastructure-projects-ganga-expressway-cuts-meerut-prayagraj-travel-time-from-10-12-hours-to-six-noida-airport-starts-operations-and-lucknow-kanpur-journey-falls-to-40-minutes/articleshow/137174199.cms",
-   "https://timesofindia.indiatimes.com/world/us/two-brothers-turned-down-more-than-30-million-for-their-familys-21-acre-new-jersey-farm-now-surrounded-by-warehouses-the-state-has-paid-them-12-3-million-so-that-it-can-never-be-developed/articleshow/137137202.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/in-2020-an-iim-bangalore-graduate-quit-her-rs-1-crore-a-year-job-as-uber-indias-marketing-chief-to-live-on-a-farm-near-panchkula-she-says-years-of-planning-helped-her-build-eight-different-sources-of-income/articleshow/137189638.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/as-rbi-issues-urgent-call-to-banks-after-bank-of-india-axis-bank-bandhan-bank-saraswat-bank-bank-of-maharashtra-announced-cyber-incidents-here-are-two-simple-things-that-every-bank-user-needs-to-do-to-protect-their-account/articleshow/137190760.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/zoho-reports-security-incident-says-two-of-its-employees-fell-victim-to-a-social-engineering-attack/articleshow/137192837.cms",
-   "https://timesofindia.indiatimes.com/india/ex-sc-judge-sc-sharma-takes-charge-as-delimitation-panel-chief-in-presence-of-cec-amid-flak-from-congress/articleshow/137192791.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-down-thousands-of-users-say-unable-to-login-share-screenshot-with-message-ddos-attack-detected-from-/articleshow/137192747.cms"
+   "https://timesofindia.indiatimes.com/business/international-business/leaked-video-ceos-apology-and-billions-in-market-value-lost-how-guccis-milk-them-like-cows-controversy-unfolded/articleshow/137193581.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/we-reject-refute-and-condemn-india-slams-pakistan-over-allegations-of-meddling-in-bangladesh-fuelling-instability/articleshow/137224390.cms",
@@ -4282,6 +4282,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71880564",
    "article-71880151",
    "article-71880256",
    "article-71880204",
@@ -4580,8 +4581,7 @@
    "article-71859434",
    "article-71859500",
    "article-71859483",
-   "article-71858985",
-   "article-71859241"
+   "article-71858985"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -6442,6 +6442,7 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/world-news/bangladesh-resumes-train-services-on-benapole-routes-after-6-day-suspension-127010100575_1.html",
    "https://www.business-standard.com/industry/news/india-rings-in-2027-with-record-food-orders-celebratory-qcom-purchases-127010100856_1.html",
    "https://www.business-standard.com/finance/news/rbi-launches-four-digital-initiatives-to-improve-reporting-accessibility-127010100851_1.html",
    "https://www.business-standard.com/markets/news/sebi-withdraws-additional-disclosure-framework-for-fpis-odi-subscribers-127010100850_1.html",
@@ -6740,10 +6741,10 @@
    "https://www.business-standard.com/markets/news/25-500-level-key-for-nifty-lenskart-among-three-stock-ideas-jatin-gedia-126123100070_1.html",
    "https://www.business-standard.com/markets/news/stocks-to-watch-december-31-bhel-icici-bank-irfc-asian-paints-zydus-lifesciences-126123100074_1.html",
    "https://www.business-standard.com/world-news/epstein-s-new-mexico-ranch-report-flags-failures-to-act-on-abuse-reports-126123100066_1.html",
-   "https://www.business-standard.com/world-news/cuba-denies-talks-with-us-contradicts-trump-s-claims-of-ongoing-dialogue-126123100068_1.html",
-   "https://www.business-standard.com/world-news/obits-2026-remembering-the-legends-and-icons-the-world-lost-this-year-126123001270_1.html"
+   "https://www.business-standard.com/world-news/cuba-denies-talks-with-us-contradicts-trump-s-claims-of-ongoing-dialogue-126123100068_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055233",
    "https://www.dawn.com/news/2055228",
    "https://www.dawn.com/news/2055227",
    "https://www.dawn.com/news/2055222",
@@ -7042,8 +7043,7 @@
    "https://www.dawn.com/news/2053479",
    "https://www.dawn.com/news/2053557",
    "https://www.dawn.com/news/2053554",
-   "https://www.dawn.com/news/2053595",
-   "https://www.dawn.com/news/2053604"
+   "https://www.dawn.com/news/2053595"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/delhi-police-asi-narendra-khokhar-51-was-killed-after-a-speeding-car-hit-his-motorcycle-from-behind-near-welcome-metro-station-around-2am-as-he-was-returning-home-after-duty/articleshow/137221264.cms",
@@ -8675,6 +8675,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 6
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 7
  }
 }
