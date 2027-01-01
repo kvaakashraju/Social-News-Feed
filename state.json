@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798761883",
+   "https://www.aljazeera.com/?t=1798755446",
+   "https://www.aljazeera.com/?t=1798755666",
+   "https://www.aljazeera.com/?t=1798753172",
    "https://www.aljazeera.com/?t=1798751704",
    "https://www.aljazeera.com/?t=1798750179",
    "https://www.aljazeera.com/?t=1798745068",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1798450410",
    "https://www.aljazeera.com/?t=1798452791",
    "https://www.aljazeera.com/?t=1798456818",
-   "https://www.aljazeera.com/?t=1798455521",
-   "https://www.aljazeera.com/?t=1798445574",
-   "https://www.aljazeera.com/?t=1798446840",
-   "https://www.aljazeera.com/?t=1798453560",
-   "https://www.aljazeera.com/?t=1798437975"
+   "https://www.aljazeera.com/?t=1798455521"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
@@ -1053,6 +1053,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
    "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
    "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
    "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
@@ -1351,8 +1352,7 @@
    "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
    "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
    "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-   "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-   "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+   "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2026/12/31/nx-s1-6097378/one-photojournalists-account-of-the-aftermath-of-the-u-s-strike-on-cuba",
@@ -1842,6 +1842,7 @@
    "a7277fc6-fe44-11f1-a753-dd2ef445132d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71877864",
    "article-71877866",
    "article-71873628",
    "article-71877824",
@@ -2140,8 +2141,7 @@
    "article-71873529",
    "article-71873897",
    "article-71873689",
-   "article-71873591",
-   "article-71873882"
+   "article-71873591"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/delhi-news/26-year-old-man-dies-after-jumping-in-front-of-delhi-metro-train-cops-12536644#publisher=newsstand",
@@ -2748,6 +2748,8 @@
    "https://www.hindustantimes.com/india-news/mahanadi-dispute-amit-shah-leads-talks-with-odisha-chhattisgarh-cms-101798509049880.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/in-a-first-nhai-scraps-tender-after-abnormally-low-l1-quote/articleshow/137213056.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/qatar-regains-top-lng-supplier-spot-accounts-for-1/3-of-imports/articleshow/137213044.cms",
    "https://timesofindia.indiatimes.com/world/us/a-missouri-couple-were-moving-furniture-before-their-baby-arrives-when-the-husband-fell-through-the-bedroom-floor-beneath-it-was-a-23-foot-well-full-of-water-that-they-had-slept-above-every-night/articleshow/137167342.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-afghan-refugee-girl-watched-her-qualified-engineer-mother-struggle-to-find-work-in-britain-and-turned-that-experience-into-a-language-learning-start-up-that-raised-over-1-5-million/articleshow/137192849.cms",
    "https://timesofindia.indiatimes.com/india/with-sp-offering-just-45-seats-talks-may-see-rahul-gandhi-stepping-in/articleshow/137212856.cms",
@@ -3045,9 +3047,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/as-scientists-turn-aquarium-fish-cells-into-lasers-florida-researcher-nathan-dawson-says-animals-are-only-that-one-step-away-from/articleshow/137173632.cms",
    "https://timesofindia.indiatimes.com/business/india-business/rbi-asks-banks-to-simulate-over-two-dozen-cyberattacks-fraud-scenarios-amid-rising-ai-threats-report/articleshow/137177596.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-homebuyer-paid-over-rs-80-lakh-for-two-flats-in-2013-but-never-got-possession-consumer-commission-orders-builder-to-refund-the-amount-with-9-interest/articleshow/137176681.cms",
-   "https://timesofindia.indiatimes.com/city/noida/noida-schools-up-to-class-8-shut-till-january-6-amid-cold-wave-applies-to-all-boards/articleshow/137177644.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/aaron-rodgers-foundation-records-over-9-million-in-charitable-disbursements-as-revenue-surpasses-17-million/articleshow/137175119.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-and-brittany-mahomes-15-and-the-mahomies-wins-praise-from-state-farm-agent-will-woods-who-wants-to-know-who-outbid-him-at-7th-annual-gala/articleshow/137174517.cms"
+   "https://timesofindia.indiatimes.com/city/noida/noida-schools-up-to-class-8-shut-till-january-6-amid-cold-wave-applies-to-all-boards/articleshow/137177644.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/money/elon-musk-gives-9-2-million-children-300-in-spacex-shares-these-other-companies-are-also-joining-the-potential-20-billion-trump-accounts-giveaway/articleshow/137202679.cms",
@@ -8628,7 +8628,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 39,
-  "https://www.hollywoodreporterindia.com/feed/": 37
+  "https://www.business-standard.com/rss/latest.rss": 40,
+  "https://www.hollywoodreporterindia.com/feed/": 38,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
