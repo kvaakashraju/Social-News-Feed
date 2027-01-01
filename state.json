@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/cqg77970yn5lo#2"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-news-revelers-welcome-the-new-year/live-80324353?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169098",
@@ -1545,6 +1545,14 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "765e937a-05c4-11f2-bbe1-07c1720c539a",
+   "cf9adf3a-05c3-11f2-9f0c-edcedf10e9d8",
+   "b24080b0-05c4-11f2-a3e4-4bd0df707bac",
+   "fdd6a00a-05c3-11f2-a727-873bbc2db1aa",
+   "59cde4e6-05c3-11f2-b561-bbde7eaee03f",
+   "f13f390a-05c4-11f2-b06f-556e857c3212",
+   "85feb224-05bf-11f2-8786-e93c5c4c3e07",
+   "59bcd858-05a6-11f2-908e-f11f9c50f52e",
    "afae821c-0591-11f2-8caa-c3fb3177c299",
    "e6ee8f66-fd4d-11f1-8234-9dfc95804515",
    "0b67f22e-05aa-11f2-ad43-59f8dfd8d9bd",
@@ -1836,17 +1844,13 @@
    "7f05eca4-feb1-11f1-9387-d90d3ce0c4a5",
    "d29edb56-feb0-11f1-8cfb-3907b4989b02",
    "fee3f17a-fea5-11f1-8a9a-4f5dedd12ede",
-   "5ec74014-fe7a-11f1-b5e5-cb46636451bc",
-   "3090a334-f92a-11f1-9976-173028aa664f",
-   "f147ebec-fe6f-11f1-a939-49cc6a92d293",
-   "83a31732-fe75-11f1-ac79-57001e58c21d",
-   "14829746-fe76-11f1-a9a8-73e0bf53d87d",
-   "e7f41498-fe75-11f1-9225-e7b7547218cb",
-   "bd881562-fe73-11f1-835b-79713764bc9a",
-   "d2b203b6-fe56-11f1-9e4d-4525cbdedfe1",
-   "575a73a2-fe69-11f1-828b-9be53a658a01"
+   "5ec74014-fe7a-11f1-b5e5-cb46636451bc"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71761071",
+   "article-71746164",
+   "article-71879632",
+   "article-71879640",
    "article-71879629",
    "article-71879648",
    "article-71879635",
@@ -2142,11 +2146,7 @@
    "article-71875435",
    "article-71872314",
    "article-71875404",
-   "article-71875375",
-   "article-71872004",
-   "article-71872972",
-   "article-71803819",
-   "article-71875339"
+   "article-71875375"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/business-news/internet-will-never-be-the-same-again-ashwini-vaishnaws-ai-warning-12537975#publisher=newsstand",
@@ -2451,6 +2451,7 @@
    "https://www.ndtv.com/world-news/two-us-f-16-fighter-jets-collide-on-runway-at-tucson-international-airport-12528355#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/kumaoni-folk-singer-mother-and-sister-in-law-killed-as-dumper-rams-car-in-uttarakhand-101798795472217.html",
    "https://www.hindustantimes.com/india-news/centre-brings-iron-and-steel-sector-under-carbon-credit-trading-scheme-101798794203171.html",
    "https://www.hindustantimes.com/india-news/indias-new-generation-believes-in-real-over-reel-bjp-president-nitin-nabin-extends-new-years-greetings-101798787764931.html",
    "https://www.hindustantimes.com/india-news/no-cancer-but-advised-eight-chemotherapy-doses-14-year-old-gujarat-boys-family-seeks-justice-101798792527022.html",
@@ -2749,10 +2750,12 @@
    "https://www.hindustantimes.com/india-news/five-feared-trapped-under-glacier-avalanche-in-himachal-pradeshs-chamba-churah-rescue-teams-rushed-to-spot-101798541005794.html",
    "https://www.hindustantimes.com/india-news/sonamarg-avalanche-tourists-evacuation-underway-jammu-and-kashmir-cm-omar-abdullah-on-rescue-operation-101798538887962.html",
    "https://www.hindustantimes.com/india-news/eknath-shinde-steps-in-to-help-rescue-14-mumbai-thane-tourists-stranded-in-kashmir-101798540006668.html",
-   "https://www.hindustantimes.com/india-news/parl-panel-wants-health-ministry-to-lead-medical-travel-flags-no-budget-for-heal-in-india-101798539878644.html",
-   "https://www.hindustantimes.com/india-news/census-2027-first-phase-completed-except-in-manipur-second-phase-underway-in-four-states-101798537295728.html"
+   "https://www.hindustantimes.com/india-news/parl-panel-wants-health-ministry-to-lead-medical-travel-flags-no-budget-for-heal-in-india-101798539878644.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-florida-woman-had-never-heard-of-monarchs-until-a-neighbour-going-away-asked-her-to-water-a-butterfly-garden-some-15-years-later-she-has-raised-1431-this-year-and-lets-them-go/articleshow/137181118.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
    "https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms",
    "https://timesofindia.indiatimes.com/world/europe/russia-ukraine-truce-kyiv-reports-6-civilians-killed-15-injured-amid-new-year-ceasefire/articleshow/137220405.cms",
    "https://timesofindia.indiatimes.com/business/india-business/rbi-to-issue-new-rs-10-rs-20-notes-with-enhanced-security-features-3-changes-to-know/articleshow/137220166.cms",
@@ -3049,10 +3052,7 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/zoho-hacked-company-wants-everyone-to-read-its-full-security-notice-says-two-employees-/articleshow/137187886.cms",
    "https://timesofindia.indiatimes.com/legal/news/bought-kia-carens-for-rs-22-lakh-in-2022-owner-made-over-25-service-centre-visits-for-recurring-problems-hyderabad-consumer-court-orders-permanent-fix-extended-warranty-and-rs-1-lakh-compensation/articleshow/137168438.cms",
    "https://timesofindia.indiatimes.com/world/us/complex-security-environment-us-embassy-issues-alert-for-citizens-living-in-cuba-days-after-strike/articleshow/137187682.cms",
-   "https://timesofindia.indiatimes.com/city/bhopal/a-coal-worker-found-just-rs-254-in-his-pf-account-despite-nearly-rs-90000-being-deducted-from-his-wages-over-the-years-wcl-loses-appeal-as-consumer-commission-upholds-order-to-forward-records-and-facilitate-release-of-dues-with-interest/articleshow/137186785.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/netanyahu-denies-discussing-iranian-drone-threat-from-cuba-with-trump/articleshow/137185897.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/strong-tremor-strikes-indian-ocean-south-of-indonesias-java/articleshow/137187036.cms",
-   "https://timesofindia.indiatimes.com/business/international-business/oil-prices-rise-2-4-as-houthis-claim-fresh-attacks-on-saudi-targets/articleshow/137187053.cms"
+   "https://timesofindia.indiatimes.com/city/bhopal/a-coal-worker-found-just-rs-254-in-his-pf-account-despite-nearly-rs-90000-being-deducted-from-his-wages-over-the-years-wcl-loses-appeal-as-consumer-commission-upholds-order-to-forward-records-and-facilitate-release-of-dues-with-interest/articleshow/137186785.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity/articleshow/137213522.cms",
@@ -6440,6 +6440,9 @@
    "https://indianexpress.com/?post_type=article&p=11013054"
   ],
   "https://www.business-standard.com/rss/latest.rss": [
+   "https://www.business-standard.com/markets/news/eternal-urban-company-honasa-shares-rally-up-to-5-hit-fresh-highs-127010100494_1.html",
+   "https://www.business-standard.com/markets/news/bccl-shares-jump-11-as-december-coal-production-rises-11-3-127010100510_1.html",
+   "https://www.business-standard.com/markets/news/kpi-green-jumps-8-on-order-win-from-ntpc-bccl-still-45-below-52-wk-high-127010100489_1.html",
    "https://www.business-standard.com/companies/news/ai-nuclear-power-aircraft-gautam-adani-s-5-big-bets-for-india-in-2027-127010100485_1.html",
    "https://www.business-standard.com/technology/tech-news/ghost-of-yotei-legends-standalone-ps5-playstation-plus-january-2027-127010100481_1.html",
    "https://www.business-standard.com/companies/news/irdai-bajaj-general-insurance-rs-4-crore-penalty-regulatory-violations-premium-refunds-127010100480_1.html",
@@ -6736,10 +6739,7 @@
    "https://www.business-standard.com/finance/personal-finance/parliament-panel-seeks-investor-safeguards-in-virtual-digital-asset-space-126122901015_1.html",
    "https://www.business-standard.com/finance/news/financial-institutions-losses-from-cyber-incidents-rise-over-5x-in-2026-126122901011_1.html",
    "https://www.business-standard.com/finance/news/rupee-extends-losing-streak-to-ninth-session-longest-run-since-may-126122901008_1.html",
-   "https://www.business-standard.com/economy/news/india-s-proposed-gi-law-overhaul-to-pave-the-way-for-a-pact-with-the-eu-126122901007_1.html",
-   "https://www.business-standard.com/industry/news/odisha-tops-forest-land-diversion-proposals-for-mining-gets-49-approvals-126122901005_1.html",
-   "https://www.business-standard.com/companies/news/elasticrun-s-fy26-loss-widens-to-202-crore-amid-shift-to-logistics-focus-126122901004_1.html",
-   "https://www.business-standard.com/economy/news/maharashtra-to-set-up-task-force-to-tap-india-s-ftas-with-us-eu-canada-126122900816_1.html"
+   "https://www.business-standard.com/economy/news/india-s-proposed-gi-law-overhaul-to-pave-the-way-for-a-pact-with-the-eu-126122901007_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
    "https://www.dawn.com/news/2055209",
@@ -7895,6 +7895,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-9-live-shah-rukh-khan-starrer-set-to-cross-rs-230-crore-net-in-india-amid-rows-over-durga-puja-scene-and-burqa-clad-woman-sequence/articleshow/137220694.cms",
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/spirit-pre-teaser-is-a-slap-to-the-industry-ram-gopal-varma-takes-a-dig-at-filmmakers-spending-rs-500-crore-on-promotions-after-sandeep-reddy-vangas-film-teaser-release/articleshow/137220869.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emma-heming-willis-celebrates-19-years-of-being-with-bruce-willis-i-found-my-favorite-person/articleshow/137220040.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/music/news/all-you-need-to-know-about-kanye-wests-ye-live-concert-tour-and-his-second-abu-dhabi-concert-after-14-years/articleshow/137219696.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-welcomes-2027-with-devotional-song-shiv-mera-ghar-hai-shares-his-spiritual-connection-with-lord-shiva/articleshow/137219524.cms",
@@ -8192,11 +8194,10 @@
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/some-of-you-are-probably-waiting-to-tear-me-down-athimanoharam-actor-ramya-nambessan-posts-emotional-note-on-malayalam-comeback/articleshow/137097383.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/maxwell-caulfield-talks-about-his-18-year-age-gap-with-juliet-mills-and-how-he-never-cared-about-it-i-knew-it-the-minute-i-met-her/articleshow/137097361.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/after-shah-rukh-khans-king-anil-kapoor-to-play-villain-opposite-salman-khan-in-monster/articleshow/137096066.cms",
-   "https://timesofindia.indiatimes.com/entertainment/bengali/movies/news/what-happened-to-sabyasachi-chakraborty-sons-gaurav-and-arjun-chakrabarty-refute-rumours-about-their-fathers-condition-and-say-look-to-the-family-for-confirmation/articleshow/137095748.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ss-rajamoulis-varanasi-promises-fans-an-experience-beyond-anything-you-can-imagine-as-film-gears-up-for-2027-release/articleshow/137095095.cms",
-   "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/suresh-gopi-makes-new-spelling-suressh-gopi-official-via-gazette-notice-actor-follows-dileep-lena-and-director-joshiy-in-modifying-name/articleshow/137095224.cms"
+   "https://timesofindia.indiatimes.com/entertainment/bengali/movies/news/what-happened-to-sabyasachi-chakraborty-sons-gaurav-and-arjun-chakrabarty-refute-rumours-about-their-fathers-condition-and-say-look-to-the-family-for-confirmation/articleshow/137095748.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71879640",
    "article-71879607",
    "article-71879529",
    "article-71877821",
@@ -8650,6 +8651,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
  }
 }
