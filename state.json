@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798820591",
    "https://www.aljazeera.com/?t=1798820997",
    "https://www.aljazeera.com/?t=1798475958",
    "https://www.aljazeera.com/?t=1798638651",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798521438",
    "https://www.aljazeera.com/?t=1798513810",
    "https://www.aljazeera.com/?t=1798509319",
-   "https://www.aljazeera.com/?t=1798508783",
-   "https://www.aljazeera.com/?t=1798503703"
+   "https://www.aljazeera.com/?t=1798508783"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169098",
@@ -1053,6 +1053,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
+   "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
    "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
    "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
    "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
@@ -1350,9 +1352,7 @@
    "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
    "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
    "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-   "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
-   "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
-   "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format"
+   "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -1849,6 +1849,7 @@
    "a166c6f2-fec9-11f1-bae6-ed5a7c10e3aa"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71881245",
    "article-71879893",
    "article-71880947",
    "article-71881259",
@@ -2147,10 +2148,13 @@
    "article-71877142",
    "article-71876441",
    "article-71876541",
-   "article-71876897",
-   "article-71876460"
+   "article-71876897"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/pm-modi-concerned-over-manipur-situation-assured-steps-to-restore-peace-biren-singh-12539692#publisher=newsstand",
+   "https://www.ndtv.com/india-news/delhi-sets-up-5-member-panel-to-study-uniform-civil-code-implementation-12539658#publisher=newsstand",
+   "https://www.ndtv.com/world-news/in-us-congress-briefing-on-cuba-no-mention-of-imminent-threat-before-strike-12539643#publisher=newsstand",
+   "https://www.ndtv.com/india-news/cbi-arrests-3-union-bank-of-india-officials-over-rs-1-crore-bribery-12539606#publisher=newsstand",
    "https://www.ndtv.com/india-news/pakistans-isi-terror-trail-another-arrest-over-punjab-traffic-cops-murder-12539582#publisher=newsstand",
    "https://www.ndtv.com/world-news/pots-and-pans-not-weapons-cuban-president-miguel-diaz-canel-mocks-donald-trumps-military-airstrikes-12539525#publisher=newsstand",
    "https://www.ndtv.com/world-news/in-first-message-after-us-strike-raul-castro-urges-cubans-to-unite-12539544#publisher=newsstand",
@@ -2446,11 +2450,7 @@
    "https://www.ndtv.com/world-news/us-cuba-tensions-president-donald-trump-finds-uneven-support-for-cuba-strike-among-his-own-allies-12529229#publisher=newsstand",
    "https://www.ndtv.com/opinion/chinas-new-mystery-stealth-jet-could-be-a-headache-for-india-12529232#publisher=newsstand",
    "https://www.ndtv.com/world-news/bangladeshs-ruling-party-leader-ariful-islam-arif-seen-with-gun-while-sheikh-hasina-was-at-bangladesh-border-12529222#publisher=newsstand",
-   "https://www.ndtv.com/india-news/helicopter-pilot-take-us-with-you-stranded-locals-plea-amid-j-k-snowfall-bandipora-snow-avalanches-12529179#publisher=newsstand",
-   "https://www.ndtv.com/business-news/pharma-booms-it-bleeds-indias-stock-market-winners-and-losers-of-2026-12529208#publisher=newsstand",
-   "https://www.ndtv.com/india-news/karnataka-cop-on-duty-sings-hymn-at-hanuman-jayanti-procession-suspended-12529144#publisher=newsstand",
-   "https://www.ndtv.com/business-news/new-year-new-rules-whatsapp-banking-and-tax-rules-set-for-big-changes-12529098#publisher=newsstand",
-   "https://www.ndtv.com/india-news/gujarat-man-stabs-parents-and-brother-over-marriage-dispute-then-kills-self-12529078#publisher=newsstand"
+   "https://www.ndtv.com/india-news/helicopter-pilot-take-us-with-you-stranded-locals-plea-amid-j-k-snowfall-bandipora-snow-avalanches-12529179#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/jammu-and-kashmir-avalanche-in-multiple-villages-of-gurez-and-tulail-death-toll-missing-rescue-ops-police-101798814314253.html",
@@ -2755,6 +2755,11 @@
    "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/from-punch-to-tiger-kumar-the-10-animals-that-lived-rent-free-in-our-heads-in-2026/articleshow/137059110.cms",
+   "https://timesofindia.indiatimes.com/world/uk/an-indian-origin-man-once-worked-at-a-dentists-clinic-in-india-before-becoming-a-chef-ajay-kumars-glasgow-restaurant-was-named-scotlands-aa-restaurant-of-the-year-and-he-has-now-been-named-for-an-mbe/articleshow/137228691.cms",
+   "https://timesofindia.indiatimes.com/world/uk/she-fell-in-love-with-basket-making-in-her-twenties-and-moved-to-rural-north-wales-nearly-40-years-later-mandy-coates-still-grows-her-own-willow-and-makes-baskets-by-hand/articleshow/137228011.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-glass-bottle-released-into-the-atlantic-in-1968-was-found-on-a-maine-beach-more-than-55-years-later-it-was-part-of-a-300000-bottle-experiment-to-track-ocean-currents/articleshow/137200809.cms",
+   "https://timesofindia.indiatimes.com/city/chandigarh/punjabs-19-year-old-builds-rs-70-lakh-debt-free-dairy-empire-with-30-murrah-buffaloes-earns-rs-1-lakh-monthly-and-eyes-extra-income-from-cow-dung-cakes-inspiring-youngsters-to-choose-entrepreneurship-over-migration-abroad/articleshow/137229544.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/maintain-the-peaceful-status-quo-taiwans-lai-calls-for-peace-with-china-says-island-must-strengthen-defences/articleshow/137229609.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/shreyas-iyers-short-ball-struggles-just-about-perception-says-india-coach/articleshow/137228358.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms",
@@ -3049,12 +3054,7 @@
    "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-best-messages-quotes-wishes-pictures-greetings-card-facebook-story-and-images-to-share-on-new-years-eve/articleshow/137166105.cms",
    "https://timesofindia.indiatimes.com/world/us/an-orphaned-moose-calf-in-grand-teton-began-following-a-giant-bull-like-a-puppy-he-nudges-it-away-when-it-tries-to-nurse-and-now-an-ageing-bull-with-a-limp-has-joined-them/articleshow/137199472.cms",
    "https://timesofindia.indiatimes.com/world/us/a-colorado-couple-asked-a-navy-museum-in-florida-if-it-had-a-fighter-jet-it-didnt-want-it-did-and-the-f-14-rode-a-truck-2700-miles-through-12-states-about-twice-the-normal-drive-because-it-was-22-feet-wide/articleshow/137200006.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-headless-roman-goddess-statue-kept-by-one-family-since-before-the-1980s-has-sold-for-82550-at-a-maryland-auction-beating-its-top-estimate-of-60000/articleshow/137159227.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-shares-his-new-year-resolution-for-the-company-says-even-if-it-slows-down-ai-model-development-we-are-moving-our-best-employees-to-/articleshow/137188828.cms",
-   "https://timesofindia.indiatimes.com/life-style/books/why-a-poem-can-seem-to-have-a-rhythm-even-when-no-one-reads-it-aloud-researchers-tracked-the-eyes-of-31-adults-reading-silently-and-found-that-their-gaze-lingered-longer-on-words-carrying-stronger-rhythmic-beats/articleshow/137161958.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/government-releases-gdp-back-series-with-revised-2022-23-base-year/articleshow/137199706.cms",
-   "https://timesofindia.indiatimes.com/city/gurgaon/a-haryana-woman-dies-hours-after-giving-birth-to-baby-girl-as-her-family-struggles-to-find-emergency-treatment-consumer-commission-orders-hospital-and-gynaecologist-to-pay-rs-25-lakh/articleshow/137194626.cms",
-   "https://timesofindia.indiatimes.com/world/us/ro-khanna-calls-for-meta-ai-chiefs-removal-after-leaked-humans-are-so-stupid-remark/articleshow/137198954.cms"
+   "https://timesofindia.indiatimes.com/world/uk/a-headless-roman-goddess-statue-kept-by-one-family-since-before-the-1980s-has-sold-for-82550-at-a-maryland-auction-beating-its-top-estimate-of-60000/articleshow/137159227.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms",
@@ -8682,7 +8682,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 9,
-  "https://www.hollywoodreporterindia.com/feed/": 1
+  "https://www.business-standard.com/rss/latest.rss": 10,
+  "https://www.hollywoodreporterindia.com/feed/": 2
  }
 }
