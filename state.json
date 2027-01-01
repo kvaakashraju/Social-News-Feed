@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798475958",
    "https://www.aljazeera.com/?t=1798638651",
    "https://www.aljazeera.com/?t=1798817640",
    "https://www.aljazeera.com/?t=1798806108",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798509319",
    "https://www.aljazeera.com/?t=1798508783",
    "https://www.aljazeera.com/?t=1798503703",
-   "https://www.aljazeera.com/?t=1798501850",
-   "https://www.aljazeera.com/?t=1798509241"
+   "https://www.aljazeera.com/?t=1798501850"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
@@ -605,6 +605,9 @@
    "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
@@ -901,10 +904,7 @@
    "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/roya-karimi-from-child-bride-to-top-bodybuilder/a-80159770?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169098",
@@ -1849,6 +1849,10 @@
    "a166c6f2-fec9-11f1-bae6-ed5a7c10e3aa"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71880526",
+   "article-71880741",
+   "article-71880692",
+   "article-71881114",
    "article-71881122",
    "article-71881115",
    "article-71881129",
@@ -2144,11 +2148,7 @@
    "article-71877061",
    "article-71877097",
    "article-71873140",
-   "article-71877103",
-   "article-71877210",
-   "article-71876497",
-   "article-71875947",
-   "article-71877037"
+   "article-71877103"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/pakistans-isi-terror-trail-another-arrest-over-punjab-traffic-cops-murder-12539582#publisher=newsstand",
@@ -2453,6 +2453,9 @@
    "https://www.ndtv.com/india-news/gujarat-man-stabs-parents-and-brother-over-marriage-dispute-then-kills-self-12529078#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/rescue-called-off-at-illegal-meghalaya-coal-mine-days-after-blast-killed-13-five-arrested-101798817701862.html",
+   "https://www.hindustantimes.com/india-news/sikkim-rolls-out-online-permit-system-for-tourists-visiting-protected-areas-offline-applications-no-longer-accepted-101798812567500.html",
+   "https://www.hindustantimes.com/india-news/uttar-pradesh-elections-congress-samajwadi-party-candidates-list-seat-sharing-news-101798818536418.html",
    "https://www.hindustantimes.com/india-news/traffic-violations-may-raise-car-bike-insurance-premiums-under-centre-s-new-draft-rules-101798817376308.html",
    "https://www.hindustantimes.com/india-news/twin-flowers-two-camps-tmc-marks-foundation-day-amid-bitter-factional-divide-101798815515825.html",
    "https://www.hindustantimes.com/india-news/driver-held-for-issuing-death-threats-to-cm-suvendu-adhikari-has-pakistan-bangladesh-links-bengal-police-101798813364373.html",
@@ -2749,12 +2752,14 @@
    "https://www.hindustantimes.com/india-news/mns-pune-chief-sainath-babar-arrested-for-molesting-woman-official-obstructing-government-work-101798594758249.html",
    "https://www.hindustantimes.com/india-news/indias-only-floating-post-office-in-srinagar-tilts-partially-submerges-in-dal-lake-after-snowfall-101798567727418.html",
    "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html",
-   "https://www.hindustantimes.com/india-news/judge-in-the-loop-delhi-high-court-lays-down-1st-guidelines-on-ai-use-101798569604914.html",
-   "https://www.hindustantimes.com/india-news/28-dead-as-lethal-blanket-of-snow-covers-hill-states-101798592436986.html",
-   "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
-   "https://www.hindustantimes.com/india-news/avalanche-alert-in-lahaul-spiti-schools-shut-326-roads-closed-across-himachal-101798571255916.html"
+   "https://www.hindustantimes.com/india-news/judge-in-the-loop-delhi-high-court-lays-down-1st-guidelines-on-ai-use-101798569604914.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/shreyas-iyers-short-ball-struggles-just-about-perception-says-india-coach/articleshow/137228358.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms",
+   "https://timesofindia.indiatimes.com/world/middle-east/absolute-lie-iran-denies-supplying-cuba-with-attack-drones-after-us-strike-on-havana/articleshow/137229086.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/rbi-to-introduce-varnished-rs-100-notes-to-protect-against-dirt-moisture-and-extreme-weather/articleshow/137228743.cms",
+   "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-woman-pays-rs-1-85-lakh-for-10-year-holiday-membership-but-fails-to-get-a-single-hotel-booking-despite-repeated-requests-consumer-commission-orders-company-to-refund-the-amount-with-9-interest-and-pay-rs-72000-extra/articleshow/137228935.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/australian-pitches-losing-their-distinct-characteristics-says-starc-as-two-new-zealand-tests-end-in-draw/articleshow/137220835.cms",
    "https://timesofindia.indiatimes.com/business/india-business/in-2026-gold-prices-rose-from-rs-1-38-lakh-to-rs-1-83-lakh-per-10g-then-fell-over-30-from-peak-and-ended-the-year-at-rs-1-28-lakh-down-7-76-silver-surged-from-rs-2-37-lakh-to-rs-4-04-lakh-per-kg-before-closing-at-rs-1-51-lakh-down-36-4-for-the-year/articleshow/137218433.cms",
    "https://timesofindia.indiatimes.com/india/tmc-factions-fly-twin-flower-flags-at-separate-events-trade-accusations-on-foundation-day/articleshow/137228086.cms",
@@ -3049,12 +3054,7 @@
    "https://timesofindia.indiatimes.com/business/india-business/government-releases-gdp-back-series-with-revised-2022-23-base-year/articleshow/137199706.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/a-haryana-woman-dies-hours-after-giving-birth-to-baby-girl-as-her-family-struggles-to-find-emergency-treatment-consumer-commission-orders-hospital-and-gynaecologist-to-pay-rs-25-lakh/articleshow/137194626.cms",
    "https://timesofindia.indiatimes.com/world/us/ro-khanna-calls-for-meta-ai-chiefs-removal-after-leaked-humans-are-so-stupid-remark/articleshow/137198954.cms",
-   "https://timesofindia.indiatimes.com/sports/nba/cleveland-cavaliers-star-jarrett-allens-efforts-to-expand-stem-education-for-children-earn-him-an-nba-community-award-with-the-league-and-players-association-announcing-20000-in-combined-donations-to-two-local-organisations/articleshow/137196502.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-new-jersey-woman-was-on-her-way-to-vote-early-when-a-windblown-vote-here-sign-struck-her-she-says-her-shoulder-was-shattered-and-had-to-be-replaced-but-judges-have-now-ruled-that-she-sued-the-wrong-public-bodies/articleshow/137158647.cms",
-   "https://timesofindia.indiatimes.com/india/pm-modi-announces-rs-2-lakh-ex-gratia-for-kin-of-jk-avalanche-victims-28-dead-63-missing/articleshow/137198367.cms",
-   "https://timesofindia.indiatimes.com/world/canada/a-british-columbia-couple-bought-a-c1-1-million-home-in-2020-with-money-from-relatives-their-divorce-led-to-a-fight-over-family-loans-and-a-judge-has-now-awarded-the-wife-c61798-in-back-support/articleshow/137160092.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-plan-for-a-chapel-in-the-middle-of-a-childrens-memorial-garden-in-england-was-refused-because-it-would-stand-out-in-an-open-field-a-new-design-2-4-metres-lower-has-now-been-approved-by-an-inspector/articleshow/137135108.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/nagpurs-maitreyi-jichkar-helped-restore-a-school-established-in-1933-where-classrooms-had-become-unsafe-a-month-after-the-story-was-published-her-ngo-doubled-its-target-from-1000-to-2000-schools/articleshow/137164856.cms"
+   "https://timesofindia.indiatimes.com/sports/nba/cleveland-cavaliers-star-jarrett-allens-efforts-to-expand-stem-education-for-children-earn-him-an-nba-community-award-with-the-league-and-players-association-announcing-20000-in-combined-donations-to-two-local-organisations/articleshow/137196502.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/economy/indicators/post-covid-india-grew-just-shy-of-12-back-series/articleshow/137213264.cms",
@@ -3678,6 +3678,8 @@
    "https://www.moneycontrol.com/news/recommendations/buy-hatsun-agro-products-targetrs-1190-icici-securities_17531371.html"
   ],
   "https://www.cricinfo.com/rss/content/story/feeds/0.xml": [
+   "https://www.cricinfo.com/ci/content/story/1570036.html",
+   "https://www.cricinfo.com/ci/content/story/1570035.html",
    "https://www.cricinfo.com/ci/content/story/1570032.html",
    "https://www.cricinfo.com/ci/content/story/1570034.html",
    "https://www.cricinfo.com/ci/content/story/1570030.html",
@@ -3975,9 +3977,7 @@
    "https://www.cricinfo.com/ci/content/story/1566431.html",
    "https://www.cricinfo.com/ci/content/story/1566487.html",
    "https://www.cricinfo.com/ci/content/story/1566484.html",
-   "https://www.cricinfo.com/ci/content/story/1566483.html",
-   "https://www.cricinfo.com/ci/content/story/1566436.html",
-   "https://www.cricinfo.com/ci/content/story/1566387.html"
+   "https://www.cricinfo.com/ci/content/story/1566483.html"
   ],
   "https://feeds.bbci.co.uk/sport/rss.xml": [
    "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o#1",
@@ -6744,6 +6744,7 @@
    "https://www.business-standard.com/industry/banking/bank-holidays-in-january-2027-check-full-list-of-banks-will-remain-closed-nc-126123000774_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055239",
    "https://www.dawn.com/news/2055234",
    "https://www.dawn.com/news/2055232",
    "https://www.dawn.com/news/2055233",
@@ -7042,8 +7043,7 @@
    "https://www.dawn.com/news/2053702",
    "https://www.dawn.com/news/2053698",
    "https://www.dawn.com/news/2053697",
-   "https://www.dawn.com/news/2053479",
-   "https://www.dawn.com/news/2053557"
+   "https://www.dawn.com/news/2053479"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
    "https://timesofindia.indiatimes.com/city/delhi/dda-signs-pact-to-take-land-pooling-plan-forward/articleshow/137228484.cms",
@@ -7648,6 +7648,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-allows-centre-to-delist-race-course-mosque-subject-to-scrutiny-101797666212050.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/vijay-hazare-trophy-exciting-battle-on-cards-as-heavyweights-uttar-pradesh-and-mumbai-clash-101798819236701.html",
    "https://www.hindustantimes.com/cricket/kohli-sharma-have-massive-impact-on-young-players-says-batting-coach-hrishikesh-kanitkar-ahead-of-first-odi-101798816904370.html",
    "https://www.hindustantimes.com/cricket/saim-ayubs-141-ball-264-rewrites-pakistan-list-a-record-puts-him-alongside-rohit-sharma-101798814780809.html",
    "https://www.hindustantimes.com/cricket/ashwin-favours-siraj-bumrah-pairing-for-first-australia-test-suggests-rotation-plan-he-deserves-to-be-there-101798810058580.html",
@@ -8681,6 +8682,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 6
+  "https://www.business-standard.com/rss/latest.rss": 7
  }
 }
