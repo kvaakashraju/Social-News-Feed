@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798820997",
    "https://www.aljazeera.com/?t=1798475958",
    "https://www.aljazeera.com/?t=1798638651",
    "https://www.aljazeera.com/?t=1798817640",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798513810",
    "https://www.aljazeera.com/?t=1798509319",
    "https://www.aljazeera.com/?t=1798508783",
-   "https://www.aljazeera.com/?t=1798503703",
-   "https://www.aljazeera.com/?t=1798501850"
+   "https://www.aljazeera.com/?t=1798503703"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
@@ -605,6 +605,8 @@
    "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/roya-karimi-from-child-bride-to-top-bodybuilder/a-80159770?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
@@ -902,9 +904,7 @@
    "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169098",
@@ -1053,6 +1053,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
    "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
    "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
    "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
@@ -1351,8 +1352,7 @@
    "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
    "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
    "https://www.theguardian.com/artanddesign/2026/dec/27/charles-dickens-bleak-house-exhibition-175th-anniversary",
-   "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
-   "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+   "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
@@ -1849,6 +1849,10 @@
    "a166c6f2-fec9-11f1-bae6-ed5a7c10e3aa"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71879893",
+   "article-71880947",
+   "article-71881259",
+   "article-71881214",
    "article-71881170",
    "article-71880526",
    "article-71880741",
@@ -2144,11 +2148,7 @@
    "article-71876441",
    "article-71876541",
    "article-71876897",
-   "article-71876460",
-   "article-71876665",
-   "article-71877061",
-   "article-71877097",
-   "article-71873140"
+   "article-71876460"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/pakistans-isi-terror-trail-another-arrest-over-punjab-traffic-cops-murder-12539582#publisher=newsstand",
@@ -2453,6 +2453,7 @@
    "https://www.ndtv.com/india-news/gujarat-man-stabs-parents-and-brother-over-marriage-dispute-then-kills-self-12529078#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/jammu-and-kashmir-avalanche-in-multiple-villages-of-gurez-and-tulail-death-toll-missing-rescue-ops-police-101798814314253.html",
    "https://www.hindustantimes.com/india-news/rescue-called-off-at-illegal-meghalaya-coal-mine-days-after-blast-killed-13-five-arrested-101798817701862.html",
    "https://www.hindustantimes.com/india-news/sikkim-rolls-out-online-permit-system-for-tourists-visiting-protected-areas-offline-applications-no-longer-accepted-101798812567500.html",
    "https://www.hindustantimes.com/india-news/uttar-pradesh-elections-congress-samajwadi-party-candidates-list-seat-sharing-news-101798818536418.html",
@@ -2751,10 +2752,10 @@
    "https://www.hindustantimes.com/india-news/jugaad-vehicles-smoking-on-duty-and-refusing-to-make-way-for-emergency-vehicles-delhis-lesser-known-traffic-challans-101798595792887.html",
    "https://www.hindustantimes.com/india-news/mns-pune-chief-sainath-babar-arrested-for-molesting-woman-official-obstructing-government-work-101798594758249.html",
    "https://www.hindustantimes.com/india-news/indias-only-floating-post-office-in-srinagar-tilts-partially-submerges-in-dal-lake-after-snowfall-101798567727418.html",
-   "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html",
-   "https://www.hindustantimes.com/india-news/judge-in-the-loop-delhi-high-court-lays-down-1st-guidelines-on-ai-use-101798569604914.html"
+   "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/rest-of-world/maintain-the-peaceful-status-quo-taiwans-lai-calls-for-peace-with-china-says-island-must-strengthen-defences/articleshow/137229609.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/shreyas-iyers-short-ball-struggles-just-about-perception-says-india-coach/articleshow/137228358.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/absolute-lie-iran-denies-supplying-cuba-with-attack-drones-after-us-strike-on-havana/articleshow/137229086.cms",
@@ -3053,8 +3054,7 @@
    "https://timesofindia.indiatimes.com/life-style/books/why-a-poem-can-seem-to-have-a-rhythm-even-when-no-one-reads-it-aloud-researchers-tracked-the-eyes-of-31-adults-reading-silently-and-found-that-their-gaze-lingered-longer-on-words-carrying-stronger-rhythmic-beats/articleshow/137161958.cms",
    "https://timesofindia.indiatimes.com/business/india-business/government-releases-gdp-back-series-with-revised-2022-23-base-year/articleshow/137199706.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/a-haryana-woman-dies-hours-after-giving-birth-to-baby-girl-as-her-family-struggles-to-find-emergency-treatment-consumer-commission-orders-hospital-and-gynaecologist-to-pay-rs-25-lakh/articleshow/137194626.cms",
-   "https://timesofindia.indiatimes.com/world/us/ro-khanna-calls-for-meta-ai-chiefs-removal-after-leaked-humans-are-so-stupid-remark/articleshow/137198954.cms",
-   "https://timesofindia.indiatimes.com/sports/nba/cleveland-cavaliers-star-jarrett-allens-efforts-to-expand-stem-education-for-children-earn-him-an-nba-community-award-with-the-league-and-players-association-announcing-20000-in-combined-donations-to-two-local-organisations/articleshow/137196502.cms"
+   "https://timesofindia.indiatimes.com/world/us/ro-khanna-calls-for-meta-ai-chiefs-removal-after-leaked-humans-are-so-stupid-remark/articleshow/137198954.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-flags-iron-ore-supply-challenge-after-2030-warns-global-uncertainty-could-weigh-on-india/articleshow/137229072.cms",
@@ -4282,6 +4282,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71881276",
    "article-71881210",
    "article-71881090",
    "article-71880980",
@@ -4580,8 +4581,7 @@
    "article-71860147",
    "article-71860097",
    "article-71860095",
-   "article-71860007",
-   "article-71859975"
+   "article-71860007"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -8682,6 +8682,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 8
+  "https://www.business-standard.com/rss/latest.rss": 9,
+  "https://www.hollywoodreporterindia.com/feed/": 1
  }
 }
