@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798780503",
+   "https://www.aljazeera.com/?t=1798183280",
    "https://www.aljazeera.com/?t=1798776102",
    "https://www.aljazeera.com/?t=1798764666",
    "https://www.aljazeera.com/?t=1798754757",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798439563",
    "https://www.aljazeera.com/?t=1798450802",
    "https://www.aljazeera.com/?t=1798463583",
-   "https://www.aljazeera.com/?t=1798467297",
-   "https://www.aljazeera.com/?t=1798466880",
-   "https://www.aljazeera.com/?t=1798456932"
+   "https://www.aljazeera.com/?t=1798467297"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#0",
@@ -605,6 +605,9 @@
    "https://www.bbc.co.uk/news/articles/cm3eejk80n51o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/stressed-depressed-watching-a-puppy-live-stream-could-help/a-80120376?maca=en-rss-en-all-1573-rdf",
+   "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/women-s-bundesliga-struggles-ahead-of-world-cup/a-80114234?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-scores-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
@@ -901,10 +904,7 @@
    "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/how-monet-invites-us-to-slow-down-and-enjoy-the-moment/a-80051011?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/g\u00fcndogan-g\u00f6tze-and-\u00f6zil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/football-in-magdeburg-fan-protests-afd-cuts-and-a-bundesliga-dream/a-80269994?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2026/12/1169098",
@@ -1843,6 +1843,8 @@
    "a7277fc6-fe44-11f1-a753-dd2ef445132d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71879077",
+   "article-71879105",
    "article-71879062",
    "article-71879048",
    "article-71876951",
@@ -2140,11 +2142,15 @@
    "article-71873313",
    "article-71873393",
    "article-71872845",
-   "article-71874048",
-   "article-71873937",
-   "article-71852566"
+   "article-71874048"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/in-6-years-over-200-died-in-9-deadly-avalanches-in-himalayas-12535251#publisher=newsstand",
+   "https://www.ndtv.com/india-news/cancer-that-wasnt-14-year-old-gujarat-boys-family-finds-out-the-hard-way-12537269#publisher=newsstand",
+   "https://www.ndtv.com/india-news/gurez-avalanche-gg-sheikh-village-km-long-trek-frantic-call-how-jammu-and-kashmir-officials-were-alerted-of-gurez-avalanche-12537237#publisher=newsstand",
+   "https://www.ndtv.com/world-news/meta-to-pay-texas-150-million-in-cambridge-analytica-scam-donald-trump-2016-12536766#publisher=newsstand",
+   "https://www.ndtv.com/business-news/anthropics-indian-origin-engineering-head-rahul-patil-apologises-over-claude-privacy-what-happened-12537176#publisher=newsstand",
+   "https://www.ndtv.com/india-news/happiness-success-and-good-health-pm-modi-extends-new-year-wishes-12536946#publisher=newsstand",
    "https://www.ndtv.com/world-news/did-plane-hit-pentagon-ex-australian-minister-questions-9-11-attack-12536901#publisher=newsstand",
    "https://www.ndtv.com/world-news/silly-to-assume-india-is-a-problem-ex-maldives-president-mohamed-nasheed-slams-maldivian-president-mohamed-muizzu-12534678#publisher=newsstand",
    "https://www.ndtv.com/india-news/meghalaya-coal-mine-blast-deaths-rise-to-13-search-ops-on-for-9th-day-12537122#publisher=newsstand",
@@ -2438,13 +2444,7 @@
    "https://www.ndtv.com/india-news/on-camera-tourists-forced-to-brave-snow-as-avalanche-hits-uttarakhand-12527977#publisher=newsstand",
    "https://www.ndtv.com/india-news/specially-abled-student-locked-in-up-school-for-19-hours-staff-suspended-12527966#publisher=newsstand",
    "https://www.ndtv.com/india-news/over-10-lpg-cylinders-explode-as-fire-destroys-several-houses-in-guwahati-12527960#publisher=newsstand",
-   "https://www.ndtv.com/india-news/king-controversy-hospital-blast-scene-after-durga-puja-sequence-row-over-burqa-scene-in-shah-rukh-khans-king-12527894#publisher=newsstand",
-   "https://www.ndtv.com/world-news/us-strike-on-cuba-was-no-surprise-the-signs-were-there-for-months-12527862#publisher=newsstand",
-   "https://www.ndtv.com/world-news/benjamin-netanyahu-refuses-to-vacate-official-residence-new-israel-pm-gadi-eisenkot-stuck-in-hotel-report-12527787#publisher=newsstand",
-   "https://www.ndtv.com/india-news/congress-meets-poll-body-seeks-ban-on-manish-sisodias-entry-to-punjab-12527751#publisher=newsstand",
-   "https://www.ndtv.com/india-news/singur-landowners-agree-to-give-150-acres-for-jsw-project-suvendu-adhikari-12527752#publisher=newsstand",
-   "https://www.ndtv.com/india-news/rs-4-crore-cash-gold-worth-rs-54-lakh-mines-officer-arrested-for-bribery-in-chhattisgarh-12527670#publisher=newsstand",
-   "https://www.ndtv.com/india-news/meghayala-chief-minister-conrad-sangma-directs-urgent-action-reviews-response-to-illegal-coal-mine-blast-12527615#publisher=newsstand"
+   "https://www.ndtv.com/india-news/king-controversy-hospital-blast-scene-after-durga-puja-sequence-row-over-burqa-scene-in-shah-rukh-khans-king-12527894#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/pahalgam-terror-attack-trial-in-absentia-begins-against-hafiz-saeed-other-pakistan-based-handlers-101798778909390.html",
@@ -2749,6 +2749,8 @@
    "https://www.hindustantimes.com/india-news/bandhan-bank-cyber-attack-cyber-security-incident-axis-bank-kotak-mahindra-cyberattack-101798519999326.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/please-respect-the-mark-of-namaz-on-my-forehead-sp-leader-azam-khan-defends-tilak-remark/articleshow/137216001.cms",
+   "https://timesofindia.indiatimes.com/defence/international/chinas-nuclear-stockpile-stalls-in-600s-pentagon-questions-2030-target/articleshow/137216304.cms",
    "https://timesofindia.indiatimes.com/business/india-business/indias-first-bullet-train-project-between-mumbai-ahmedabad-to-cost-rs-399-crore-per-km-less-than-indonesias-rs-444-crore-and-south-koreas-rs-413-crore-ashwini-vaishnaw-defends-the-spending-as-the-first-50-km-stretch-targets-a-2027-launch-indigenous-high-speed-train-sets/articleshow/137203244.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/changes-in-upi-transaction-alerts-online-fraud-compensation-and-more-7-important-financial-changes-going-live-in-january-2027-that-you-need-to-know/articleshow/137215859.cms",
    "https://timesofindia.indiatimes.com/world/us/meet-anusha-vakiti-the-indian-origin-doctor-from-augusta-georgia-who-treats-cancer-patients-in-the-us-and-has-now-won-the-peoples-choice-and-mrs-elegance-titles-at-a-beauty-pageant-in-mumbai/articleshow/137164381.cms",
@@ -3046,9 +3048,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/she-lost-her-father-in-2011-her-mother-took-up-tailoring-to-support-the-family-now-chelsi-kanwar-who-taught-students-to-fund-her-exam-preparation-has-secured-air-23-in-the-nda-examination-2026/articleshow/137164051.cms",
    "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-husbands-who-turn-every-disagreement-into-an-argument-about-who-is-right-may-struggle-to-separate-conflict-from-personal-criticism-how-defensiveness-affects-marriage/articleshow/137135365.cms",
    "https://timesofindia.indiatimes.com/world/australia/an-australian-spent-18-months-fighting-srilankan-airlines-after-his-luggage-disappeared-during-a-europe-and-us-trip-he-eventually-won-a2717-in-compensation/articleshow/137162726.cms",
-   "https://timesofindia.indiatimes.com/india/govt-scheduled-mantris-reply-in-middle-of-night-and-hid-its-failures-congress/articleshow/137184447.cms",
-   "https://timesofindia.indiatimes.com/india/arunachal-claim-tibet-dam-pak-support-undercut-chinas-india-outreach-pentagon-report/articleshow/137178060.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-connecticut-man-inherited-his-neighbours-property-now-valued-at-1-225-million-but-his-wife-said-he-told-her-he-only-managed-it-he-put-it-in-a-trust-during-their-divorce-and-judges-have-upheld-giving-it-to-her/articleshow/137134472.cms"
+   "https://timesofindia.indiatimes.com/india/govt-scheduled-mantris-reply-in-middle-of-night-and-hid-its-failures-congress/articleshow/137184447.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/happy-new-year-2027-wishes-110-best-messages-quotes-and-greetings-to-share-on-january-1/articleshow/137215718.cms",
@@ -4276,6 +4276,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71879149",
    "article-71879073",
    "article-71879028",
    "article-71878989",
@@ -4574,8 +4575,7 @@
    "article-71858557",
    "article-71858463",
    "article-71858430",
-   "article-71858363",
-   "article-71858361"
+   "article-71858363"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7888,6 +7888,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/friday-ott-releases-january-1-2027-the-twin-mayan-chapter-1-and-more-to-kick-off-your-new-year-binge/articleshow/137215920.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/sandra-bullock-shares-rare-photos-of-son-louis-bardo-in-heartfelt-post-on-his-17th-birthday-i-am-so-grateful-you-were-born/articleshow/137215756.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/from-allu-arjun-to-mammootty-nayanthara-mohanlal-south-indian-stars-ring-in-2027-in-style/articleshow/137215481.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/raising-the-cannons-star-nick-cannon-facing-a-tax-lien-worth-usd-6-million/articleshow/137215687.cms",
@@ -8186,8 +8187,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-should-apologise-clarify-that-it-was-a-mistake-shiv-senas-anand-dubey-on-king-row/articleshow/137081600.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/devi-ma-ka-role-nhi-ker-re-and-srk-kisi-ko-mara-nahi-king-actor-anjalee-kapoor-rai-defends-deleted-durga-puja-sequence-from-shah-rukh-khan-starrer/articleshow/137081022.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/raj-b-shetty-calls-sivakarthikeyans-seyon-a-wonderful-experience-and-reveals-why-he-initially-hesitated-to-join-thiagarajan-kumararajas-pocket-novel/articleshow/137081104.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-turns-61-cuts-cake-with-fans-hours-after-unveiling-fierce-new-avatar-in-monster-watch/articleshow/137080533.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/premgi-amaren-admits-copying-ilaiyaraajas-devotional-tune-for-vaibhav-starrer-manikanda-nobody-can-find-it/articleshow/137080190.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-turns-61-cuts-cake-with-fans-hours-after-unveiling-fierce-new-avatar-in-monster-watch/articleshow/137080533.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71879058",
@@ -8363,6 +8363,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28920",
    "https://varietyindia.com/?p=28941",
    "https://varietyindia.com/?p=28913",
    "https://varietyindia.com/?p=28936",
@@ -8635,7 +8636,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 61,
-  "https://www.hollywoodreporterindia.com/feed/": 59
+  "https://www.business-standard.com/rss/latest.rss": 62,
+  "https://www.hollywoodreporterindia.com/feed/": 60,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
