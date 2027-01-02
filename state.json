@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798897457",
+   "https://www.aljazeera.com/?t=1798902410",
    "https://www.aljazeera.com/?t=1798111101",
    "https://www.aljazeera.com/?t=1798901077",
    "https://www.aljazeera.com/?t=1798901090",
@@ -298,11 +300,10 @@
    "https://www.aljazeera.com/?t=1798521544",
    "https://www.aljazeera.com/?t=1798606518",
    "https://www.aljazeera.com/?t=1798607443",
-   "https://www.aljazeera.com/?t=1798598282",
-   "https://www.aljazeera.com/?t=1798602917",
-   "https://www.aljazeera.com/?t=1798598705"
+   "https://www.aljazeera.com/?t=1798598282"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/sounds/play/p0px27bn#2",
    "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo#0",
    "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo#0",
    "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo#3",
@@ -601,8 +602,7 @@
    "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo#1",
    "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko#1",
    "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o#1",
-   "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1",
-   "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#1"
+   "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf",
@@ -1056,6 +1056,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
    "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
    "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
    "https://www.theguardian.com/business/2027/jan/02/employers-uk-holiday-pay-move-by-the-new-fair-work-agency",
@@ -1354,8 +1355,7 @@
    "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
    "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
    "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
-   "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-   "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights"
+   "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
@@ -1860,6 +1860,12 @@
    "db367bee-ff81-11f1-85e7-1dd064315972"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883910",
+   "article-71884273",
+   "article-71884111",
+   "article-71884138",
+   "article-71883605",
+   "article-71884191",
    "article-71884178",
    "article-71883710",
    "article-71883662",
@@ -2153,13 +2159,7 @@
    "article-71880333",
    "article-71876086",
    "article-71876003",
-   "article-71879859",
-   "article-71879850",
-   "article-71880338",
-   "article-71876057",
-   "article-71879904",
-   "article-71879684",
-   "article-71880055"
+   "article-71879859"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-israel-iran-war-after-overnight-strikes-trumps-message-to-bloodthirsty-iran-dictatorship-12542883#publisher=newsstand",
@@ -2464,6 +2464,8 @@
    "https://www.ndtv.com/world-news/trump-says-putin-wants-peace-but-russian-strikes-pound-ukraine-12532292#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/avalanche-warning-issued-for-13-districts-of-jammu-and-kashmir-for-next-24-hours-101798902230295.html",
+   "https://www.hindustantimes.com/india-news/road-accident-figures-under-scrutiny-after-inconsistencies-in-morth-reports-101798902652466.html",
    "https://www.hindustantimes.com/india-news/us-national-in-jaipur-child-exploitation-case-sent-to-judicial-custody-101798902052799.html",
    "https://www.hindustantimes.com/india-news/telangana-andhra-pradesh-post-strong-growth-in-commercial-tax-revenues-101798900312135.html",
    "https://www.hindustantimes.com/india-news/congress-sets-up-seven-member-task-force-to-track-delimitation-exercise-101798895573786.html",
@@ -2761,11 +2763,13 @@
    "https://www.hindustantimes.com/india-news/maintain-peace-desist-from-spreading-rumors-jnu-appeals-after-student-found-dead-on-campus-delhi-news-101798625563664.html",
    "https://www.hindustantimes.com/india-news/andhra-govt-steps-in-to-support-tomato-onion-farmers-amid-price-fluctuations-101798625659806.html",
    "https://www.hindustantimes.com/india-news/announcement-will-be-made-soon-akhilesh-on-up-seat-sharing-deal-with-congress-101798624707381.html",
-   "https://www.hindustantimes.com/india-news/sc-amicus-calls-for-rera-overhaul-one-time-settlement-scheme-to-protect-distressed-homebuyers-101798624972809.html",
-   "https://www.hindustantimes.com/india-news/telangana-assembly-passes-resolution-opposing-delimitation-bill-101798624022595.html",
-   "https://www.hindustantimes.com/india-news/parliamentary-panel-turns-down-centre-s-replies-on-8-key-recommendations-for-informal-women-workers-101798622911578.html"
+   "https://www.hindustantimes.com/india-news/sc-amicus-calls-for-rera-overhaul-one-time-settlement-scheme-to-protect-distressed-homebuyers-101798624972809.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/two-people-in-a-truck-were-hit-from-behind-in-arizona-and-were-awarded-4500-in-damages-they-wanted-more-and-took-the-case-to-a-jury-lost-and-judges-have-now-upheld-an-order-for-them-to-pay-the-other-driver-6566-79/articleshow/137251552.cms",
+   "https://timesofindia.indiatimes.com/world/uk/we-dont-support-them-uk-pm-andy-burnham-distances-britain-from-us-israel-strikes-on-iran/articleshow/137252780.cms",
+   "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-was-told-by-email-that-his-extension-would-most-likely-be-approved-then-the-council-refused-it-and-blamed-a-typing-and-drafting-error-he-has-won-permission-and-the-council-must-pay-his-costs/articleshow/137251946.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-mountain-lion-walked-over-50-miles-into-san-francisco-was-caught-and-released-back-in-the-hills-he-has-since-crossed-a-deadly-freeway-at-least-six-times-and-survived/articleshow/137219858.cms",
    "https://timesofindia.indiatimes.com/business/india-business/iran-conflict-fresh-us-israel-strikes-may-disrupt-indias-exports-to-west-asia-raise-shipping-costs/articleshow/137252102.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-corrects-the-statement-that-amazon-lost-money-for-years-says-thats-called-investing-just-for-/articleshow/137252116.cms",
    "https://timesofindia.indiatimes.com/india/big-bills-bitter-battles-how-parliaments-stormy-2026-sets-up-an-explosive-2027/articleshow/137249917.cms",
@@ -3061,13 +3065,14 @@
    "https://timesofindia.indiatimes.com/world/europe/russia-ukraine-truce-kyiv-reports-6-civilians-killed-15-injured-amid-new-year-ceasefire/articleshow/137220405.cms",
    "https://timesofindia.indiatimes.com/business/india-business/rbi-to-issue-new-rs-10-rs-20-notes-with-enhanced-security-features-3-changes-to-know/articleshow/137220166.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/khameneis-inner-circle-suspected-of-betrayal-iran-probes-deadly-gathering-report/articleshow/137220019.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/chatgpts-desktop-app-caught-sending-private-code-to-openai-even-when-ai-training-and-analytics-turned-off-users-of-free-plus-pro-and-team-all-accounts-included-heres-what-company-says/articleshow/137219224.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/earnings-private-investment-to-shape-indias-equity-market-outlook-in-2027-hsbc-mf/articleshow/137219965.cms",
-   "https://timesofindia.indiatimes.com/india/telangana-police-issue-loc-against-ktrs-wife-in-alleged-ivf-racket-case/articleshow/137219780.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-92-year-old-woman-caught-her-foot-under-a-lifted-strip-of-yellow-floor-tape-near-a-costco-food-court-and-fell-costco-asked-a-judge-to-throw-out-her-case-but-he-says-a-jury-can-hear-her-main-claim/articleshow/137188447.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/meet-s-jitheesh-from-vellore-who-at-the-age-of-five-recited-all-247-tamil-letters-while-simultaneously-assembling-a-robot-from-building-blocks-in-58-seconds-earning-an-india-book-of-records-title/articleshow/137198070.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/chatgpts-desktop-app-caught-sending-private-code-to-openai-even-when-ai-training-and-analytics-turned-off-users-of-free-plus-pro-and-team-all-accounts-included-heres-what-company-says/articleshow/137219224.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/world/business/gas-is-3-33-a-gallon-right-now-a-simple-way-to-estimate-what-an-iran-driven-price-rise-could-add-to-your-monthly-driving-budget/articleshow/137248707.cms",
+   "https://economictimes.indiatimes.com/world/business/applying-for-a-mortgage-this-month-with-the-iran-conflict-and-yields-above-5-ask-your-lender-about-these-two-rate-options-before-signing/articleshow/137249138.cms",
+   "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-indonesian-president-prabowo-to-visit-mukesh-ambanis-jamnagar-refinery-for-fuel-talks/articleshow/137242732.cms",
+   "https://economictimes.indiatimes.com/news/defence/iran-was-weeks-away-from-having-material-to-arm-chemical-weapon-says-us-intel-report/articleshow/137238401.cms",
+   "https://economictimes.indiatimes.com/news/politics-and-nation/madhya-pradesh-to-implement-uniform-civil-code-from-january-15/articleshow/137251803.cms",
    "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-shares-video-of-mother-of-all-bombs-shows-how-this-us-made-weapon-one-of-the-worlds-largest-bombs-works/articleshow/137250688.cms",
    "https://economictimes.indiatimes.com/world/us/flying-through-dubai-doha-or-tel-aviv-in-the-coming-weeks-what-happened-to-travelers-during-the-last-iran-strikes-and-how-to-protect-your-trip-now/articleshow/137248115.cms",
    "https://economictimes.indiatimes.com/news/defence/former-iranian-nuclear-negotiator-ali-baqeri-kani-killed-in-us-israeli-strikes/articleshow/137250266.cms",
@@ -3362,12 +3367,7 @@
    "https://economictimes.indiatimes.com/wealth/save/will-da-for-central-government-employees-be-revised-every-three-months-heres-what-finance-ministry-says-in-rajya-sabha/articleshow/137170163.cms",
    "https://economictimes.indiatimes.com/news/new-updates/retired-government-officer-books-hall-buys-gold-and-clothes-for-daughters-wedding-in-telangana-former-colleague-asks-him-to-check-grooms-cibil-score-father-cancels-ceremony-after-finding-it-below-500/articleshow/137169831.cms",
    "https://economictimes.indiatimes.com/wealth/tax/man-agrees-to-take-rs-75-lakh-as-final-settlement-for-his-disputed-land-he-pays-no-income-tax-gets-tax-notice-wins-case-in-itat-mumbai-for-this-reason/articleshow/137167682.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/why-is-the-stock-market-down-today-sensex-crashes-over-1350-points-from-days-high-nifty-plunges-nearly-2-what-went-wrong-on-dalal-street/articleshow/137164309.cms",
-   "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/negotiation-nears-finalisation-between-sp-congress-alliance-decision-lies-with-top-brass/articleshow/137164165.cms",
-   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-unleashes-new-trade-action-fresh-duty-structure-rolled-out-pace-of-unfair-import-probes-quickened/articleshow/137168482.cms",
-   "https://economictimes.indiatimes.com/news/economy/indicators/indias-economy-stands-firm-amid-global-turmoil-but-ai-cyber-threats-and-geopolitical-shocks-worry-rbi/articleshow/137168567.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/maharashtra-footwear-sellers-daughter-wins-first-prize-at-national-painting-competition-while-preparing-for-class-10-board-exams-15-year-olds-artwork-inspired-by-swami-vivekananda-travels-to-kolkata/articleshow/137165759.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/have-undisclosed-foreign-assets-you-have-time-until-december-31-2026-to-declare-under-fast-ds-2026-scheme/articleshow/137167818.cms"
+   "https://economictimes.indiatimes.com/markets/stocks/news/why-is-the-stock-market-down-today-sensex-crashes-over-1350-points-from-days-high-nifty-plunges-nearly-2-what-went-wrong-on-dalal-street/articleshow/137164309.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -8727,8 +8727,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 103,
-  "https://www.hollywoodreporterindia.com/feed/": 22,
-  "https://www.france24.com/en/rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 104,
+  "https://www.hollywoodreporterindia.com/feed/": 23,
+  "https://www.france24.com/en/rss": 2
  }
 }
