@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798917381",
    "https://www.aljazeera.com/?t=1798915782",
    "https://www.aljazeera.com/?t=1798915181",
    "https://www.aljazeera.com/?t=1798892051",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798616603",
    "https://www.aljazeera.com/?t=1798609291",
    "https://www.aljazeera.com/?t=1798621062",
-   "https://www.aljazeera.com/?t=1798467670",
-   "https://www.aljazeera.com/?t=1798614702"
+   "https://www.aljazeera.com/?t=1798467670"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cr8661pglw9go#0",
@@ -1862,6 +1862,7 @@
    "023d8274-ffbd-11f1-a9c8-d5a64744b35b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883929",
    "article-71883640",
    "article-71883974",
    "article-71884107",
@@ -2160,10 +2161,11 @@
    "article-71880364",
    "article-71880568",
    "article-71880175",
-   "article-71880169",
-   "article-71880544"
+   "article-71880169"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/where-is-rs-54-000-bjp-asks-aap-about-punjab-cash-scheme-for-women-12543768#publisher=newsstand",
+   "https://www.ndtv.com/india-news/bengaluru-womans-doubt-over-husbands-behaviour-leads-to-dating-app-racket-12543752#publisher=newsstand",
    "https://www.ndtv.com/india-news/gujarat-institute-stands-by-cancer-diagnosis-urges-family-to-bring-boy-back-12543706#publisher=newsstand",
    "https://www.ndtv.com/india-news/pro-kannada-activists-stop-tvk-mla-p-mukundhans-car-in-bengaluru-over-party-flag-12543699#publisher=newsstand",
    "https://www.ndtv.com/india-news/couple-beheads-roommate-after-killing-him-with-brick-dumps-head-in-drain-12543662#publisher=newsstand",
@@ -2461,9 +2463,7 @@
    "https://www.ndtv.com/world-news/ready-to-order-probe-into-oocyte-extraction-racket-says-revanth-reddy-12532728#publisher=newsstand",
    "https://www.ndtv.com/world-news/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike-12532716#publisher=newsstand",
    "https://www.ndtv.com/india-news/mohammad-shamis-estranged-wife-hasin-jahan-wants-to-contest-poll-12532706#publisher=newsstand",
-   "https://www.ndtv.com/world-news/donakd-trump-notifies-congress-of-cuba-strikes-calls-attack-limited-planned-12532697#publisher=newsstand",
-   "https://www.ndtv.com/india-news/jnu-student-death-case-police-register-fir-under-murder-section-12532687#publisher=newsstand",
-   "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-begins-12532622#publisher=newsstand"
+   "https://www.ndtv.com/world-news/donakd-trump-notifies-congress-of-cuba-strikes-calls-attack-limited-planned-12532697#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/iaf-flies-250-stranded-from-avalanche-hit-kargil-and-gurez-total-evacuated-500-101798916823865.html",
@@ -8731,7 +8731,9 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 119,
-  "https://www.hollywoodreporterindia.com/feed/": 38
+  "https://www.business-standard.com/rss/latest.rss": 120,
+  "https://www.hollywoodreporterindia.com/feed/": 39,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
