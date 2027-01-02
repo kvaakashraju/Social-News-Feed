@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1772644371",
    "https://www.aljazeera.com/?t=1798870688",
    "https://www.aljazeera.com/?t=1798700342",
    "https://www.aljazeera.com/?t=1798791628",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798562602",
    "https://www.aljazeera.com/?t=1798562170",
    "https://www.aljazeera.com/?t=1798542275",
-   "https://www.aljazeera.com/?t=1798551546",
-   "https://www.aljazeera.com/?t=1798556636"
+   "https://www.aljazeera.com/?t=1798551546"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/modi-calls-de-escalation-as-india-braces-for-renewed-iran-war-impact/live-80334337?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-\u200bsheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2027/01/1169095",
@@ -1855,6 +1855,8 @@
    "befbacbc-feb2-11f1-b6ef-e95dc0339866"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71882921",
+   "article-71882911",
    "article-71881012",
    "article-71880216",
    "article-71882889",
@@ -2152,11 +2154,18 @@
    "article-71877077",
    "article-71876581",
    "article-71877607",
-   "article-71877442",
-   "article-71876623",
-   "article-71877365"
+   "article-71877442"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/how-us-iran-israel-war-unfolded-a-timeline-of-key-developments-12541063#publisher=newsstand",
+   "https://www.ndtv.com/india-news/india-could-get-domestic-alternative-to-whatsapp-telegram-in-2027-ashwini-vaishnaw-12541271#publisher=newsstand",
+   "https://www.ndtv.com/india-news/pm-modi-on-new-us-iran-attacks-middle-east-tensions-ready-to-contribute-towards-peace-12541103#publisher=newsstand",
+   "https://www.ndtv.com/world-news/trump-declassifies-irans-assassination-plot-intel-to-justify-fresh-strikes-12541081#publisher=newsstand",
+   "https://www.ndtv.com/india-news/18-injured-as-bus-rams-parked-ambulance-with-patient-inside-in-assam-12541245#publisher=newsstand",
+   "https://www.ndtv.com/india-news/trade-deals-will-open-markets-abroad-create-jobs-at-home-pm-narendra-modi-at-rozgar-mela-12541221#publisher=newsstand",
+   "https://www.ndtv.com/business-news/flights-cancelled-amid-war-refund-rebooking-or-money-lost-12541195#publisher=newsstand",
+   "https://www.ndtv.com/delhi-news/delhi-winter-season-delhi-air-pollution-delhis-minimum-temperature-rises-to-7-3-degrees-celsius-aqi-still-poor-12541136#publisher=newsstand",
+   "https://www.ndtv.com/world-news/mojtaba-khamenei-a-secretive-figure-until-us-israel-war-then-irans-ayatollah-12540460#publisher=newsstand",
    "https://www.ndtv.com/telangana-news/was-wrongly-jailed-man-breaks-into-telangana-wine-shop-sips-beer-steals-money-leaves-note-12541026#publisher=newsstand",
    "https://www.ndtv.com/telangana-news/8-test-positive-for-drugs-in-telangana-new-year-crackdown-dj-among-arrested-12540934#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-iran-war-us-israel-iran-indian-national-killed-in-dubai-due-to-interceptor-debris-as-us-iran-trade-strikes-12540787#publisher=newsstand",
@@ -2447,16 +2456,7 @@
    "https://www.ndtv.com/india-news/regulator-seeks-records-of-meeting-at-which-noel-tata-appointed-sdtt-trustee-12531472#publisher=newsstand",
    "https://www.ndtv.com/india-news/would-contest-against-him-if-given-chance-mohammed-shamis-estranged-wife-12531233#publisher=newsstand",
    "https://www.ndtv.com/india-news/telanganas-rs-30-000-crore-plan-to-brace-for-el-nino-12531313#publisher=newsstand",
-   "https://www.ndtv.com/india-news/telanganas-rs-30-000-crore-plan-to-brace-for-el-nino-12531313#publisher=newsstand",
-   "https://www.ndtv.com/india-news/samajwadi-partys-new-offer-is-45-why-the-congress-remains-unhappy-sources-reveal-12531035#publisher=newsstand",
-   "https://www.ndtv.com/india-news/jnu-student-death-ravi-teja-barak-hostel-jnu-student-went-for-movie-returned-alone-found-dead-at-hostel-hours-later-12531127#publisher=newsstand",
-   "https://www.ndtv.com/india-news/fourth-arrest-in-meghalaya-coal-mine-blast-case-search-ops-continue-12531008#publisher=newsstand",
-   "https://www.ndtv.com/india-news/cyberfraud-got-a-new-year-gift-link-it-could-empty-your-bank-account-12530962#publisher=newsstand",
-   "https://www.ndtv.com/india-news/23-arrested-after-massive-rs-8-000-crore-cyber-fraud-network-busted-12530867#publisher=newsstand",
-   "https://www.ndtv.com/world-news/donald-trumps-1-canal-deal-dig-gets-a-fact-check-from-panama-president-jose-raul-mulino-12530819#publisher=newsstand",
-   "https://www.ndtv.com/india-news/rubel-sheikh-encounter-calcutta-high-court-forms-3-member-medical-team-to-examine-autopsy-report-of-bengal-truck-driver-killed-in-encounter-12530717#publisher=newsstand",
-   "https://www.ndtv.com/india-news/81-searches-in-6-months-aap-flags-misuse-of-central-agencies-to-election-commission-in-punjab-12530621#publisher=newsstand",
-   "https://www.ndtv.com/business-news/income-tax-return-deadline-why-filing-late-could-prove-expensive-12530465#publisher=newsstand"
+   "https://www.ndtv.com/india-news/telanganas-rs-30-000-crore-plan-to-brace-for-el-nino-12531313#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/vacb-arrests-43-in-35-trap-cases-in-2026-69-convicted-in-56-cases-in-keralam-101798873953002.html",
@@ -2761,6 +2761,7 @@
    "https://www.hindustantimes.com/india-news/delhi-high-court-grants-bail-to-advocate-accused-of-making-objectionable-remarks-against-cji-surya-kant-101798612350000.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/markets-abroad-jobs-at-home-pm-modi-hails-mega-trade-deals-at-rozgar-mela/articleshow/137242576.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-ordinary-looking-stamp-album-owned-by-a-man-from-devon-england-held-two-penny-blacks-an-1840-twopenny-blue-and-rare-victorian-stamps-and-the-collection-was-expected-to-fetch-more-than-2500-at-auction/articleshow/137207008.cms",
    "https://timesofindia.indiatimes.com/life-style/parenting/parentology/parenting-and-you/careers-are-dead-why-parents-should-stop-preparing-children-for-specific-careers-according-to-a-psychologist/articleshow/137226094.cms",
    "https://timesofindia.indiatimes.com/city/gurgaon/she-finished-office-work-on-laptop-at-shooting-range-trained-2-hours-4-5-days-a-week-reached-national-championships-within-a-year-gurgaons-sneha-yadav-dies-with-husband-as-suv-falls-into-kinnaur-gorge/articleshow/137239797.cms",
@@ -3059,8 +3060,7 @@
    "https://timesofindia.indiatimes.com/sports/cricket/news/kane-williamson-becomes-second-kiwi-cricketer-to-receive-knighthood-reveals-he-initally-though-it-was-a-scam/articleshow/137213606.cms",
    "https://timesofindia.indiatimes.com/world/us/an-ohio-couple-bought-about-76-acres-and-went-to-court-to-stop-two-neighbouring-households-using-a-60-foot-section-of-their-driveway-a-1964-map-has-now-cost-them-the-case-and-the-neighbours-can-even-park-there/articleshow/137164883.cms",
    "https://timesofindia.indiatimes.com/life-style/people/psychology-says-men-who-keep-old-receipts-bills-and-transaction-records-long-after-they-are-needed-may-have-a-deeper-need-for-financial-security-how-the-fear-of-losing-control-influences-everyday-habits/articleshow/137198935.cms",
-   "https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/third-summer-on-the-trot-it-felt-like-an-away-series-australia-cricket-great-worried-about-lack-of-local-support/articleshow/137213498.cms"
+   "https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/india/aikyam-balam-samajasya-pm-modi-calls-21st-rozgar-mela-a-sabka-prayas-initiative-distributes-71000-job-letters/articleshow/137242114.cms",
@@ -7933,6 +7933,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-feel-really-lucky-jaideep-ahlawat-opens-up-on-king-casting-shah-rukh-khan-personally-narrated-story-despite-small-role/articleshow/137242504.cms",
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/i-have-done-many-films-but-ramkumar-recalls-what-mamitha-baiju-told-him-after-watching-irandu-vaanam/articleshow/137242306.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/after-indian-spider-man-marvel-to-introduce-raz-malhotra-as-new-ant-man-after-avengers-secret-wars/articleshow/137241895.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/katy-perry-and-justin-trudeau-ring-in-2027-together-in-dubai-singer-dedicates-song-during-concert-pics/articleshow/137240149.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/are-salman-khan-and-iulia-vantur-getting-married-fans-decode-hints-on-social-media/articleshow/137241186.cms",
@@ -8230,9 +8232,7 @@
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/jr-ntr-janhvi-kapoor-chuttamalle-ai-deepfake-case-police-confirm-arrests-say-yes-we-have-made-arrests/articleshow/137115216.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/isha-koppikar-on-why-she-no-longer-seeks-unnecessary-approval-in-entertainment-industry-you-cannot-please-everyone/articleshow/137113820.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ileana-dcruz-calls-2026-her-hardest-year-yet-says-it-broke-me-in-more-ways-than-i-imagined/articleshow/137113687.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/nitesh-tiwari-recalls-aamir-khans-joke-about-dangals-fate-main-toh-logon-ko-weight-loss-sikha-loonga-aap-soch-lo-aap-kya-karoge-agar-film-nahi-chali-toh-exclusive/articleshow/137113500.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/naseeruddin-shah-had-nothing-to-do-with-dhurandhar-no-one-cares-about-his-opinion-says-ram-gopal-varma-exclusive/articleshow/137112544.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/good-thing-he-left-india-chinmayi-sripaada-backs-virat-kohli-and-anushka-sharma-after-crowd-mobs-family-car/articleshow/137111922.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/nitesh-tiwari-recalls-aamir-khans-joke-about-dangals-fate-main-toh-logon-ko-weight-loss-sikha-loonga-aap-soch-lo-aap-kya-karoge-agar-film-nahi-chali-toh-exclusive/articleshow/137113500.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71882769",
@@ -8704,6 +8704,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 71
+  "https://www.business-standard.com/rss/latest.rss": 72
  }
 }
