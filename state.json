@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798905812",
+   "https://www.aljazeera.com/?t=1798904529",
+   "https://www.aljazeera.com/?t=1798904147",
    "https://www.aljazeera.com/?t=1798903034",
    "https://www.aljazeera.com/?t=1798884661",
    "https://www.aljazeera.com/?t=1798901409",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1798613820",
    "https://www.aljazeera.com/?t=1798615135",
    "https://www.aljazeera.com/?t=1798611277",
-   "https://www.aljazeera.com/?t=1798608990",
-   "https://www.aljazeera.com/?t=1798521424",
-   "https://www.aljazeera.com/?t=1798590678",
-   "https://www.aljazeera.com/?t=1798521544"
+   "https://www.aljazeera.com/?t=1798608990"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/sounds/play/p0px27bn#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/venezuela-s-oil-industry-one-year-after-nicolas-maduro-s-capture/a-80306867?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2027/01/1169097",
@@ -1056,6 +1056,8 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage",
+   "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
    "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
    "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
    "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
@@ -1353,9 +1355,7 @@
    "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
    "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
    "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
-   "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-   "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
-   "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage"
+   "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
@@ -1558,6 +1558,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "53c61d1c-06c6-11f2-9c61-3fa41cd1d810",
+   "c7b837d0-068c-11f2-b616-3343c43399d4",
    "dc32739c-06c3-11f2-9cd0-9b81b434e2ad",
    "18cba360-06c3-11f2-934f-1fee278ce84f",
    "f455deb0-06c2-11f2-8c97-a70bb6e1e79e",
@@ -1855,11 +1857,11 @@
    "023d8274-ffbd-11f1-a9c8-d5a64744b35b",
    "bcd29a32-ffba-11f1-981b-276f6df0008d",
    "d54b61e0-ffae-11f1-8ac2-c13ecfbb3894",
-   "48bd1948-ffaa-11f1-8e46-ef702172dde0",
-   "99e40918-ffa9-11f1-adb0-8f65aa47f257",
-   "7edeca8e-ffb0-11f1-bc63-5504c55fe7a3"
+   "48bd1948-ffaa-11f1-8e46-ef702172dde0"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71884390",
+   "article-71884386",
    "article-71884176",
    "article-71883610",
    "article-71884045",
@@ -2157,11 +2159,11 @@
    "article-71880323",
    "article-71877101",
    "article-71879982",
-   "article-71880502",
-   "article-71879897",
-   "article-71880133"
+   "article-71880502"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/ahead-of-punjab-polls-a-family-ticket-challenge-for-congress-12543265#publisher=newsstand",
+   "https://www.ndtv.com/world-news/chemical-charge-on-iran-olive-branch-to-democrats-key-points-from-trump-presser-us-iran-war-12543157#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-israel-iran-war-after-overnight-strikes-trumps-message-to-bloodthirsty-iran-dictatorship-12542883#publisher=newsstand",
    "https://www.ndtv.com/world-news/in-iran-war-karbala-under-attack-again-a-holy-city-in-iraq-is-stuck-in-american-israeli-war-on-iran-12542853#publisher=newsstand",
    "https://www.ndtv.com/india-news/youngsters-are-dying-amarinder-singh-raja-warring-pitches-opium-to-curb-chitta-in-punjab-12542982#publisher=newsstand",
@@ -2459,9 +2461,7 @@
    "https://www.ndtv.com/india-news/in-punjab-police-drive-against-gangsters-nearly-90-000-arrests-in-2026-12532401#publisher=newsstand",
    "https://www.ndtv.com/india-news/indias-2026-foreign-policy-trade-breakthrough-west-asia-war-and-diplomatic-balancing-12532368#publisher=newsstand",
    "https://www.ndtv.com/india-news/boy-given-chemotherapy-based-on-wrong-cancer-diagnosis-at-guj-govt-run-institute-probe-ordered-12532022#publisher=newsstand",
-   "https://www.ndtv.com/india-news/heading-to-snow-covered-mountains-5-things-to-keep-in-your-car-12532365#publisher=newsstand",
-   "https://www.ndtv.com/india-news/avalanche-threat-looms-over-uttarakhand-orange-alert-in-5-districts-12532325#publisher=newsstand",
-   "https://www.ndtv.com/world-news/trump-says-putin-wants-peace-but-russian-strikes-pound-ukraine-12532292#publisher=newsstand"
+   "https://www.ndtv.com/india-news/heading-to-snow-covered-mountains-5-things-to-keep-in-your-car-12532365#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/avalanche-warning-issued-for-13-districts-of-jammu-and-kashmir-for-next-24-hours-101798902230295.html",
@@ -2766,6 +2766,9 @@
    "https://www.hindustantimes.com/india-news/sc-amicus-calls-for-rera-overhaul-one-time-settlement-scheme-to-protect-distressed-homebuyers-101798624972809.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/nfl/news/travis-and-jason-kelces-first-football-uniforms-featured-the-nfl-stars-wearing-cleveland-browns-jerseys-not-in-philadelphia-eagles-or-kansas-city-chiefs-colors/articleshow/137250007.cms",
+   "https://timesofindia.indiatimes.com/sports/international-sports/rafael-nadal-and-mery-perello-share-a-rare-family-glimpse-how-the-tennis-legend-and-his-wife-are-raising-sons-rafael-and-miquel/articleshow/137243596.cms",
+   "https://timesofindia.indiatimes.com/city/mumbai/a-bombay-high-court-bench-allowed-a-28-week-pregnant-unmarried-medical-student-to-terminate-her-28-week-pregnancy-at-a-hospital-of-her-choice-while-directing-the-state-to-provide-care-in-case-of-a-live-birth/articleshow/137252005.cms",
    "https://timesofindia.indiatimes.com/india/amid-defections-aap-rewards-ticket-denied-mlas-with-key-punjab-party-positions/articleshow/137252935.cms",
    "https://timesofindia.indiatimes.com/city/lucknow/ai-nails-it-bank-cctv-facial-recognition-unmask-crpf-officers-son-accused-of-preying-on-martyrs-families-18-cases-across-5-states/articleshow/137252076.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/mohammed-shami-meets-icc-chairman-jay-shah-days-after-joining-rld/articleshow/137252448.cms",
@@ -3062,12 +3065,13 @@
    "https://timesofindia.indiatimes.com/world/middle-east/11-killed-17-wounded-in-reported-saudi-attack-on-residential-facility-in-yemen/articleshow/137221015.cms",
    "https://timesofindia.indiatimes.com/relationships/psychology-says-people-who-feel-uncomfortable-leaving-a-message-unanswered-may-have-difficulty-tolerating-uncertainty-or-disappointing-others-what-the-urge-to-reply-immediately-reveals-about-boundaries-and-social-pressure/articleshow/137166601.cms",
    "https://timesofindia.indiatimes.com/city/bhubaneswar/he-turns-to-astrosage-kundali-ai-astrology-app-for-solutions-to-personal-problems-pays-an-astrologer-rs-16000-for-promised-puja-and-havan-but-gets-no-service-odisha-consumer-commission-orders-astrologer-to-pay-rs-36000/articleshow/137219895.cms",
-   "https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-florida-woman-had-never-heard-of-monarchs-until-a-neighbour-going-away-asked-her-to-water-a-butterfly-garden-some-15-years-later-she-has-raised-1431-this-year-and-lets-them-go/articleshow/137181118.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
-   "https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms"
+   "https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/international/world-news/iran-hits-tower-in-tel-aviv-with-missile-strikes-at-us-navy-fifth-fleet-in-bahrain-in-retaliation/articleshow/137242964.cms",
+   "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-begins-2027-without-2-key-export-tax-schemes-gtri-says-indian-goods-could-become-costlier-overseas-as-exporters-lose-tax-refunds/articleshow/137253006.cms",
+   "https://economictimes.indiatimes.com/news/defence/iran-under-attack-again-how-the-war-might-unfold-and-what-it-means-for-the-us-israel-iran-and-india-oil-prices-hormuz-trump/articleshow/137244571.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/14-year-old-ahmedabad-kho-kho-player-undergoes-5-chemo-cycles-but-2-later-biopsies-find-no-cancer-mother-seeks-answers-as-boy-suffers-severe-side-effects/articleshow/137252518.cms",
    "https://economictimes.indiatimes.com/world/business/gas-is-3-33-a-gallon-right-now-a-simple-way-to-estimate-what-an-iran-driven-price-rise-could-add-to-your-monthly-driving-budget/articleshow/137248707.cms",
    "https://economictimes.indiatimes.com/world/business/applying-for-a-mortgage-this-month-with-the-iran-conflict-and-yields-above-5-ask-your-lender-about-these-two-rate-options-before-signing/articleshow/137249138.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-indonesian-president-prabowo-to-visit-mukesh-ambanis-jamnagar-refinery-for-fuel-talks/articleshow/137242732.cms",
@@ -3363,11 +3367,7 @@
    "https://economictimes.indiatimes.com/news/economy/policy/seven-in-ten-small-ticket-personal-loan-borrowers-already-have-three-or-more-loans-rbi/articleshow/137170491.cms",
    "https://economictimes.indiatimes.com/wealth/save/small-savings-scheme-interest-rates-2027-will-government-increase-ppf-interest-rate-from-7-1-in-its-quarterly-review-g-sec-yield-inflation-fd-rates-rise/articleshow/137170952.cms",
    "https://economictimes.indiatimes.com/industry/cons-products/electronics/average-smartphone-prices-more-than-double-to-rs-34500-in-five-years-as-memory-costs-surge-govt/articleshow/137170890.cms",
-   "https://economictimes.indiatimes.com/world/business/is-stock-market-open-new-years-eve-2026-nyse-nasdaq-bond-market-hours-january-4/articleshow/137168346.cms",
-   "https://economictimes.indiatimes.com/wealth/save/will-da-for-central-government-employees-be-revised-every-three-months-heres-what-finance-ministry-says-in-rajya-sabha/articleshow/137170163.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/retired-government-officer-books-hall-buys-gold-and-clothes-for-daughters-wedding-in-telangana-former-colleague-asks-him-to-check-grooms-cibil-score-father-cancels-ceremony-after-finding-it-below-500/articleshow/137169831.cms",
-   "https://economictimes.indiatimes.com/wealth/tax/man-agrees-to-take-rs-75-lakh-as-final-settlement-for-his-disputed-land-he-pays-no-income-tax-gets-tax-notice-wins-case-in-itat-mumbai-for-this-reason/articleshow/137167682.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/why-is-the-stock-market-down-today-sensex-crashes-over-1350-points-from-days-high-nifty-plunges-nearly-2-what-went-wrong-on-dalal-street/articleshow/137164309.cms"
+   "https://economictimes.indiatimes.com/world/business/is-stock-market-open-new-years-eve-2026-nyse-nasdaq-bond-market-hours-january-4/articleshow/137168346.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4293,6 +4293,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71884410",
    "article-71884362",
    "article-71884365",
    "article-71884266",
@@ -4591,8 +4592,7 @@
    "article-71863958",
    "article-71863935",
    "article-71863927",
-   "article-71863877",
-   "article-71862004"
+   "article-71863877"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -8728,7 +8728,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 105,
-  "https://www.hollywoodreporterindia.com/feed/": 24
+  "https://www.business-standard.com/rss/latest.rss": 106,
+  "https://www.hollywoodreporterindia.com/feed/": 25
  }
 }
