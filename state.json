@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798874889",
+   "https://www.aljazeera.com/?t=1798877498",
+   "https://www.aljazeera.com/?t=1798879536",
    "https://www.aljazeera.com/?t=1798871436",
    "https://www.aljazeera.com/?t=1798878936",
    "https://www.aljazeera.com/?t=1798878636",
@@ -297,12 +300,10 @@
    "https://www.aljazeera.com/?t=1798570712",
    "https://www.aljazeera.com/?t=1798574317",
    "https://www.aljazeera.com/?t=1798560495",
-   "https://www.aljazeera.com/?t=1798561556",
-   "https://www.aljazeera.com/?t=1798565286",
-   "https://www.aljazeera.com/?t=1798570210",
-   "https://www.aljazeera.com/?t=1798556161"
+   "https://www.aljazeera.com/?t=1798561556"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o#3",
    "https://www.bbc.co.uk/news/articles/cr8661pglw9go#1",
    "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o#3",
    "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo#3",
@@ -601,10 +602,10 @@
    "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#1",
    "https://www.bbc.co.uk/news/articles/cmn003y2p407o#1",
    "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#1",
-   "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1",
-   "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o#1"
+   "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/can-the-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-s-women-s-handball-shines-abroad-but-home-league-struggles/a-80270441?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2027/01/1169095",
@@ -1855,6 +1855,8 @@
    "fdfd1bc8-fef6-11f1-b956-bf5eecb10a20"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883034",
+   "article-71883005",
    "article-71883032",
    "article-71883028",
    "article-71883030",
@@ -2152,9 +2154,7 @@
    "article-71869158",
    "article-71872560",
    "article-71877826",
-   "article-71877864",
-   "article-71877866",
-   "article-71873628"
+   "article-71877864"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand",
@@ -2459,6 +2459,8 @@
    "https://www.ndtv.com/business-news/forget-clubhouses-homebuyers-now-want-these-features-in-their-homes-12531646#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/woman-pulled-out-alive-from-snow-in-avalanche-hit-gurez-kashmir-third-such-rescue-miracle-101798880615571.html",
+   "https://www.hindustantimes.com/india-news/sc-to-hear-surendra-gadling-s-plea-for-early-listing-of-bail-petition-in-2016-arson-case-on-jan-4-101798880946938.html",
    "https://www.hindustantimes.com/india-news/delhi-boutique-worker-21-found-murdered-with-throat-slit-in-dwarka-police-101798879202178.html",
    "https://www.hindustantimes.com/india-news/dubai-attack-news-live-updates-nad-al-sheba-kuwait-dubai-war-uae-missiles-india-advisory-flights-airspace-iran-war-101798878913655.html",
    "https://www.hindustantimes.com/india-news/6000-pentazocine-injections-3-000-alprazolam-tablets-seized-in-gurugram-man-held-101798876322001.html",
@@ -2756,11 +2758,10 @@
    "https://www.hindustantimes.com/india-news/ncerts-new-class-10-textbook-introduces-operation-sindoor-naxal-free-india-threats-to-sovereignty-101798617042761.html",
    "https://www.hindustantimes.com/india-news/baba-to-me-pawar-saheb-to-nation-supriya-sule-shares-emotional-note-as-first-look-of-sharad-pawars-biopic-unveiled-101798616515430.html",
    "https://www.hindustantimes.com/india-news/man-nephew-found-dead-in-flat-at-ghaziabads-raj-nagar-extension-after-holiday-in-mussoorie-101798615723774.html",
-   "https://www.hindustantimes.com/india-news/supreme-court-cautions-lawyers-against-casual-conduct-improper-filings-101798616041253.html",
-   "https://www.hindustantimes.com/india-news/trainee-pilot-dies-friend-survives-after-suv-plunges-into-ditch-in-aligarh-family-suspects-foul-play-101798610329477.html",
-   "https://www.hindustantimes.com/india-news/newborn-dies-after-ambulance-driver-cuts-off-oxygen-supply-amid-dispute-in-ups-bareilly-101798614939497.html"
+   "https://www.hindustantimes.com/india-news/supreme-court-cautions-lawyers-against-casual-conduct-improper-filings-101798616041253.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/defence/international/the-mc-130j-a-slow-transport-aircraft-deadlier-than-bombers-and-fighters/articleshow/137244152.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/after-urgent-call-to-banks-on-ai-threats-rbi-hiring-notification-says-rbi-is-gearing-up-to-meet-the-challenge-arising-from-/articleshow/137243931.cms",
    "https://timesofindia.indiatimes.com/india/no-personal-grievance-ex-union-minister-karan-singh-resigns-from-congress/articleshow/137243662.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/woman-bites-cop-as-couple-tries-to-breach-virat-kohlis-security-cordon/articleshow/137237914.cms",
@@ -3059,8 +3060,7 @@
    "https://timesofindia.indiatimes.com/relationships/psychology-says-adults-who-still-compare-their-salaries-homes-and-achievements-with-their-siblings-may-be-carrying-a-childhood-rivalry-into-their-grown-up-lives/articleshow/137203174.cms",
    "https://timesofindia.indiatimes.com/city/bengaluru/he-is-a-bengaluru-based-yes-bank-senior-vp-who-went-to-goa-to-escape-work-stress-but-was-charged-rs-4500-for-airport-taxi-lost-his-villa-booking-to-someone-offering-rs-1000-more-and-got-ignis-instead-of-the-pre-booked-innova-despite-paying-in-advance/articleshow/137214405.cms",
    "https://timesofindia.indiatimes.com/business/international-business/oil-prices-jumps-as-trump-weighs-fresh-strikes-against-iran-brent-soars-7-to-90-per-barrel/articleshow/137214666.cms",
-   "https://timesofindia.indiatimes.com/india/pm-modi-rings-in-2027-with-new-year-wishes-shares-rigvedic-verse-on-wisdom-resolve/articleshow/137214564.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/once-best-friend-now-accused-of-roommates-murder-how-female-friend-came-between-jnu-students-ravi-teja-and-narendhar/articleshow/137213635.cms"
+   "https://timesofindia.indiatimes.com/india/pm-modi-rings-in-2027-with-new-year-wishes-shares-rigvedic-verse-on-wisdom-resolve/articleshow/137214564.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/nri/latest-updates/us-iran-war-indian-airports-issue-passenger-advisories-as-middle-east-airspace-restrictions-disrupt-international-flights/articleshow/137242665.cms",
@@ -6750,6 +6750,7 @@
    "https://www.business-standard.com/industry/banking/bank-holidays-in-january-2027-check-full-list-of-banks-will-remain-closed-nc-126123000774_1.html"
   ],
   "https://www.dawn.com/feeds/home": [
+   "https://www.dawn.com/news/2055503",
    "https://www.dawn.com/news/2055501",
    "https://www.dawn.com/news/2055496",
    "https://www.dawn.com/news/2055489",
@@ -7048,10 +7049,11 @@
    "https://www.dawn.com/news/2053869",
    "https://www.dawn.com/news/2053872",
    "https://www.dawn.com/news/2053875",
-   "https://www.dawn.com/news/2053741",
-   "https://www.dawn.com/news/2053746"
+   "https://www.dawn.com/news/2053741"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms": [
+   "https://timesofindia.indiatimes.com/city/delhi/delhi-partied-into-2027-for-these-workers-taking-the-day-off-meant-losing-a-days-pay/articleshow/137243443.cms",
+   "https://timesofindia.indiatimes.com/city/delhi/a-delhi-roundabout-that-handles-traffic-towards-sena-bhawan-rail-bhawan-and-india-gate-could-get-a-major-redesign-with-bypass-lanes-and-reclaimed-road-space-among-options-being-examined/articleshow/137244325.cms",
    "https://timesofindia.indiatimes.com/city/delhi/25-years-in-top-gear-inside-the-camaraderie-fueling-indias-heritage-motoring-movement/articleshow/137243997.cms",
    "https://timesofindia.indiatimes.com/city/delhi/indian-railways-to-launch-24-amrit-bharat-trains-in-2027-delhi-howrah-service-to-cover-the-route-in-19-5-hours-close-to-rajdhanis-speed-with-fares-starting-at-around-50-paise-per-km/articleshow/137241211.cms",
    "https://timesofindia.indiatimes.com/city/delhi/dense-fog-cold-wave-grip-delhi-ncr-as-aqi-remains-poor-imd-forecasts-rain-and-snowfall-across-north-india-with-visibility-set-to-take-a-hit/articleshow/137239307.cms",
@@ -7349,9 +7351,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/eow-arrests-motivational-speaker-narvekar-for-alleged-4-crore-fraud/articleshow/136991784.cms",
    "https://timesofindia.indiatimes.com/city/delhi/e-rickshaw-driver-gets-lifer-for-raping-minor/articleshow/136991780.cms",
    "https://timesofindia.indiatimes.com/city/delhi/this-man-wont-change-woman-told-mom-an-hour-before-being-killed-by-husband/articleshow/136991775.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/murdered-over-twin-girls-dowry-man-claims-husband-struck-his-daughter-25-times-with-hammer-after-tiff-over-rs-10-diaper-in-delhi/articleshow/136990599.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/dont-act-like-my-mother-in-law-delhi-cm-rekha-gupta-hits-back-at-aap-over-saree-jibe/articleshow/136989790.cms",
-   "https://timesofindia.indiatimes.com/city/delhi/jason-derulos-abs-noras-moves-and-hanumankinds-rap/articleshow/136989362.cms"
+   "https://timesofindia.indiatimes.com/city/delhi/murdered-over-twin-girls-dowry-man-claims-husband-struck-his-daughter-25-times-with-hammer-after-tiff-over-rs-10-diaper-in-delhi/articleshow/136990599.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/technical-snag-hits-services-on-delhi-metros-yellow-line-for-three-hours-101798871175153.html",
@@ -8420,6 +8420,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28966",
    "https://varietyindia.com/?p=28971",
    "https://varietyindia.com/?p=28976",
    "https://varietyindia.com/?p=28960",
@@ -8707,6 +8708,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 77
+  "https://www.business-standard.com/rss/latest.rss": 78,
+  "https://www.france24.com/en/rss": 1
  }
 }
