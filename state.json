@@ -1,6 +1,9 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798903034",
+   "https://www.aljazeera.com/?t=1798884661",
+   "https://www.aljazeera.com/?t=1798901409",
    "https://www.aljazeera.com/?t=1798897457",
    "https://www.aljazeera.com/?t=1798902410",
    "https://www.aljazeera.com/?t=1798111101",
@@ -297,10 +300,7 @@
    "https://www.aljazeera.com/?t=1798608990",
    "https://www.aljazeera.com/?t=1798521424",
    "https://www.aljazeera.com/?t=1798590678",
-   "https://www.aljazeera.com/?t=1798521544",
-   "https://www.aljazeera.com/?t=1798606518",
-   "https://www.aljazeera.com/?t=1798607443",
-   "https://www.aljazeera.com/?t=1798598282"
+   "https://www.aljazeera.com/?t=1798521544"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/sounds/play/p0px27bn#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/venezuela-s-oil-industry-one-year-after-nicolas-maduro-s-capture/a-80306867?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2027/01/1169097",
@@ -1056,6 +1056,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
    "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
    "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
    "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
@@ -1354,8 +1355,7 @@
    "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
    "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
    "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
-   "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
-   "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia"
+   "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
@@ -1558,6 +1558,13 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "dc32739c-06c3-11f2-9cd0-9b81b434e2ad",
+   "18cba360-06c3-11f2-934f-1fee278ce84f",
+   "f455deb0-06c2-11f2-8c97-a70bb6e1e79e",
+   "389ffa4e-06c1-11f2-9770-c34a7a5ebb9f",
+   "4c4f1404-06c0-11f2-897a-4734e8f58c3e",
+   "2e334d08-06bd-11f2-b21e-95c11253adfe",
+   "80774b96-06bd-11f2-be77-27ab6d22fe6d",
    "aa382776-06bc-11f2-a199-472e45c5bc0f",
    "6db0d78a-06bc-11f2-b148-dbc9fd1102d3",
    "4313c650-06bb-11f2-b36f-6f3c71a0fadd",
@@ -1850,16 +1857,17 @@
    "d54b61e0-ffae-11f1-8ac2-c13ecfbb3894",
    "48bd1948-ffaa-11f1-8e46-ef702172dde0",
    "99e40918-ffa9-11f1-adb0-8f65aa47f257",
-   "7edeca8e-ffb0-11f1-bc63-5504c55fe7a3",
-   "849a5ada-ffae-11f1-8278-bd805fd4ae78",
-   "262eadc0-ffa9-11f1-b68f-117ab05a1b36",
-   "ffc9a008-ff9a-11f1-966a-9f1c7b7dec27",
-   "9da263d4-ff94-11f1-8b02-5176ed006ac2",
-   "75b44026-ff90-11f1-ae66-279184209ee8",
-   "9692e1b2-fdf6-11f1-ba4a-9b28dca8617f",
-   "db367bee-ff81-11f1-85e7-1dd064315972"
+   "7edeca8e-ffb0-11f1-bc63-5504c55fe7a3"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71884176",
+   "article-71883610",
+   "article-71884045",
+   "article-71877300",
+   "article-71883902",
+   "article-71884279",
+   "article-71883952",
+   "article-71884171",
    "article-71883910",
    "article-71884273",
    "article-71884111",
@@ -2151,15 +2159,7 @@
    "article-71879982",
    "article-71880502",
    "article-71879897",
-   "article-71880133",
-   "article-71880365",
-   "article-71880181",
-   "article-71880020",
-   "article-71879884",
-   "article-71880333",
-   "article-71876086",
-   "article-71876003",
-   "article-71879859"
+   "article-71880133"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-israel-iran-war-after-overnight-strikes-trumps-message-to-bloodthirsty-iran-dictatorship-12542883#publisher=newsstand",
@@ -2766,6 +2766,10 @@
    "https://www.hindustantimes.com/india-news/sc-amicus-calls-for-rera-overhaul-one-time-settlement-scheme-to-protect-distressed-homebuyers-101798624972809.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/amid-defections-aap-rewards-ticket-denied-mlas-with-key-punjab-party-positions/articleshow/137252935.cms",
+   "https://timesofindia.indiatimes.com/city/lucknow/ai-nails-it-bank-cctv-facial-recognition-unmask-crpf-officers-son-accused-of-preying-on-martyrs-families-18-cases-across-5-states/articleshow/137252076.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/news/mohammed-shami-meets-icc-chairman-jay-shah-days-after-joining-rld/articleshow/137252448.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-maine-man-spent-decades-building-an-80-ton-steel-schooner-in-his-backyard-from-scrap-he-says-it-is-ready-to-launch-but-voters-rejected-the-ramp-that-would-get-it-to-sea/articleshow/137219860.cms",
    "https://timesofindia.indiatimes.com/world/us/two-people-in-a-truck-were-hit-from-behind-in-arizona-and-were-awarded-4500-in-damages-they-wanted-more-and-took-the-case-to-a-jury-lost-and-judges-have-now-upheld-an-order-for-them-to-pay-the-other-driver-6566-79/articleshow/137251552.cms",
    "https://timesofindia.indiatimes.com/world/uk/we-dont-support-them-uk-pm-andy-burnham-distances-britain-from-us-israel-strikes-on-iran/articleshow/137252780.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-was-told-by-email-that-his-extension-would-most-likely-be-approved-then-the-council-refused-it-and-blamed-a-typing-and-drafting-error-he-has-won-permission-and-the-council-must-pay-his-costs/articleshow/137251946.cms",
@@ -3061,11 +3065,7 @@
    "https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms",
    "https://timesofindia.indiatimes.com/world/us/a-florida-woman-had-never-heard-of-monarchs-until-a-neighbour-going-away-asked-her-to-water-a-butterfly-garden-some-15-years-later-she-has-raised-1431-this-year-and-lets-them-go/articleshow/137181118.cms",
    "https://timesofindia.indiatimes.com/world/us/a-flamingo-flew-out-of-a-kansas-zoo-on-a-stormy-night-in-2005-before-its-wings-were-clipped-nearly-17-years-later-a-leg-band-showed-it-was-still-alive-on-the-texas-coast/articleshow/137190302.cms",
-   "https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms",
-   "https://timesofindia.indiatimes.com/world/europe/russia-ukraine-truce-kyiv-reports-6-civilians-killed-15-injured-amid-new-year-ceasefire/articleshow/137220405.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/rbi-to-issue-new-rs-10-rs-20-notes-with-enhanced-security-features-3-changes-to-know/articleshow/137220166.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/khameneis-inner-circle-suspected-of-betrayal-iran-probes-deadly-gathering-report/articleshow/137220019.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/chatgpts-desktop-app-caught-sending-private-code-to-openai-even-when-ai-training-and-analytics-turned-off-users-of-free-plus-pro-and-team-all-accounts-included-heres-what-company-says/articleshow/137219224.cms"
+   "https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/gas-is-3-33-a-gallon-right-now-a-simple-way-to-estimate-what-an-iran-driven-price-rise-could-add-to-your-monthly-driving-budget/articleshow/137248707.cms",
@@ -4293,6 +4293,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71884362",
+   "article-71884365",
    "article-71884266",
    "article-71884260",
    "article-71884229",
@@ -4590,9 +4592,7 @@
    "article-71863935",
    "article-71863927",
    "article-71863877",
-   "article-71862004",
-   "article-71863148",
-   "article-71863142"
+   "article-71862004"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7661,6 +7661,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-public-safety-bill-proposes-mandatory-cctvs-in-crowded-areas-101797791911666.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/shreyas-iyer-explains-why-virat-kohli-remains-the-benchmark-for-indian-youngsters-he-just-wants-to-go-out-there-and-perform-101798903422612.html",
    "https://www.hindustantimes.com/cricket/from-rock-bottom-to-eden-zimbabwes-long-road-back-101798901560814.html",
    "https://www.hindustantimes.com/cricket/jasprit-bumrah-is-special-you-have-to-look-after-him-courtney-walsh-101798898095242.html",
    "https://www.hindustantimes.com/cricket/ben-duckett-defends-harry-brooks-attacking-approach-amid-lean-patch-it-was-tough-work-101798895920642.html",
@@ -8727,8 +8728,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 104,
-  "https://www.hollywoodreporterindia.com/feed/": 23,
-  "https://www.france24.com/en/rss": 2
+  "https://www.business-standard.com/rss/latest.rss": 105,
+  "https://www.hollywoodreporterindia.com/feed/": 24
  }
 }
