@@ -303,6 +303,11 @@
    "https://www.aljazeera.com/?t=1798556641"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo#0",
+   "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#1",
+   "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo#1",
+   "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo#1",
+   "https://www.bbc.co.uk/news/articles/cr8661pglw9go#3",
    "https://www.bbc.co.uk/news/articles/ck9ddqxx042do#0",
    "https://www.bbc.co.uk/news/articles/cv4gg681zw37o#1",
    "https://www.bbc.co.uk/news/articles/cre339210x1ko#1",
@@ -597,12 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o#1",
    "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0",
    "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#0",
-   "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#1",
-   "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo#3",
-   "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#1",
-   "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no#2",
-   "https://www.bbc.co.uk/news/articles/cm5yy961lk41o#0",
-   "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o#0"
+   "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
@@ -1855,6 +1855,9 @@
    "befbacbc-feb2-11f1-b6ef-e95dc0339866"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71882786",
+   "article-71882797",
+   "article-71882732",
    "article-71882750",
    "article-71882727",
    "article-71882744",
@@ -2151,10 +2154,7 @@
    "article-71876556",
    "article-71877775",
    "article-71877728",
-   "article-71877182",
-   "article-71877651",
-   "article-71876885",
-   "article-71877654"
+   "article-71877182"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-iran-war-us-israel-iran-indian-national-killed-in-dubai-due-to-interceptor-debris-as-us-iran-trade-strikes-12540787#publisher=newsstand",
@@ -2459,6 +2459,7 @@
    "https://www.ndtv.com/india-news/eyeing-women-voters-shiromani-akali-dal-announces-separate-maghi-conference-12530496#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/pm-modi-to-chair-high-level-cabinet-committee-meet-amid-escalating-west-asia-conflict-today-101798871458175.html",
    "https://www.hindustantimes.com/india-news/nhrc-orders-probe-into-alleged-illegal-human-egg-harvesting-case-in-telangana-101798870966265.html",
    "https://www.hindustantimes.com/india-news/highlevel-committee-formed-in-tripura-for-uniform-civil-code-101798867579834.html",
    "https://www.hindustantimes.com/india-news/aiadmk-mp-inbadurai-sought-nhrc-intervention-over-firing-at-madurai-prison-violence-in-other-jails-101798870135940.html",
@@ -2757,10 +2758,12 @@
    "https://www.hindustantimes.com/india-news/priyanka-gandhi-expects-breakthrough-in-sp-congress-seat-sharing-talks-after-akhilesh-meet-today-101798610901393.html",
    "https://www.hindustantimes.com/india-news/tn-urges-centre-to-find-permanent-solution-for-fishermen-s-problems-create-sustainable-income-101798612032410.html",
    "https://www.hindustantimes.com/india-news/secret-maoist-arms-factory-busted-in-andhra-chhattisgarh-telangana-trijunction-101798610705024.html",
-   "https://www.hindustantimes.com/india-news/no-ending-without-climax-akhilesh-yadav-cryptic-remark-on-sp-congress-up-elections-seat-talks-101798610895912.html",
-   "https://www.hindustantimes.com/india-news/congress-mallikarjun-kharge-s-misconceptions-in-hinduism-remark-triggers-political-row-bjp-hits-back-rajya-sabha-lop-101798610949909.html"
+   "https://www.hindustantimes.com/india-news/no-ending-without-climax-akhilesh-yadav-cryptic-remark-on-sp-congress-up-elections-seat-talks-101798610895912.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/city/kolkata/man-found-hanging-wife-found-with-charger-wire-around-neck/articleshow/137228645.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/in-2010-an-nri-visited-india-for-26-days-and-had-rs-4-35-lakh-deposited-in-his-nro-account-tax-officials-treated-it-as-unexplained-cash-but-itat-ahmedabad-accepts-his-explanation-supported-by-bank-statements-currency-conversion-records/articleshow/137240017.cms",
+   "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-man-made-over-50-calls-to-ola-support-and-replaced-his-electric-scooters-cockpit-4-times-at-his-own-cost-consumer-commission-orders-ola-electric-to-repair-it-within-45-days-or-take-it-back-and-pay-rs-1-lakh-with-6-interest-besides-rs-20000-compensation/articleshow/137240388.cms",
    "https://timesofindia.indiatimes.com/india/standing-shoulder-to-shoulder-army-steps-up-rescue-efforts-in-avalanche-hit-gurez-valley-as-toll-reaches-72/articleshow/137240842.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/virat-kohli-on-the-cusp-of-history-eyes-another-sachin-tendulkar-record-at-eden-gardens/articleshow/137240945.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/openai-ceo-sam-altman-welcomes-third-child-shares-glimpse-of-christmas-celebrations-with-family-feeling-incredibly-lucky/articleshow/137239451.cms",
@@ -3057,12 +3060,10 @@
    "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-keep-correcting-their-childrens-pronunciation-and-grammar-may-unknowingly-make-them-hesitant-to-speak-how-constant-correction-can-affect-a-childs-communication-confidence/articleshow/137192296.cms",
    "https://timesofindia.indiatimes.com/world/us/a-flea-market-shopper-paid-40-for-a-handwritten-north-carolina-birth-record-from-1811-and-kept-it-for-about-18-years-an-antiques-roadshow-specialist-valued-the-rare-document-at-15000-to-25000/articleshow/137165331.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-cold-war-bomber-that-once-symbolised-britains-military-power-was-pulled-by-35-people-along-an-airport-runway-the-challenge-raised-4000-for-talented-children-unable-to-afford-specialist-training/articleshow/137191125.cms",
-   "https://timesofindia.indiatimes.com/india/in-a-first-nhai-scraps-tender-after-abnormally-low-l1-quote/articleshow/137213056.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/qatar-regains-top-lng-supplier-spot-accounts-for-1/3-of-imports/articleshow/137213044.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-missouri-couple-were-moving-furniture-before-their-baby-arrives-when-the-husband-fell-through-the-bedroom-floor-beneath-it-was-a-23-foot-well-full-of-water-that-they-had-slept-above-every-night/articleshow/137167342.cms",
-   "https://timesofindia.indiatimes.com/world/uk/an-afghan-refugee-girl-watched-her-qualified-engineer-mother-struggle-to-find-work-in-britain-and-turned-that-experience-into-a-language-learning-start-up-that-raised-over-1-5-million/articleshow/137192849.cms"
+   "https://timesofindia.indiatimes.com/india/in-a-first-nhai-scraps-tender-after-abnormally-low-l1-quote/articleshow/137213056.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/india/karnataka-cab-fares-revised-surge-pricing-capped-new-separate-rates-for-hatchbacks-sedans-and-suvs/articleshow/137240883.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/iran-launches-operation-manifest-triumph-following-us-israel-strikes-declares-cross-border-war/articleshow/137240493.cms",
    "https://economictimes.indiatimes.com/news/new-updates/mumbai-couple-quit-six-figure-jobs-in-canada-and-move-to-himachal-village-spend-rs-10-lakh-on-homestay-bring-monthly-expenses-down-from-rs-4-lakh-to-rs-40000/articleshow/137239581.cms",
    "https://economictimes.indiatimes.com/industry/transportation/railways/1-5-lakh-tatkal-train-tickets-can-be-booked-within-60-seconds-railways-to-bring-in-new-reservation-system-before-may-ends-raising-capacity-from-25000-bookings-a-minute-passengers-could-face-fewer-failures/articleshow/137240105.cms",
@@ -3361,8 +3362,7 @@
    "https://economictimes.indiatimes.com/wealth/tax/revised-itr-deadline-december-31-2026-miss-it-and-pay-up-to-5000-fee-who-should-file/articleshow/137138805.cms",
    "https://economictimes.indiatimes.com/news/india/india-bangladesh-ties-hit-low-over-sheikh-hasina-return-bid/articleshow/137151176.cms",
    "https://economictimes.indiatimes.com/wealth/invest/gold-rate-today-december-30-2026-check-24k-22k-20k-and-18k-gold-jewellery-prices-from-ibja-malabar-gold-diamonds-joyalukkas-kalyan-jewellers-and-tanishq/articleshow/137159510.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/uday-kotak-has-a-new-year-2027-warning-about-ai-as-machines-get-smarter-banker-says-humans-must-keep-final-levers-of-control/articleshow/137159550.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/everything-is-so-crowded-woman-says-booking-train-tickets-during-holidays-has-become-exhausting-questions-endless-traffic-jams-in-hill-stations-packed-beaches-crowded-festivals-and-growing-competition-for-jobs-in-india/articleshow/137159413.cms"
+   "https://economictimes.indiatimes.com/news/new-updates/uday-kotak-has-a-new-year-2027-warning-about-ai-as-machines-get-smarter-banker-says-humans-must-keep-final-levers-of-control/articleshow/137159550.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4288,6 +4288,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71882806",
    "article-71882778",
    "article-71882653",
    "article-71882714",
@@ -4586,8 +4587,7 @@
    "article-71861497",
    "article-71861478",
    "article-71861463",
-   "article-71861450",
-   "article-71861464"
+   "article-71861450"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7656,6 +7656,8 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-two-held-in-2021-murder-case-101797757847516.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/man-detained-after-wife-allegedly-bites-scratches-police-officers-in-attempt-to-meet-virat-kohli-101798869886917.html",
+   "https://www.hindustantimes.com/cricket/you-are-getting-your-money-from-india-shoaib-akhtar-hits-out-at-ecb-chairman-for-psl-funding-comment-101798868267846.html",
    "https://www.hindustantimes.com/cricket/hugely-exciting-opportunity-travis-head-responds-to-reported-inr-138-crore-psl-offer-after-ipl-2027-exit-101798865969614.html",
    "https://www.hindustantimes.com/cricket/shukri-conrad-takes-aim-at-england-ahead-of-series-decider-cant-say-what-it-looks-like-when-the-aggressive-approach-doesnt-pay-off-101798862476192.html",
    "https://www.hindustantimes.com/cricket/bhaiya-aap-humko-dhokha-dediye-mohammed-shami-recalls-fooling-vaibhav-sooryavanshi-with-clever-bluff-101798860253736.html",
@@ -7931,6 +7933,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/are-salman-khan-and-iulia-vantur-getting-married-fans-decode-hints-on-social-media/articleshow/137241186.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/kumbalangi-nights-director-madhu-c-narayanan-returns-with-dapram-brocode-naslen-plays-trumpet-in-first-look-poster-film-targets-summer-2027-theatrical-release/articleshow/137240918.cms",
    "https://timesofindia.indiatimes.com/web-series/news/korean/park-bo-young-and-gong-myoung-confirm-relationship-giving-k-drama-fans-a-sweet-surprise-to-start-2027/articleshow/137240274.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-to-play-a-terrified-tiger-hunter-reunites-with-bhumi-pednekar-in-priyadarshans-1960s-comedy-reports/articleshow/137240268.cms",
@@ -8229,8 +8232,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/naseeruddin-shah-had-nothing-to-do-with-dhurandhar-no-one-cares-about-his-opinion-says-ram-gopal-varma-exclusive/articleshow/137112544.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/good-thing-he-left-india-chinmayi-sripaada-backs-virat-kohli-and-anushka-sharma-after-crowd-mobs-family-car/articleshow/137111922.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sanjay-mishra-undergoes-shuddhikaran-ritual-before-playing-sai-baba-in-tera-sai-seeks-divine-blessings/articleshow/137111541.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kalyug-is-still-here-vidyut-jammwal-surprised-over-yashs-ravana-receiving-more-praise-and-people-liking-the-character-in-ramayana/articleshow/137110040.cms",
-   "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/golden-star-ganesh-teams-up-with-director-santhosh-ananddram-for-new-kannada-film-backed-by-kantara-makers/articleshow/137110419.cms"
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kalyug-is-still-here-vidyut-jammwal-surprised-over-yashs-ravana-receiving-more-praise-and-people-liking-the-character-in-ramayana/articleshow/137110040.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71879980",
@@ -8414,6 +8416,7 @@
    "https://www.123telugu.com/?p=860088"
   ],
   "https://varietyindia.com/feed/": [
+   "https://varietyindia.com/?p=28976",
    "https://varietyindia.com/?p=28960",
    "https://varietyindia.com/?p=28952",
    "https://varietyindia.com/?p=28956",
@@ -8699,7 +8702,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 65,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 2
+  "https://www.business-standard.com/rss/latest.rss": 66,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 3
  }
 }
