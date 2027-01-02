@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798915782",
    "https://www.aljazeera.com/?t=1798915181",
    "https://www.aljazeera.com/?t=1798892051",
    "https://www.aljazeera.com/?t=1798912204",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798609291",
    "https://www.aljazeera.com/?t=1798621062",
    "https://www.aljazeera.com/?t=1798467670",
-   "https://www.aljazeera.com/?t=1798614702",
-   "https://www.aljazeera.com/?t=1798620107"
+   "https://www.aljazeera.com/?t=1798614702"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cr8661pglw9go#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/de/trump-says-ayatollah-khamenei-dead-after-us-israeli-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-strikes-in-iran-what-to-know-about-the-mother-of-all-bombs/a-80336094?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-resistance-mounts-against-far-right-afd/a-80270065?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-resistance-mounts-against-far-right-afd/a-80270065?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2027/01/1169100",
@@ -1057,6 +1057,7 @@
    "https://news.un.org/en/story/2026/12/1168920"
   ],
   "https://www.theguardian.com/world/rss": [
+   "https://www.theguardian.com/environment/2027/jan/03/queensland-authorised-shooting-of-600-flying-foxes-in-2026",
    "https://www.theguardian.com/world/2027/jan/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-airstrikes",
    "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
    "https://www.theguardian.com/world/2027/jan/02/democrats-call-for-trump-impeachment-us-strikes-iran",
@@ -1355,8 +1356,7 @@
    "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
    "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
    "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
-   "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
-   "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
+   "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers"
   ],
   "https://feeds.npr.org/1004/rss.xml": [
    "https://www.npr.org/2027/01/02/nx-s1-6088149/trump-pushed-u-s-oil-firms-into-venezuela-a-year-ago-what-actually-happened",
@@ -1862,6 +1862,8 @@
    "023d8274-ffbd-11f1-a9c8-d5a64744b35b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883974",
+   "article-71884107",
    "article-71884186",
    "article-71884475",
    "article-71883805",
@@ -2159,9 +2161,7 @@
    "article-71880175",
    "article-71880169",
    "article-71880544",
-   "article-71880389",
-   "article-71880591",
-   "article-71879694"
+   "article-71880389"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/gujarat-institute-stands-by-cancer-diagnosis-urges-family-to-bring-boy-back-12543706#publisher=newsstand",
@@ -2466,6 +2466,7 @@
    "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-begins-12532622#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/iaf-flies-250-stranded-from-avalanche-hit-kargil-and-gurez-total-evacuated-500-101798916823865.html",
    "https://www.hindustantimes.com/india-news/31700-passengers-hit-by-war-linked-flight-disruptions-india-explores-uae-rescue-charters-101798912467796.html",
    "https://www.hindustantimes.com/india-news/18monthold-falls-into-churning-washing-machine-in-ups-aligarh-dies-101798908922185.html",
    "https://www.hindustantimes.com/india-news/girl-3-allegedly-raped-murdered-at-ccs-university-campus-in-meerut-accused-absconding-101798907754263.html",
@@ -2764,10 +2765,10 @@
    "https://www.hindustantimes.com/india-news/over-20-000-personnel-deployed-152-women-safety-islands-set-up-metro-till-3-am-bengaluru-gears-up-for-new-year-celebrations-101798625433533.html",
    "https://www.hindustantimes.com/india-news/bjp-cancels-vijendra-singh-hooda-s-membership-days-after-induction-amid-row-over-cases-against-him-101798626003552.html",
    "https://www.hindustantimes.com/india-news/ncsc-gets-1-09-707-complaints-in-5-years-disposes-of-1-31-705-cases-govt-101798626003263.html",
-   "https://www.hindustantimes.com/india-news/trade-marks-amendment-bill-designs-amendment-bill-referred-to-parliamentary-panel-for-scrutiny-101798625732796.html",
-   "https://www.hindustantimes.com/india-news/maintain-peace-desist-from-spreading-rumors-jnu-appeals-after-student-found-dead-on-campus-delhi-news-101798625563664.html"
+   "https://www.hindustantimes.com/india-news/trade-marks-amendment-bill-designs-amendment-bill-referred-to-parliamentary-panel-for-scrutiny-101798625732796.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/woman-pulled-alive-from-snow-after-6-days-jks-gurez-toll-hits-74-overall-89/articleshow/137257643.cms",
    "https://timesofindia.indiatimes.com/india/when-first-avalanche-hit-gurez-bare-hands-pulled-out-the-dead-and-the-living/articleshow/137257483.cms",
    "https://timesofindia.indiatimes.com/india/fear-of-avalanches-grips-every-villager-in-jks-gurez-but-livestock-keeps-some-from-leaving/articleshow/137257370.cms",
    "https://timesofindia.indiatimes.com/world/us/a-louisiana-woman-was-fined-11200-for-placing-fill-on-her-land-which-she-said-was-needed-to-cover-holes-left-by-storm-damaged-trees-her-appeal-was-dismissed-after-two-missed-court-conferences-but-judges-have-now-revived-it/articleshow/137194367.cms",
@@ -3066,8 +3067,7 @@
    "https://timesofindia.indiatimes.com/world/middle-east/protests-political-manoeuvres-budget-trap-how-netanyahu-is-plotting-eisenkot-governments-fall/articleshow/137221227.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-61-year-old-scottish-mother-in-poor-health-faces-losing-the-council-house-she-has-rented-for-30-years-because-of-her-sons-drug-conviction-a-sheriff-had-let-her-stay-but-an-appeal-court-has-sided-with-the-council/articleshow/137176801.cms",
    "https://timesofindia.indiatimes.com/india/pahalgam-terror-case-trial-in-absentia-begins-against-pakistan-based-handlers-hafiz-saeed-named/articleshow/137222662.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/at-16-a-punjab-boy-persuaded-his-father-to-start-a-dairy-with-three-buffaloes-three-years-later-he-manages-a-30-buffalo-farm-alongside-his-college-studies-building-a-family-enterprise-valued-at-rs-70-lakh/articleshow/137195719.cms",
-   "https://timesofindia.indiatimes.com/world/us/a-maryland-woman-asked-her-county-to-cut-down-its-trees-beside-her-home-it-took-four-and-left-three-one-of-those-has-now-fallen-on-the-house-and-she-says-removing-it-has-already-cost-her-more-than-7000/articleshow/137223308.cms"
+   "https://timesofindia.indiatimes.com/life-style/people/at-16-a-punjab-boy-persuaded-his-father-to-start-a-dairy-with-three-buffaloes-three-years-later-he-manages-a-30-buffalo-farm-alongside-his-college-studies-building-a-family-enterprise-valued-at-rs-70-lakh/articleshow/137195719.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/weather-today-january-3-rain-alert-across-delhi-ncr-up-punjab-and-haryana-snowfall-warning-for-jk-and-himachal-check-full-imd-forecast/articleshow/137256697.cms",
@@ -8731,8 +8731,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 117,
-  "https://www.hollywoodreporterindia.com/feed/": 36,
-  "https://www.france24.com/en/rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 118,
+  "https://www.hollywoodreporterindia.com/feed/": 37,
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
  }
 }
