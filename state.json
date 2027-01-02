@@ -1854,6 +1854,8 @@
    "e0663f94-fee3-11f1-a64b-470167b35837"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71880640",
+   "article-71880383",
    "article-71881192",
    "article-71880870",
    "article-71880729",
@@ -2151,9 +2153,7 @@
    "article-71877080",
    "article-71876954",
    "article-71877583",
-   "article-71877494",
-   "article-71877027",
-   "article-71877447"
+   "article-71877494"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand",
@@ -2760,6 +2760,10 @@
    "https://www.hindustantimes.com/india-news/parliamentary-panel-flags-gaps-in-india-s-solar-manufacturing-seeks-dedicated-incentive-scheme-101798599778562.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/rest-of-world/a-son-left-out-of-a-key-clause-in-his-late-mothers-will-has-won-the-right-to-share-in-her-r22-million-estate-after-a-cape-town-judge-rejected-his-three-siblings-bid-to-split-the-remainder-only-among-themselves/articleshow/137188716.cms",
+   "https://timesofindia.indiatimes.com/science/archaeology/a-kentucky-coal-miner-was-bolting-a-mine-roof-700-feet-underground-when-a-rock-fell-and-he-saw-something-odd-he-pulled-out-the-jaw-of-a-shark-over-300-million-years-old/articleshow/137198774.cms",
+   "https://timesofindia.indiatimes.com/life-style/people/her-grandfather-nearly-lost-2000-to-an-online-scam-now-indian-american-teenager-tejasvi-manoj-is-helping-senior-citizens-identify-cyber-fraud-had-been-named-times-2025-kid-of-the-year/articleshow/137218163.cms",
+   "https://timesofindia.indiatimes.com/science/discovery/oak-ridge-scientists-created-a-polymer-that-turns-cloudy-when-stretched-and-clear-again-when-released-it-survived-more-than-100-cycles-without-failure-with-possible-uses-in-adaptive-windows-sensors-and-soft-robotics/articleshow/137196285.cms",
    "https://timesofindia.indiatimes.com/world/us/an-alabama-mans-property-was-sold-at-a-foreclosure-auction-for-131500-at-110-pm-he-filed-for-bankruptcy-1-hour-45-minutes-later-and-a-judge-has-now-refused-to-undo-the-sale-because-it-was-already-over/articleshow/137190407.cms",
    "https://timesofindia.indiatimes.com/world/uk/a-retired-builder-in-england-says-he-spent-150000-turning-a-barn-into-a-house-and-100000-on-appeals-to-save-it-the-building-has-now-been-knocked-down-and-he-is-living-in-a-former-chicken-shed-on-his-land/articleshow/137197020.cms",
    "https://timesofindia.indiatimes.com/life-style/people/a-class-9-student-from-tamil-nadu-built-a-teacher-helper-multipurpose-robot-using-cardboard-pvc-pipes-and-old-electronics-now-14-year-old-lokasurya-has-won-the-national-young-scientist-award/articleshow/137217161.cms",
@@ -3055,11 +3059,7 @@
    "https://timesofindia.indiatimes.com/science/discovery/a-horse-tooth-recovered-from-a-somerset-cave-nearly-100-years-ago-remained-overlooked-in-a-museum-collection-researchers-finally-discovered-the-surprising-purpose-it-served-for-ice-age-humans/articleshow/137199365.cms",
    "https://timesofindia.indiatimes.com/world/us/he-arrived-in-new-york-with-just-240-and-nowhere-to-sleep-years-later-he-built-a-pizza-chain-and-donated-200000-slices-to-people-in-need/articleshow/137198144.cms",
    "https://timesofindia.indiatimes.com/india/gurez-avalanche-why-it-took-three-days-for-news-of-buried-village-to-reach-authorities/articleshow/137207203.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/there-will-be-dew-eden-curators-big-warning-ahead-of-india-zimbabwe-odi/articleshow/137206991.cms",
-   "https://timesofindia.indiatimes.com/india/cm-yogi-adityanath-is-ups-lee-kuan-yew-bjp-will-break-past-poll-records-rajnath-singh/articleshow/137206781.cms",
-   "https://timesofindia.indiatimes.com/sports/nhl/news/auston-matthews-luxurious-toronto-mansion-attracts-attention-a-closer-look-at-the-maple-leafs-captains-impressive-home-and-lifestyle-away-from-the-rink/articleshow/137191218.cms",
-   "https://timesofindia.indiatimes.com/sports/nfl/news/russell-wilson-and-ciaras-860-million-seattle-sounders-face-familiar-rivals-as-mls-introduces-unusual-14-game-season-in-2027/articleshow/137203854.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/la28-olympics-india-qualify-for-mens-and-womens-cricket-events-as-icc-confirms-qualification-pathway/articleshow/137203803.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/there-will-be-dew-eden-curators-big-warning-ahead-of-india-zimbabwe-odi/articleshow/137206991.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/politics-and-nation/ravi-shankar-prasad-questions-arnab-goswamis-arrest/articleshow/79035225.cms",
@@ -8688,7 +8688,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 41,
-  "https://www.hollywoodreporterindia.com/feed/": 33
+  "https://www.business-standard.com/rss/latest.rss": 42,
+  "https://www.hollywoodreporterindia.com/feed/": 34
  }
 }
