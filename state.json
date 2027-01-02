@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798909331",
+   "https://www.aljazeera.com/?t=1798909574",
+   "https://www.aljazeera.com/?t=1798903884",
+   "https://www.aljazeera.com/?t=1798909336",
    "https://www.aljazeera.com/?t=1798904768",
    "https://www.aljazeera.com/?t=1798901883",
    "https://www.aljazeera.com/?t=1798905812",
@@ -296,13 +300,12 @@
    "https://www.aljazeera.com/?t=1798610440",
    "https://www.aljazeera.com/?t=1798617351",
    "https://www.aljazeera.com/?t=1798611725",
-   "https://www.aljazeera.com/?t=1798616112",
-   "https://www.aljazeera.com/?t=1797514646",
-   "https://www.aljazeera.com/?t=1798564719",
-   "https://www.aljazeera.com/?t=1798613820",
-   "https://www.aljazeera.com/?t=1798615135"
+   "https://www.aljazeera.com/?t=1798616112"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/cr8661pglw9go#0",
+   "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#1",
+   "https://www.bbc.co.uk/news/articles/c94ggked2rzjo#1",
    "https://www.bbc.co.uk/sounds/play/p0px27bn#2",
    "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo#0",
    "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo#0",
@@ -599,10 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
    "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo#0",
    "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo#0",
-   "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo#1",
-   "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko#1",
-   "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o#1",
-   "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1"
+   "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo#1"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/us-strikes-in-iran-what-to-know-about-the-mother-of-all-bombs/a-80336094?maca=en-rss-en-all-1573-rdf",
@@ -1862,6 +1862,12 @@
    "bcd29a32-ffba-11f1-981b-276f6df0008d"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71884470",
+   "article-71884351",
+   "article-71884440",
+   "article-71884592",
+   "article-71884504",
+   "article-71884346",
    "article-71884465",
    "article-71883891",
    "article-71884507",
@@ -2155,13 +2161,7 @@
    "article-71880577",
    "article-71880542",
    "article-71880363",
-   "article-71880306",
-   "article-71880599",
-   "article-71880196",
-   "article-71879913",
-   "article-71880354",
-   "article-71880430",
-   "article-71879972"
+   "article-71880306"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/video-shows-moment-when-iran-drone-blew-up-us-embassy-in-iraqs-baghdad-israel-tehran-trump-12543360#publisher=newsstand",
@@ -2466,6 +2466,7 @@
    "https://www.ndtv.com/india-news/indias-2026-foreign-policy-trade-breakthrough-west-asia-war-and-diplomatic-balancing-12532368#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/18monthold-falls-into-churning-washing-machine-in-ups-aligarh-dies-101798908922185.html",
    "https://www.hindustantimes.com/india-news/girl-3-allegedly-raped-murdered-at-ccs-university-campus-in-meerut-accused-absconding-101798907754263.html",
    "https://www.hindustantimes.com/india-news/avalanche-warning-issued-for-13-districts-of-jammu-and-kashmir-for-next-24-hours-101798902230295.html",
    "https://www.hindustantimes.com/india-news/road-accident-figures-under-scrutiny-after-inconsistencies-in-morth-reports-101798902652466.html",
@@ -2764,10 +2765,10 @@
    "https://www.hindustantimes.com/india-news/ncsc-gets-1-09-707-complaints-in-5-years-disposes-of-1-31-705-cases-govt-101798626003263.html",
    "https://www.hindustantimes.com/india-news/trade-marks-amendment-bill-designs-amendment-bill-referred-to-parliamentary-panel-for-scrutiny-101798625732796.html",
    "https://www.hindustantimes.com/india-news/maintain-peace-desist-from-spreading-rumors-jnu-appeals-after-student-found-dead-on-campus-delhi-news-101798625563664.html",
-   "https://www.hindustantimes.com/india-news/andhra-govt-steps-in-to-support-tomato-onion-farmers-amid-price-fluctuations-101798625659806.html",
-   "https://www.hindustantimes.com/india-news/announcement-will-be-made-soon-akhilesh-on-up-seat-sharing-deal-with-congress-101798624707381.html"
+   "https://www.hindustantimes.com/india-news/andhra-govt-steps-in-to-support-tomato-onion-farmers-amid-price-fluctuations-101798625659806.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/sports/cricket/news/there-is-consensus-shoaib-akhtar-reveals-mohsin-naqvis-plans-to-take-psl-to-next-level/articleshow/137249509.cms",
    "https://timesofindia.indiatimes.com/world/us/lethal-plots-us-report-flags-india-among-countries-targeted-by-iran-linked-threats/articleshow/137245279.cms",
    "https://timesofindia.indiatimes.com/city/delhi/told-family-she-was-going-to-a-birthday-party-21-year-old-boutique-worker-found-murdered-with-throat-slit-near-temple-in-delhis-dwarka-next-morning/articleshow/137254582.cms",
    "https://timesofindia.indiatimes.com/world/us/now-we-negotiate-with-bombs-trump-aide-hegseth-issues-stark-warning-to-iran/articleshow/137252952.cms",
@@ -3066,8 +3067,7 @@
    "https://timesofindia.indiatimes.com/life-style/people/dilip-sakhiya-set-up-a-trust-in-gujarat-in-2017-with-cattle-welfare-as-an-early-focus-nine-years-later-its-work-on-more-than-19500-water-conservation-structures-has-won-it-a-national-award/articleshow/137218754.cms",
    "https://timesofindia.indiatimes.com/home/environment/global-warming/india-breaks-temperature-record-as-2026-emerges-hottest-year-since-1901-imd/articleshow/137221446.cms",
    "https://timesofindia.indiatimes.com/defence/news/aircraft-crashes-plunge-to-just-3-in-2026-how-indian-military-aviation-got-safer/articleshow/137221602.cms",
-   "https://timesofindia.indiatimes.com/world/us/us-envoy-sergio-gor-rings-in-2027-with-trump-at-mar-a-lago-bash-shares-video-dancing-with-rubio/articleshow/137221729.cms",
-   "https://timesofindia.indiatimes.com/city/srinagar/they-were-making-breakfast-after-a-night-without-sleep-when-tragedy-struck-the-harrowing-story-of-gurez-villagers-who-kept-their-shoes-and-socks-on-in-fear-before-a-massive-avalanche-claimed-31-lives/articleshow/137220666.cms"
+   "https://timesofindia.indiatimes.com/world/us/us-envoy-sergio-gor-rings-in-2027-with-trump-at-mar-a-lago-bash-shares-video-dancing-with-rubio/articleshow/137221729.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/world/business/seattle-washington-two-college-friends-in-their-20s-quit-microsoft-and-ey-jobs-on-the-same-day-poured-their-savings-into-opening-a-caf-and-now-employ-six-people/articleshow/137249897.cms",
@@ -4295,6 +4295,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71884588",
    "article-71884605",
    "article-71884580",
    "article-71884522",
@@ -4593,8 +4594,7 @@
    "article-71864410",
    "article-71864399",
    "article-71864347",
-   "article-71864307",
-   "article-71864159"
+   "article-71864307"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -8731,7 +8731,8 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 110,
-  "https://www.hollywoodreporterindia.com/feed/": 29
+  "https://www.business-standard.com/rss/latest.rss": 111,
+  "https://www.hollywoodreporterindia.com/feed/": 30,
+  "https://www.dawn.com/feeds/home": 1
  }
 }
