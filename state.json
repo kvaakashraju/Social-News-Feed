@@ -303,6 +303,8 @@
    "https://www.aljazeera.com/?t=1798586099"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
+   "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo#0",
+   "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo#3",
    "https://www.bbc.co.uk/news/videos/c699915z3329o#2",
    "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo#0",
    "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o#1",
@@ -600,9 +602,7 @@
    "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o#1",
    "https://www.bbc.co.uk/news/articles/cxj004drvqj2o#1",
    "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#1",
-   "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
-   "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
-   "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0"
+   "https://www.bbc.co.uk/news/videos/cq988yn96773o#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
    "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-all-1573-rdf",
@@ -1857,6 +1857,12 @@
    "dfb22d1c-ff86-11f1-bc80-352dfa8346df"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883482",
+   "article-71883322",
+   "article-71883405",
+   "article-71883077",
+   "article-71883462",
+   "article-71883716",
    "article-71883619",
    "article-71883383",
    "article-71883441",
@@ -2150,13 +2156,7 @@
    "article-71879555",
    "article-71877111",
    "article-71879472",
-   "article-71879323",
-   "article-71879458",
-   "article-71879466",
-   "article-71879283",
-   "article-71879445",
-   "article-71878927",
-   "article-71877349"
+   "article-71879323"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/the-weakest-link-in-your-banks-cybersecurity-may-be-a-company-you-have-never-even-heard-of-12542502#publisher=newsstand",
@@ -2763,6 +2763,14 @@
    "https://www.hindustantimes.com/india-news/180-people-died-during-hazardous-cleaning-of-sewer-septic-tanks-in-3-yrs-govt-101798622821697.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/holiday-in-goa-not-abroad-fadnavis-takes-a-dig-at-rahul-gandhi/articleshow/137250582.cms",
+   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/they-were-pretty-clear-i-had-to-abide-shreyas-iyer-opens-up-on-being-dropped-and-losing-india-vice-captaincy/articleshow/137247723.cms",
+   "https://timesofindia.indiatimes.com/world/canada/an-ontario-woman-borrowed-c24200-from-her-late-mothers-estate-to-fix-her-roof-after-a-windstorm-and-paid-it-all-back-a-judge-threw-out-her-brothers-150-objections-but-said-she-still-owes-interest-on-it/articleshow/137246834.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-pink-flamingo-escaped-from-a-utah-aviary-in-the-late-1980s-and-nobody-could-catch-him-he-kept-coming-back-to-the-great-salt-lake-in-winter-living-on-brine-shrimp-until-2005/articleshow/137247494.cms",
+   "https://timesofindia.indiatimes.com/world/australia/an-australian-apartment-owner-was-ordered-to-lose-the-garage-door-across-his-parking-space-though-nobody-had-formally-applied-for-its-removal-appeal-members-have-thrown-the-order-out-as-he-was-never-warned/articleshow/137248353.cms",
+   "https://timesofindia.indiatimes.com/technology/tech-news/almost-a-month-after-returning-to-nvidia-as-ceo-the-living-trust-that-jensen-huang-shares-with-his-wife-lori-donated-126-million-worth-nvidia-shares-of-this-42-million-went-to-an-unnamed-account/articleshow/137249282.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-florida-uber-driver-charged-a-90-year-old-woman-26522-for-a-17-97-ride-police-say-he-targeted-her-because-of-her-age-and-had-previously-overcharged-another-elderly-passenger/articleshow/137250346.cms",
+   "https://timesofindia.indiatimes.com/world/us/california-highway-collapses-into-ravine-as-powerful-winter-storm-brings-flash-floods-mudslides/articleshow/137249889.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/ahead-of-zimbabwe-series-opener-shreyas-iyer-reveals-what-makes-virat-kohli-a-benchmark-for-indias-next-generation/articleshow/137248495.cms",
    "https://timesofindia.indiatimes.com/city/agra/7-days-after-wedding-aligarh-man-goes-missing-ahead-of-wifes-2nd-rukhsati-leaves-phone-behind-takes-sim/articleshow/137247743.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/trump-shares-map-of-strikes-on-159-iran-locations-israel-says-200-jets-joined-assault/articleshow/137247815.cms",
@@ -3054,17 +3062,13 @@
    "https://timesofindia.indiatimes.com/technology/tech-news/virginia-becomes-the-fourth-us-state-to-declare-emergency-after-cyberattacks-heres-what-made-the-governor-abigail-spanberger-raise-red-flag-and-announce-stopping-of-all-activities/articleshow/137218371.cms",
    "https://timesofindia.indiatimes.com/world/rest-of-world/indian-origin-researchers-in-australia-helped-develop-a-waterproof-heart-monitor-that-can-be-worn-for-up-to-14-days-without-wires-or-gel-their-lightweight-patch-has-now-entered-clinical-trials-in-perth/articleshow/137164408.cms",
    "https://timesofindia.indiatimes.com/world/us/minimum-wages-rise-in-16-us-states-on-january-1-affecting-more-than-6-6-million-workers-with-michigan-getting-the-biggest-jump-from-13-73-to-15-an-hour-and-washington-state-now-paying-the-highest-at-17-73/articleshow/137217928.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-head-of-engineering-apologises-admits-that-anthropic-claude-has-been-sending-users-chats-to-an-outside-company-since-june-2024-the-company-also-ran-a-secret-test-that-collected-/articleshow/137217875.cms",
-   "https://timesofindia.indiatimes.com/world/us/at-14-indian-origin-student-mihir-garimella-from-pittsburgh-built-a-fruit-fly-inspired-robot-and-won-a-google-science-award-his-ai-startup-has-raised-68-million-and-he-is-on-the-forbes-30-under-30-list/articleshow/137186888.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/mitchell-starc-gives-injury-update-ahead-of-australia-new-zealand-fourth-test/articleshow/137216590.cms",
-   "https://timesofindia.indiatimes.com/defence/news/from-missile-tech-to-marine-engines-what-indias-defence-sector-achieved-in-2026/articleshow/137218026.cms",
-   "https://timesofindia.indiatimes.com/legal/news/liquor-shop-charged-man-rs-120-extra-for-3-beer-bottles-refused-to-give-bill-consumer-commission-orders-refund-with-9-interest-rs-7500-compensation-and-rs-5000-legal-costs/articleshow/137218291.cms",
-   "https://timesofindia.indiatimes.com/city/gurgaon/haryana-farmer-who-paid-rs-50200-for-tubewell-connection-under-self-execution-scheme-gets-rs-1-73-lakh-recovery-demand-in-2-bills-consumer-commission-scraps-it-orders-uhbvn-to-pay-rs-21000/articleshow/137218150.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/upi-transactions-hit-record-rs-32-4-lakh-crore-in-december-as-year-end-spending-picks-up/articleshow/137217856.cms",
-   "https://timesofindia.indiatimes.com/india/army-airlifts-75-people-from-avalanche-hit-gurez-toll-30-26-missing/articleshow/137215375.cms",
-   "https://timesofindia.indiatimes.com/world/rest-of-world/kim-jong-un-backs-cuba-in-revolution-anniversary-letter-condemns-us-military-action/articleshow/137218082.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-head-of-engineering-apologises-admits-that-anthropic-claude-has-been-sending-users-chats-to-an-outside-company-since-june-2024-the-company-also-ran-a-secret-test-that-collected-/articleshow/137217875.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/world/us/flying-through-dubai-doha-or-tel-aviv-in-the-coming-weeks-what-happened-to-travelers-during-the-last-iran-strikes-and-how-to-protect-your-trip-now/articleshow/137248115.cms",
+   "https://economictimes.indiatimes.com/news/defence/former-iranian-nuclear-negotiator-ali-baqeri-kani-killed-in-us-israeli-strikes/articleshow/137250266.cms",
+   "https://economictimes.indiatimes.com/news/defence/father-of-missilesiran-vows-retaliation-with-a-secret-weapon-says-see-you-soon-usa-trump/articleshow/137242940.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/archana-puran-singhs-150-year-old-dehradun-home-has-vintage-doors-ceilings-tree-planted-by-her-great-grandfather-village-also-has-school-started-by-her-father-road-named-after-her-uncle-more/articleshow/137249564.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/irans-security-council-to-take-charge-if-supreme-leader-mojtaba-khamenei-dies/articleshow/137249277.cms",
    "https://economictimes.indiatimes.com/news/new-updates/kerala-man-leaves-rs-60-lpa-kuwait-job-to-extract-virgin-coconut-oil-from-copra-with-wife-calicut-couple-gets-indian-patent-for-their-cold-pressing-method/articleshow/137248297.cms",
    "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-better-prepared-for-fresh-gulf-crisis-with-oil-lpg-stocks/articleshow/137248202.cms",
@@ -3360,11 +3364,7 @@
    "https://economictimes.indiatimes.com/news/economy/indicators/indias-economy-stands-firm-amid-global-turmoil-but-ai-cyber-threats-and-geopolitical-shocks-worry-rbi/articleshow/137168567.cms",
    "https://economictimes.indiatimes.com/news/new-updates/maharashtra-footwear-sellers-daughter-wins-first-prize-at-national-painting-competition-while-preparing-for-class-10-board-exams-15-year-olds-artwork-inspired-by-swami-vivekananda-travels-to-kolkata/articleshow/137165759.cms",
    "https://economictimes.indiatimes.com/wealth/tax/have-undisclosed-foreign-assets-you-have-time-until-december-31-2026-to-declare-under-fast-ds-2026-scheme/articleshow/137167818.cms",
-   "https://economictimes.indiatimes.com/world/people/who-is-priscilla-chan-the-meta-billionaires-wife-went-from-pediatrician-to-directing-billions-into-science-and-healthcare-how-much-of-mark-zuckerbergs-fortune-does-she-actually-own/articleshow/137144924.cms",
-   "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report/articleshow/137161262.cms",
-   "https://economictimes.indiatimes.com/news/new-updates/2027-holiday-calendar-india-with-festivals-from-maha-shivratri-holi-to-diwali-and-ganesh-chaturthi-check-full-month-wise-list/articleshow/137165619.cms",
-   "https://economictimes.indiatimes.com/industry/energy/oil-gas/lpg-cylinder-price-hike-govt-clarifies-calls-reports-misleading/articleshow/137165300.cms",
-   "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms"
+   "https://economictimes.indiatimes.com/world/people/who-is-priscilla-chan-the-meta-billionaires-wife-went-from-pediatrician-to-directing-billions-into-science-and-healthcare-how-much-of-mark-zuckerbergs-fortune-does-she-actually-own/articleshow/137144924.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4290,6 +4290,9 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71883701",
+   "article-71883720",
+   "article-71883803",
    "article-71883649",
    "article-71883594",
    "article-71883490",
@@ -4586,10 +4589,7 @@
    "article-71862763",
    "article-71862816",
    "article-71862793",
-   "article-71862796",
-   "article-71862794",
-   "article-71862762",
-   "article-71862752"
+   "article-71862796"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7356,6 +7356,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/eow-arrests-motivational-speaker-narvekar-for-alleged-4-crore-fraud/articleshow/136991784.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-govt-to-redevelop-sp-mukherjee-marg-to-decongest-old-delhi-cm-101798898174937.html",
    "https://www.hindustantimes.com/cities/delhi-news/two-rajasthan-men-held-for-illegal-arms-supply-in-delhi-7-pistols-10-cartridges-seized-101798895247713.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-logs-7-3-deg-c-low-air-quality-remains-poor-101798895066424.html",
    "https://www.hindustantimes.com/cities/delhi-news/jnu-likely-to-discuss-tighter-hostel-security-cctv-installation-after-student-murder-101798893081701.html",
@@ -7654,8 +7655,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/gole-market-museum-to-be-completed-by-dec-2027-101797791956539.html",
    "https://www.hindustantimes.com/cities/delhi-news/india-biennale-artists-capture-delhi-s-changing-landscape-on-canvas-101797791954557.html",
    "https://www.hindustantimes.com/cities/delhi-news/on-run-for-5-years-2-held-in-moti-nagar-kidnapping-murder-case-101797791923528.html",
-   "https://www.hindustantimes.com/cities/delhi-news/delhi-public-safety-bill-proposes-mandatory-cctvs-in-crowded-areas-101797791911666.html",
-   "https://www.hindustantimes.com/cities/delhi-news/delhi-govt-clears-tourism-board-bill-likely-to-be-tabled-in-winter-session-101797791910236.html"
+   "https://www.hindustantimes.com/cities/delhi-news/delhi-public-safety-bill-proposes-mandatory-cctvs-in-crowded-areas-101797791911666.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
    "https://www.hindustantimes.com/cricket/focus-on-rohit-sharma-virat-kohli-as-zimbabwe-set-up-historic-date-after-25-years-101798896581160.html",
@@ -8721,7 +8721,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 95,
-  "https://www.hollywoodreporterindia.com/feed/": 14
+  "https://www.business-standard.com/rss/latest.rss": 96,
+  "https://www.hollywoodreporterindia.com/feed/": 15
  }
 }
