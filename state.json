@@ -1,6 +1,10 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798277419",
+   "https://www.aljazeera.com/?t=1798817299",
+   "https://www.aljazeera.com/?t=1798873393",
+   "https://www.aljazeera.com/?t=1798868867",
    "https://www.aljazeera.com/?t=1798876214",
    "https://www.aljazeera.com/?t=1798872576",
    "https://www.aljazeera.com/?t=1772644371",
@@ -296,11 +300,7 @@
    "https://www.aljazeera.com/?t=1798558670",
    "https://www.aljazeera.com/?t=1798562420",
    "https://www.aljazeera.com/?t=1798557019",
-   "https://www.aljazeera.com/?t=1798559139",
-   "https://www.aljazeera.com/?t=1798545867",
-   "https://www.aljazeera.com/?t=1798550604",
-   "https://www.aljazeera.com/?t=1798562602",
-   "https://www.aljazeera.com/?t=1798562170"
+   "https://www.aljazeera.com/?t=1798559139"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o#0",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/modi-calls-de-escalation-as-india-braces-for-renewed-iran-war-impact/live-80334337?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/can-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/who-owns-what-humboldt-forum-explores-responsibility-issues/a-80158150?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2027/01/1169095",
@@ -1553,6 +1553,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "79dc7ea8-0683-11f2-b49b-73db51e8ac6e",
    "0d0900b8-0637-11f2-b6ea-5d3fb8d717c6",
    "828a475e-0653-11f2-a3b7-2381b25dfd61",
    "cdfe6498-0650-11f2-89e5-a1da822ba297",
@@ -1851,10 +1852,11 @@
    "7627b466-ff13-11f1-b462-7ff1a28e8a33",
    "ca7bd30c-ff00-11f1-bb6d-d744354a8edc",
    "fdfd1bc8-fef6-11f1-b956-bf5eecb10a20",
-   "5c226d04-feeb-11f1-b997-ed5da2b97838",
-   "befbacbc-feb2-11f1-b6ef-e95dc0339866"
+   "5c226d04-feeb-11f1-b997-ed5da2b97838"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71882954",
+   "article-71882931",
    "article-71882921",
    "article-71882911",
    "article-71881012",
@@ -2152,11 +2154,10 @@
    "article-71877824",
    "article-71877772",
    "article-71877077",
-   "article-71876581",
-   "article-71877607",
-   "article-71877442"
+   "article-71876581"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/irans-ex-foreign-minister-ali-bagheri-kani-killed-in-new-us-israeli-strikes-12541366#publisher=newsstand",
    "https://www.ndtv.com/world-news/how-us-iran-israel-war-unfolded-a-timeline-of-key-developments-12541063#publisher=newsstand",
    "https://www.ndtv.com/india-news/india-could-get-domestic-alternative-to-whatsapp-telegram-in-2027-ashwini-vaishnaw-12541271#publisher=newsstand",
    "https://www.ndtv.com/india-news/pm-modi-on-new-us-iran-attacks-middle-east-tensions-ready-to-contribute-towards-peace-12541103#publisher=newsstand",
@@ -2455,10 +2456,10 @@
    "https://www.ndtv.com/india-news/raghav-chadha-seeks-option-to-speak-to-humans-on-customer-care-helplines-12529985#publisher=newsstand",
    "https://www.ndtv.com/india-news/regulator-seeks-records-of-meeting-at-which-noel-tata-appointed-sdtt-trustee-12531472#publisher=newsstand",
    "https://www.ndtv.com/india-news/would-contest-against-him-if-given-chance-mohammed-shamis-estranged-wife-12531233#publisher=newsstand",
-   "https://www.ndtv.com/india-news/telanganas-rs-30-000-crore-plan-to-brace-for-el-nino-12531313#publisher=newsstand",
    "https://www.ndtv.com/india-news/telanganas-rs-30-000-crore-plan-to-brace-for-el-nino-12531313#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/6000-pentazocine-injections-3-000-alprazolam-tablets-seized-in-gurugram-man-held-101798876322001.html",
    "https://www.hindustantimes.com/india-news/jjb-cannot-cancel-juvenile-s-bail-for-violating-conditions-delhi-hc-101798876428847.html",
    "https://www.hindustantimes.com/india-news/vacb-arrests-43-in-35-trap-cases-in-2026-69-convicted-in-56-cases-in-keralam-101798873953002.html",
    "https://www.hindustantimes.com/india-news/162-roads-two-highways-remain-closed-as-snow-disruptions-persist-in-himachal-pradesh-101798871378920.html",
@@ -2757,10 +2758,11 @@
    "https://www.hindustantimes.com/india-news/trainee-pilot-dies-friend-survives-after-suv-plunges-into-ditch-in-aligarh-family-suspects-foul-play-101798610329477.html",
    "https://www.hindustantimes.com/india-news/newborn-dies-after-ambulance-driver-cuts-off-oxygen-supply-amid-dispute-in-ups-bareilly-101798614939497.html",
    "https://www.hindustantimes.com/india-news/hspcb-intensifies-drive-against-banned-plastic-seizes-375-kg-in-latest-raid-101798615140741.html",
-   "https://www.hindustantimes.com/india-news/pavan-kapoor-assumes-charge-as-india-new-foreign-secretary-mea-senior-diplomat-101798612894468.html",
-   "https://www.hindustantimes.com/india-news/will-ai-forensic-tools-hold-up-in-court-parliamentary-panel-asks-mha-101798613280816.html"
+   "https://www.hindustantimes.com/india-news/pavan-kapoor-assumes-charge-as-india-new-foreign-secretary-mea-senior-diplomat-101798612894468.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/india/kejriwals-corruption-ended-in-delhi-now-he-has-gone-to-punjab-amit-shah-targets-aap-chief/articleshow/137242572.cms",
+   "https://timesofindia.indiatimes.com/defence/international/china-set-to-overtake-russia-as-worlds-second-largest-arms-exporter-pentagon/articleshow/137242434.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-on-his-final-conversation-with-steve-jobs-who-was-his-fiercest-competitor-and-two-had-open-disagreements-our-discussion-extended-beyond/articleshow/137241937.cms",
    "https://timesofindia.indiatimes.com/india/markets-abroad-jobs-at-home-pm-modi-hails-mega-trade-deals-at-rozgar-mela/articleshow/137242576.cms",
    "https://timesofindia.indiatimes.com/world/uk/an-ordinary-looking-stamp-album-owned-by-a-man-from-devon-england-held-two-penny-blacks-an-1840-twopenny-blue-and-rare-victorian-stamps-and-the-collection-was-expected-to-fetch-more-than-2500-at-auction/articleshow/137207008.cms",
@@ -3058,11 +3060,13 @@
    "https://timesofindia.indiatimes.com/business/international-business/gucci-parent-kering-dumped-1-57-lakh-luxury-bags-shoes-clothes-worth-78-million-in-2025-heres-why/articleshow/137213694.cms",
    "https://timesofindia.indiatimes.com/world/us/red-scare-again-trump-invokes-72-year-old-law-to-hunt-down-communist-groups-targets-cuba-links/articleshow/137213650.cms",
    "https://timesofindia.indiatimes.com/world/us/were-working-to-get-them-out-trump-on-americans-stranded-in-cuba/articleshow/137213733.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/news/kane-williamson-becomes-second-kiwi-cricketer-to-receive-knighthood-reveals-he-initally-though-it-was-a-scam/articleshow/137213606.cms",
-   "https://timesofindia.indiatimes.com/world/us/an-ohio-couple-bought-about-76-acres-and-went-to-court-to-stop-two-neighbouring-households-using-a-60-foot-section-of-their-driveway-a-1964-map-has-now-cost-them-the-case-and-the-neighbours-can-even-park-there/articleshow/137164883.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-men-who-keep-old-receipts-bills-and-transaction-records-long-after-they-are-needed-may-have-a-deeper-need-for-financial-security-how-the-fear-of-losing-control-influences-everyday-habits/articleshow/137198935.cms"
+   "https://timesofindia.indiatimes.com/sports/cricket/news/kane-williamson-becomes-second-kiwi-cricketer-to-receive-knighthood-reveals-he-initally-though-it-was-a-scam/articleshow/137213606.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/wealth/tax/landowner-to-get-rs-83-lakh-plus-15-interest-from-nhai-karnataka-hc-rules-gst-cannot-apply-to-land-acquisition-compensation/articleshow/137172199.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/25-km-from-district-headquarters-a-chhattisgarh-village-gets-electricity-for-the-first-time-after-79-years-of-independence-150-households-celebrate-new-year-as-550-poles-bring-power-to-their-homes/articleshow/137242039.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/number-game/slideshow/137242451.cms",
+   "https://economictimes.indiatimes.com/markets/stocks/news/will-escalating-us-iran-tensions-knock-nifty-bulls-off-balance-heres-what-analysts-say/articleshow/137242463.cms",
    "https://economictimes.indiatimes.com/nri/latest-updates/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-disrupt-middle-east-flights/articleshow/137242312.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/donald-trump-sends-out-a-clear-message-with-high-risk-iran-cuba-gamble/articleshow/137242278.cms",
    "https://economictimes.indiatimes.com/news/india/aikyam-balam-samajasya-pm-modi-calls-21st-rozgar-mela-a-sabka-prayas-initiative-distributes-71000-job-letters/articleshow/137242114.cms",
@@ -3358,11 +3362,7 @@
    "https://economictimes.indiatimes.com/news/india/indias-10-biggest-news-stories-of-2026-bjps-bengal-victory-neet-paper-leak-t20-world-cup-glory-7-other-major-events-in-space-technology-trade-more/articleshow/137161479.cms",
    "https://economictimes.indiatimes.com/news/sports/cricket/kohli-rohit-out-yuvraj-vaibhav-in-yograj-singhs-all-time-t20-xi-sparks-debate/articleshow/137161003.cms",
    "https://economictimes.indiatimes.com/news/new-updates/jammu-and-kashmir-flight-status-today-december-30-srinagar-airport-suspends-night-operations-after-snowfall-indigo-and-air-india-express-cancel-flights-check-full-list/articleshow/137161513.cms",
-   "https://economictimes.indiatimes.com/wealth/invest/will-fd-interest-rates-rise-above-9-in-2027-as-banks-struggle-to-get-enough-deposits-to-meet-rising-credit-demand/articleshow/137161000.cms",
-   "https://economictimes.indiatimes.com/news/india/new-face-at-mea-who-is-pavan-kapoor-indias-new-foreign-secretary-succeeding-vikram-misri/articleshow/137160987.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/jio-platforms-shares-fall-3-in-one-month-hdfc-securities-sees-up-to-18-upside-in-bull-case-check-buying-strategy/articleshow/137160454.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/ashoka-buildcon-shares-rally-8-after-receiving-two-rajasthan-metro-projects-worth-rs-2758-crore/articleshow/137160121.cms",
-   "https://economictimes.indiatimes.com/news/india/not-a-single-weak-moment-pm-modi-lists-indias-big-wins-in-growth-security-and-infra-in-his-2026-report-card/articleshow/137160525.cms"
+   "https://economictimes.indiatimes.com/wealth/invest/will-fd-interest-rates-rise-above-9-in-2027-as-banks-struggle-to-get-enough-deposits-to-meet-rising-credit-demand/articleshow/137161000.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4288,6 +4288,7 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71882964",
    "article-71882873",
    "article-71882904",
    "article-71882818",
@@ -4586,8 +4587,7 @@
    "article-71861786",
    "article-71861664",
    "article-71861559",
-   "article-71861575",
-   "article-71861551"
+   "article-71861575"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7656,6 +7656,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhis-aqi-soars-to-304-as-air-quality-worsens-to-very-poor-relief-unlikely-for-3-days-101797771647520.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/he-will-be-at-home-greg-chappell-wants-vaibhav-sooryavanshi-in-indias-test-team-for-border-gavaskar-trophy-101798874980640.html",
    "https://www.hindustantimes.com/cricket/man-detained-after-wife-allegedly-bites-scratches-police-officers-in-attempt-to-meet-virat-kohli-101798869886917.html",
    "https://www.hindustantimes.com/cricket/you-are-getting-your-money-from-india-shoaib-akhtar-hits-out-at-ecb-chairman-for-psl-funding-comment-101798868267846.html",
    "https://www.hindustantimes.com/cricket/hugely-exciting-opportunity-travis-head-responds-to-reported-inr-138-crore-psl-offer-after-ipl-2027-exit-101798865969614.html",
@@ -7933,6 +7934,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/priyanka-chopra-reshares-romantic-moment-from-nick-jonas-2026-photo-dump/articleshow/137242986.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/farah-khan-reveals-she-has-13-firs-against-her-says-joke-got-her-effigy-burnt-in-punjab/articleshow/137242846.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/street-interviewer-asks-arjun-rampal-about-his-job-dhurandhar-actor-puts-family-first-before-mentioning-acting-career-netizens-react/articleshow/137242554.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/i-feel-really-lucky-jaideep-ahlawat-opens-up-on-king-casting-shah-rukh-khan-personally-narrated-story-despite-small-role/articleshow/137242504.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/i-have-done-many-films-but-ramkumar-recalls-what-mamitha-baiju-told-him-after-watching-irandu-vaanam/articleshow/137242306.cms",
@@ -8230,11 +8233,10 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khans-king-lands-in-fresh-legal-trouble-as-police-complaint-seeks-fir-for-hurting-muslim-sentiments-over-burqa-clad-woman-in-blast-scene/articleshow/137120058.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/music/news/javed-ali-explains-how-reels-changed-the-way-we-listen-to-songs-saying-peoples-patience-has-reduced-shares-his-take-on-ai-in-music/articleshow/137117996.cms",
    "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/its-very-easy-to-blame-vijay-sethupathi-defends-cinema-after-being-asked-about-rising-crime-concerns-in-tamil-nadu-skips-questions-on-cm-vijays-government/articleshow/137117188.cms",
-   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/jr-ntr-janhvi-kapoor-chuttamalle-ai-deepfake-case-police-confirm-arrests-say-yes-we-have-made-arrests/articleshow/137115216.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/isha-koppikar-on-why-she-no-longer-seeks-unnecessary-approval-in-entertainment-industry-you-cannot-please-everyone/articleshow/137113820.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ileana-dcruz-calls-2026-her-hardest-year-yet-says-it-broke-me-in-more-ways-than-i-imagined/articleshow/137113687.cms"
+   "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/jr-ntr-janhvi-kapoor-chuttamalle-ai-deepfake-case-police-confirm-arrests-say-yes-we-have-made-arrests/articleshow/137115216.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
+   "article-71882924",
    "article-71882769",
    "article-71879980",
    "article-71876243",
@@ -8704,7 +8706,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 73,
-  "https://www.france24.com/en/rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 74
  }
 }
