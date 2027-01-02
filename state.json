@@ -1555,6 +1555,7 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "72a21b92-06b6-11f2-a68e-274c8a7d4799",
    "05ddccd6-06ac-11f2-95d3-15f62b9f293c",
    "9ab9d8c2-06a7-11f2-90e4-4bec594bb328",
    "101d3690-06a8-11f2-8304-87a961ec2b56",
@@ -1853,10 +1854,13 @@
    "db367bee-ff81-11f1-85e7-1dd064315972",
    "3afbafb6-ff8e-11f1-be0f-2f9ff576aff5",
    "c389fffc-ff8b-11f1-b802-1fb3685ed249",
-   "7ffca42c-ff88-11f1-902f-81a40fea0b23",
-   "dfb22d1c-ff86-11f1-bc80-352dfa8346df"
+   "7ffca42c-ff88-11f1-902f-81a40fea0b23"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883752",
+   "article-71883448",
+   "article-71883883",
+   "article-71883514",
    "article-71883623",
    "article-71883560",
    "article-71883595",
@@ -2152,11 +2156,7 @@
    "article-71705006",
    "article-71879444",
    "article-71879651",
-   "article-71879748",
-   "article-71879656",
-   "article-71803819",
-   "article-71761071",
-   "article-71746164"
+   "article-71879748"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/the-weakest-link-in-your-banks-cybersecurity-may-be-a-company-you-have-never-even-heard-of-12542502#publisher=newsstand",
@@ -4290,6 +4290,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71884054",
+   "article-71884009",
    "article-71883892",
    "article-71883701",
    "article-71883720",
@@ -4587,9 +4589,7 @@
    "article-71862914",
    "article-71862900",
    "article-71862834",
-   "article-71862763",
-   "article-71862816",
-   "article-71862793"
+   "article-71862763"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7658,6 +7658,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-public-safety-bill-proposes-mandatory-cctvs-in-crowded-areas-101797791911666.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/jasprit-bumrah-is-special-you-have-to-look-after-him-courtney-walsh-101798898095242.html",
    "https://www.hindustantimes.com/cricket/ben-duckett-defends-harry-brooks-attacking-approach-amid-lean-patch-it-was-tough-work-101798895920642.html",
    "https://www.hindustantimes.com/cricket/focus-on-rohit-sharma-virat-kohli-as-zimbabwe-set-up-historic-date-after-25-years-101798896581160.html",
    "https://www.hindustantimes.com/cricket/cab-to-fulfil-rohit-sharmas-12-year-old-wish-with-special-gift-at-his-300th-odi-101798894541273.html",
@@ -8722,7 +8723,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 97,
-  "https://www.hollywoodreporterindia.com/feed/": 16
+  "https://www.business-standard.com/rss/latest.rss": 98,
+  "https://www.hollywoodreporterindia.com/feed/": 17
  }
 }
