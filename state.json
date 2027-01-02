@@ -1862,6 +1862,8 @@
    "023d8274-ffbd-11f1-a9c8-d5a64744b35b"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71827501",
+   "article-71876793",
    "article-71883929",
    "article-71883640",
    "article-71883974",
@@ -2159,9 +2161,7 @@
    "article-71879807",
    "article-71880619",
    "article-71880364",
-   "article-71880568",
-   "article-71880175",
-   "article-71880169"
+   "article-71880568"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/where-is-rs-54-000-bjp-asks-aap-about-punjab-cash-scheme-for-women-12543768#publisher=newsstand",
@@ -2768,6 +2768,9 @@
    "https://www.hindustantimes.com/india-news/trade-marks-amendment-bill-designs-amendment-bill-referred-to-parliamentary-panel-for-scrutiny-101798625732796.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-kansas-man-wrote-himself-a-120-million-cheque-from-an-account-that-had-held-no-more-than-115-19-that-month-he-sued-the-bank-for-1-78-billion-and-a-judge-has-now-thrown-out-his-case/articleshow/137192011.cms",
+   "https://timesofindia.indiatimes.com/world/uk/two-english-homeowners-put-up-a-large-garden-building-for-a-work-vehicle-tools-and-a-gym-an-inspector-found-it-was-well-designed-and-mostly-hidden-but-has-still-refused-permission-because-it-is-in-the-green-belt/articleshow/137201256.cms",
+   "https://timesofindia.indiatimes.com/life-style/relationships/psychology-says-people-who-feel-responsible-for-remembering-everyones-birthdays-doctors-appointments-family-plans-and-household-needs-may-be-carrying-an-invisible-mental-load-that-often-goes-unnoticed/articleshow/137249605.cms",
    "https://timesofindia.indiatimes.com/world/middle-east/mojtaba-khamenei-is-dead-trump-claims-irans-supreme-leader-killed-in-us-israel-strikes/articleshow/137255716.cms",
    "https://timesofindia.indiatimes.com/india/woman-pulled-alive-from-snow-after-6-days-jks-gurez-toll-hits-74-overall-89/articleshow/137257643.cms",
    "https://timesofindia.indiatimes.com/india/when-first-avalanche-hit-gurez-bare-hands-pulled-out-the-dead-and-the-living/articleshow/137257483.cms",
@@ -3064,10 +3067,7 @@
    "https://timesofindia.indiatimes.com/india/from-devastation-to-rescue-visuals-show-aftermath-of-gurez-avalanche-and-massive-evacuation-effort/articleshow/137222075.cms",
    "https://timesofindia.indiatimes.com/india/another-avalanche-strikes-jks-gurez-13-bodies-recovered-from-abdulahan-village/articleshow/137223709.cms",
    "https://timesofindia.indiatimes.com/defence/international/pakistan-records-deadliest-year-in-over-a-decade-as-violence-escalates-in-balochistan/articleshow/137221902.cms",
-   "https://timesofindia.indiatimes.com/technology/tech-news/elon-musks-neuralinks-first-human-participant-noland-arbaugh-describes-what-blew-his-mind-i-am-thinking-and-/articleshow/137221451.cms",
-   "https://timesofindia.indiatimes.com/world/middle-east/protests-political-manoeuvres-budget-trap-how-netanyahu-is-plotting-eisenkot-governments-fall/articleshow/137221227.cms",
-   "https://timesofindia.indiatimes.com/world/uk/a-61-year-old-scottish-mother-in-poor-health-faces-losing-the-council-house-she-has-rented-for-30-years-because-of-her-sons-drug-conviction-a-sheriff-had-let-her-stay-but-an-appeal-court-has-sided-with-the-council/articleshow/137176801.cms",
-   "https://timesofindia.indiatimes.com/india/pahalgam-terror-case-trial-in-absentia-begins-against-pakistan-based-handlers-hafiz-saeed-named/articleshow/137222662.cms"
+   "https://timesofindia.indiatimes.com/technology/tech-news/elon-musks-neuralinks-first-human-participant-noland-arbaugh-describes-what-blew-his-mind-i-am-thinking-and-/articleshow/137221451.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/nri/latest-updates/air-india-limits-india-dubai-flights-as-uae-imposes-restrictions/articleshow/137257492.cms",
@@ -8731,9 +8731,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 120,
-  "https://www.hollywoodreporterindia.com/feed/": 39,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1,
-  "https://www.dawn.com/feeds/home": 1
+  "https://www.business-standard.com/rss/latest.rss": 121,
+  "https://www.hollywoodreporterindia.com/feed/": 40
  }
 }
