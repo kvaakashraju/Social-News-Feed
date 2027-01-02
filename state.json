@@ -1,6 +1,8 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798868768",
+   "https://www.aljazeera.com/?t=1798865763",
    "https://www.aljazeera.com/?t=1798856619",
    "https://www.aljazeera.com/?t=1798862461",
    "https://www.aljazeera.com/?t=1798858630",
@@ -298,9 +300,7 @@
    "https://www.aljazeera.com/?t=1798553291",
    "https://www.aljazeera.com/?t=1798556641",
    "https://www.aljazeera.com/?t=1798547282",
-   "https://www.aljazeera.com/?t=1798551283",
-   "https://www.aljazeera.com/?t=1798551558",
-   "https://www.aljazeera.com/?t=1798544571"
+   "https://www.aljazeera.com/?t=1798551283"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cre339210x1ko#1",
@@ -1855,6 +1855,9 @@
    "befbacbc-feb2-11f1-b6ef-e95dc0339866"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71882744",
+   "article-71882716",
+   "article-71882667",
    "article-71882677",
    "article-71882646",
    "article-71882596",
@@ -2151,12 +2154,15 @@
    "article-71876885",
    "article-71877654",
    "article-71877139",
-   "article-71877387",
-   "article-71877099",
-   "article-71873211",
-   "article-71876829"
+   "article-71877387"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/world-news/us-iran-war-us-israel-iran-indian-national-killed-in-dubai-due-to-interceptor-debris-as-us-iran-trade-strikes-12540787#publisher=newsstand",
+   "https://www.ndtv.com/business-news/us-iran-war-how-rising-oil-prices-could-hit-india-aviation-sector-raise-airfares-12540880#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-iran-israel-war-irans-former-nuclear-negotiator-saeed-jalili-killed-in-us-israeli-airstrikes-12540802#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-india-trade-deal-trump-lists-india-trade-deal-as-top-2026-achievement-in-new-year-message-12540863#publisher=newsstand",
+   "https://www.ndtv.com/world-news/video-moment-israel-us-struck-iranian-targets-under-operation-epic-fury-2-12540815#publisher=newsstand",
+   "https://www.ndtv.com/business-news/centre-changes-strategy-for-short-term-debt-issuance-ahead-of-budget-2027-12540806#publisher=newsstand",
    "https://www.ndtv.com/india-news/meghalaya-coal-mine-blast-rescue-ops-called-off-after-over-a-week-12540772#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-israel-iran-war-news-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-12540746#publisher=newsstand",
    "https://www.ndtv.com/world-news/irans-devastating-blows-warning-to-us-israel-and-allies-after-new-strikes-abbas-araghchi-mohammad-bagher-ghalibaf-reaction-12540738#publisher=newsstand",
@@ -2450,13 +2456,7 @@
    "https://www.ndtv.com/india-news/81-searches-in-6-months-aap-flags-misuse-of-central-agencies-to-election-commission-in-punjab-12530621#publisher=newsstand",
    "https://www.ndtv.com/business-news/income-tax-return-deadline-why-filing-late-could-prove-expensive-12530465#publisher=newsstand",
    "https://www.ndtv.com/opinion/earn-more-keep-less-how-inflation-is-eating-into-your-salary-hikes-12530520#publisher=newsstand",
-   "https://www.ndtv.com/india-news/eyeing-women-voters-shiromani-akali-dal-announces-separate-maghi-conference-12530496#publisher=newsstand",
-   "https://www.ndtv.com/world-news/flydubai-co-pilot-who-attacked-smit-machchhar-to-face-trial-in-uae-for-attempted-murder-hijacking-12530374#publisher=newsstand",
-   "https://www.ndtv.com/india-news/in-dhubri-assam-congress-workers-clash-over-district-president-selection-12530200#publisher=newsstand",
-   "https://www.ndtv.com/india-news/sharad-pawars-official-biopic-announced-daughter-supriya-sule-unveils-first-look-12530190#publisher=newsstand",
-   "https://www.ndtv.com/india-news/akhilesh-yadav-attends-lok-sabha-speaker-om-birlas-tea-party-rahul-and-priyanka-gandhi-skip-12529616#publisher=newsstand",
-   "https://www.ndtv.com/india-news/on-camera-gujarat-advocate-critically-injured-after-cattle-rams-his-scooter-12530134#publisher=newsstand",
-   "https://www.ndtv.com/india-news/congress-benches-were-empty-kiren-rijiju-on-late-night-tribal-rights-debate-12529956#publisher=newsstand"
+   "https://www.ndtv.com/india-news/eyeing-women-voters-shiromani-akali-dal-announces-separate-maghi-conference-12530496#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/nhrc-seeks-report-from-mysuru-police-over-constable-s-suspension-for-singing-devotional-song-101798868266442.html",
@@ -2761,6 +2761,10 @@
    "https://www.hindustantimes.com/india-news/keralam-to-launch-operation-weed-out-to-detect-cannabis-cultivation-in-forest-areas-101798609470422.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/middle-east/indian-killed-by-air-defence-debris-in-dubai-amid-irans-retaliatory-missile-attacks-following-us-israeli-strikes/articleshow/137239783.cms",
+   "https://timesofindia.indiatimes.com/business/india-business/spicejet-delays-june-quarter-results-for-second-time-january-30-is-new-deadline/articleshow/137240197.cms",
+   "https://timesofindia.indiatimes.com/world/us/a-hawaii-man-borrowed-650000-against-his-property-in-2007-and-later-passed-it-to-his-son-the-bank-tried-to-foreclose-twice-and-missed-the-same-deadline-both-times-and-the-top-court-has-now-rejected-its-appeal/articleshow/137197139.cms",
+   "https://timesofindia.indiatimes.com/relationships/psychology-says-people-who-refuse-to-let-anyone-else-arrange-their-kitchen-cupboards-may-have-a-strong-attachment-to-familiar-systems-why-even-small-changes-in-household-organisation-can-cause-irritation/articleshow/137227690.cms",
    "https://timesofindia.indiatimes.com/business/india-business/trump-escalates-us-iran-war-again-with-fresh-strikes-what-it-means-for-india-crude-oil-lpg-lng-rupee-inflation-stock-market/articleshow/137239743.cms",
    "https://timesofindia.indiatimes.com/india/india-issues-advisories-for-citizens-in-israel-iran-as-tensions-escalate-shares-helpline-numbers/articleshow/137239226.cms",
    "https://timesofindia.indiatimes.com/sports/cricket/news/survival-mode-ex-cricketer-sounds-alarm-over-indias-selection-uncertainty-ahead-of-2027-world-cup/articleshow/137239956.cms",
@@ -3056,11 +3060,7 @@
    "https://timesofindia.indiatimes.com/india/with-sp-offering-just-45-seats-talks-may-see-rahul-gandhi-stepping-in/articleshow/137212856.cms",
    "https://timesofindia.indiatimes.com/world/us/a-debt-buying-company-told-an-illinois-jury-that-a-woman-owed-22799-04-on-a-credit-card-account-it-had-acquired-she-was-ordered-to-pay-20018-95-but-appeals-judges-have-now-thrown-out-the-verdict-over-its-paperwork/articleshow/137163420.cms",
    "https://timesofindia.indiatimes.com/india/from-chocolates-to-cars-foreign-stuff-could-cost-less-from-today/articleshow/137212912.cms",
-   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-children-who-turn-ordinary-moments-into-elaborate-stories-may-have-an-active-imagination-what-does-making-up-stories-reveal-about-creativity-and-emotional-development/articleshow/137169511.cms",
-   "https://timesofindia.indiatimes.com/india/85-high-value-fugitives-among-314-extradited-from-43-nations-since-2019/articleshow/137212762.cms",
-   "https://timesofindia.indiatimes.com/india/naxal-incidents-reported-from-just-7-districts-in-2026-down-from-76-in-2013/articleshow/137212800.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/his-parents-earned-a-living-stitching-clothes-and-his-father-worked-up-to-18-hours-a-day-ahmedabads-manish-parmar-quit-his-job-secured-a-gate-rank-in-the-top-100-studied-at-iit-bombay-and-has-now-been-selected-for-isro/articleshow/137192480.cms",
-   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-sometimes-feel-emotionally-invested-in-the-outcome-of-a-reality-show-involving-strangers-why-do-we-care-so-much-about-people-we-will-never-meet/articleshow/137169507.cms"
+   "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-children-who-turn-ordinary-moments-into-elaborate-stories-may-have-an-active-imagination-what-does-making-up-stories-reveal-about-creativity-and-emotional-development/articleshow/137169511.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms",
@@ -4288,6 +4288,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71882653",
+   "article-71882714",
    "article-71882697",
    "article-71882644",
    "article-71858705",
@@ -4585,9 +4587,7 @@
    "article-71861463",
    "article-71861450",
    "article-71861464",
-   "article-71861430",
-   "article-71861372",
-   "article-71861338"
+   "article-71861430"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7931,6 +7931,8 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/web-series/news/korean/park-bo-young-and-gong-myoung-confirm-relationship-giving-k-drama-fans-a-sweet-surprise-to-start-2027/articleshow/137240274.cms",
+   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-to-play-a-terrified-tiger-hunter-reunites-with-bhumi-pednekar-in-priyadarshans-1960s-comedy-reports/articleshow/137240268.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kartik-aaryans-big-screen-return-delayed-as-naagzilla-gets-postponed-reports/articleshow/137239962.cms",
    "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/mayan-chapter-1-beyond-the-shadows-ott-review-netizens-laud-jayasuryas-climax-act-call-film-a-decent-gripping-watch/articleshow/137240043.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/justin-biebers-new-years-outing-with-hailey-bieber-ends-with-altercation-with-paparazzi-watch/articleshow/137238970.cms",
@@ -8228,9 +8230,7 @@
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sanjay-mishra-undergoes-shuddhikaran-ritual-before-playing-sai-baba-in-tera-sai-seeks-divine-blessings/articleshow/137111541.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kalyug-is-still-here-vidyut-jammwal-surprised-over-yashs-ravana-receiving-more-praise-and-people-liking-the-character-in-ramayana/articleshow/137110040.cms",
    "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/golden-star-ganesh-teams-up-with-director-santhosh-ananddram-for-new-kannada-film-backed-by-kantara-makers/articleshow/137110419.cms",
-   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emily-in-paris-star-lucas-bravo-opens-up-facing-body-dysmorphia-and-being-put-on-a-diet-as-a-child-i-was-self-conscious/articleshow/137110377.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/naseeruddin-shah-come-out-in-support-of-virat-kohli-and-anushka-sharma-after-fan-incident-sincere-sympathies/articleshow/137110169.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/john-abraham-says-his-mother-no-longer-recognises-him-as-he-opens-up-on-her-battle-with-dementia-she-recognises-my-father/articleshow/137108525.cms"
+   "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/emily-in-paris-star-lucas-bravo-opens-up-facing-body-dysmorphia-and-being-put-on-a-diet-as-a-child-i-was-self-conscious/articleshow/137110377.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71879980",
@@ -8566,6 +8566,8 @@
    "https://varietyindia.com/?p=28150"
   ],
   "https://www.hollywoodreporterindia.com/feed/": [
+   "400e53f5-f02d-4118-9d5e-e9b2ef0cbc69",
+   "25a6894a-1712-4c9d-94fc-8b2561500c27",
    "be3f3f06-e5b2-4aed-9189-cdef97c728db",
    "18cc4fd7-9c88-4ad0-96d3-8dece64a44b0",
    "e73596d3-c3f6-4c20-a61f-94a31fc30bbe",
@@ -8697,8 +8699,6 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 62,
-  "https://www.hollywoodreporterindia.com/feed/": 54,
-  "https://news.un.org/feed/subscribe/en/news/all/rss.xml": 1
+  "https://www.business-standard.com/rss/latest.rss": 63
  }
 }
