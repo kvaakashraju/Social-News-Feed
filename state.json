@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798885194",
    "https://www.aljazeera.com/?t=1798885037",
    "https://www.aljazeera.com/?t=1798880265",
    "https://www.aljazeera.com/?t=1798877915",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798585736",
    "https://www.aljazeera.com/?t=1798558334",
    "https://www.aljazeera.com/?t=1798580256",
-   "https://www.aljazeera.com/?t=1798577541",
-   "https://www.aljazeera.com/?t=1798566495"
+   "https://www.aljazeera.com/?t=1798577541"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/c699915z3329o#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-s-women-s-handball-shines-abroad-but-home-league-struggles/a-80270441?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/can-the-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2027/01/1169095",
@@ -1553,6 +1553,9 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "cd4a5af2-06a0-11f2-b98e-abef3675b26e",
+   "33f45196-069b-11f2-a330-2fd6f627f18a",
+   "afe1b556-069a-11f2-a64a-d1cdcc87a6b0",
    "2a2cdf58-069a-11f2-94ff-d956f04084af",
    "11ea4a2c-0693-11f2-b5c8-adaccecbb123",
    "6f6daf12-0694-11f2-b5d5-2fdc5058afbc",
@@ -1849,12 +1852,11 @@
    "dfb22d1c-ff86-11f1-bc80-352dfa8346df",
    "31414cb0-ff7f-11f1-8df5-835be0a6a4c0",
    "ffca56e6-ff7d-11f1-84a5-071c86e3659f",
-   "792bf1ee-ff7d-11f1-833f-8fb228217d3a",
-   "bd403440-ff7c-11f1-8305-f17d1111951c",
-   "e495cb32-ff7b-11f1-951f-dd3e37852a4b",
-   "ac209836-ff71-11f1-ac3f-69b96d3a1bfb"
+   "792bf1ee-ff7d-11f1-833f-8fb228217d3a"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883235",
+   "article-71883139",
    "article-71883270",
    "article-71882845",
    "article-71883093",
@@ -2152,9 +2154,7 @@
    "article-71879077",
    "article-71879105",
    "article-71879062",
-   "article-71879048",
-   "article-71876951",
-   "article-71879033"
+   "article-71879048"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/world-news/us-israel-iran-war-eisenkot-donald-trump-200-jets-hundreds-of-bombs-and-a-relentless-israeli-assault-on-iran-12541944#publisher=newsstand",
@@ -2459,6 +2459,7 @@
    "https://www.ndtv.com/india-news/on-camera-firing-outside-chandigarh-club-ahead-of-punjabi-singers-concert-12532050#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/minor-girl-sexually-assaulted-in-delhi-s-ranjit-nagar-accused-held-while-attempting-to-flee-to-mumbai-101798888241905.html",
    "https://www.hindustantimes.com/india-news/udhayanidhi-stalin-condemns-reimposition-of-old-restrictions-on-jallikattu-events-101798887193193.html",
    "https://www.hindustantimes.com/india-news/aviation-ministry-holds-meeting-with-airlines-to-review-flight-disruptions-india-amid-renewed-us-iran-war-israel-dubai-trump-101798886249255.html",
    "https://www.hindustantimes.com/india-news/external-affairs-minister-s-jaishankar-speaks-to-oman-foreign-minister-over-indians-safety-as-iran-declares-cross-border-war-after-us-israel-strikes-101798883778298.html",
@@ -2757,8 +2758,7 @@
    "https://www.hindustantimes.com/india-news/karnataka-cop-suspended-for-singing-devotional-song-on-hanuman-jayanti-duty-bjp-alleges-anti-hindu-bias-101798619379666.html",
    "https://www.hindustantimes.com/india-news/national-medical-commission-proposes-raises-faculty-age-limit-to-75-years-101798619881490.html",
    "https://www.hindustantimes.com/india-news/lok-sabha-rajya-sabha-adjourn-sine-die-om-birla-says-lower-house-saw-141-productivity-101798619581619.html",
-   "https://www.hindustantimes.com/india-news/sharad-pawar-biopic-to-hit-screens-by-december-2027-supriya-sule-shares-poster-101798617862586.html",
-   "https://www.hindustantimes.com/india-news/india-illegal-mining-crackdown-authorities-seize-4-045-cr-recover-only-900-cr-in-fines-101798617949480.html"
+   "https://www.hindustantimes.com/india-news/sharad-pawar-biopic-to-hit-screens-by-december-2027-supriya-sule-shares-poster-101798617862586.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
    "https://timesofindia.indiatimes.com/world/south-asia/6-killed-after-gunfire-in-hasinas-home-district-awami-league-calls-for-shutdown/articleshow/137246605.cms",
@@ -3063,6 +3063,11 @@
    "https://timesofindia.indiatimes.com/science/wildlife/for-100-years-one-of-the-worlds-rarest-sharks-was-known-only-from-a-1902-specimen-and-a-few-dead-ones-in-fish-markets-until-a-scientist-spotted-a-live-one-being-released-by-an-angler-in-a-youtube-video/articleshow/137186349.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
+   "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-says-japan-taught-the-world-civic-sense-telangana-schoolgirls-are-giving-another-lesson-in-how-its-done-internet-is-moved/articleshow/137246896.cms",
+   "https://economictimes.indiatimes.com/news/new-updates/bengaluru-ca-all-india-rank-16-left-rs-3-crore-dubai-job-to-grow-strawberries-in-a-chennai-parking-lot-his-farm-now-earns-rs-50-lakh-per-month/articleshow/137246851.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/kanye-west-concert-in-uae-postponed-as-iran-conflict-escalates/articleshow/137246827.cms",
+   "https://economictimes.indiatimes.com/nri/latest-updates/us-embassies-in-riyadh-and-doha-hit-by-drones-us-iran-war-escalations/articleshow/137244898.cms",
+   "https://economictimes.indiatimes.com/news/international/world-news/us-israel-attack-irans-fordow-nuclear-site-atomic-energy-watchdog-issues-key-statement/articleshow/137241035.cms",
    "https://economictimes.indiatimes.com/nri/latest-updates/us-embassy-in-riyadh-hit-by-drones-qatar-attacks-us-embassy-building-in-doha-us-iran-war-escalations/articleshow/137244898.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/consistent-gainers/slideshow/137244292.cms",
    "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pump-rs-6469-crore-into-indian-equities-will-us-iran-tensions-reverse-the-buying-trend/articleshow/137243872.cms",
@@ -3357,12 +3362,7 @@
    "https://economictimes.indiatimes.com/news/sports/cricket/vaibhav-sooryavanshi-jumps-27-places-to-14th-in-icc-t20i-rankings-shubman-gill-stays-at-top-in-odis/articleshow/137164962.cms",
    "https://economictimes.indiatimes.com/news/international/world-news/uae-orders-trial-of-flydubai-co-pilot-on-hijacking-attempted-murder-charges/articleshow/137164788.cms",
    "https://economictimes.indiatimes.com/news/economy/agriculture/contingency-plans-prepared-for-263-districts-across-15-states-for-el-nino-related-drought-risk-says-agriculture-minister/articleshow/137164667.cms",
-   "https://economictimes.indiatimes.com/industry/transportation/railways/jammu-and-kashmirs-next-railway-surprise-2-new-lines-proposed-to-bring-trains-closer-to-these-tourist-towns/articleshow/137164572.cms",
-   "https://economictimes.indiatimes.com/news/international/world-news/humans-are-so-stupid-meta-ai-chief-alexandr-wang-apologises-over-ableist-slur-provocative-remarks-about-ai-replacing-people/articleshow/137164379.cms",
-   "https://economictimes.indiatimes.com/industry/cons-products/durables/appliance-makers-set-for-14-16-revenue-growth-in-fy27-crisil/articleshow/137164816.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/sagar-defence-shares-wipe-out-listing-gains-tumble-10-did-valuation-concerns-bite/articleshow/137162647.cms",
-   "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-shares-tank-20-after-nearly-3-crore-shares-worth-rs-780-crore-change-hands-buy-this-dip/articleshow/137162202.cms",
-   "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/assisted-living-to-achieve-a-2-billion-market-share-by-2030/articleshow/137163575.cms"
+   "https://economictimes.indiatimes.com/industry/transportation/railways/jammu-and-kashmirs-next-railway-surprise-2-new-lines-proposed-to-bring-trains-closer-to-these-tourist-towns/articleshow/137164572.cms"
   ],
   "https://www.livemint.com/rss/news": [
    "https://www.livemint.com/news/us-news/trumps-47-gold-coins-fetch-69-89-crore-at-auction-nearly-80-times-their-face-value-11797836664293.html",
@@ -4288,6 +4288,8 @@
    "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o#2"
   ],
   "https://sportstar.thehindu.com/feeder/default.rss": [
+   "article-71883082",
+   "article-71883347",
    "article-71883299",
    "article-71883295",
    "article-71883229",
@@ -4585,9 +4587,7 @@
    "article-71862195",
    "article-71862028",
    "article-71861971",
-   "article-71861909",
-   "article-71861937",
-   "article-71861880"
+   "article-71861909"
   ],
   "https://www.theguardian.com/football/rss": [
    "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
@@ -7354,6 +7354,7 @@
    "https://timesofindia.indiatimes.com/city/delhi/e-rickshaw-driver-gets-lifer-for-raping-minor/articleshow/136991780.cms"
   ],
   "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/cities/delhi-news/afghan-national-linked-to-international-drug-syndicate-arrested-in-delhi-over-1-kg-heroin-seized-101798888810136.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-hc-closes-contempt-case-against-lawyer-after-apology-101798883999256.html",
    "https://www.hindustantimes.com/india-news/technical-snag-hits-services-on-delhi-metros-yellow-line-for-three-hours-101798871175153.html",
    "https://www.hindustantimes.com/cities/delhi-news/gmda-to-launch-citizens-portal-to-seek-suggestions-on-civic-issues-101798833876216.html",
@@ -7652,8 +7653,7 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhiwale-the-roundabout-blues-101797791882935.html",
    "https://www.hindustantimes.com/cities/delhi-news/delhi-houses-a-history-of-the-bed-101797791882448.html",
    "https://www.hindustantimes.com/cities/delhi-news/weekend-rush-vip-movements-events-add-to-traffic-chaos-101797791969515.html",
-   "https://www.hindustantimes.com/cities/delhi-news/juvenile-crime-rises-in-delhi-rape-cases-double-101797791942070.html",
-   "https://www.hindustantimes.com/cities/delhi-news/from-parliament-to-india-gate-15-artists-paint-delhi-s-heritage-modern-landmarks-in-ndmc-camp-101797772143892.html"
+   "https://www.hindustantimes.com/cities/delhi-news/juvenile-crime-rises-in-delhi-rape-cases-double-101797791942070.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
    "https://www.hindustantimes.com/cricket/if-not-him-then-who-shukri-conrad-shuts-down-questions-over-aiden-markrams-place-ahead-of-third-sa-eng-test-101798885558289.html",
@@ -8713,8 +8713,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 86,
-  "https://www.hollywoodreporterindia.com/feed/": 5,
-  "https://www.france24.com/en/rss": 2
+  "https://www.business-standard.com/rss/latest.rss": 87,
+  "https://www.hollywoodreporterindia.com/feed/": 6
  }
 }
