@@ -1,6 +1,13 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798901077",
+   "https://www.aljazeera.com/?t=1798901090",
+   "https://www.aljazeera.com/?t=1798898169",
+   "https://www.aljazeera.com/?t=1798900459",
+   "https://www.aljazeera.com/?t=1798899897",
+   "https://www.aljazeera.com/?t=1798898265",
+   "https://www.aljazeera.com/?t=1798895543",
    "https://www.aljazeera.com/?t=1798892090",
    "https://www.aljazeera.com/?t=1798894385",
    "https://www.aljazeera.com/?t=1798895874",
@@ -293,14 +300,7 @@
    "https://www.aljazeera.com/?t=1798598282",
    "https://www.aljazeera.com/?t=1798602917",
    "https://www.aljazeera.com/?t=1798598705",
-   "https://www.aljazeera.com/?t=1798598939",
-   "https://www.aljazeera.com/?t=1798593047",
-   "https://www.aljazeera.com/?t=1798588863",
-   "https://www.aljazeera.com/?t=1798582293",
-   "https://www.aljazeera.com/?t=1798587360",
-   "https://www.aljazeera.com/?t=1797599082",
-   "https://www.aljazeera.com/?t=1798354411",
-   "https://www.aljazeera.com/?t=1798585725"
+   "https://www.aljazeera.com/?t=1798598939"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo#0",
@@ -1557,6 +1557,8 @@
    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
   ],
   "https://www.france24.com/en/rss": [
+   "6db0d78a-06bc-11f2-b148-dbc9fd1102d3",
+   "4313c650-06bb-11f2-b36f-6f3c71a0fadd",
    "72a21b92-06b6-11f2-a68e-274c8a7d4799",
    "05ddccd6-06ac-11f2-95d3-15f62b9f293c",
    "9ab9d8c2-06a7-11f2-90e4-4bec594bb328",
@@ -1854,11 +1856,16 @@
    "75b44026-ff90-11f1-ae66-279184209ee8",
    "9692e1b2-fdf6-11f1-ba4a-9b28dca8617f",
    "db367bee-ff81-11f1-85e7-1dd064315972",
-   "3afbafb6-ff8e-11f1-be0f-2f9ff576aff5",
-   "c389fffc-ff8b-11f1-b802-1fb3685ed249",
-   "7ffca42c-ff88-11f1-902f-81a40fea0b23"
+   "3afbafb6-ff8e-11f1-be0f-2f9ff576aff5"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883960",
+   "article-71884040",
+   "article-71884011",
+   "article-71883732",
+   "article-71884015",
+   "article-71884101",
+   "article-71883848",
    "article-71883691",
    "article-71883453",
    "article-71883568",
@@ -2151,14 +2158,7 @@
    "article-71879857",
    "article-71868591",
    "article-71879818",
-   "article-71879789",
-   "article-71879737",
-   "article-71879707",
-   "article-71875466",
-   "article-71879907",
-   "article-71879901",
-   "article-71877707",
-   "article-71879829"
+   "article-71879789"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
    "https://www.ndtv.com/india-news/setback-for-national-peoples-party-as-mla-quits-ahead-of-manipur-polls-12542807#publisher=newsstand",
@@ -2463,6 +2463,7 @@
    "https://www.ndtv.com/india-news/no-more-stopping-at-badarpur-toll-plaza-how-delhi-faridabads-new-toll-system-works-12532270#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
+   "https://www.hindustantimes.com/india-news/telangana-andhra-pradesh-post-strong-growth-in-commercial-tax-revenues-101798900312135.html",
    "https://www.hindustantimes.com/india-news/congress-sets-up-seven-member-task-force-to-track-delimitation-exercise-101798895573786.html",
    "https://www.hindustantimes.com/india-news/toddler-falls-into-220-foot-open-borewell-in-rajasthans-chittorgarh-rescue-ops-underway-101798895088481.html",
    "https://www.hindustantimes.com/india-news/man-shot-dead-by-co-passenger-inside-cab-in-kolkata-police-suspect-business-rivalry-101798894791344.html",
@@ -2761,10 +2762,10 @@
    "https://www.hindustantimes.com/india-news/sc-amicus-calls-for-rera-overhaul-one-time-settlement-scheme-to-protect-distressed-homebuyers-101798624972809.html",
    "https://www.hindustantimes.com/india-news/telangana-assembly-passes-resolution-opposing-delimitation-bill-101798624022595.html",
    "https://www.hindustantimes.com/india-news/parliamentary-panel-turns-down-centre-s-replies-on-8-key-recommendations-for-informal-women-workers-101798622911578.html",
-   "https://www.hindustantimes.com/india-news/isro-plans-14-launches-in-2027-no-disruptions-in-space-sector-centre-in-lok-sabha-101798622589328.html",
-   "https://www.hindustantimes.com/india-news/180-people-died-during-hazardous-cleaning-of-sewer-septic-tanks-in-3-yrs-govt-101798622821697.html"
+   "https://www.hindustantimes.com/india-news/isro-plans-14-launches-in-2027-no-disruptions-in-space-sector-centre-in-lok-sabha-101798622589328.html"
   ],
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": [
+   "https://timesofindia.indiatimes.com/world/us/a-utah-couple-asked-county-officials-whether-six-new-houses-could-be-rented-out-by-the-night-and-were-told-yes-they-say-they-spent-over-312000-before-permits-were-put-on-hold-and-judges-have-now-ruled-against-them/articleshow/137248583.cms",
    "https://timesofindia.indiatimes.com/technology/tech-news/uber-ceo-dara-khosrowshahi-says-that-he-does-not-talk-about-work-life-balance-as-one-thing-non-negotiable-at-the-company-is-/articleshow/137251278.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/in-2020-dak-prescott-committed-1000000-to-support-police-community-relations-following-george-floyds-passing-a-year-later-the-dallas-cowboys-quarterback-pledged-another-1000000-from-his-salary-to-support-cancer-research-mental-health-and-suicide-prevention/articleshow/137246837.cms",
    "https://timesofindia.indiatimes.com/sports/nfl/news/its-become-this-weird-thing-online-peter-schrager-pushes-back-against-nfl-fans-for-turning-patrick-mahomes-and-josh-allen-praise-into-a-quarterback-rivalry/articleshow/137247288.cms",
@@ -3063,8 +3064,7 @@
    "https://timesofindia.indiatimes.com/world/us/in-springfield-virginia-kimberly-winter-broke-her-own-guinness-world-records-title-by-producing-a-108-decibel-burp-the-march-2026-attempt-raised-the-bar-from-her-previous-107-3-decibel-record-and-was-featured-in-guinnesss-year-end-review/articleshow/137189789.cms",
    "https://timesofindia.indiatimes.com/life-style/people/a-former-citibank-executive-turned-172-acres-of-bare-rocky-land-near-kuppam-into-a-forest-campus-that-now-has-185-bird-species-and-107-butterfly-species-about-1-2-lakh-students-from-over-280-schools-visit-it-every-year/articleshow/137205892.cms",
    "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-retired-air-force-officer-fights-9-years-for-wifes-cancer-treatment-claims-lic-cites-52-hour-rule-and-reimbursement-from-veterans-air-force-state-commission-rejects-both-orders-rs-5-87-lakh/articleshow/137219745.cms",
-   "https://timesofindia.indiatimes.com/business/india-business/december-gst-collections-surge-24-to-rs-2-16-lakh-crore-on-strong-import-revenues/articleshow/137219449.cms",
-   "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/steve-smith-puts-retirement-rumours-to-rest-keen-to-help-australia-retain-border-gavaskar-trophy-in-india/articleshow/137217333.cms"
+   "https://timesofindia.indiatimes.com/business/india-business/december-gst-collections-surge-24-to-rs-2-16-lakh-crore-on-strong-import-revenues/articleshow/137219449.cms"
   ],
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": [
    "https://economictimes.indiatimes.com/news/new-updates/harsh-goenka-shares-video-of-mother-of-all-bombs-shows-how-this-us-made-weapon-one-of-the-worlds-largest-bombs-works/articleshow/137250688.cms",
@@ -7949,6 +7949,7 @@
    "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/ind-v-nz-4th-odi-ranchi-talking-points-williamson-bucks-the-trend-and-neeshams-deadly-blows/articleshow/55084701.cms"
   ],
   "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms": [
+   "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/a-beautiful-start-to-2027-rishab-shetty-is-all-praise-for-vishnu-vishal-and-mamitha-baijus-irandu-vaanam/articleshow/137251862.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/jessica-alba-agrees-to-split-pension-benefits-with-cash-warren-after-3-million-divorce-settlement-he-gets-50-of-what-she-accrued-during-their-16-year-marriage-and-can-choose-when-payments-begin/articleshow/137250928.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/veteran-actress-manju-bansal-wife-of-late-sholay-actor-asrani-passes-away-manager-says-she-suddenly-lost-consciousness-while-sitting-in-her-wheelchair/articleshow/137251257.cms",
    "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/we-are-not-sure-if-the-flights-will-be-operating-or-not-ishq-vishk-actor-vishal-malhotra-stranded-in-dubai-with-family-as-iran-us-tensions-flare/articleshow/137250853.cms",
@@ -8247,8 +8248,7 @@
    "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mahesh-babu-namrata-shirodkar-and-family-attend-mp-niranjan-reddys-son-sahils-wedding-celebrations-in-hyderabad-pics/articleshow/137125623.cms",
    "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/aaron-taylor-johnson-confirms-theres-no-bad-blood-between-him-and-robert-pattinson-after-007-confirmation-i-only-have-love-and-respect-for-anyone/articleshow/137128619.cms",
    "https://timesofindia.indiatimes.com/web-series/news/english/bridgerton-showrunner-and-writer-jess-brownell-opens-up-about-season-5-francesca-and-michaelas-romance-is-an-especially-slow-burning-one/articleshow/137128550.cms",
-   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/vijay-sethupathi-says-anyone-can-enter-politics-as-he-receives-honorary-doctorate-people-would-eventually-judge-them/articleshow/137128532.cms",
-   "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/prabhas-and-sandeep-reddy-vanga-to-ring-in-new-year-on-spirit-sets-mussoorie-schedule-begins-december-30-reports/articleshow/137126634.cms"
+   "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/vijay-sethupathi-says-anyone-can-enter-politics-as-he-receives-honorary-doctorate-people-would-eventually-judge-them/articleshow/137128532.cms"
   ],
   "https://www.thehindu.com/entertainment/movies/feeder/default.rss": [
    "article-71883379",
@@ -8725,8 +8725,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 100,
-  "https://www.hollywoodreporterindia.com/feed/": 19,
-  "https://www.france24.com/en/rss": 1
+  "https://www.business-standard.com/rss/latest.rss": 101,
+  "https://www.hollywoodreporterindia.com/feed/": 20
  }
 }
