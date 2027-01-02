@@ -1,6 +1,7 @@
 {
  "seen": {
   "https://www.aljazeera.com/xml/rss/all.xml": [
+   "https://www.aljazeera.com/?t=1798895874",
    "https://www.aljazeera.com/?t=1798887999",
    "https://www.aljazeera.com/?t=1798891507",
    "https://www.aljazeera.com/?t=1798872370",
@@ -299,8 +300,7 @@
    "https://www.aljazeera.com/?t=1798354411",
    "https://www.aljazeera.com/?t=1798585725",
    "https://www.aljazeera.com/?t=1798588304",
-   "https://www.aljazeera.com/?t=1798586099",
-   "https://www.aljazeera.com/?t=1798576972"
+   "https://www.aljazeera.com/?t=1798586099"
   ],
   "https://feeds.bbci.co.uk/news/world/rss.xml": [
    "https://www.bbc.co.uk/news/videos/c699915z3329o#2",
@@ -605,6 +605,7 @@
    "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo#0"
   ],
   "https://rss.dw.com/rdf/rss-en-all": [
+   "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/germany-s-women-s-handball-shines-abroad-but-home-league-struggles/a-80270441?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-rdf",
@@ -903,8 +904,7 @@
    "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
    "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
-   "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-all-1573-rdf"
+   "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf"
   ],
   "https://news.un.org/feed/subscribe/en/news/all/rss.xml": [
    "https://news.un.org/en/story/2027/01/1169095",
@@ -1857,6 +1857,13 @@
    "dfb22d1c-ff86-11f1-bc80-352dfa8346df"
   ],
   "https://www.thehindu.com/news/national/feeder/default.rss": [
+   "article-71883619",
+   "article-71883383",
+   "article-71883441",
+   "article-71883260",
+   "article-71883577",
+   "article-71883467",
+   "article-71883137",
    "article-71883226",
    "article-71883429",
    "article-71883463",
@@ -2149,16 +2156,13 @@
    "article-71879283",
    "article-71879445",
    "article-71878927",
-   "article-71877349",
-   "article-71877487",
-   "article-71876194",
-   "article-71879343",
-   "article-71877074",
-   "article-71879375",
-   "article-71879349",
-   "article-71879297"
+   "article-71877349"
   ],
   "https://feeds.feedburner.com/ndtvnews-top-stories": [
+   "https://www.ndtv.com/india-news/the-weakest-link-in-your-banks-cybersecurity-may-be-a-company-you-have-never-even-heard-of-12542502#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-iran-war-israel-eisenkot-nuclear-weapons-tehran-khamenei-january-3-factor-why-trump-chose-this-date-to-strike-iranian-facilities-12542446#publisher=newsstand",
+   "https://www.ndtv.com/world-news/us-iran-war-video-us-releases-footage-of-airstrikes-on-iranian-military-sites-12542449#publisher=newsstand",
+   "https://www.ndtv.com/opinion/the-return-of-us-iran-war-america-israel-and-the-unfinished-iran-question-donald-trump-eisenkot-12542448#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-israel-iran-war-live-isfahan-natanz-fordow-key-iranian-nuclear-sites-struck-by-israeli-blitzkrieg-12542318#publisher=newsstand",
    "https://www.ndtv.com/world-news/us-israel-iran-war-eisenkot-donald-trump-200-jets-hundreds-of-bombs-and-a-relentless-israeli-assault-on-iran-12541944#publisher=newsstand",
    "https://www.ndtv.com/india-news/drunk-driver-of-gujarat-bus-carrying-40-children-arrested-sent-to-jail-12541790#publisher=newsstand",
@@ -2454,11 +2458,7 @@
    "https://www.ndtv.com/world-news/deadly-strikes-rock-russia-ukraine-ahead-of-us-brokered-new-year-truce-12532284#publisher=newsstand",
    "https://www.ndtv.com/india-news/no-more-stopping-at-badarpur-toll-plaza-how-delhi-faridabads-new-toll-system-works-12532270#publisher=newsstand",
    "https://www.ndtv.com/india-news/cloud-seeding-vs-western-disturbance-in-confusion-and-claims-over-delhi-rain-a-possible-middle-path-12532262#publisher=newsstand",
-   "https://www.ndtv.com/world-news/catholic-cardinal-accused-of-sexually-assaulting-5-women-steps-down-12532263#publisher=newsstand",
-   "https://www.ndtv.com/india-news/2-killed-as-cng-tank-explodes-while-refuelling-car-in-gujarats-chhota-udepur-12532206#publisher=newsstand",
-   "https://www.ndtv.com/india-news/re-1-transaction-gets-womans-bank-account-frozen-gujarat-high-court-steps-in-12532161#publisher=newsstand",
-   "https://www.ndtv.com/india-news/ahmedabad-hospital-opens-free-stay-meal-facility-named-after-pms-mother-12532165#publisher=newsstand",
-   "https://www.ndtv.com/india-news/tamil-nadu-moves-supreme-court-against-madras-high-court-order-on-fishers-quota-12532048#publisher=newsstand"
+   "https://www.ndtv.com/world-news/catholic-cardinal-accused-of-sexually-assaulting-5-women-steps-down-12532263#publisher=newsstand"
   ],
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": [
    "https://www.hindustantimes.com/india-news/congress-sets-up-seven-member-task-force-to-track-delimitation-exercise-101798895573786.html",
@@ -7658,6 +7658,8 @@
    "https://www.hindustantimes.com/cities/delhi-news/delhi-govt-clears-tourism-board-bill-likely-to-be-tabled-in-winter-session-101797791910236.html"
   ],
   "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml": [
+   "https://www.hindustantimes.com/cricket/focus-on-rohit-sharma-virat-kohli-as-zimbabwe-set-up-historic-date-after-25-years-101798896581160.html",
+   "https://www.hindustantimes.com/cricket/cab-to-fulfil-rohit-sharmas-12-year-old-wish-with-special-gift-at-his-300th-odi-101798894541273.html",
    "https://www.hindustantimes.com/cricket/why-ipl-icc-may-take-a-softer-blow-of-media-rights-decline-101798892394865.html",
    "https://www.hindustantimes.com/cricket/vijay-hazare-jaiswal-slams-another-ton-mumbai-beat-up-to-enter-semis-101798892486875.html",
    "https://www.hindustantimes.com/cricket/if-not-him-then-who-shukri-conrad-shuts-down-questions-over-aiden-markrams-place-ahead-of-third-sa-eng-test-101798885558289.html",
@@ -8719,7 +8721,7 @@
   "https://theprint.in/feed/": 1,
   "https://www.business-standard.com/rss/home_page_top_stories.rss": 1,
   "https://www.espn.com/espn/rss/news": 1,
-  "https://www.business-standard.com/rss/latest.rss": 94,
-  "https://www.hollywoodreporterindia.com/feed/": 13
+  "https://www.business-standard.com/rss/latest.rss": 95,
+  "https://www.hollywoodreporterindia.com/feed/": 14
  }
 }
